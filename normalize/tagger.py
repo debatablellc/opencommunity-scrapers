@@ -22,7 +22,8 @@ Body-type tags (from body_name):
 Topic tags (from title + body_name):
   zoning, budget, roads, parks, public-safety, environment,
   housing, development, ordinance, personnel, water, schools,
-  public-hearing, election
+  public-hearing, election, data-center, moratorium,
+  tax-abatement, energy, tax
 
 Document-type tag (from asset_type — always added):
   agenda, minutes, packet, notice, document
@@ -98,7 +99,24 @@ _TOPIC_TAGS: list[tuple[str, list[str]]] = [
                          r"\bcitizen comment\b", r"\bopen forum\b"]),
     ("election",        [r"\belection\b", r"\bballot\b", r"\bcandidate\b",
                          r"\bvote\b.*\boffice\b", r"\bcertif.*election\b"]),
-    ("data-center",     [r"\bdata center\b", r"\bserver farm\b", r"\bco.?location\b"]),
+    ("data-center",     [r"\bdata cent(?:er|re)\b", r"\bserver farm\b",
+                         r"\bco.?location\b", r"\bcoloc(?:ation)?\b",
+                         r"\bhyperscale\b", r"\bcomputing facilit",
+                         r"\bcloud facilit", r"\bcomputing campus\b",
+                         r"\bcrypto(?:currency)? mining\b", r"\bbitcoin mining\b",
+                         r"\bdigital infrastructure\b",
+                         r"Microsoft.*data", r"Google.*data", r"Meta.*data"]),
+    ("moratorium",      [r"\bmoratorium\b", r"\btemporary ban\b",
+                         r"\bpause.*permit\b", r"\bstudy period\b"]),
+    ("tax-abatement",   [r"\btax abatement\b", r"\bpersonal property tax exemption\b",
+                         r"\bindustrial facilities exemption\b",
+                         r"\bPA\s*198\b", r"\bMEGA credit\b",
+                         r"\beconomic development agreement\b",
+                         r"\btax incentive\b", r"\btax capture\b"]),
+    ("energy",          [r"\bmegawatt\b", r"\bMW\b", r"\bsubstation\b",
+                         r"\belectrical capacity\b", r"\bpower demand\b",
+                         r"\butility upgrade\b", r"\bgrid\b.*\bupgrade\b",
+                         r"\bConsumers Energy\b", r"\bITC\b.*\btransmission\b"]),
     ("tax",             [r"\btax\b", r"\bassessment\b", r"\bproperty value\b",
                          r"\bboard of review\b", r"\bdbor\b"]),
 ]

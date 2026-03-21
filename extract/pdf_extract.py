@@ -370,9 +370,14 @@ def extract_cases(text: str) -> list[dict]:
         # Tag the case with topics based on requested action text
         if action:
             action_lower = action.lower()
-            if any(kw in action_lower for kw in ["data center", "data mining", "server", "computing facility"]):
+            if any(kw in action_lower for kw in [
+                "data center", "data centre", "data mining", "computing facility",
+                "computing campus", "server farm", "colocation", "co-location",
+                "hyperscale", "crypto mining", "cryptocurrency mining", "bitcoin mining",
+                "cloud infrastructure", "digital infrastructure",
+            ]):
                 case["topics"].append("data-center")
-            if any(kw in action_lower for kw in ["moratorium", "regulate", "ban", "prohibit"]):
+            if any(kw in action_lower for kw in ["moratorium", "temporary ban", "study period"]):
                 case["topics"].append("moratorium")
             if any(kw in action_lower for kw in ["rezone", "rezoning", "zoning amendment", "zoning ordinance"]):
                 case["topics"].append("rezoning")
@@ -384,6 +389,13 @@ def extract_cases(text: str) -> list[dict]:
                 case["topics"].append("variance")
             if any(kw in action_lower for kw in ["pfas", "contamina", "environmental"]):
                 case["topics"].append("environment")
+            if any(kw in action_lower for kw in [
+                "tax abatement", "personal property tax", "industrial facilities exemption",
+                "pa 198", "mega credit", "tax incentive", "tax capture",
+            ]):
+                case["topics"].append("tax-abatement")
+            if any(kw in action_lower for kw in ["megawatt", " mw ", "substation", "utility upgrade", "power demand"]):
+                case["topics"].append("energy")
         cases.append(case)
     return cases
 
