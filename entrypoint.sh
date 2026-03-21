@@ -9,8 +9,11 @@
 #   SCRAPE_PLACE   run only bodies in this place  (e.g. "Barry County")
 #   SCRAPE_START   start date YYYY-MM-DD           (default: 90 days ago)
 #   SCRAPE_END     end date   YYYY-MM-DD           (default: today)
-#   OUTPUT_DIR     where to write JSON             (default: /output)
+#   OUTPUT_DIR     where to write flat JSON        (default: /output)
 #   OUTPUT_PREFIX  filename prefix                 (default: debatable-data)
+#   SEGMENT_DIR    if set, also write segmented output here
+#                  → {SEGMENT_DIR}/{level}/{org_slug}/meetings.json
+#                  e.g. SEGMENT_DIR=/output/mi
 #   LOG_LEVEL      INFO | DEBUG | WARNING          (default: INFO)
 
 set -euo pipefail
@@ -52,7 +55,10 @@ echo "  slug   : ${SCRAPE_SLUG:-ALL}"
 echo "  place  : ${SCRAPE_PLACE:-ALL}"
 echo "  output : $OUTFILE"
 
-python3 -u run.py "${ARGS[@]}" --out "$OUTFILE"
+SEGMENT_ARGS=()
+[[ -n "${SEGMENT_DIR:-}" ]] && SEGMENT_ARGS+=("--segment-dir" "$SEGMENT_DIR")
+
+python3 -u run.py "${ARGS[@]}" --out "$OUTFILE" "${SEGMENT_ARGS[@]}"
 
 # Stable latest symlink
 ln -sf "$(basename "$OUTFILE")" "$LATEST"

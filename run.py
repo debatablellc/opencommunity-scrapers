@@ -21,6 +21,12 @@ Usage:
     # Write JSON output (default: stdout summary, --out writes a file)
     python run.py --out output.json
 
+    # Write segmented output (one file per org, organized by state/level/org_slug)
+    python run.py --segment-dir /output/mi
+    # → /output/mi/county/kent-county-mi/meetings.json
+    # → /output/mi/city/hastings-city-mi/meetings.json
+    # → /output/mi/township/hastings-township-mi/meetings.json
+
 Dependencies:
     pip install httpx beautifulsoup4 pyyaml
 """
@@ -146,6 +152,42 @@ def run_registry(
     return results
 
 
+def write_segmented(results: list[dict], registry: list[dict], segment_dir: Path) -> None:
+    """
+    Write results to a segmented directory tree organized by level of government:
+
+        {segment_dir}/{level}/{org_slug}/meetings.json
+
+    e.g.
+        mi/county/kent-county-mi/meetings.json
+        mi/city/hastings-city-mi/meetings.json
+        mi/township/hastings-township-mi/meetings.json
+
+    Only orgs present in the registry get a directory; any asset whose org_slug
+    isn't in the registry is collected into an 'unknown' level bucket.
+    """
+    # Build a slug → level map from the registry
+    level_map: dict[str, str] = {
+        e["org_slug"]: e.get("level", "unknown")
+        for e in registry
+        if "org_slug" in e
+    }
+
+    # Group assets by org_slug
+    by_org: dict[str, list[dict]] = {}
+    for asset in results:
+        slug = asset.get("org_slug", "unknown")
+        by_org.setdefault(slug, []).append(asset)
+
+    for slug, assets in by_org.items():
+        level = level_map.get(slug, "unknown")
+        org_dir = segment_dir / level / slug
+        org_dir.mkdir(parents=True, exist_ok=True)
+        out_file = org_dir / "meetings.json"
+        out_file.write_text(json.dumps(assets, indent=2, default=str))
+        log.info("  %s/%s/meetings.json  (%d assets)", level, slug, len(assets))
+
+
 def main():
     logging.basicConfig(
         level=logging.INFO,
@@ -158,7 +200,9 @@ def main():
     parser.add_argument("--place", help="Run only bodies in this place (e.g. 'Barry County')")
     parser.add_argument("--start", help="Start date YYYY-MM-DD")
     parser.add_argument("--end",   help="End date YYYY-MM-DD")
-    parser.add_argument("--out",   help="Write JSON results to this file path")
+    parser.add_argument("--out",   help="Write all results to a single JSON file")
+    parser.add_argument("--segment-dir", dest="segment_dir",
+                        help="Write segmented output: {dir}/{level}/{org_slug}/meetings.json")
     parser.add_argument("--registry", default=str(REGISTRY_PATH), help="Path to YAML registry")
     args = parser.parse_args()
 
@@ -175,11 +219,16 @@ def main():
 
     log.info("Total assets collected: %d", len(results))
 
+    if args.segment_dir:
+        write_segmented(results, entries, Path(args.segment_dir))
+        log.info("Segmented output written to %s", args.segment_dir)
+
     if args.out:
         out_path = Path(args.out)
         out_path.write_text(json.dumps(results, indent=2, default=str))
         log.info("Written to %s", out_path)
-    else:
+
+    if not args.out and not args.segment_dir:
         # Pretty-print summary to stdout
         print(json.dumps(results, indent=2, default=str))
 

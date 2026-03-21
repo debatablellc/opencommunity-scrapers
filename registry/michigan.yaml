@@ -21,6 +21,7 @@
 - name: "City of Grand Rapids City Commission"
   org_slug: "grand-rapids-mi"
   place: "Grand Rapids"
+  level: city
   platform: primegov
   platform_id: grandrapidscity
   priority: 1
@@ -32,6 +33,7 @@
 - name: "Kent County Board of Commissioners"
   org_slug: "kent-county-mi"
   place: "Kent County"
+  level: county
   platform: direct
   scraper: kent_county
   platform_url: "https://forms.kentcountymi.gov/AgendaOnline"
@@ -43,6 +45,7 @@
 - name: "East Grand Rapids City Commission"
   org_slug: "east-grand-rapids-mi"
   place: "East Grand Rapids"
+  level: city
   platform: civicplus
   platform_url: "https://www.eastgrmi.gov/AgendaCenter"
   priority: 2
@@ -57,6 +60,7 @@
 - name: "Barry County Board of Commissioners"
   org_slug: "barry-county-mi"
   place: "Barry County"
+  level: county
   platform: direct
   scraper: barry_county
   platform_url: "https://www.barrycounty.org/public_information/meeting_materials_and_records.php"
@@ -69,6 +73,7 @@
 - name: "City of Hastings City Council"
   org_slug: "hastings-city-mi"
   place: "Hastings"
+  level: city
   platform: direct
   scraper: hastings_city
   platform_url: "https://www.hastingsmi.gov/boards"
@@ -83,6 +88,7 @@
 - name: "Hastings Charter Township Board"
   org_slug: "hastings-township-mi"
   place: "Hastings Township"
+  level: township
   platform: direct
   scraper: hastings_township
   platform_url: "https://www.hastingstownship.com/minutes.html"
