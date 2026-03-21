@@ -118,12 +118,22 @@ _PRESENT_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
-# Agenda item patterns
-# "1. Approval of Agenda" / "A. Public Hearings" / "Item 3:"
+# Agenda item patterns — handles both numbered and ARTICLE N. format
+# "1. Approval of Agenda" / "ARTICLE 9. Case #26-3917"
 _AGENDA_ITEM_PATTERN = re.compile(
-    r"^(?:\s*)(?:(\d+|[A-Z])[.\):]|\bItem\s+\d+[:\.])"
-    r"\s+(.+)$",
+    r"^(?:\s*)(?:ARTICLE\s+(\d+)|(\d+|[A-Z])[.\):]|\bItem\s+(\d+)[:\.])"
+    r"[.\s]+(.+)$",
     re.MULTILINE,
+)
+
+# Planning/zoning case pattern: "Case #26-3917 – Public Hearing\nApplicant: ...\nRequested Action: ..."
+_CASE_PATTERN = re.compile(
+    r"Case\s+#?(\d{2}-\d{4})[^\n]*\n"
+    r"(?:Applicant:\s*([^\n]+)\n)?"
+    r"(?:Property Address:\s*([^\n]+)\n)?"
+    r"(?:Parcel Number:\s*([^\n]+)\n)?"
+    r"(?:Requested Action:\s*((?:[^\n]+\n?){1,4}))?",
+    re.IGNORECASE,
 )
 
 
@@ -311,7 +321,7 @@ def extract_attendees(text: str) -> list[dict]:
 
 
 def extract_agenda_items(text: str) -> list[dict]:
-    """Extract numbered/lettered agenda items."""
+    """Extract numbered/lettered agenda items including ARTICLE N. format."""
     items = []
     current_section = None
 
@@ -325,16 +335,57 @@ def extract_agenda_items(text: str) -> list[dict]:
             current_section = line.title()
             continue
 
-        # Numbered/lettered items
         m = _AGENDA_ITEM_PATTERN.match(line)
         if m:
-            items.append({
-                "section": current_section,
-                "number": m.group(1),
-                "item": m.group(2).strip(),
-            })
+            number = m.group(1) or m.group(2) or m.group(3) or ""
+            item_text = (m.group(4) or "").strip()
+            if item_text:
+                items.append({
+                    "section": current_section,
+                    "number": number,
+                    "item": item_text,
+                })
 
-    return items[:50]  # Cap at 50 items
+    return items[:50]
+
+
+def extract_cases(text: str) -> list[dict]:
+    """Extract planning/zoning case records from agenda packets.
+
+    Captures structured data for each case appearing in planning commission
+    packets, including case number, applicant, address, and requested action.
+    Flags cases involving data centers, rezonings, and moratoriums.
+    """
+    cases = []
+    for m in _CASE_PATTERN.finditer(text):
+        action = (m.group(5) or "").replace("\n", " ").strip()
+        case = {
+            "case_number": m.group(1),
+            "applicant": (m.group(2) or "").strip() or None,
+            "address": (m.group(3) or "").strip() or None,
+            "parcel": (m.group(4) or "").strip() or None,
+            "requested_action": action or None,
+            "topics": [],
+        }
+        # Tag the case with topics based on requested action text
+        if action:
+            action_lower = action.lower()
+            if any(kw in action_lower for kw in ["data center", "data mining", "server", "computing facility"]):
+                case["topics"].append("data-center")
+            if any(kw in action_lower for kw in ["moratorium", "regulate", "ban", "prohibit"]):
+                case["topics"].append("moratorium")
+            if any(kw in action_lower for kw in ["rezone", "rezoning", "zoning amendment", "zoning ordinance"]):
+                case["topics"].append("rezoning")
+            if any(kw in action_lower for kw in ["special use", "special land use", "conditional use"]):
+                case["topics"].append("special-use")
+            if any(kw in action_lower for kw in ["site plan", "pud", "planned unit"]):
+                case["topics"].append("site-plan")
+            if any(kw in action_lower for kw in ["variance", "appeal"]):
+                case["topics"].append("variance")
+            if any(kw in action_lower for kw in ["pfas", "contamina", "environmental"]):
+                case["topics"].append("environment")
+        cases.append(case)
+    return cases
 
 
 # ---------------------------------------------------------------------------
@@ -385,13 +436,15 @@ def extract_from_pdf(url: str, asset_type: str) -> Optional[dict]:
         result["vote_records"]    = extract_vote_records(full_text)
         result["resolutions"]     = extract_resolutions(full_text)
         result["attendees"]       = extract_attendees(full_text)
-    elif asset_type == "agenda":
+        result["cases"]           = extract_cases(full_text)
+    elif asset_type in ("agenda", "packet"):
         result["agenda_items"] = extract_agenda_items(full_text)
         result["resolutions"]  = extract_resolutions(full_text)
+        result["cases"]        = extract_cases(full_text)
     else:
-        # Generic: try resolutions and agenda items
         result["resolutions"]  = extract_resolutions(full_text)
         result["agenda_items"] = extract_agenda_items(full_text)
+        result["cases"]        = extract_cases(full_text)
 
     return result
 
@@ -416,7 +469,9 @@ def enrich_meetings_file(
         if record.get("asset_type") not in asset_types:
             continue
         url = record.get("url", "")
-        if not url or not url.lower().endswith(".pdf"):
+        # Accept .pdf and .aspx (MuniCMS serves PDFs via .aspx URLs)
+        url_lower = url.lower()
+        if not url or not (url_lower.endswith(".pdf") or url_lower.endswith(".aspx") or url_lower.endswith(".pdf.aspx")):
             skipped += 1
             continue
         if enriched >= max_pdfs:
@@ -428,6 +483,11 @@ def enrich_meetings_file(
         if content:
             record["extracted"] = content
             enriched += 1
+            # Promote case topics into record-level tags
+            case_topics = {t for c in content.get("cases", []) for t in c.get("topics", [])}
+            if case_topics:
+                existing = set(record.get("tags", []))
+                record["tags"] = sorted(existing | case_topics)
 
     log.info("Enriched %d / %d records (%d skipped — no PDF URL)",
              enriched, len(records), skipped)
