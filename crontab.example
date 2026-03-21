@@ -1,0 +1,23 @@
+# crontab.example
+# ---------------
+# Copy the lines you want into `crontab -e` on your VM.
+# Assumes docker-run-cron.sh is installed at /usr/local/bin/debatable-data-run
+# and logs go to /var/log/debatable-data.log
+#
+# Rotate logs with logrotate or just let them grow — output is small.
+
+# ── Option A: run everything once a night at 2 AM ────────────────────────────
+0 2 * * * /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+
+# ── Option B: staggered runs, one body at a time ─────────────────────────────
+# (better if a site is flaky — one failure doesn't block the others)
+#
+# 30 1 * * *  SCRAPE_SLUG=hastings-township-mi   /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+# 45 1 * * *  SCRAPE_SLUG=barry-county-mi         /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+#  0 2 * * *  SCRAPE_SLUG=hastings-city-mi        /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+# 15 2 * * *  SCRAPE_SLUG=kent-county-mi          /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+# 30 2 * * *  SCRAPE_SLUG=grand-rapids-mi         /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+
+# ── Option C: by place instead of by slug ────────────────────────────────────
+# 0 2 * * *  SCRAPE_PLACE="Barry County"  /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+# 0 3 * * *  SCRAPE_PLACE="Grand Rapids"  /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1

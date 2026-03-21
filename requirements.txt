@@ -1,0 +1,6 @@
+httpx>=0.27.0
+beautifulsoup4>=4.12.0
+pyyaml>=6.0.0
+lxml>=5.0.0          # faster BS4 parser
+# Optional — needed only for PDF content extraction (later phase):
+# pdfplumber>=0.11.0

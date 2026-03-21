@@ -1,0 +1,122 @@
+# michigan.yaml
+# -------------
+# Registry of Michigan government bodies for debatable-data.
+# This is the contribution interface — adding a new body is a few lines here.
+#
+# Fields:
+#   name         — display name of the governing body
+#   org_slug     — unique kebab-case identifier used as a key everywhere
+#   place        — city/county name
+#   platform     — primegov | legistar | boarddocs | civicplus | direct
+#   scraper      — (direct only) module path under scrapers/direct/
+#   platform_id  — (primegov/boarddocs) subdomain or district ID
+#   platform_url — (onbase/civicplus) full URL to the agenda center
+#   priority     — 1=high traffic, 2=medium, 3=rural/low volume
+#   notes        — optional context for contributors
+
+# -----------------------------------------------------------------------
+# KENT COUNTY / GRAND RAPIDS
+# -----------------------------------------------------------------------
+
+- name: "City of Grand Rapids City Commission"
+  org_slug: "grand-rapids-mi"
+  place: "Grand Rapids"
+  platform: primegov
+  platform_id: grandrapidscity
+  priority: 1
+  notes: >
+    Direct JSON API at grandrapidscity.primegov.com/api/meeting/search.
+    Covers City Commission and all standing committees.
+    Use scrapers/platforms/primegov.py.
+
+- name: "Kent County Board of Commissioners"
+  org_slug: "kent-county-mi"
+  place: "Kent County"
+  platform: direct
+  scraper: kent_county
+  platform_url: "https://forms.kentcountymi.gov/AgendaOnline"
+  priority: 1
+  notes: >
+    Hyland OnBase — no public JSON API. Scrapes HTML listing page.
+    Use scrapers/direct/kent_county.py.
+
+- name: "East Grand Rapids City Commission"
+  org_slug: "east-grand-rapids-mi"
+  place: "East Grand Rapids"
+  platform: civicplus
+  platform_url: "https://www.eastgrmi.gov/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicPlus. Use civic-scraper CivicPlusSite class then pdfplumber
+    for structured content.
+
+# -----------------------------------------------------------------------
+# BARRY COUNTY / HASTINGS
+# -----------------------------------------------------------------------
+
+- name: "Barry County Board of Commissioners"
+  org_slug: "barry-county-mi"
+  place: "Barry County"
+  platform: direct
+  scraper: barry_county
+  platform_url: "https://www.barrycounty.org/public_information/meeting_materials_and_records.php"
+  priority: 1
+  notes: >
+    Custom PHP site. Agendas and minutes posted as PDF links.
+    Advisory boards covered on same scraper via boards index page.
+    Use scrapers/direct/barry_county.py.
+
+- name: "City of Hastings City Council"
+  org_slug: "hastings-city-mi"
+  place: "Hastings"
+  platform: direct
+  scraper: hastings_city
+  platform_url: "https://www.hastingsmi.gov/boards"
+  priority: 1
+  notes: >
+    WordPress (Bluefire theme). Documents posted as PDFs on board pages.
+    Also uses WP REST API for public notices.
+    Boards covered: City Council, Planning Commission, ZBA, DDA, JPC,
+    Library Board, BRA, Airport Authority, Nature Area Board, Parks Committee.
+    Use scrapers/direct/hastings_city.py.
+
+- name: "Hastings Charter Township Board"
+  org_slug: "hastings-township-mi"
+  place: "Hastings Township"
+  platform: direct
+  scraper: hastings_township
+  platform_url: "https://www.hastingstownship.com/minutes.html"
+  priority: 2
+  notes: >
+    Simple static HTML site. Minutes listed as PDFs by year on /minutes.html.
+    Notices on /notices.html. Board meets 2nd Tuesday each month 6:30pm.
+    Use scrapers/direct/hastings_township.py.
+
+# -----------------------------------------------------------------------
+# TO ADD: other Barry County bodies
+# (contribute by adding an entry here + scraper if needed)
+# -----------------------------------------------------------------------
+
+# - name: "Barry County Road Commission"
+#   org_slug: "barry-county-road-commission-mi"
+#   place: "Barry County"
+#   platform: direct
+#   scraper: barry_county_road_commission
+#   platform_url: "https://www.barrycrc.org"
+#   priority: 2
+
+# - name: "Thornapple Kellogg Schools"
+#   org_slug: "thornapple-kellogg-mi"
+#   place: "Barry County"
+#   platform: boarddocs
+#   platform_id: "tks"
+#   state: mi
+#   priority: 2
+
+# - name: "Hastings Area Schools"
+#   org_slug: "hastings-area-schools-mi"
+#   place: "Hastings"
+#   platform: boarddocs
+#   platform_id: "hassk12"
+#   state: mi
+#   priority: 2

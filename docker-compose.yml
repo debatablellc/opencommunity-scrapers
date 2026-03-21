@@ -1,0 +1,32 @@
+# docker-compose.yml
+# ------------------
+# For local dev and manual one-off runs.
+# For scheduled cron use docker-run-cron.sh instead.
+#
+# Usage:
+#   docker compose run --rm scraper                                   # run all
+#   docker compose run --rm -e SCRAPE_PLACE="Barry County" scraper
+#   docker compose run --rm -e SCRAPE_SLUG=hastings-township-mi scraper
+#   docker compose run --rm -e SCRAPE_START=2026-01-01 scraper
+
+services:
+  scraper:
+    build: .
+    image: debatable-data:latest
+    volumes:
+      # Left side = host path where JSON files will land.
+      # Change ~/debatable-data/output to wherever you want on your VM.
+      - ~/debatable-data/output:/output
+      # Mount registry live so you can edit michigan.yaml without rebuilding
+      - ./registry:/app/registry:ro
+    environment:
+      OUTPUT_DIR: /output
+      OUTPUT_PREFIX: debatable-data
+      LOG_LEVEL: INFO
+      # Uncomment to restrict date range:
+      # SCRAPE_START: "2026-01-01"
+      # SCRAPE_END:   "2026-12-31"
+      # Uncomment to run a single body or place:
+      # SCRAPE_SLUG:  hastings-city-mi
+      # SCRAPE_PLACE: "Barry County"
+    restart: "no"

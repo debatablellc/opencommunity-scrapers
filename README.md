@@ -1,93 +1,274 @@
-# OpenCommunity Scrapers
+# debatable-data — Barry / Kent County Scrapers
 
+Python scrapers for local government meeting data in Hastings, Barry County, and Grand Rapids / Kent County, Michigan.
 
+## Quick start
 
-## Getting started
+```bash
+pip install -r requirements.txt
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+# Run everything
+python run.py --out output.json
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+# Run just Hastings bodies
+python run.py --place Hastings --out hastings.json
 
-## Add your files
+# Run Barry County, last 90 days
+python run.py --place "Barry County" --start 2026-01-01
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+# Run a single body
+python run.py --slug hastings-township-mi
+```
+
+## Project layout
 
 ```
-cd existing_repo
-git remote add origin http://merc7.local:9080/mercature/opencommunity-scrapers.git
-git branch -M main
-git push -uf origin main
+debatable-data/
+├── run.py                          ← entrypoint, reads registry + runs scrapers
+├── requirements.txt
+├── normalize/
+│   └── schema.py                   ← MeetingAsset dataclass (shared output format)
+├── scrapers/
+│   ├── platforms/
+│   │   └── primegov.py             ← Grand Rapids (JSON API, works for any PrimeGov body)
+│   └── direct/
+│       ├── barry_county.py         ← Barry County custom PHP site
+│       ├── hastings_city.py        ← City of Hastings WordPress site
+│       ├── hastings_township.py    ← Hastings Charter Township static site
+│       └── kent_county.py          ← Kent County OnBase/AgendaOnline
+└── registry/
+    └── michigan.yaml               ← contribution interface — add a body here
 ```
 
-## Integrate with your tools
+## Adding a new body
 
-- [ ] [Set up project integrations](http://merc7.local:9080/mercature/opencommunity-scrapers/-/settings/integrations)
+1. Add an entry to `registry/michigan.yaml` (3–6 lines of YAML).
+2. If it's on a known platform (PrimeGov, BoardDocs, etc.) you're done.
+3. If it's a custom site, add a scraper module in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`.
 
-## Collaborate with your team
+## What each scraper returns
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+Every scraper returns `list[MeetingAsset]`. Each asset has:
 
-## Test and Deploy
+| Field | Example |
+|---|---|
+| `org_slug` | `"hastings-city-mi"` |
+| `body_name` | `"Hastings Planning Commission"` |
+| `place` | `"Hastings"` |
+| `asset_type` | `"agenda"` / `"minutes"` / `"notice"` |
+| `meeting_date` | `"2026-02-03"` |
+| `title` | `"Hastings Planning Commission Agenda 2026-02-03"` |
+| `url` | `"https://www.hastingsmi.gov/wp-content/uploads/..."` |
+| `source_url` | page the document was found on |
 
-Use the built-in continuous integration in GitLab.
+The document URLs are the **document discovery layer** — exactly what civic-scraper provides for CivicPlus bodies. PDF content extraction (individual agenda items, vote records) is the next phase, handled by `parsers/agenda_pdf.py` (not yet built — use pdfplumber).
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+## Platform notes
 
-***
+| Body | Platform | Strategy |
+|---|---|---|
+| Grand Rapids | PrimeGov | Direct JSON API — structured data, no PDF needed |
+| Kent County | OnBase | HTML scrape of AgendaOnline listing |
+| Barry County | Custom PHP | httpx + BeautifulSoup on meeting materials page |
+| City of Hastings | WordPress | Board pages + WP REST API for notices |
+| Hastings Township | Static HTML | Simple PDF link extraction from /minutes.html |
 
-# Editing this README
+## Scraping school districts (next step)
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+Hastings Area Schools and Thornapple Kellogg both likely use BoardDocs.
+Check: `https://go.boarddocs.com/mi/<district_id>/Board.nsf/Public`
+If confirmed, add to registry with `platform: boarddocs` and build
+`scrapers/platforms/boarddocs.py` — one scraper serves all districts.
 
-## Suggestions for a good README
+---
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+## Docker
 
-## Name
-Choose a self-explaining name for your project.
+### Build
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+```bash
+docker build -t debatable-data:latest .
+```
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+### Run manually (one-shot)
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+```bash
+# All bodies, last 90 days, dump JSON to ./data/output/
+docker run --rm \
+  -v $(pwd)/data/output:/output \
+  debatable-data:latest
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+# Just Barry County
+docker run --rm \
+  -v $(pwd)/data/output:/output \
+  -e SCRAPE_PLACE="Barry County" \
+  debatable-data:latest
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+# Single body + custom date range
+docker run --rm \
+  -v $(pwd)/data/output:/output \
+  -e SCRAPE_SLUG=hastings-township-mi \
+  -e SCRAPE_START=2026-01-01 \
+  debatable-data:latest
+```
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+### Run with docker compose (dev / manual)
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+```bash
+docker compose run --rm scraper
+docker compose run --rm -e SCRAPE_PLACE=Hastings scraper
+```
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+### Output files
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+Every run writes two files to the mounted output directory:
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+```
+/output/debatable-data_20260320_020001.json   ← timestamped archive
+/output/debatable-data_latest.json            ← stable symlink, always the newest run
+```
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+Your downstream consumer (Perl app, database loader, etc.) should always read `*_latest.json`. The timestamped files are kept for 30 days then rotated by the cron script.
 
-## License
-For open source projects, say how it is licensed.
+---
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+## Cron setup on your VM
+
+### 1. Copy the project to your VM
+
+```bash
+git clone <your-repo> /opt/debatable-data
+cd /opt/debatable-data
+docker build -t debatable-data:latest .
+```
+
+### 2. Create the output directory
+
+```bash
+sudo mkdir -p /var/data/debatable-data
+sudo chown $USER:$USER /var/data/debatable-data
+```
+
+### 3. Test a manual run
+
+```bash
+OUTPUT_DIR=/var/data/debatable-data \
+  /opt/debatable-data/cron/docker-run-cron.sh
+```
+
+### 4. Add crontab entries
+
+```bash
+crontab -e
+```
+
+Paste the lines you want:
+
+```cron
+# Full scrape nightly at 2 AM
+0 2 * * * /opt/debatable-data/cron/docker-run-cron.sh >> /var/log/debatable-data.log 2>&1
+
+# Hastings-only every 6 hours (for faster turnaround on local community)
+0 */6 * * * SCRAPE_PLACE="Hastings" /opt/debatable-data/cron/docker-run-cron.sh >> /var/log/debatable-data-hastings.log 2>&1
+```
+
+### 5. Re-build after registry changes
+
+When you add a new body to `michigan.yaml`:
+
+```bash
+cd /opt/debatable-data
+git pull
+docker build -t debatable-data:latest .
+```
+
+The registry is also mounted live in docker-compose so you can edit it without rebuilding during dev.
+
+### Environment variable reference
+
+| Variable | Default | Description |
+|---|---|---|
+| `SCRAPE_SLUG` | _(all)_ | Run only this `org_slug` |
+| `SCRAPE_PLACE` | _(all)_ | Run only bodies in this place |
+| `SCRAPE_START` | 90 days ago | Earliest meeting date to fetch |
+| `SCRAPE_END` | today | Latest meeting date to fetch |
+| `OUTPUT_DIR` | `/output` (container), `/var/data/debatable-data` (cron script) | Where JSON files are written |
+| `OUTPUT_PREFIX` | `debatable-data` | Filename prefix |
+| `KEEP_DAYS` | `30` | Days of timestamped files to retain before rotation |
+| `LOG_LEVEL` | `INFO` | Python logging level (`DEBUG`, `INFO`, `WARNING`) |
+| `IMAGE` | `debatable-data:latest` | Docker image to run (cron script) |
+
+---
+
+## Docker / cron deployment
+
+### Build once
+
+```bash
+cd /opt/debatable-data
+docker build -t debatable-data:latest .
+```
+
+### Run manually
+
+```bash
+# Everything, last 90 days → ~/debatable-data/output/
+docker compose run --rm scraper
+
+# Single body
+docker compose run --rm -e SCRAPE_SLUG=hastings-city-mi scraper
+
+# Custom date range
+docker compose run --rm -e SCRAPE_START=2026-01-01 -e SCRAPE_END=2026-03-31 scraper
+```
+
+### Install for cron on your VM
+
+```bash
+# 1. Build the image
+docker build -t debatable-data:latest .
+
+# 2. Create host output dir
+mkdir -p /var/data/debatable-data
+
+# 3. Install the cron runner
+cp docker-run-cron.sh /usr/local/bin/debatable-data-run
+chmod +x /usr/local/bin/debatable-data-run
+
+# 4. Add to crontab (crontab -e):
+#    0 2 * * * /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
+```
+
+### Output files
+
+Each run writes two files to the host output dir:
+
+```
+/var/data/debatable-data/
+  debatable-data_20260320_020015.json   ← timestamped archive
+  debatable-data_latest.json            ← stable symlink, always current
+```
+
+To narrow output by body, pass `SCRAPE_SLUG` — the symlink then carries
+the slug:
+```
+debatable-data_hastings-city-mi_20260320_020015.json
+debatable-data_hastings-city-mi_latest.json
+```
+
+### Re-deploy after editing scrapers
+
+```bash
+docker build -t debatable-data:latest .   # rebuild
+# cron picks up the new image automatically on next run
+```
+
+### Edit michigan.yaml without rebuilding
+
+Mount the registry directory live (already set in docker-compose.yml):
+```yaml
+volumes:
+  - ./registry:/app/registry:ro
+```
+Or set `HOST_REGISTRY_DIR=/opt/debatable-data/registry` in
+`docker-run-cron.sh` and the cron job will use it too.
