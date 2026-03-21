@@ -63,8 +63,8 @@
 \begin{center}
   {\LARGE \textbf{opencommunity-scrapers}}\\[0.4em]
   {\large Contributor Guide}\\[0.6em]
-  {\small\color{midgray}Adding bodies, writing scrapers, contributing officials data}\\[0.3em]
-  {\small\color{midgray}Version 1.0 \textemdash{} March 2026}
+  {\small\color{midgray}Adding bodies, writing scrapers, improving data center detection, contributing officials data}\\[0.3em]
+  {\small\color{midgray}Version 1.1 \textemdash{} March 2026}
 \end{center}
 
 \vspace{0.5em}\hrule\vspace{1.2em}
@@ -160,15 +160,15 @@ Open \texttt{registry/michigan.yaml} and append an entry. Examples for each plat
 \subsection{CivicEngage (no code required)}
 
 \begin{lstlisting}[language={}]
-- name: "City of Grandville City Commission"
-  org_slug: "grandville-mi"
-  place: "Grandville"
-  level: city
+- name: "Caledonia Charter Township Board"
+  org_slug: "caledonia-township-mi"
+  place: "Caledonia Township"
+  level: township
   platform: civicengage
-  platform_url: "https://www.grandville.org/AgendaCenter"
+  platform_url: "https://www.caledoniatownship.org/AgendaCenter"
   priority: 2
   notes: >
-    CivicEngage AgendaCenter. Add sub-body context here.
+    CivicEngage AgendaCenter. Township Board and Planning Commission.
 \end{lstlisting}
 
 \subsection{PrimeGov (no code required)}
@@ -186,25 +186,31 @@ Open \texttt{registry/michigan.yaml} and append an entry. Examples for each plat
 \subsection{BoardDocs (no code required)}
 
 \begin{lstlisting}[language={}]
-- name: "Hastings Area Schools Board of Education"
-  org_slug: "hastings-area-schools-mi"
-  place: "Hastings"
-  level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/hast/Board.nsf/Public"
-  priority: 2
-\end{lstlisting}
-
-\subsection{BoardBook (no code required)}
-
-\begin{lstlisting}[language={}]
 - name: "Delton Kellogg Schools Board of Education"
   org_slug: "delton-kellogg-schools-mi"
   place: "Delton"
   level: school
-  platform: boardbook
-  platform_url: "https://meetings.boardbook.org/public/Organization/1234"
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/delkel/Board.nsf/Public"
   priority: 3
+  notes: >
+    BoardDocs Pro. Board code extracted automatically from platform_url.
+\end{lstlisting}
+
+\textbf{Note:} The board code is extracted from the \texttt{platform\_url} automatically ---
+\texttt{go.boarddocs.com/mi/delkel/} becomes board code \texttt{mi/delkel}. Do not add a
+\texttt{platform\_id} field; it is not used for BoardDocs.
+
+\subsection{BoardBook (no code required)}
+
+\begin{lstlisting}[language={}]
+- name: "Ottawa Area ISD Board of Education"
+  org_slug: "ottawa-area-isd-mi"
+  place: "Ottawa County"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/public/Organization/1456"
+  priority: 2
 \end{lstlisting}
 
 \subsection{org\_slug conventions}
@@ -434,7 +440,7 @@ print('Oldest:', min((r['meeting_date'] for r in data if r['meeting_date']), def
 Aim for $>$80\% of records dated. If date parsing fails frequently, the date extraction logic
 needs improvement.
 
-\subsection{PDF accessibility check (optional)}
+\subsection{PDF accessibility and data center detection check (optional)}
 
 If the body hosts PDFs directly (not behind a JS portal), test extraction:
 
@@ -449,7 +455,84 @@ print(mins[0]['url'] if mins else 'no direct PDF URLs')
 
 # Test extraction on that URL
 python -m extract.pdf_extract --url "https://..." --asset-type minutes
+
+# Check data center detection across full segment output
+python -m tools.datacenter_report --segment-dir /output/mi --county your-county
 \end{lstlisting}
+
+% -----------------------------------------------------------------------
+\section{Contributing Data Center Keyword Improvements}
+% -----------------------------------------------------------------------
+
+Data center detection runs at two levels: the tagger (scrape time, title/body matching) and
+the case extractor (PDF extraction time, document text matching). Both are easy to improve.
+
+\subsection{Adding tagger patterns}
+
+\texttt{normalize/tagger.py} contains the \texttt{\_TOPIC\_TAGS} list. The \texttt{data-center}
+entry accepts any regex pattern. To add a new operator name or facility type:
+
+\begin{lstlisting}[language=Python]
+("data-center", [
+    r"\bdata cent(?:er|re)\b",
+    r"\bhyperscale\b",
+    r"\bco.?location\b",
+    # Add new applicant names or facility types here:
+    r"\bYour New Term\b",
+]),
+\end{lstlisting}
+
+Pattern guidelines:
+\begin{itemize}
+  \item Use \texttt{\textbackslash b} word boundaries to avoid partial matches
+  \item Use \texttt{(?:...)} non-capturing groups; do not use capturing groups
+  \item All patterns are \texttt{re.IGNORECASE} --- no need to duplicate for case variants
+  \item Test by running \texttt{python run.py --slug ada-township-mi} and checking the tags
+        on records whose titles you know mention the new term
+\end{itemize}
+
+\subsection{Adding case extractor patterns}
+
+\texttt{extract/pdf\_extract.py}, function \texttt{extract\_cases()}, contains a block of
+\texttt{if any(kw in action\_lower for kw in [...])} checks. To add a new data center
+keyword for PDF text matching:
+
+\begin{lstlisting}[language=Python]
+if any(kw in action_lower for kw in [
+    "data center", "data centre", "hyperscale",
+    # Add terms that appear in Michigan Planning Commission
+    # "Requested Action" fields for data center permits:
+    "your new term here",
+]):
+    case["topics"].append("data-center")
+\end{lstlisting}
+
+Test with:
+\begin{lstlisting}
+python -m extract.pdf_extract --url https://... --asset-type agenda
+\end{lstlisting}
+
+\subsection{West Michigan data center applicants to watch}
+
+When adding keyword patterns, these companies have been active in West Michigan data center
+siting and are worth including as applicant-level patterns (match against the applicant field
+in extracted cases, not the title):
+Microsoft, Google, Meta, Switch, Iron Mountain, QTS, Compass Datacenters,
+NextEra Energy Resources, Cipher Mining. Check each body's case records to see
+what names appear in actual Planning Commission applications.
+
+\subsection{Verifying detection with the report tool}
+
+After updating patterns, run the full pipeline and check the report:
+
+\begin{lstlisting}
+python run.py --segment-dir /tmp/test-output
+python -m extract.pdf_extract --segment-dir /tmp/test-output --max-pdfs 20
+python -m tools.datacenter_report --segment-dir /tmp/test-output
+\end{lstlisting}
+
+If records you expect to appear are missing, check whether the title/body-name tagger or
+the case extractor needs the additional pattern.
 
 % -----------------------------------------------------------------------
 \section{PR Checklist}

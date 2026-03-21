@@ -28,7 +28,7 @@
   linkcolor=accent,
   urlcolor=accent,
   pdftitle={opencommunity-scrapers: Technical Reference},
-  pdfauthor={debatable / opencommunity project}
+  pdfauthor={opencommunity project}
 }
 
 \titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
@@ -61,8 +61,8 @@
 \begin{center}
   {\LARGE \textbf{opencommunity-scrapers}}\\[0.4em]
   {\large Technical Reference}\\[0.6em]
-  {\small\color{midgray}Schema, tagging, PDF extraction, platform internals, CLI reference}\\[0.3em]
-  {\small\color{midgray}Version 1.0 \textemdash{} March 2026}
+  {\small\color{midgray}Schema, tagging, PDF extraction, data center pipeline, platform internals, CLI reference}\\[0.3em]
+  {\small\color{midgray}Version 1.1 \textemdash{} March 2026}
 \end{center}
 
 \vspace{0.5em}\hrule\vspace{1.2em}
@@ -83,31 +83,41 @@
   \item Documents are normalized into \texttt{MeetingAsset} objects
   \item \texttt{normalize/tagger.py} applies keyword-based topic tags to every record
   \item Output is written to \texttt{\{segment\_dir\}/\{level\}/\{org\_slug\}/meetings.json}
-  \item \textit{(Optional, separate step)} \texttt{extract/pdf\_extract.py} downloads accessible PDFs and extracts structured content (public comments, votes, resolutions) into an \texttt{extracted} field on each record
-  \item \textit{debatable-pl} reads the enriched JSON and performs AI summarization and address-to-jurisdiction lookup
+  \item \textit{(Optional)} \texttt{extract/pdf\_extract.py} downloads accessible PDFs and extracts
+        structured content --- vote records, public comments, planning/zoning cases, agenda items,
+        resolution numbers --- into an \texttt{extracted} field on each record
+  \item \textit{(Optional)} \texttt{tools/datacenter\_report.py} queries enriched output and
+        surfaces data-center, moratorium, and tax-abatement tagged records
 \end{enumerate}
 
 \subsection{Repository layout}
 
 \begin{lstlisting}
 opencommunity-scrapers/
-  run.py                          entrypoint: reads registry, runs scrapers, writes JSON
-  registry/michigan.yaml          contribution interface: one entry per governing body
+  run.py                       entrypoint: reads registry, runs scrapers, writes JSON
+  registry/michigan.yaml       contribution interface: one entry per governing body
   normalize/
-    schema.py                     MeetingAsset and Official dataclasses
-    tagger.py                     keyword-based topic tagging
+    schema.py                  MeetingAsset and Official dataclasses
+    tagger.py                  keyword-based topic tagging (23 tags)
   scrapers/
-    platforms/                    reusable scrapers for known CMS platforms
+    platforms/                 reusable scrapers for known CMS platforms
       boardbook.py
       boarddocs.py
       civicengage.py
       documents_on_demand.py
       primegov.py
-    direct/                       one-off scrapers for custom/novel sites (14 files)
+    direct/                    one-off scrapers for custom/novel sites (15 files)
   extract/
-    pdf_extract.py                pdfplumber-based PDF content extraction
+    pdf_extract.py             pdfplumber-based PDF content + case extraction
+  tools/
+    datacenter_report.py       data center activity query tool
   officials/
-    mi/                           YAML seed files: current elected officials per body
+    mi/                        YAML seed files: current elected officials per body
+  docs/
+    project-overview.tex       public-facing overview (general audience)
+    technical-reference.tex    this document
+    contributor-guide.tex      how to add bodies and write scrapers
+    data-center-context.md     West Michigan data center issue background (Markdown)
 \end{lstlisting}
 
 \subsection{Dependencies}
@@ -117,16 +127,16 @@ opencommunity-scrapers/
 \toprule
 \textbf{Package} & \textbf{Version} & \textbf{Used for} \\
 \midrule
-httpx & $\geq$0.24 & All HTTP requests (async-capable, follow\_redirects) \\
-beautifulsoup4 & $\geq$4.12 & HTML parsing \\
-pyyaml & $\geq$6.0 & Registry loading \\
-pdfplumber & $\geq$0.10 & PDF text extraction (extract/ module only) \\
+httpx         & $\geq$0.24 & All HTTP requests \\
+beautifulsoup4& $\geq$4.12 & HTML parsing \\
+pyyaml        & $\geq$6.0  & Registry loading \\
+pdfplumber    & $\geq$0.10 & PDF extraction (extract/ module only) \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-\texttt{pip install httpx beautifulsoup4 pyyaml} is sufficient for the scraper pipeline.
-\texttt{pdfplumber} is only required if running \texttt{extract/pdf\_extract.py}.
+\texttt{pip install httpx beautifulsoup4 pyyaml} is sufficient for scraping.
+Add \texttt{pdfplumber} for PDF extraction.
 
 % -----------------------------------------------------------------------
 \section{Output Schema}
@@ -148,9 +158,11 @@ Every scraper returns \texttt{list[MeetingAsset]}. Serialized to JSON:
   "url":          "https://adatwpmi.documents-on-demand.com/Document/abc123/pc.pdf",
   "source_url":   "https://adatwpmi.documents-on-demand.com/",
   "scraped_at":   "2026-03-21T17:00:00",
-  "tags":         ["agenda", "planning-commission", "zoning"]
+  "tags":         ["agenda", "data-center", "planning-commission", "special-use", "zoning"]
 }
 \end{lstlisting}
+
+After PDF extraction, records gain an \texttt{extracted} field (see Section~\ref{sec:extraction}).
 
 \begin{center}
 \begin{tabularx}{0.97\textwidth}{l l X}
@@ -158,33 +170,32 @@ Every scraper returns \texttt{list[MeetingAsset]}. Serialized to JSON:
 \textbf{Field} & \textbf{Type} & \textbf{Notes} \\
 \midrule
 \texttt{org\_slug}     & string & Stable kebab-case identifier, matches registry key \\
-\texttt{body\_name}    & string & Full display name of the sub-body (e.g., Planning Commission) \\
-\texttt{place}         & string & City or county name (for display) \\
+\texttt{body\_name}    & string & Full display name of the sub-body \\
+\texttt{place}         & string & City or county name \\
 \texttt{state}         & string & Always \texttt{mi} in this registry \\
-\texttt{asset\_type}   & enum   & \texttt{agenda} / \texttt{minutes} / \texttt{packet} / \texttt{notice} / \texttt{document} \\
-\texttt{meeting\_date} & date?  & ISO 8601 (\texttt{YYYY-MM-DD}); null if date could not be parsed \\
+\texttt{asset\_type}   & enum   & \texttt{agenda} | \texttt{minutes} | \texttt{packet} | \texttt{notice} | \texttt{document} \\
+\texttt{meeting\_date} & date?  & ISO 8601 (\texttt{YYYY-MM-DD}); null if unparseable \\
 \texttt{title}         & string & Human-readable: body name + type + date \\
-\texttt{url}           & string & Direct link to the document (PDF) or meeting page \\
+\texttt{url}           & string & Direct link to the document or meeting page \\
 \texttt{source\_url}   & string & Page from which the link was discovered \\
-\texttt{scraped\_at}   & datetime & UTC timestamp of the scrape run \\
-\texttt{tags}          & list[string] & Keyword-derived topic tags; see Section~\ref{sec:tags} \\
+\texttt{scraped\_at}   & datetime & UTC timestamp \\
+\texttt{tags}          & list[str] & Keyword-derived tags; see Section~\ref{sec:tags} \\
 \bottomrule
 \end{tabularx}
 \end{center}
 
 \subsection{Official}
 
-Officials are loaded from YAML seed files in \texttt{officials/mi/} and written alongside
-\texttt{meetings.json} when using \texttt{--segment-dir}.
+Officials are loaded from \texttt{officials/mi/} YAML files and written alongside \texttt{meetings.json}.
 
 \begin{center}
 \begin{tabularx}{0.97\textwidth}{l l X}
 \toprule
 \textbf{Field} & \textbf{Type} & \textbf{Notes} \\
 \midrule
-\texttt{org\_slug}   & string & Matches the body's registry entry \\
+\texttt{org\_slug}   & string & Matches registry entry \\
 \texttt{name}        & string & Full name \\
-\texttt{role}        & string & ``Commissioner'', ``Mayor'', ``Trustee'', etc. \\
+\texttt{role}        & string & ``Commissioner'', ``Trustee'', ``Mayor'', etc. \\
 \texttt{body\_name}  & string & Which board they serve on \\
 \texttt{leadership}  & string? & ``Chair'', ``Vice Chair'', ``Mayor Pro Tem'' \\
 \texttt{district}    & string? & ``District 3'', ``1st Ward'' \\
@@ -202,9 +213,9 @@ Officials are loaded from YAML seed files in \texttt{officials/mi/} and written 
 \label{sec:tags}
 % -----------------------------------------------------------------------
 
-Tags are applied automatically at scrape time by \texttt{normalize/tagger.py} using keyword
-matching against \texttt{body\_name} and \texttt{title}. Every record also receives its
-\texttt{asset\_type} as a tag.
+Tags are applied by \texttt{normalize/tagger.py} at scrape time using keyword matching
+against \texttt{body\_name} and \texttt{title}. Every record also receives its \texttt{asset\_type}
+as a tag. Additional tags may be promoted from extracted case topics (see Section~\ref{sec:extraction}).
 
 \subsection{Document-type tags (always present)}
 
@@ -217,19 +228,21 @@ matching against \texttt{body\_name} and \texttt{title}. Every record also recei
 \toprule
 \textbf{Tag} & \textbf{Matches} \\
 \midrule
-\texttt{city-council}       & City Council, City Commission \\
-\texttt{township-board}     & Board of Trustees, Township Board \\
-\texttt{county-board}       & Board of Commissioners, County Board \\
-\texttt{school-board}       & Board of Education, School Board \\
-\texttt{planning-commission}& Planning Commission, Planning \& Zoning \\
-\texttt{zba}                & ZBA, Zoning Board of Appeals \\
-\texttt{dda}                & DDA, Downtown Development Authority \\
-\texttt{bra}                & BRA, Brownfield Redevelopment \\
-\texttt{parks-commission}   & Parks Commission, Parks Recreation Board \\
-\texttt{road-commission}    & Road Commission \\
-\texttt{library-board}      & Library Board, Library Commission \\
-\texttt{airport-authority}  & Airport Authority \\
-\texttt{election-commission}& Election Commission \\
+\texttt{city-council}        & City Council, City Commission \\
+\texttt{township-board}      & Board of Trustees, Township Board \\
+\texttt{county-board}        & Board of Commissioners, County Board \\
+\texttt{school-board}        & Board of Education, School Board \\
+\texttt{planning-commission} & Planning Commission, Planning \& Zoning \\
+\texttt{zba}                 & ZBA, Zoning Board of Appeals, Board of Zoning \\
+\texttt{dda}                 & DDA, Downtown Development Authority \\
+\texttt{bra}                 & BRA, Brownfield Redevelopment \\
+\texttt{parks-commission}    & Parks Commission, Parks Recreation Board \\
+\texttt{road-commission}     & Road Commission \\
+\texttt{library-board}       & Library Board, Library Commission \\
+\texttt{airport-authority}   & Airport Authority \\
+\texttt{election-commission} & Election Commission \\
+\texttt{fire-commission}     & Fire Commission, Fire Board \\
+\texttt{police-commission}   & Police Commission, Public Safety Commission \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -237,61 +250,71 @@ matching against \texttt{body\_name} and \texttt{title}. Every record also recei
 \subsection{Topic tags (from body\_name + title)}
 
 \begin{center}
-\begin{tabular}{l p{9cm}}
+\begin{tabular}{l p{9.5cm}}
 \toprule
-\textbf{Tag} & \textbf{Trigger keywords} \\
+\textbf{Tag} & \textbf{Trigger keywords / patterns} \\
 \midrule
-\texttt{zoning}         & zoning, variance, rezoning, special use, conditional use, site plan, plat \\
+\texttt{data-center}    & data center, data centre, server farm, co-location, colocation,
+                          hyperscale, computing facility, computing campus, cloud facility,
+                          crypto mining, bitcoin mining, digital infrastructure \\
+\texttt{moratorium}     & moratorium, temporary ban, pause + permit, study period \\
+\texttt{tax-abatement}  & tax abatement, personal property tax exemption, industrial facilities
+                          exemption, PA 198, MEGA credit, economic development agreement,
+                          tax incentive, tax capture \\
+\texttt{energy}         & megawatt, MW, substation, electrical capacity, power demand,
+                          utility upgrade, grid + upgrade, Consumers Energy, ITC + transmission \\
+\texttt{zoning}         & zoning, variance, rezoning, special use, conditional use, site plan,
+                          preliminary plat, final plat \\
 \texttt{budget}         & budget, appropriation, millage, fiscal year, tax rate, audit, fund balance \\
-\texttt{roads}          & road, street, traffic, intersection, sidewalk, transportation, bridge, paving \\
+\texttt{roads}          & road, street, traffic, intersection, sidewalk, transportation, bridge \\
 \texttt{parks}          & park, recreation, trail, playground, open space \\
 \texttt{public-safety}  & police, sheriff, fire department, emergency services, public safety \\
-\texttt{environment}    & PFAS, contamination, wetland, stormwater, environmental, floodplain, sustainability \\
+\texttt{environment}    & PFAS, contamination, wetland, stormwater, environmental, floodplain \\
 \texttt{housing}        & housing, affordable, residential, homeless \\
 \texttt{development}    & development, permit, construction, building, subdivision, annexation \\
 \texttt{ordinance}      & ordinance, resolution, amendment, code update, policy \\
-\texttt{personnel}      & personnel, hiring, appointment, resignation, wage, salary, collective bargaining \\
+\texttt{personnel}      & personnel, hiring, appointment, resignation, wage, salary \\
 \texttt{water}          & water, sewer, utility, wastewater, drinking water \\
 \texttt{schools}        & school, curriculum, student, education, teacher \\
 \texttt{public-hearing} & public hearing, public comment, citizen comment, open forum \\
 \texttt{election}       & election, ballot, candidate \\
-\texttt{data-center}    & data center, server farm \\
-\texttt{tax}            & tax, assessment, board of review \\
+\texttt{tax}            & tax, assessment, property value, board of review \\
 \bottomrule
 \end{tabular}
 \end{center}
 
 % -----------------------------------------------------------------------
 \section{PDF Extraction}
+\label{sec:extraction}
 % -----------------------------------------------------------------------
 
 \subsection{Overview}
 
-\texttt{extract/pdf\_extract.py} is a post-scrape enrichment step that uses pdfplumber to extract
-structured content from accessible PDFs. It runs separately from the discovery pipeline because
-PDF downloads are slow ($\sim$1--3 seconds per document).
+\texttt{extract/pdf\_extract.py} is a post-scrape enrichment step using pdfplumber.
+It runs separately because PDF downloads are slow ($\sim$1--3s per document).
 
-Requires: \texttt{pip install pdfplumber}
+\begin{lstlisting}
+pip install pdfplumber
+\end{lstlisting}
 
-\subsection{Extracted fields}
-
-\textbf{From minutes documents:}
+\subsection{Extracted fields --- minutes documents}
 
 \begin{center}
 \begin{tabularx}{0.97\textwidth}{l X}
 \toprule
 \textbf{Field} & \textbf{Content} \\
 \midrule
-\texttt{public\_comments} & List of \texttt{\{name, address, topic\}} for citizens who spoke at the meeting \\
-\texttt{vote\_records}    & List of \texttt{\{mover, seconder, yeas, nays, result\}} for each motion \\
+\texttt{public\_comments} & List of \texttt{\{name, address, topic\}} for citizens who spoke \\
+\texttt{vote\_records}    & List of \texttt{\{mover, seconder, yeas, nays, result\}} per motion \\
 \texttt{resolutions}      & List of resolution/ordinance numbers (e.g., ``Resolution 010-2026'') \\
 \texttt{attendees}        & List of \texttt{\{name, role\}} for officials present \\
-\texttt{page\_count}      & Number of pages in the PDF \\
+\texttt{cases}            & List of planning/zoning case objects (see below) \\
+\texttt{page\_count}      & Number of pages \\
 \bottomrule
 \end{tabularx}
 \end{center}
 
-\textbf{From agenda documents:}
+\subsection{Extracted fields --- agenda and packet documents}
 
 \begin{center}
 \begin{tabularx}{0.97\textwidth}{l X}
@@ -300,68 +323,133 @@ Requires: \texttt{pip install pdfplumber}
 \midrule
 \texttt{agenda\_items} & List of \texttt{\{section, number, item\}} for numbered agenda entries \\
 \texttt{resolutions}   & Resolution/ordinance numbers referenced in the agenda \\
+\texttt{cases}         & Planning/zoning case objects \\
 \texttt{page\_count}   & Number of pages \\
 \bottomrule
 \end{tabularx}
 \end{center}
 
-Example extracted record:
+\subsection{Planning/zoning case extraction}
+
+\texttt{extract\_cases()} parses structured case blocks from agenda packets and minutes.
+It recognizes the format used in Kent and Barry County Planning Commission documents:
+
 \begin{lstlisting}[language={}]
-"extracted": {
-  "page_count": 6,
-  "public_comments": [
-    { "name": "Perry Beachum", "address": "924 Riverside",
-      "topic": "spoke and congratulated Lowell High School Wrestling Team" },
-    { "name": "Susan Stevens", "address": "610 N. Jefferson",
-      "topic": "views the angled parking and Riverside as two separate issues" }
-  ],
-  "vote_records": [
-    { "mover": "Eric Bartkus", "seconder": "Beryl Bartkus",
-      "yeas": 4, "nays": 0, "result": "MOTION CARRIED" }
-  ],
-  "resolutions": ["010-2026", "011-2026"],
-  "attendees": [
-    { "name": "Mayor Pro-Tem Jim Salzwedel", "role": null },
-    { "name": "Eric Bartkus", "role": null }
-  ]
+Case #26-0042 - Public Hearing
+Applicant: Example Computing LLC
+Property Address: 7200 Cascade Rd SE, Ada Township
+Parcel Number: 41-18-28-200-001
+Requested Action: Special Use Permit for 180 MW computing campus
+\end{lstlisting}
+
+Extracted case object:
+
+\begin{lstlisting}[language={}]
+{
+  "case_number":      "26-0042",
+  "applicant":        "Example Computing LLC",
+  "address":          "7200 Cascade Rd SE, Ada Township",
+  "parcel":           "41-18-28-200-001",
+  "requested_action": "Special Use Permit for 180 MW computing campus",
+  "topics":           ["data-center", "special-use"]
+}
+\end{lstlisting}
+
+Topic tags assigned per case:
+
+\begin{center}
+\begin{tabular}{l p{9cm}}
+\toprule
+\textbf{Topic} & \textbf{Triggered by} \\
+\midrule
+\texttt{data-center}   & data center, hyperscale, colocation, computing campus, server farm, crypto mining \\
+\texttt{moratorium}    & moratorium, temporary ban, study period \\
+\texttt{rezoning}      & rezone, rezoning, zoning amendment, zoning ordinance \\
+\texttt{special-use}   & special use, special land use, conditional use \\
+\texttt{site-plan}     & site plan, PUD, planned unit \\
+\texttt{variance}      & variance, appeal \\
+\texttt{environment}   & PFAS, contamination, environmental \\
+\texttt{tax-abatement} & tax abatement, personal property tax, PA 198, MEGA credit \\
+\texttt{energy}        & megawatt, MW, substation, utility upgrade, power demand \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Case topics are promoted to the parent record's \texttt{tags[]} field by \texttt{enrich\_meetings\_file()},
+so data-center applications are filterable in the flat \texttt{meetings.json} without reading
+nested \texttt{extracted} content.
+
+\subsection{Full enriched record example}
+
+\begin{lstlisting}[language={}]
+{
+  "org_slug":     "ada-township-mi",
+  "body_name":    "Ada Township Planning Commission",
+  "meeting_date": "2026-03-17",
+  "asset_type":   "minutes",
+  "tags":         ["data-center", "minutes", "planning-commission", "special-use"],
+  "extracted": {
+    "page_count": 8,
+    "cases": [
+      {
+        "case_number":      "26-0042",
+        "applicant":        "Example Computing LLC",
+        "address":          "7200 Cascade Rd SE",
+        "parcel":           "41-18-28-200-001",
+        "requested_action": "Special Use Permit for 180 MW computing campus",
+        "topics":           ["data-center", "special-use"]
+      }
+    ],
+    "public_comments": [
+      { "name": "Jane Resident", "address": "211 Honey Creek NE",
+        "topic": "expressed concern about water use and noise from cooling systems" },
+      { "name": "Tom Neighbor", "address": "438 Buttrick NE",
+        "topic": "stated opposition to rezoning agricultural land" }
+    ],
+    "vote_records": [
+      { "mover": "Ritzema", "seconder": "Bartkus",
+        "yeas": 3, "nays": 2, "result": "MOTION DENIED" }
+    ],
+    "attendees": [
+      { "name": "Chair Patricia Holloway", "role": null },
+      { "name": "Commissioner Ritzema",    "role": null }
+    ],
+    "resolutions": []
+  }
 }
 \end{lstlisting}
 
 \subsection{PDF accessibility matrix}
-
-Whether PDF content can be extracted depends on whether the host server returns the actual PDF
-bytes (vs. an HTML error page or a JS-rendered portal page).
 
 \begin{center}
 \begin{tabular}{l l l}
 \toprule
 \textbf{Body} & \textbf{Platform} & \textbf{PDF accessible} \\
 \midrule
-Cascade Charter Township    & MuniCMS .aspx         & \textbf{Yes} \\
-City of Lowell              & Revize CDN            & \textbf{Yes} \\
-Alpine Charter Township     & Revize CDN            & \textbf{Yes} \\
-Gaines Charter Township     & Revize CDN            & \textbf{Yes} \\
-City of Rockford            & Revize CDN            & \textbf{Yes} \\
-Ada Township                & Ameriscan DoD         & \textbf{Yes} \\
-Byron Township              & Ameriscan DoD         & \textbf{Yes} \\
-City of Barry County        & Revize CDN            & \textbf{Yes} \\
-Hastings Charter Township   & Static HTML           & \textbf{Yes} \\
-City of Hastings            & WordPress             & \textbf{Yes} \\
-Forest Hills Public Schools & BoardBook             & \textbf{Yes} \\
+Cascade Charter Township    & MuniCMS .aspx  & \textbf{Yes} \\
+City of Lowell              & Revize CDN     & \textbf{Yes} \\
+Alpine Charter Township     & Revize CDN     & \textbf{Yes} \\
+Gaines Charter Township     & Revize CDN     & \textbf{Yes} \\
+City of Rockford            & Revize CDN     & \textbf{Yes} \\
+Ada Township                & Ameriscan DoD  & \textbf{Yes} \\
+Byron Township              & Ameriscan DoD  & \textbf{Yes} \\
+City of Grandville          & Ameriscan DoD  & \textbf{Yes} \\
+Barry County                & Revize CDN     & \textbf{Yes} \\
+Hastings Charter Township   & Static HTML    & \textbf{Yes} \\
+City of Hastings            & WordPress      & \textbf{Yes} \\
+Forest Hills Public Schools & BoardBook      & \textbf{Yes} \\
 \midrule
-Kent County BOC             & Hyland OnBase         & \textbf{No} --- requires auth session \\
-Grand Rapids City Commission& PrimeGov              & \textbf{No} --- API links null; JS-rendered \\
-City of Wyoming             & DNN CMS               & \textbf{No} --- JS-rendered \\
-Grand Rapids Public Schools & BoardDocs             & \textbf{No} --- \texttt{BD-GetPublicFiles} requires auth \\
-Thornapple Kellogg Schools  & BoardDocs             & \textbf{No} --- same \\
+Kent County BOC             & Hyland OnBase  & \textbf{No} --- requires auth session \\
+Grand Rapids City Commission& PrimeGov       & \textbf{No} --- API links null; JS-rendered \\
+City of Wyoming             & DNN CMS        & \textbf{No} --- JS-rendered \\
+Grand Rapids Public Schools & BoardDocs      & \textbf{No} --- BD-GetPublicFiles requires auth \\
+Thornapple Kellogg Schools  & BoardDocs      & \textbf{No} --- same \\
+Delton Kellogg Schools      & BoardDocs      & \textbf{No} --- same \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Future fix for inaccessible bodies: Playwright headless browser for PrimeGov/DNN; OnBase
-session reverse-engineering for Kent County.
-
-\subsection{CLI usage}
+\subsection{pdf\_extract.py CLI}
 
 \begin{lstlisting}
 # Extract from a single PDF URL
@@ -371,100 +459,135 @@ python -m extract.pdf_extract --url https://... --asset-type minutes
 python -m extract.pdf_extract --segment-dir /output/mi --max-pdfs 100
 
 # Enrich a single org
-python -m extract.pdf_extract --input /output/mi/city/lowell-mi/meetings.json
+python -m extract.pdf_extract --input /output/mi/township/ada-township-mi/meetings.json
+
+# Process agendas and packets (not just minutes)
+python -m extract.pdf_extract --segment-dir /output/mi --asset-type agenda
 \end{lstlisting}
+
+% -----------------------------------------------------------------------
+\section{Data Center Report Tool}
+% -----------------------------------------------------------------------
+
+\texttt{tools/datacenter\_report.py} queries enriched \texttt{meetings.json} files
+and surfaces all records tagged with \texttt{data-center}, \texttt{moratorium},
+\texttt{tax-abatement}, or \texttt{energy}.
+
+\subsection{CLI reference}
+
+\begin{lstlisting}
+python -m tools.datacenter_report [OPTIONS]
+
+Required:
+  --segment-dir DIR    Segment directory written by run.py
+
+Filters:
+  --since YYYY-MM-DD   Only include records on or after this date
+  --county NAME        Filter by county (e.g. 'kent', 'barry')
+  --tag TAG            Filter to a specific tag (e.g. 'moratorium')
+
+Output:
+  --format text        Human-readable report (default)
+  --format json        Machine-readable JSON array of matched records
+\end{lstlisting}
+
+\subsection{Example usage}
+
+\begin{lstlisting}
+# Full pipeline and report
+python run.py --segment-dir output/mi
+python -m extract.pdf_extract --segment-dir output/mi
+python -m tools.datacenter_report --segment-dir output/mi
+
+# Kent County only, 2025 onwards
+python -m tools.datacenter_report \
+  --segment-dir output/mi --county kent --since 2025-01-01
+
+# Export for analysis
+python -m tools.datacenter_report --segment-dir output/mi --format json \
+  > datacenter-records.json
+\end{lstlisting}
+
+\subsection{What the report shows}
+
+The text report groups records into four sections:
+\begin{enumerate}
+  \item \textbf{Data Center Applications \& Discussions} --- any record tagged \texttt{data-center}
+  \item \textbf{Moratorium Discussions} --- records tagged \texttt{moratorium}
+  \item \textbf{Tax Abatement / Incentive Requests} --- records tagged \texttt{tax-abatement}
+  \item \textbf{Energy / Grid Capacity Discussions} --- records tagged \texttt{energy}
+\end{enumerate}
+
+For each record, the report shows: date, place, body name, document title, URL.
+For enriched records: extracted case details (applicant, address, requested action, topics),
+vote records (mover, yeas/nays, result), and a count of public commenters.
 
 % -----------------------------------------------------------------------
 \section{Platform Scrapers}
 % -----------------------------------------------------------------------
 
-Platform scrapers live in \texttt{scrapers/platforms/} and are reusable across all bodies on
-a given CMS. The registry entry's \texttt{platform} field selects the scraper; constructor
-arguments are extracted from the registry entry by \texttt{run.py}.
-
 \subsection{PrimeGov}
 
-Used by: Grand Rapids City Commission, many mid-size Michigan cities.
+Used by: Grand Rapids City Commission; many mid-size Michigan cities.
 
-Endpoint: \texttt{https://\{platform\_id\}.primegov.com/api/meeting/search}\\
-Constructor arg: \texttt{platform\_id} (subdomain, e.g., \texttt{grandrapidscity})
+Endpoint: \texttt{https://\{platform\_id\}.primegov.com/api/meeting/search}
 
-Returns JSON with meeting metadata. Document links (\texttt{compiledMeetingDocumentFiles[*].link})
-are frequently null in the API response. When null, the scraper emits the public portal meeting
-page URL as the record URL. Each meeting is one record; the scraper emits the agenda and/or
-packet where available, otherwise a generic meeting record.
+Returns JSON meeting metadata. Document links are frequently null; when null, scraper emits
+the public portal meeting page URL. Constructor arg: \texttt{platform\_id} (subdomain).
 
 \subsection{CivicEngage}
 
 Used by: East Grand Rapids, Caledonia Township, 200+ Michigan bodies.
 
-Endpoint: \texttt{platform\_url} (e.g., \texttt{https://www.eastgrmi.gov/AgendaCenter})
-
-Server-side rendered HTML. The scraper finds all \texttt{/AgendaCenter/ViewFile/Item/\{id\}?fileID=\{fid\}}
-links and emits one record per link. Dates are parsed from the link text or surrounding context.
-Typically covers 5--10 sub-bodies per organization.
+Server-rendered HTML at \texttt{platform\_url} (\texttt{/AgendaCenter}). Scraper finds all
+\texttt{/AgendaCenter/ViewFile/Item/\{id\}?fileID=\{fid\}} links and emits one record per link.
+Typically 5--10 sub-bodies per organization.
 
 \subsection{BoardDocs}
 
-Used by: Grand Rapids Public Schools, Thornapple Kellogg Schools, most Michigan school districts.
+Used by: Grand Rapids Public Schools, Thornapple Kellogg, Delton Kellogg Schools.
 
-Endpoint: \texttt{https://go.boarddocs.com/\{board\_code\}/Board.nsf/BD-GETMeetingsListForSEO?open}
-
-The SEO endpoint is public and returns meeting metadata as JSON without requiring authentication.
-\texttt{BD-GetPublicFiles} (document download) requires an auth session and is not used.
-Each meeting is emitted as one asset with \texttt{asset\_type=agenda}, URL pointing to the public
-BoardDocs meeting page.
-
-Board code is extracted from \texttt{platform\_url} (e.g., \texttt{mi/grand} for
-\texttt{go.boarddocs.com/mi/grand/Board.nsf/Public}).
+Public SEO endpoint: \texttt{/BD-GETMeetingsListForSEO?open} returns meeting metadata as JSON.
+Document download (\texttt{BD-GetPublicFiles}) requires auth and is not used.
+Board code extracted from \texttt{platform\_url} (e.g., \texttt{mi/delkel}).
 
 \subsection{BoardBook}
 
-Used by: Forest Hills Public Schools, many rural Michigan districts.
+Used by: Forest Hills Public Schools; many rural Michigan districts.
 
-Endpoint: \texttt{https://meetings.boardbook.org/public/Organization/\{org\_id\}}
-
-Full meeting history is server-rendered in an HTML table. No JavaScript rendering needed.
-The scraper parses the table and emits one record per row (agenda, minutes, public notices are
-separate rows with distinct document links).
-
-\texttt{org\_id} is extracted from the \texttt{platform\_url}.
+Full meeting history in server-rendered HTML table at \texttt{/public/Organization/\{org\_id\}}.
+No JavaScript rendering needed. \texttt{org\_id} extracted from \texttt{platform\_url}.
 
 \subsection{Ameriscan Documents-On-Demand}
 
-Used by: Ada Township, Byron Township, 30+ Michigan townships.
+Used by: Ada Township, Byron Township, Grandville; 30+ Michigan townships and cities.
 
-Endpoint: POST to \texttt{/Search/AdvancedDocumentSearch} with category filter and year range.
-
-The API has a 500-result cap per query. The scraper works around this by querying year-by-year.
-Document URLs are resolved relative to the base URL. Category codes are body-specific
-(e.g., \texttt{tb-} = Township Board, \texttt{pc-} = Planning Commission).
+POST to \texttt{/Search/AdvancedDocumentSearch}. 500-result cap per query --- scraper searches
+year-by-year. Category codes (filename prefixes) are body-specific: \texttt{tb-} = Township Board,
+\texttt{pc-} = Planning Commission, \texttt{zba-} = Zoning Board of Appeals.
 
 % -----------------------------------------------------------------------
 \section{Direct Scrapers}
 % -----------------------------------------------------------------------
-
-Direct scrapers live in \texttt{scrapers/direct/} and handle bodies on platforms not covered by
-a reusable scraper. Each file exports one class with a \texttt{scrape(start\_date, end\_date)}
-method returning \texttt{list[MeetingAsset]}.
 
 \begin{center}
 \begin{tabularx}{0.97\textwidth}{l X}
 \toprule
 \textbf{File} & \textbf{Approach} \\
 \midrule
-\texttt{kent\_county.py}   & Hyland OnBase: scrapes HTML listing page; dates from PDF filenames \\
-\texttt{kentwood.py}       & Revize CMS document\_center; single listing page, all sub-bodies \\
-\texttt{wyoming.py}        & DNN COWEventEntry AJAX API; 16 categories, year-by-year queries \\
-\texttt{cascade\_township.py} & MuniCMS: fetches per-board meeting pages, UUID-based .aspx attachment URLs \\
+\texttt{kent\_county.py}   & Hyland OnBase: HTML listing page; dates from PDF filenames \\
+\texttt{kentwood.py}       & Revize CMS document\_center; single listing page \\
+\texttt{grandville.py}     & Ameriscan DoD wrapper; body map: cc-, pc-, zba-, dda-, bra- \\
+\texttt{wyoming.py}        & DNN COWEventEntry AJAX API; 16 categories; year-by-year \\
+\texttt{cascade\_township.py} & MuniCMS; per-board sub-pages; UUID-based .aspx attachment URLs \\
 \texttt{ada\_township.py}  & Ameriscan DoD wrapper; 6 body prefixes \\
 \texttt{byron\_township.py}& Ameriscan DoD wrapper; 3 body prefixes \\
 \texttt{alpine\_township.py} & Revize CMS; two listing pages (Board + Planning Commission) \\
-\texttt{gaines\_township.py} & Revize CMS document center; h4 subsections by body \\
+\texttt{gaines\_township.py} & Revize CMS; h4 subsections by body \\
 \texttt{rockford.py}       & Revize CMS; h3-grouped PDFs on single listing page \\
 \texttt{lowell.py}         & Revize CMS document\_center; 965 assets across City Council and DDA \\
 \texttt{barry\_county.py}  & Revize CMS; dynamically follows all 97 board sub-pages \\
-\texttt{barry\_county\_road\_commission.py} & WordPress category page; 570 posts, date from URL slug \\
+\texttt{barry\_county\_road\_commission.py} & WordPress category page; date from URL slug \\
 \texttt{hastings\_city.py} & WordPress Bluefire theme + WP REST API for public notices \\
 \texttt{hastings\_township.py} & Static HTML; simplest scraper in the codebase \\
 \bottomrule
@@ -480,7 +603,7 @@ python run.py [OPTIONS]
 
 Filter options:
   --slug SLUG           Run only this org_slug
-  --place PLACE         Run only bodies where place == PLACE
+  --place PLACE         Run only bodies where place == PLACE (e.g. "Kent County")
   --start YYYY-MM-DD    Earliest meeting_date to include
   --end   YYYY-MM-DD    Latest meeting_date to include
 
@@ -489,15 +612,9 @@ Output options:
   --segment-dir DIR     Write segmented output:
                           DIR/{level}/{org_slug}/meetings.json
                           DIR/{level}/{org_slug}/officials.json
-  --officials-dir DIR   Path to officials YAML seed files
-                        (default: officials/mi/)
+  --officials-dir DIR   Path to officials YAML seed files (default: officials/mi/)
   --registry FILE       Path to YAML registry (default: registry/michigan.yaml)
 \end{lstlisting}
-
-\textbf{Note on officials:} Officials are only written when using \texttt{--segment-dir}.
-They do not appear in \texttt{--out} flat output.
-
-\textbf{Note on tagging:} Tags are applied automatically on every run. No flag needed.
 
 \subsection{Output directory layout}
 
@@ -505,24 +622,20 @@ They do not appear in \texttt{--out} flat output.
 {segment_dir}/
   county/
     kent-county-mi/
-      meetings.json
+      meetings.json        (all sub-bodies combined)
       officials.json
     barry-county-mi/
       meetings.json
-      officials.json
   city/
-    grand-rapids-mi/
-      meetings.json
-    lowell-mi/
-      meetings.json
+    grand-rapids-mi/meetings.json
+    grandville-mi/meetings.json
+    lowell-mi/meetings.json
   township/
-    ada-township-mi/
-      meetings.json
-    cascade-township-mi/
-      meetings.json
+    ada-township-mi/meetings.json
+    cascade-township-mi/meetings.json
   school/
-    forest-hills-public-schools-mi/
-      meetings.json
+    forest-hills-public-schools-mi/meetings.json
+    delton-kellogg-schools-mi/meetings.json
 \end{lstlisting}
 
 % -----------------------------------------------------------------------
@@ -541,7 +654,7 @@ docker run --rm \
 # Single body
 docker run --rm \
   -v $(pwd)/output:/output \
-  -e SCRAPE_SLUG=grand-rapids-mi \
+  -e SCRAPE_SLUG=ada-township-mi \
   opencommunity-scrapers:latest
 \end{lstlisting}
 
@@ -552,12 +665,12 @@ docker run --rm \
 \toprule
 \textbf{Variable} & \textbf{Default} & \textbf{Description} \\
 \midrule
-\texttt{SCRAPE\_SLUG}  & (all)      & Run only this \texttt{org\_slug} \\
-\texttt{SCRAPE\_PLACE} & (all)      & Run only bodies in this place \\
-\texttt{SCRAPE\_START} & 90 days ago & Earliest meeting date (\texttt{YYYY-MM-DD}) \\
-\texttt{SCRAPE\_END}   & today      & Latest meeting date \\
-\texttt{OUTPUT\_DIR}   & /output    & Output directory inside container \\
-\texttt{LOG\_LEVEL}    & INFO       & Python logging level \\
+\texttt{SCRAPE\_SLUG}  & (all)        & Run only this \texttt{org\_slug} \\
+\texttt{SCRAPE\_PLACE} & (all)        & Run only bodies in this place \\
+\texttt{SCRAPE\_START} & 90 days ago  & Earliest meeting date (\texttt{YYYY-MM-DD}) \\
+\texttt{SCRAPE\_END}   & today        & Latest meeting date \\
+\texttt{OUTPUT\_DIR}   & /output      & Output directory inside container \\
+\texttt{LOG\_LEVEL}    & INFO         & Python logging level \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -566,23 +679,21 @@ docker run --rm \
 \section{Registry Field Reference}
 % -----------------------------------------------------------------------
 
-The registry (\texttt{registry/michigan.yaml}) is the sole contribution interface. Each entry:
-
 \begin{center}
 \begin{tabularx}{0.97\textwidth}{l l X}
 \toprule
 \textbf{Field} & \textbf{Required} & \textbf{Description} \\
 \midrule
-\texttt{name}         & Yes & Display name of the governing body \\
-\texttt{org\_slug}    & Yes & Unique kebab-case key (e.g., \texttt{ada-township-mi}) \\
-\texttt{place}        & Yes & City or county name (for display and filtering) \\
-\texttt{level}        & Yes & \texttt{county} / \texttt{city} / \texttt{township} / \texttt{school} \\
-\texttt{platform}     & Yes & \texttt{primegov} / \texttt{civicengage} / \texttt{boarddocs} / \texttt{boardbook} / \texttt{direct} \\
-\texttt{scraper}      & direct only & Module name under \texttt{scrapers/direct/} \\
-\texttt{platform\_id} & primegov & Subdomain (e.g., \texttt{grandrapidscity}) \\
-\texttt{platform\_url}& most platforms & Full URL to agenda center or portal \\
-\texttt{priority}     & Yes & \texttt{1}=high population, \texttt{2}=medium, \texttt{3}=rural \\
-\texttt{notes}        & No  & Context for contributors \\
+\texttt{name}          & Yes         & Display name of the governing body \\
+\texttt{org\_slug}     & Yes         & Unique kebab-case key (e.g., \texttt{ada-township-mi}) \\
+\texttt{place}         & Yes         & City or county name (for display and filtering) \\
+\texttt{level}         & Yes         & \texttt{county} | \texttt{city} | \texttt{township} | \texttt{school} \\
+\texttt{platform}      & Yes         & \texttt{primegov} | \texttt{civicengage} | \texttt{boarddocs} | \texttt{boardbook} | \texttt{direct} \\
+\texttt{scraper}       & direct only & Module name under \texttt{scrapers/direct/} \\
+\texttt{platform\_id}  & primegov    & Subdomain (e.g., \texttt{grandrapidscity}) \\
+\texttt{platform\_url} & most        & Full URL to agenda center or portal \\
+\texttt{priority}      & Yes         & \texttt{1}=high population, \texttt{2}=medium, \texttt{3}=rural \\
+\texttt{notes}         & No          & Context for contributors: platform quirks, sub-body structure, record count \\
 \bottomrule
 \end{tabularx}
 \end{center}
@@ -591,7 +702,8 @@ The registry (\texttt{registry/michigan.yaml}) is the sole contribution interfac
 
 \begin{center}
   \small\color{midgray}
-  See \texttt{docs/contributor-guide.pdf} for a step-by-step guide to adding new bodies.
+  See \texttt{docs/contributor-guide.pdf} for a step-by-step guide to adding new bodies.\\
+  See \texttt{docs/data-center-context.md} for the West Michigan data center issue background.
 \end{center}
 
 \end{document}
