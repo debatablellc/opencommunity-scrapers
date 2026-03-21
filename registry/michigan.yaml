@@ -7,28 +7,17 @@
 #   name         — display name of the governing body
 #   org_slug     — unique kebab-case identifier used as a key everywhere
 #   place        — city/county name
-#   platform     — primegov | legistar | boarddocs | civicplus | direct
-#   scraper      — (direct only) module path under scrapers/direct/
-#   platform_id  — (primegov/boarddocs) subdomain or district ID
-#   platform_url — (onbase/civicplus) full URL to the agenda center
+#   level        — county | city | township | school
+#   platform     — primegov | civicengage | legistar | boarddocs | boardbook | direct
+#   scraper      — (direct only) module name under scrapers/direct/
+#   platform_id  — (primegov) subdomain
+#   platform_url — (civicengage/boarddocs) full URL to the agenda center
 #   priority     — 1=high traffic, 2=medium, 3=rural/low volume
 #   notes        — optional context for contributors
 
 # -----------------------------------------------------------------------
-# KENT COUNTY / GRAND RAPIDS
+# KENT COUNTY — county government
 # -----------------------------------------------------------------------
-
-- name: "City of Grand Rapids City Commission"
-  org_slug: "grand-rapids-mi"
-  place: "Grand Rapids"
-  level: city
-  platform: primegov
-  platform_id: grandrapidscity
-  priority: 1
-  notes: >
-    Direct JSON API at grandrapidscity.primegov.com/api/meeting/search.
-    Covers City Commission and all standing committees.
-    Use scrapers/platforms/primegov.py.
 
 - name: "Kent County Board of Commissioners"
   org_slug: "kent-county-mi"
@@ -40,21 +29,216 @@
   priority: 1
   notes: >
     Hyland OnBase — no public JSON API. Scrapes HTML listing page.
-    Use scrapers/direct/kent_county.py.
+    Documents parsed from filename: Body_meetingId_DocType_M_D_Y_H_Min_S_AMPM.pdf
 
-- name: "East Grand Rapids City Commission"
+# -----------------------------------------------------------------------
+# KENT COUNTY — cities
+# -----------------------------------------------------------------------
+
+- name: "City of Grand Rapids City Commission"
+  org_slug: "grand-rapids-mi"
+  place: "Grand Rapids"
+  level: city
+  platform: primegov
+  platform_id: grandrapidscity
+  priority: 1
+  notes: >
+    PrimeGov JSON API at grandrapidscity.primegov.com/api/meeting/search.
+    Covers City Commission and all standing committees (Public Safety,
+    Committee of the Whole, etc.). Document links are null in API;
+    source_url points to public portal meeting page.
+
+- name: "City of East Grand Rapids City Commission"
   org_slug: "east-grand-rapids-mi"
   place: "East Grand Rapids"
   level: city
-  platform: civicplus
+  platform: civicengage
   platform_url: "https://www.eastgrmi.gov/AgendaCenter"
   priority: 2
   notes: >
-    CivicPlus. Use civic-scraper CivicPlusSite class then pdfplumber
-    for structured content.
+    CivicEngage server-side rendered AgendaCenter. 60+ ViewFile links in
+    initial HTML. Bodies include City Commission, Planning Commission, ZBA,
+    Parks & Recreation, Beautification Commission.
+
+- name: "City of Kentwood"
+  org_slug: "kentwood-mi"
+  place: "Kentwood"
+  level: city
+  platform: direct
+  scraper: kentwood
+  platform_url: "https://www.kentwood.us/city_services/committees_and_boards/agendas_and_minutes/index.php"
+  priority: 2
+  notes: >
+    Revize CMS document_center/ URL structure. Single listing page with
+    all PDFs for all boards. 199+ doc links. Bodies include City Commission,
+    Planning Commission, ZBA, Parks & Recreation, Board of Review, etc.
+
+- name: "City of Wyoming"
+  org_slug: "wyoming-mi"
+  place: "Wyoming"
+  level: city
+  platform: direct
+  scraper: wyoming
+  platform_url: "https://www.wyomingmi.gov/About-Wyoming/Events/Minutes-Agendas"
+  priority: 2
+  notes: >
+    DNN (DotNetNuke) COWEventEntry module. AJAX API returns HTML per category+year.
+    16 categories including City Council, Planning Commission, ZBA, Parks & Recreation,
+    Housing Commission, DDA, and more. Years 2002-present. Download URLs at
+    ww2.wyomingmi.gov/EventDocs/Attachment/AttachmentDownload/{eventId}/{attachId}.
+    1,837 assets covering all 16 bodies.
+
+- name: "City of Grandville"
+  org_slug: "grandville-mi"
+  place: "Grandville"
+  level: city
+  platform: direct
+  scraper: grandville
+  platform_url: "https://www.grandville.org"
+  priority: 3
+  notes: >
+    TODO: scraper not yet built. Platform unconfirmed (site redirects).
+
+- name: "City of Rockford"
+  org_slug: "rockford-mi"
+  place: "Rockford"
+  level: city
+  platform: direct
+  scraper: rockford
+  platform_url: "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php"
+  priority: 2
+  notes: >
+    Revize CMS (cms7files1.revize.com/rockford). Single listing page with PDFs
+    grouped under h3 headers by body+type. PDFs stored as relative paths resolved
+    to Revize CDN. 222 assets covering City Council, Planning Commission, DDA,
+    and Brownfield Redevelopment Authority.
+
+- name: "City of Lowell"
+  org_slug: "lowell-mi"
+  place: "Lowell"
+  level: city
+  platform: direct
+  scraper: lowell
+  platform_url: "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php"
+  priority: 3
+  notes: >
+    Revize CMS (cms7files.revize.com/lowellminew). document_center/ URL structure
+    same as Kentwood. 965 assets covering City Council (current + Arbor archive
+    going back to 2011) and DDA. Bodies: Lowell City Council, Lowell DDA.
 
 # -----------------------------------------------------------------------
-# BARRY COUNTY / HASTINGS
+# KENT COUNTY — townships
+# -----------------------------------------------------------------------
+
+- name: "Cascade Charter Township"
+  org_slug: "cascade-township-mi"
+  place: "Cascade Township"
+  level: township
+  platform: direct
+  scraper: cascade_township
+  platform_url: "https://www.cascadetwp.com/government/meetings"
+  priority: 2
+  notes: >
+    MuniCMS site. Documents at /getattachment/{uuid}/{YYMMDD}.aspx.
+    10 boards: Township Board, Planning Commission, ZBA, DDA, BRA,
+    Election Commission, Parks, Transportation, PFAS, Village Design Review.
+
+- name: "Ada Township"
+  org_slug: "ada-township-mi"
+  place: "Ada Township"
+  level: township
+  platform: direct
+  scraper: ada_township
+  platform_url: "https://adatwpmi.documents-on-demand.com/"
+  priority: 2
+  notes: >
+    Ameriscan Documents-On-Demand. POST /Search/AdvancedDocumentSearch API,
+    500-result cap per query — search year-by-year. 1,112 assets covering
+    Township Board (tb-), Planning Commission (pc-), DDA (dda-), ZBA (zba-),
+    Parks/Recreation/Land Preservation (prlp-) and Board of Review (dbor-).
+
+- name: "Alpine Charter Township"
+  org_slug: "alpine-township-mi"
+  place: "Alpine Township"
+  level: township
+  platform: direct
+  scraper: alpine_township
+  platform_url: "https://alpinetwp.gov/government/board_of_trustees/agendas_minutes.php"
+  priority: 3
+  notes: >
+    Revize CMS (cms5.revize.com/revize/alpinetownshipmi). Two listing pages:
+    Board of Trustees (/government/board_of_trustees/agendas_minutes.php) and
+    Planning Commission (/departments/planning_zoning/planning_commission/).
+    164 assets covering both bodies.
+
+- name: "Byron Township"
+  org_slug: "byron-township-mi"
+  place: "Byron Township"
+  level: township
+  platform: direct
+  scraper: byron_township
+  platform_url: "https://byrontwpmi.documents-on-demand.com/"
+  priority: 2
+  notes: >
+    Ameriscan Documents-On-Demand (same platform as Ada Township). 970 assets
+    covering Township Board (tb-), Planning Commission (pc-), and ZBA (zba-).
+
+- name: "Caledonia Charter Township"
+  org_slug: "caledonia-township-mi"
+  place: "Caledonia Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.caledoniatownship.org/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side rendered AgendaCenter. Bodies include Planning
+    Commission and Township Board of Trustees.
+
+- name: "Gaines Charter Township"
+  org_slug: "gaines-township-mi"
+  place: "Gaines Township"
+  level: township
+  platform: direct
+  scraper: gaines_township
+  platform_url: "https://www.gainestownship.org/document_center/index.php"
+  priority: 3
+  notes: >
+    Revize CMS (cms2.revize.com/revize/gaines). Document center page with
+    "Meeting Agendas and Minutes" section containing three h4 subsections:
+    Township Board of Trustees, Planning Commission, Zoning Board of Appeals.
+    166 assets total.
+
+# -----------------------------------------------------------------------
+# KENT COUNTY — schools
+# -----------------------------------------------------------------------
+
+- name: "Grand Rapids Public Schools Board of Education"
+  org_slug: "grand-rapids-public-schools-mi"
+  place: "Grand Rapids"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/grand/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs Pro. Board code: grand. 4 committees (Board of Education,
+    Ad Hoc Facilities, City Board Liaison, Finance). BD-GETMeetingsListForSEO
+    returns 613 meetings (2018–present). Scraper emits one asset per meeting
+    pointing to the public BoardDocs meeting page.
+
+- name: "Forest Hills Public Schools Board of Education"
+  org_slug: "forest-hills-public-schools-mi"
+  place: "Forest Hills"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/public/Organization/691"
+  priority: 2
+  notes: >
+    BoardBook Premier (Sparq Data). Organization ID: 691. Public listing page
+    contains full meeting history as server-rendered HTML table — no JS needed.
+    905 assets (467 agendas, 333 minutes, 105 public notices), all dated.
+
+# -----------------------------------------------------------------------
+# BARRY COUNTY — county government
 # -----------------------------------------------------------------------
 
 - name: "Barry County Board of Commissioners"
@@ -66,9 +250,27 @@
   platform_url: "https://www.barrycounty.org/public_information/meeting_materials_and_records.php"
   priority: 1
   notes: >
-    Custom PHP site. Agendas and minutes posted as PDF links.
-    Advisory boards covered on same scraper via boards index page.
-    Use scrapers/direct/barry_county.py.
+    Revize CMS (barrycounty.org). Dynamically follows all board sub-pages.
+    97 distinct bodies, 2136 records, 89% dated. Advisory boards, road
+    commission, health dept, all county bodies covered.
+
+- name: "Barry County Road Commission"
+  org_slug: "barry-county-road-commission-mi"
+  place: "Barry County"
+  level: county
+  platform: direct
+  scraper: barry_county_road_commission
+  platform_url: "https://www.barrycrc.org/category/board-meetings-minutes/"
+  priority: 2
+  notes: >
+    WordPress site. Meeting minutes published as individual WP posts in the
+    board-meetings-minutes category. Full archive 2001–present (570+ posts)
+    listed on single category page. Minutes text embedded in post body
+    (no PDF attachments). Meets 1st & 3rd Tuesday 6:30am.
+
+# -----------------------------------------------------------------------
+# BARRY COUNTY — cities
+# -----------------------------------------------------------------------
 
 - name: "City of Hastings City Council"
   org_slug: "hastings-city-mi"
@@ -83,7 +285,10 @@
     Also uses WP REST API for public notices.
     Boards covered: City Council, Planning Commission, ZBA, DDA, JPC,
     Library Board, BRA, Airport Authority, Nature Area Board, Parks Committee.
-    Use scrapers/direct/hastings_city.py.
+
+# -----------------------------------------------------------------------
+# BARRY COUNTY — townships
+# -----------------------------------------------------------------------
 
 - name: "Hastings Charter Township Board"
   org_slug: "hastings-township-mi"
@@ -96,33 +301,43 @@
   notes: >
     Simple static HTML site. Minutes listed as PDFs by year on /minutes.html.
     Notices on /notices.html. Board meets 2nd Tuesday each month 6:30pm.
-    Use scrapers/direct/hastings_township.py.
 
 # -----------------------------------------------------------------------
-# TO ADD: other Barry County bodies
-# (contribute by adding an entry here + scraper if needed)
+# BARRY COUNTY — schools
 # -----------------------------------------------------------------------
 
-# - name: "Barry County Road Commission"
-#   org_slug: "barry-county-road-commission-mi"
-#   place: "Barry County"
-#   platform: direct
-#   scraper: barry_county_road_commission
-#   platform_url: "https://www.barrycrc.org"
-#   priority: 2
+- name: "Thornapple Kellogg Schools Board of Education"
+  org_slug: "thornapple-kellogg-schools-mi"
+  place: "Thornapple Kellogg"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/thor/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs Pro. Board code: thor. Serves Barry & Kent County border.
+    1 committee (Board of Education, id: CGWUE37BA2D2).
+    BD-GETMeetingsListForSEO returns 62 meetings (2023–present). Scraper
+    emits one asset per meeting pointing to the public BoardDocs meeting page.
 
-# - name: "Thornapple Kellogg Schools"
-#   org_slug: "thornapple-kellogg-mi"
-#   place: "Barry County"
-#   platform: boarddocs
-#   platform_id: "tks"
-#   state: mi
-#   priority: 2
+- name: "Hastings Area Schools Board of Education"
+  org_slug: "hastings-area-schools-mi"
+  place: "Hastings"
+  level: school
+  platform: boarddocs
+  platform_url: "https://www.hassk12.org"
+  priority: 2
+  notes: >
+    TODO: Platform likely BoardDocs but not yet confirmed.
+    Check hassk12.org board of education section.
+    Scraper not yet built.
 
-# - name: "Hastings Area Schools"
-#   org_slug: "hastings-area-schools-mi"
-#   place: "Hastings"
-#   platform: boarddocs
-#   platform_id: "hassk12"
-#   state: mi
-#   priority: 2
+- name: "Delton Kellogg Schools Board of Education"
+  org_slug: "delton-kellogg-schools-mi"
+  place: "Delton"
+  level: school
+  platform: direct
+  scraper: delton_kellogg
+  platform_url: "https://www.dkschools.org"
+  priority: 3
+  notes: >
+    TODO: Platform not yet confirmed. Scraper not yet built.

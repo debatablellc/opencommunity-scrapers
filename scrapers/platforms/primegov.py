@@ -77,10 +77,38 @@ class PrimeGovScraper:
 
     def _meeting_to_assets(self, m):
         assets = []
-        body = m.get("committeeTitle") or m.get("boardName") or self.body_name
+        body = (m.get("committeeTitle") or m.get("boardName")
+                or m.get("title") or self.body_name)
         meeting_date = _parse_date(m.get("date") or m.get("meetingDate") or m.get("meetingTime"))
         date_str = meeting_date.isoformat() if meeting_date else ""
+        mid = m.get("id", "")
+        portal_url = f"{self.base_url}/public/portal?meeting={mid}" if mid else ""
 
+        # Try to find real document URLs from templates
+        found_any = False
+        for template in m.get("templates", []):
+            t_title = template.get("title", "").lower()
+            if "minute" in t_title:
+                atype = "minutes"
+            elif "packet" in t_title:
+                atype = "packet"
+            else:
+                atype = "agenda"
+            # compiledMeetingDocumentFiles link is often null; use portal URL as fallback
+            for f in template.get("compiledMeetingDocumentFiles", []):
+                doc_url = f.get("link") or portal_url
+                if doc_url and f.get("publishStatus") == 1:
+                    assets.append(MeetingAsset(
+                        org_slug=self.org_slug, body_name=body, place=self.place,
+                        state=self.state, asset_type=atype, meeting_date=meeting_date,
+                        title=f"{body} {atype.title()} {date_str}".strip(),
+                        url=_abs(doc_url, self.base_url),
+                        source_url=portal_url or f"{self.base_url}/api/meeting/search",
+                    ))
+                    found_any = True
+                    break  # one asset per template
+
+        # Also check legacy top-level URL fields
         for atype, keys in [
             ("agenda",  ["agendaUrl", "publishedAgendaUrl", "agendaFileUrl"]),
             ("minutes", ["minutesUrl", "publishedMinutesUrl", "minutesFileUrl"]),
@@ -93,8 +121,21 @@ class PrimeGovScraper:
                     state=self.state, asset_type=atype, meeting_date=meeting_date,
                     title=f"{body} {atype.title()} {date_str}".strip(),
                     url=_abs(url, self.base_url),
-                    source_url=f"{self.base_url}/api/meeting/search",
+                    source_url=portal_url or f"{self.base_url}/api/meeting/search",
                 ))
+                found_any = True
+
+        # If no document links found at all, emit one record per meeting so the
+        # meeting is indexed even without a fetchable document URL.
+        if not found_any and portal_url:
+            assets.append(MeetingAsset(
+                org_slug=self.org_slug, body_name=body, place=self.place,
+                state=self.state, asset_type="agenda", meeting_date=meeting_date,
+                title=f"{body} Meeting {date_str}".strip(),
+                url=portal_url,
+                source_url=portal_url,
+            ))
+
         return assets
 
     def close(self): self._client.close()
@@ -105,9 +146,15 @@ class PrimeGovScraper:
 def _parse_date(raw):
     if not raw:
         return None
-    for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d", "%m/%d/%Y"):
+    s = str(raw).strip()
+    for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d", "%m/%d/%Y",
+                "%m/%d/%y", "%Y/%m/%d"):
         try:
-            return datetime.strptime(str(raw)[:len(fmt)], fmt).date()
+            return datetime.strptime(s[:19], fmt).date()  # 19 covers datetime strings
+        except (ValueError, TypeError):
+            pass
+        try:
+            return datetime.strptime(s, fmt).date()
         except (ValueError, TypeError):
             continue
     return None

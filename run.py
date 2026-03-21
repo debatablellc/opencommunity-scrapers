@@ -50,19 +50,28 @@ OFFICIALS_DIR    = Path(__file__).parent / "officials" / "mi"
 
 # Map platform names to their scraper module + class
 PLATFORM_SCRAPERS = {
-    "primegov": ("scrapers.platforms.primegov", "PrimeGovScraper"),
-    # Add more platform scrapers here as you build them:
-    # "legistar":   ("scrapers.platforms.legistar",  "LegistarScraper"),
-    # "boarddocs":  ("scrapers.platforms.boarddocs",  "BoardDocsScraper"),
-    # "civicplus":  ("scrapers.platforms.civicplus",  "CivicPlusScraper"),
+    "boardbook":   ("scrapers.platforms.boardbook",   "BoardBookScraper"),
+    "boarddocs":   ("scrapers.platforms.boarddocs",   "BoardDocsScraper"),
+    "civicengage": ("scrapers.platforms.civicengage", "CivicEngageScraper"),
+    "primegov":    ("scrapers.platforms.primegov",    "PrimeGovScraper"),
 }
 
 # Map direct scraper names to their module + class
 DIRECT_SCRAPERS = {
-    "barry_county":        ("scrapers.direct.barry_county",       "BarryCountyScraper"),
+    "ada_township":        ("scrapers.direct.ada_township",        "AdaTownshipScraper"),
+    "alpine_township":     ("scrapers.direct.alpine_township",     "AlpineTownshipScraper"),
+    "barry_county":        ("scrapers.direct.barry_county",        "BarryCountyScraper"),
+    "barry_county_road_commission": ("scrapers.direct.barry_county_road_commission", "BarryCountyRoadCommissionScraper"),
+    "byron_township":      ("scrapers.direct.byron_township",      "ByronTownshipScraper"),
+    "cascade_township":    ("scrapers.direct.cascade_township",    "CascadeTownshipScraper"),
+    "gaines_township":     ("scrapers.direct.gaines_township",     "GainesTownshipScraper"),
     "hastings_city":       ("scrapers.direct.hastings_city",       "HastingsCityScraper"),
     "hastings_township":   ("scrapers.direct.hastings_township",   "HastingsTownshipScraper"),
     "kent_county":         ("scrapers.direct.kent_county",         "KentCountyScraper"),
+    "kentwood":            ("scrapers.direct.kentwood",            "KentwoodScraper"),
+    "lowell":              ("scrapers.direct.lowell",              "LowellScraper"),
+    "rockford":            ("scrapers.direct.rockford",            "RockfordScraper"),
+    "wyoming":             ("scrapers.direct.wyoming",             "WyomingScraper"),
 }
 
 
@@ -104,7 +113,41 @@ def build_scraper(entry: dict):
                 platform_id=entry["platform_id"],
                 state=entry.get("state", "mi"),
             )
-        # Add constructor logic for other platforms as needed
+        # CivicEngage needs org context + platform_url
+        if platform == "civicengage":
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                platform_url=entry["platform_url"],
+                state=entry.get("state", "mi"),
+            )
+        # BoardBook needs org_id from platform_url
+        if platform == "boardbook":
+            import re
+            url = entry.get("platform_url", "")
+            m = re.search(r"/Organization/(\d+)", url)
+            org_id = int(m.group(1)) if m else 0
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                org_id=org_id,
+                state=entry.get("state", "mi"),
+            )
+        # BoardDocs needs board_code from platform_url
+        if platform == "boarddocs":
+            import re
+            url = entry.get("platform_url", "")
+            m = re.search(r"go\.boarddocs\.com/([^/]+/[^/]+)/Board\.nsf", url)
+            board_code = m.group(1) if m else ""
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                board_code=board_code,
+                state=entry.get("state", "mi"),
+            )
         return cls()
 
     else:
