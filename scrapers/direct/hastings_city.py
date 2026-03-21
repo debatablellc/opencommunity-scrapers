@@ -228,6 +228,23 @@ def _classify(text: str, href: str) -> str:
 def _extract_date(text: str) -> Optional[date]:
     if not text:
         return None
+
+    # Hastings City WordPress uploads use "Agenda 2026 03 23" (YYYY MM DD with spaces)
+    m = re.search(r"\b(\d{4})\s+(\d{2})\s+(\d{2})\b", text)
+    if m:
+        try:
+            return date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        except ValueError:
+            pass
+
+    # Some filenames use MMDDYYYY with no separator: "03022026 PC Digital Packet"
+    m = re.search(r"(?<!\d)(\d{2})(\d{2})(20\d{2})(?!\d)", text)
+    if m:
+        try:
+            return date(int(m.group(3)), int(m.group(1)), int(m.group(2)))
+        except ValueError:
+            pass
+
     patterns = [
         r"(\d{1,2}[-/]\d{1,2}[-/]\d{2,4})",
         r"(\d{4}-\d{2}-\d{2})",

@@ -5,37 +5,57 @@ Direct scraper for Kent County Board of Commissioners (OnBase/AgendaOnline).
 Kent County uses Hyland OnBase at:
     https://forms.kentcountymi.gov/AgendaOnline
 
-OnBase does not have a public JSON API, so we scrape the HTML agenda listing
-page and extract document links.
+The listing page renders meeting rows server-side.  Each row contains one or
+two <a> links pointing to /AgendaOnline/Documents/DownloadFile/<filename>.pdf.
+The filename encodes the body name, meeting ID, document type, and date:
+
+    Board_of_Commissioners_219_Agenda_Packet_1_22_2026_8_30_00_AM.pdf
+    Finance_and_Infrastructure_Committee_246_Minutes_1_20_2026_8_30_00_AM.pdf
+    Community%2c_Health%2c_and_Safety_Committee_168_Agenda_Packet_4_22_2025_…
+
+We derive body_name, asset_type, and meeting_date entirely from the filename —
+no dependency on link text (which is always just "Agenda Packet" or empty).
 
 Usage:
     from scrapers.direct.kent_county import KentCountyScraper
     assets = KentCountyScraper().scrape()
 """
 from __future__ import annotations
+
 import logging
 import re
 from datetime import date, datetime
 from typing import Optional
+from urllib.parse import unquote
+
 import httpx
 from bs4 import BeautifulSoup
+
 from normalize.schema import MeetingAsset
 
 log = logging.getLogger(__name__)
 
-BASE_URL = "https://forms.kentcountymi.gov"
-AGENDA_LISTING = f"{BASE_URL}/AgendaOnline"
+BASE_URL    = "https://forms.kentcountymi.gov"
+AGENDA_URL  = f"{BASE_URL}/AgendaOnline"
 
-ORG_SLUG = "kent-county-mi"
-PLACE = "Kent County"
-BODY_NAME = "Kent County Board of Commissioners"
+ORG_SLUG   = "kent-county-mi"
+PLACE      = "Kent County"
+BODY_NAME  = "Kent County Board of Commissioners"
+
+# Filename pattern:
+#   {Body_Name}_{meeting_id}_{DocType}_{month}_{day}_{year}_{h}_{min}_{s}_{AMPM}.pdf
+# DocType values seen: Agenda_Packet, Agenda, Minutes, Packet
+_FNAME_RE = re.compile(
+    r"^(.+?)_(\d+)_(Agenda_Packet|Meeting_Packet|Agenda|Minutes|Packet)"
+    r"_(\d{1,2})_(\d{1,2})_(\d{4})_\d+_\d+_\d+_(AM|PM)\.pdf$",
+    re.IGNORECASE,
+)
 
 
 class KentCountyScraper:
     """
     Scrapes Kent County OnBase AgendaOnline for agenda/minutes documents.
-    Technique: fetch the listing page, parse <a> tags whose hrefs point to
-    documents, classify them as agenda vs minutes by link text.
+    All metadata is derived from the PDF filename — no text scraping needed.
     """
 
     def __init__(self, timeout: int = 30):
@@ -45,76 +65,85 @@ class KentCountyScraper:
             headers={"User-Agent": "debatable-data/0.1 (civic data project)"},
         )
 
-    def scrape(self, start_date: Optional[str] = None, end_date: Optional[str] = None) -> list:
-        """
-        Returns list of MeetingAssets found on the listing page.
-        start_date / end_date filtering is done client-side since OnBase
-        doesn't expose a date-range query parameter on this endpoint.
-        """
+    def scrape(
+        self,
+        start_date: Optional[str] = None,
+        end_date: Optional[str] = None,
+    ) -> list[MeetingAsset]:
         start = _parse_date(start_date) if start_date else None
-        end = _parse_date(end_date) if end_date else None
+        end   = _parse_date(end_date)   if end_date   else None
 
         try:
-            resp = self._client.get(AGENDA_LISTING)
+            resp = self._client.get(AGENDA_URL)
             resp.raise_for_status()
         except Exception as exc:
-            log.error("Failed to fetch Kent County agenda listing: %s", exc)
+            log.error("Kent County: failed to fetch listing: %s", exc)
             return []
 
-        soup = BeautifulSoup(resp.text, "html.parser")
-        assets = self._parse_listing(soup, resp.url)
+        soup   = BeautifulSoup(resp.text, "html.parser")
+        assets = self._parse_listing(soup, str(resp.url))
 
-        # Filter by date range if requested
         if start or end:
-            filtered = []
-            for a in assets:
-                d = a.meeting_date
-                if d is None:
-                    filtered.append(a)  # keep undated items
-                    continue
-                if start and d < start:
-                    continue
-                if end and d > end:
-                    continue
-                filtered.append(a)
-            assets = filtered
+            assets = [
+                a for a in assets
+                if a.meeting_date is None
+                or (not start or a.meeting_date >= start)
+                and (not end   or a.meeting_date <= end)
+            ]
 
-        log.info("KentCounty found %d assets", len(assets))
+        log.info("Kent County: %d assets", len(assets))
         return assets
 
-    def _parse_listing(self, soup: BeautifulSoup, page_url) -> list:
-        assets = []
-        # OnBase AgendaOnline renders meeting rows.  We look for <a> tags
-        # linking to documents and infer type from surrounding text.
+    # ------------------------------------------------------------------
+
+    def _parse_listing(self, soup: BeautifulSoup, page_url: str) -> list[MeetingAsset]:
+        assets: list[MeetingAsset] = []
+        seen:   set[str]           = set()
+
         for link in soup.find_all("a", href=True):
-            href = link["href"]
-            if not href:
+            href: str = link["href"]
+
+            # Only direct PDF download links — skip nav and HTML viewer links
+            if "/DownloadFile/" not in href:
                 continue
-            # Only document links (PDF, Word, or OnBase viewer URLs)
-            if not any(x in href.lower() for x in [".pdf", ".doc", "document", "file", "agenda", "minutes"]):
+            if not href.lower().split("?")[0].endswith(".pdf"):
                 continue
 
-            text = link.get_text(strip=True)
-            asset_type = _classify(text, href)
-            meeting_date = _extract_date_from_text(text)
+            # Deduplicate (each document appears twice in the page HTML)
+            if href in seen:
+                continue
+            seen.add(href)
 
-            # Resolve relative URLs
-            if href.startswith("/"):
-                href = BASE_URL + href
-            elif not href.startswith("http"):
-                href = BASE_URL + "/" + href.lstrip("/")
+            abs_url = BASE_URL + href if href.startswith("/") else href
+
+            # Parse all metadata from the filename
+            fname  = href.split("/")[-1].split("?")[0]
+            parsed = _parse_kent_filename(fname)
+
+            if parsed:
+                body_name, asset_type, meeting_date = parsed
+                date_str = meeting_date.isoformat() if meeting_date else ""
+                title    = f"{body_name} {asset_type.title()}"
+                if date_str:
+                    title += f" — {date_str}"
+            else:
+                body_name    = BODY_NAME
+                asset_type   = "document"
+                meeting_date = None
+                title        = unquote(fname.rsplit(".pdf", 1)[0]).replace("_", " ")
 
             assets.append(MeetingAsset(
-                org_slug=ORG_SLUG,
-                body_name=_infer_body(text),
-                place=PLACE,
-                state="mi",
-                asset_type=asset_type,
-                meeting_date=meeting_date,
-                title=text or f"Kent County {asset_type.title()}",
-                url=href,
-                source_url=str(page_url),
+                org_slug     = ORG_SLUG,
+                body_name    = body_name,
+                place        = PLACE,
+                state        = "mi",
+                asset_type   = asset_type,
+                meeting_date = meeting_date,
+                title        = title,
+                url          = abs_url,
+                source_url   = page_url,
             ))
+
         return assets
 
     def close(self): self._client.close()
@@ -122,43 +151,52 @@ class KentCountyScraper:
     def __exit__(self, *_): self.close()
 
 
-def _classify(text: str, href: str) -> str:
-    combined = (text + " " + href).lower()
-    if "minute" in combined:
-        return "minutes"
-    if "agenda" in combined:
-        return "agenda"
-    if "packet" in combined or "packet" in combined:
-        return "packet"
-    if "notice" in combined:
-        return "notice"
-    return "document"
+# ------------------------------------------------------------------
+# Filename parser
+# ------------------------------------------------------------------
+
+def _parse_kent_filename(filename: str) -> Optional[tuple[str, str, Optional[date]]]:
+    """
+    Parse body_name, asset_type, and meeting_date from a Kent County OnBase
+    PDF filename.
+
+    Examples:
+        Board_of_Commissioners_219_Agenda_Packet_1_22_2026_8_30_00_AM.pdf
+        Board_of_Commissioners_-_Work_Session_294_Agenda_Packet_3_26_2026_10_00_00_AM.pdf
+        Community%2c_Health%2c_and_Safety_Committee_168_Agenda_Packet_4_22_2025_8_30_00_AM.pdf
+        Finance_and_Infrastructure_Committee_246_Minutes_1_20_2026_8_30_00_AM.pdf
+    """
+    # URL-decode (%2c → ,) before matching
+    decoded = unquote(filename)
+    m = _FNAME_RE.match(decoded)
+    if not m:
+        return None
+
+    raw_body   = m.group(1)
+    doc_raw    = m.group(3).lower()
+    month      = int(m.group(4))
+    day        = int(m.group(5))
+    year       = int(m.group(6))
+
+    # Convert underscores to spaces; _-_ becomes " - "
+    body_name = raw_body.replace("_", " ").strip()
+    # Prefix with org name if not already present
+    if not body_name.lower().startswith("kent"):
+        body_name = f"Kent County {body_name}"
+
+    asset_type = "minutes" if "minute" in doc_raw else "agenda"
+
+    try:
+        meeting_date: Optional[date] = date(year, month, day)
+    except ValueError:
+        meeting_date = None
+
+    return body_name, asset_type, meeting_date
 
 
-def _infer_body(text: str) -> str:
-    text_lower = text.lower()
-    if "planning" in text_lower:
-        return "Kent County Planning Commission"
-    if "road" in text_lower:
-        return "Kent County Road Commission"
-    if "health" in text_lower:
-        return "Kent County Health Department"
-    return BODY_NAME
-
-
-def _extract_date_from_text(text: str) -> Optional[date]:
-    """Try common date patterns in meeting title text."""
-    patterns = [
-        r"(\d{1,2}/\d{1,2}/\d{4})",
-        r"(\d{4}-\d{2}-\d{2})",
-        r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+\d{4}",
-    ]
-    for pattern in patterns:
-        m = re.search(pattern, text, re.IGNORECASE)
-        if m:
-            return _parse_date(m.group(0))
-    return None
-
+# ------------------------------------------------------------------
+# Date helpers
+# ------------------------------------------------------------------
 
 def _parse_date(raw: str) -> Optional[date]:
     if not raw:

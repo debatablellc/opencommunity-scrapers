@@ -45,7 +45,8 @@ import yaml
 log = logging.getLogger(__name__)
 
 # Locate the registry relative to this file
-REGISTRY_PATH = Path(__file__).parent / "registry" / "michigan.yaml"
+REGISTRY_PATH    = Path(__file__).parent / "registry" / "michigan.yaml"
+OFFICIALS_DIR    = Path(__file__).parent / "officials" / "mi"
 
 # Map platform names to their scraper module + class
 PLATFORM_SCRAPERS = {
@@ -152,14 +153,21 @@ def run_registry(
     return results
 
 
-def write_segmented(results: list[dict], registry: list[dict], segment_dir: Path) -> None:
+def write_segmented(
+    results: list[dict],
+    registry: list[dict],
+    segment_dir: Path,
+    officials_dir: Optional[Path] = None,
+) -> None:
     """
     Write results to a segmented directory tree organized by level of government:
 
         {segment_dir}/{level}/{org_slug}/meetings.json
+        {segment_dir}/{level}/{org_slug}/officials.json  (if officials_dir provided)
 
     e.g.
         mi/county/kent-county-mi/meetings.json
+        mi/county/kent-county-mi/officials.json
         mi/city/hastings-city-mi/meetings.json
         mi/township/hastings-township-mi/meetings.json
 
@@ -187,6 +195,23 @@ def write_segmented(results: list[dict], registry: list[dict], segment_dir: Path
         out_file.write_text(json.dumps(assets, indent=2, default=str))
         log.info("  %s/%s/meetings.json  (%d assets)", level, slug, len(assets))
 
+    # Write officials alongside meetings if a seed directory was given
+    if officials_dir and officials_dir.exists():
+        from officials.loader import load_officials
+        all_officials = load_officials(officials_dir)
+
+        by_org_officials: dict[str, list[dict]] = {}
+        for official in all_officials:
+            by_org_officials.setdefault(official.org_slug, []).append(official.to_dict())
+
+        for slug, officials_list in by_org_officials.items():
+            level = level_map.get(slug, "unknown")
+            org_dir = segment_dir / level / slug
+            org_dir.mkdir(parents=True, exist_ok=True)
+            out_file = org_dir / "officials.json"
+            out_file.write_text(json.dumps(officials_list, indent=2, default=str))
+            log.info("  %s/%s/officials.json  (%d officials)", level, slug, len(officials_list))
+
 
 def main():
     logging.basicConfig(
@@ -203,6 +228,9 @@ def main():
     parser.add_argument("--out",   help="Write all results to a single JSON file")
     parser.add_argument("--segment-dir", dest="segment_dir",
                         help="Write segmented output: {dir}/{level}/{org_slug}/meetings.json")
+    parser.add_argument("--officials-dir", dest="officials_dir",
+                        default=str(OFFICIALS_DIR),
+                        help="Path to officials YAML seed files (written alongside meetings.json)")
     parser.add_argument("--registry", default=str(REGISTRY_PATH), help="Path to YAML registry")
     args = parser.parse_args()
 
@@ -220,7 +248,8 @@ def main():
     log.info("Total assets collected: %d", len(results))
 
     if args.segment_dir:
-        write_segmented(results, entries, Path(args.segment_dir))
+        officials_dir = Path(args.officials_dir) if args.officials_dir else None
+        write_segmented(results, entries, Path(args.segment_dir), officials_dir)
         log.info("Segmented output written to %s", args.segment_dir)
 
     if args.out:
