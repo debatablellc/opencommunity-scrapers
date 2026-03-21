@@ -1,0 +1,154 @@
+"""
+normalize/tagger.py
+-------------------
+Keyword-based topic tagging for MeetingAsset records.
+
+Tags are derived from three signals:
+  1. body_name  — which governing body (planning commission, ZBA, etc.)
+  2. title      — document title often names the agenda item or topic
+  3. asset_type — agenda / minutes / packet / notice
+
+Tags are added at scrape time with zero extra dependencies.
+They drive filtering in debatable-pl (e.g., "show me only zoning items").
+
+Tag vocabulary
+--------------
+Body-type tags (from body_name):
+  city-council, township-board, county-board, school-board,
+  planning-commission, zba, dda, bra, parks-commission,
+  road-commission, library-board, airport-authority,
+  election-commission, fire-commission, police-commission
+
+Topic tags (from title + body_name):
+  zoning, budget, roads, parks, public-safety, environment,
+  housing, development, ordinance, personnel, water, schools,
+  public-hearing, election
+
+Document-type tag (from asset_type — always added):
+  agenda, minutes, packet, notice, document
+"""
+from __future__ import annotations
+
+import re
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from normalize.schema import MeetingAsset
+
+
+# ---------------------------------------------------------------------------
+# Body-type tag rules
+# Each tuple: (tag, [patterns that match body_name, case-insensitive])
+# ---------------------------------------------------------------------------
+_BODY_TAGS: list[tuple[str, list[str]]] = [
+    ("city-council",        ["city council", "city commission", r"\bcity\b.*\bcouncil\b"]),
+    ("township-board",      ["board of trustees", "township board", "supervisor.*board"]),
+    ("county-board",        ["board of commissioners", "county board"]),
+    ("school-board",        ["board of education", "school board"]),
+    ("planning-commission", ["planning commission", "planning & zoning"]),
+    ("zba",                 [r"\bZBA\b", "zoning board", "board of appeals", "board of zoning"]),
+    ("dda",                 [r"\bDDA\b", "downtown development authority"]),
+    ("bra",                 [r"\bBRA\b", "brownfield redevelopment"]),
+    ("parks-commission",    ["parks.*commission", "parks.*recreation.*board",
+                             "parks.*land preservation", r"\bparks\b.*\bboard\b"]),
+    ("road-commission",     ["road commission"]),
+    ("library-board",       ["library board", "library commission"]),
+    ("airport-authority",   ["airport authority"]),
+    ("election-commission", ["election commission"]),
+    ("fire-commission",     ["fire commission", "fire board"]),
+    ("police-commission",   ["police commission", "public safety commission"]),
+]
+
+# ---------------------------------------------------------------------------
+# Topic tag rules
+# Each tuple: (tag, [patterns matched against title + body_name combined])
+# ---------------------------------------------------------------------------
+_TOPIC_TAGS: list[tuple[str, list[str]]] = [
+    ("zoning",          [r"\bzon(ing|e)\b", r"\bvariance\b", r"\brezoning\b",
+                         r"\bspecial use\b", r"\bconditional use\b",
+                         r"\bsite plan\b", r"\bpreliminary plat\b", r"\bfinal plat\b"]),
+    ("budget",          [r"\bbudget\b", r"\bappropriation\b", r"\bmillage\b",
+                         r"\bfiscal year\b", r"\btax rate\b", r"\bmill\b levy\b",
+                         r"\bfinancial\b", r"\baudit\b", r"\bfund\b balance\b"]),
+    ("roads",           [r"\broad\b", r"\bstreet\b", r"\btraffic\b",
+                         r"\bintersection\b", r"\bsidewalk\b", r"\bpathway\b",
+                         r"\btransportation\b", r"\bbridge\b", r"\bpaving\b"]),
+    ("parks",           [r"\bpark\b", r"\brecreation\b", r"\btrail\b",
+                         r"\bplayground\b", r"\bopen space\b", r"\bpickleball\b"]),
+    ("public-safety",   [r"\bpolice\b", r"\bsheriff\b", r"\bfire department\b",
+                         r"\bemergency services\b", r"\b911\b", r"\bpublic safety\b"]),
+    ("environment",     [r"\bPFAS\b", r"\bcontaminat\b", r"\bwetland\b",
+                         r"\bstormwater\b", r"\benvironmental\b", r"\bfloodplain\b",
+                         r"\bsustainability\b", r"\bclimate\b"]),
+    ("housing",         [r"\bhousing\b", r"\baffordable\b", r"\bresidential\b",
+                         r"\bhomeless\b", r"\brent\b assistance\b"]),
+    ("development",     [r"\bdevelopment\b", r"\bpermit\b", r"\bconstruction\b",
+                         r"\bbuilding\b", r"\bsubdivision\b", r"\bannexation\b",
+                         r"\bdemolition\b"]),
+    ("ordinance",       [r"\bordinance\b", r"\bresolution\b", r"\bamendment\b",
+                         r"\bcode\b.*\bupdate\b", r"\bpolicy\b"]),
+    ("personnel",       [r"\bpersonnel\b", r"\bhiring\b", r"\bappointment\b",
+                         r"\bresignation\b", r"\bretirement\b", r"\bwage\b",
+                         r"\bsalary\b", r"\bcollective bargaining\b"]),
+    ("water",           [r"\bwater\b", r"\bsewer\b", r"\butility\b",
+                         r"\bwastewater\b", r"\bdrinking water\b"]),
+    ("schools",         [r"\bschool\b", r"\bcurriculum\b", r"\bstudent\b",
+                         r"\beducation\b", r"\bteacher\b", r"\bdistrict\b.*\bschool\b"]),
+    ("public-hearing",  [r"\bpublic hearing\b", r"\bpublic comment\b",
+                         r"\bcitizen comment\b", r"\bopen forum\b"]),
+    ("election",        [r"\belection\b", r"\bballot\b", r"\bcandidate\b",
+                         r"\bvote\b.*\boffice\b", r"\bcertif.*election\b"]),
+    ("data-center",     [r"\bdata center\b", r"\bserver farm\b", r"\bco.?location\b"]),
+    ("tax",             [r"\btax\b", r"\bassessment\b", r"\bproperty value\b",
+                         r"\bboard of review\b", r"\bdbor\b"]),
+]
+
+# Pre-compile all patterns for speed
+_BODY_TAG_RE: list[tuple[str, list[re.Pattern]]] = [
+    (tag, [re.compile(p, re.IGNORECASE) for p in patterns])
+    for tag, patterns in _BODY_TAGS
+]
+
+_TOPIC_TAG_RE: list[tuple[str, list[re.Pattern]]] = [
+    (tag, [re.compile(p, re.IGNORECASE) for p in patterns])
+    for tag, patterns in _TOPIC_TAGS
+]
+
+
+def tag_asset(asset: "MeetingAsset") -> list[str]:
+    """
+    Return a list of tags for this asset based on body_name, title, and asset_type.
+    Always includes the asset_type as a tag.
+    Tags are sorted and deduplicated.
+    """
+    tags: set[str] = set()
+
+    # Always add document type
+    if asset.asset_type:
+        tags.add(asset.asset_type)
+
+    body = asset.body_name or ""
+    title = asset.title or ""
+    search_text = f"{body} {title}"
+
+    # Body-type tags
+    for tag, patterns in _BODY_TAG_RE:
+        for pattern in patterns:
+            if pattern.search(body):
+                tags.add(tag)
+                break
+
+    # Topic tags
+    for tag, patterns in _TOPIC_TAG_RE:
+        for pattern in patterns:
+            if pattern.search(search_text):
+                tags.add(tag)
+                break
+
+    return sorted(tags)
+
+
+def tag_assets(assets: list["MeetingAsset"]) -> None:
+    """Tag all assets in place."""
+    for asset in assets:
+        asset.tags = tag_asset(asset)

@@ -6,7 +6,7 @@ Shared dataclasses that every scraper returns.
 from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import date, datetime
-from typing import Optional
+from typing import List, Optional
 
 
 @dataclass
@@ -22,6 +22,7 @@ class MeetingAsset:
     url: str = ""
     scraped_at: datetime = field(default_factory=datetime.utcnow)
     source_url: str = ""
+    tags: List[str] = field(default_factory=list)   # from normalize/tagger.py
 
     def to_dict(self) -> dict:
         return {
@@ -35,6 +36,7 @@ class MeetingAsset:
             "url": self.url,
             "scraped_at": self.scraped_at.isoformat(),
             "source_url": self.source_url,
+            "tags": self.tags,
         }
 
 

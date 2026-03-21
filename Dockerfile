@@ -18,6 +18,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY normalize/    normalize/
 COPY scrapers/     scrapers/
 COPY registry/     registry/
+COPY officials/    officials/
 COPY run.py        run.py
 COPY entrypoint.sh entrypoint.sh
 

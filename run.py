@@ -42,6 +42,8 @@ from typing import Optional
 
 import yaml
 
+from normalize import tagger
+
 log = logging.getLogger(__name__)
 
 # Locate the registry relative to this file
@@ -184,6 +186,7 @@ def run_registry(
             if end_date:
                 kwargs["end_date"] = end_date
             assets = scraper.scrape(**kwargs)
+            tagger.tag_assets(assets)
             for asset in assets:
                 results.append(asset.to_dict())
             log.info("  → %d assets", len(assets))

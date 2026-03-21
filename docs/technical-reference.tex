@@ -1,0 +1,597 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\usepackage{tabularx}
+\usepackage{listings}
+
+\definecolor{accent}{RGB}{30, 80, 160}
+\definecolor{lightgray}{RGB}{245, 245, 245}
+\definecolor{midgray}{RGB}{100, 100, 100}
+\definecolor{codegray}{RGB}{248, 248, 248}
+\definecolor{codeframe}{RGB}{210, 210, 210}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  urlcolor=accent,
+  pdftitle={opencommunity-scrapers: Technical Reference},
+  pdfauthor={debatable / opencommunity project}
+}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\itshape}{}{0em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{midgray}opencommunity-scrapers}
+\fancyhead[R]{\small\color{midgray}Technical Reference}
+\fancyfoot[C]{\small\color{midgray}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlist[itemize]{noitemsep, topsep=4pt}
+\setlist[enumerate]{noitemsep, topsep=4pt}
+
+\lstset{
+  backgroundcolor=\color{codegray},
+  frame=single,
+  framerule=0.4pt,
+  rulecolor=\color{codeframe},
+  basicstyle=\small\ttfamily,
+  breaklines=true,
+  columns=fullflexible,
+  keepspaces=true,
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{opencommunity-scrapers}}\\[0.4em]
+  {\large Technical Reference}\\[0.6em]
+  {\small\color{midgray}Schema, tagging, PDF extraction, platform internals, CLI reference}\\[0.3em]
+  {\small\color{midgray}Version 1.0 \textemdash{} March 2026}
+\end{center}
+
+\vspace{0.5em}\hrule\vspace{1.2em}
+
+\tableofcontents
+
+\vspace{1em}
+
+% -----------------------------------------------------------------------
+\section{System Architecture}
+% -----------------------------------------------------------------------
+
+\subsection{Data flow}
+
+\begin{enumerate}
+  \item \texttt{run.py} reads \texttt{registry/michigan.yaml} and instantiates a scraper for each entry
+  \item Each scraper fetches the body's meeting documents via HTTP (httpx) and parses HTML (BeautifulSoup4) or JSON
+  \item Documents are normalized into \texttt{MeetingAsset} objects
+  \item \texttt{normalize/tagger.py} applies keyword-based topic tags to every record
+  \item Output is written to \texttt{\{segment\_dir\}/\{level\}/\{org\_slug\}/meetings.json}
+  \item \textit{(Optional, separate step)} \texttt{extract/pdf\_extract.py} downloads accessible PDFs and extracts structured content (public comments, votes, resolutions) into an \texttt{extracted} field on each record
+  \item \textit{debatable-pl} reads the enriched JSON and performs AI summarization and address-to-jurisdiction lookup
+\end{enumerate}
+
+\subsection{Repository layout}
+
+\begin{lstlisting}
+opencommunity-scrapers/
+  run.py                          entrypoint: reads registry, runs scrapers, writes JSON
+  registry/michigan.yaml          contribution interface: one entry per governing body
+  normalize/
+    schema.py                     MeetingAsset and Official dataclasses
+    tagger.py                     keyword-based topic tagging
+  scrapers/
+    platforms/                    reusable scrapers for known CMS platforms
+      boardbook.py
+      boarddocs.py
+      civicengage.py
+      documents_on_demand.py
+      primegov.py
+    direct/                       one-off scrapers for custom/novel sites (14 files)
+  extract/
+    pdf_extract.py                pdfplumber-based PDF content extraction
+  officials/
+    mi/                           YAML seed files: current elected officials per body
+\end{lstlisting}
+
+\subsection{Dependencies}
+
+\begin{center}
+\begin{tabular}{l l l}
+\toprule
+\textbf{Package} & \textbf{Version} & \textbf{Used for} \\
+\midrule
+httpx & $\geq$0.24 & All HTTP requests (async-capable, follow\_redirects) \\
+beautifulsoup4 & $\geq$4.12 & HTML parsing \\
+pyyaml & $\geq$6.0 & Registry loading \\
+pdfplumber & $\geq$0.10 & PDF text extraction (extract/ module only) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\texttt{pip install httpx beautifulsoup4 pyyaml} is sufficient for the scraper pipeline.
+\texttt{pdfplumber} is only required if running \texttt{extract/pdf\_extract.py}.
+
+% -----------------------------------------------------------------------
+\section{Output Schema}
+% -----------------------------------------------------------------------
+
+\subsection{MeetingAsset}
+
+Every scraper returns \texttt{list[MeetingAsset]}. Serialized to JSON:
+
+\begin{lstlisting}[language={}]
+{
+  "org_slug":     "ada-township-mi",
+  "body_name":    "Ada Township Planning Commission",
+  "place":        "Ada Township",
+  "state":        "mi",
+  "asset_type":   "agenda",
+  "meeting_date": "2026-03-17",
+  "title":        "Ada Township Planning Commission Agenda -- 2026-03-17",
+  "url":          "https://adatwpmi.documents-on-demand.com/Document/abc123/pc.pdf",
+  "source_url":   "https://adatwpmi.documents-on-demand.com/",
+  "scraped_at":   "2026-03-21T17:00:00",
+  "tags":         ["agenda", "planning-commission", "zoning"]
+}
+\end{lstlisting}
+
+\begin{center}
+\begin{tabularx}{0.97\textwidth}{l l X}
+\toprule
+\textbf{Field} & \textbf{Type} & \textbf{Notes} \\
+\midrule
+\texttt{org\_slug}     & string & Stable kebab-case identifier, matches registry key \\
+\texttt{body\_name}    & string & Full display name of the sub-body (e.g., Planning Commission) \\
+\texttt{place}         & string & City or county name (for display) \\
+\texttt{state}         & string & Always \texttt{mi} in this registry \\
+\texttt{asset\_type}   & enum   & \texttt{agenda} / \texttt{minutes} / \texttt{packet} / \texttt{notice} / \texttt{document} \\
+\texttt{meeting\_date} & date?  & ISO 8601 (\texttt{YYYY-MM-DD}); null if date could not be parsed \\
+\texttt{title}         & string & Human-readable: body name + type + date \\
+\texttt{url}           & string & Direct link to the document (PDF) or meeting page \\
+\texttt{source\_url}   & string & Page from which the link was discovered \\
+\texttt{scraped\_at}   & datetime & UTC timestamp of the scrape run \\
+\texttt{tags}          & list[string] & Keyword-derived topic tags; see Section~\ref{sec:tags} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{Official}
+
+Officials are loaded from YAML seed files in \texttt{officials/mi/} and written alongside
+\texttt{meetings.json} when using \texttt{--segment-dir}.
+
+\begin{center}
+\begin{tabularx}{0.97\textwidth}{l l X}
+\toprule
+\textbf{Field} & \textbf{Type} & \textbf{Notes} \\
+\midrule
+\texttt{org\_slug}   & string & Matches the body's registry entry \\
+\texttt{name}        & string & Full name \\
+\texttt{role}        & string & ``Commissioner'', ``Mayor'', ``Trustee'', etc. \\
+\texttt{body\_name}  & string & Which board they serve on \\
+\texttt{leadership}  & string? & ``Chair'', ``Vice Chair'', ``Mayor Pro Tem'' \\
+\texttt{district}    & string? & ``District 3'', ``1st Ward'' \\
+\texttt{party}       & string? & ``R'', ``D'', ``I'' \\
+\texttt{term\_start} & date?  & ISO 8601 \\
+\texttt{term\_end}   & date?  & ISO 8601 \\
+\texttt{email}       & string? & \\
+\texttt{phone}       & string? & \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+% -----------------------------------------------------------------------
+\section{Tag Vocabulary}
+\label{sec:tags}
+% -----------------------------------------------------------------------
+
+Tags are applied automatically at scrape time by \texttt{normalize/tagger.py} using keyword
+matching against \texttt{body\_name} and \texttt{title}. Every record also receives its
+\texttt{asset\_type} as a tag.
+
+\subsection{Document-type tags (always present)}
+
+\texttt{agenda} \quad \texttt{minutes} \quad \texttt{packet} \quad \texttt{notice} \quad \texttt{document}
+
+\subsection{Body-type tags (from body\_name)}
+
+\begin{center}
+\begin{tabular}{l l}
+\toprule
+\textbf{Tag} & \textbf{Matches} \\
+\midrule
+\texttt{city-council}       & City Council, City Commission \\
+\texttt{township-board}     & Board of Trustees, Township Board \\
+\texttt{county-board}       & Board of Commissioners, County Board \\
+\texttt{school-board}       & Board of Education, School Board \\
+\texttt{planning-commission}& Planning Commission, Planning \& Zoning \\
+\texttt{zba}                & ZBA, Zoning Board of Appeals \\
+\texttt{dda}                & DDA, Downtown Development Authority \\
+\texttt{bra}                & BRA, Brownfield Redevelopment \\
+\texttt{parks-commission}   & Parks Commission, Parks Recreation Board \\
+\texttt{road-commission}    & Road Commission \\
+\texttt{library-board}      & Library Board, Library Commission \\
+\texttt{airport-authority}  & Airport Authority \\
+\texttt{election-commission}& Election Commission \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Topic tags (from body\_name + title)}
+
+\begin{center}
+\begin{tabular}{l p{9cm}}
+\toprule
+\textbf{Tag} & \textbf{Trigger keywords} \\
+\midrule
+\texttt{zoning}         & zoning, variance, rezoning, special use, conditional use, site plan, plat \\
+\texttt{budget}         & budget, appropriation, millage, fiscal year, tax rate, audit, fund balance \\
+\texttt{roads}          & road, street, traffic, intersection, sidewalk, transportation, bridge, paving \\
+\texttt{parks}          & park, recreation, trail, playground, open space \\
+\texttt{public-safety}  & police, sheriff, fire department, emergency services, public safety \\
+\texttt{environment}    & PFAS, contamination, wetland, stormwater, environmental, floodplain, sustainability \\
+\texttt{housing}        & housing, affordable, residential, homeless \\
+\texttt{development}    & development, permit, construction, building, subdivision, annexation \\
+\texttt{ordinance}      & ordinance, resolution, amendment, code update, policy \\
+\texttt{personnel}      & personnel, hiring, appointment, resignation, wage, salary, collective bargaining \\
+\texttt{water}          & water, sewer, utility, wastewater, drinking water \\
+\texttt{schools}        & school, curriculum, student, education, teacher \\
+\texttt{public-hearing} & public hearing, public comment, citizen comment, open forum \\
+\texttt{election}       & election, ballot, candidate \\
+\texttt{data-center}    & data center, server farm \\
+\texttt{tax}            & tax, assessment, board of review \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% -----------------------------------------------------------------------
+\section{PDF Extraction}
+% -----------------------------------------------------------------------
+
+\subsection{Overview}
+
+\texttt{extract/pdf\_extract.py} is a post-scrape enrichment step that uses pdfplumber to extract
+structured content from accessible PDFs. It runs separately from the discovery pipeline because
+PDF downloads are slow ($\sim$1--3 seconds per document).
+
+Requires: \texttt{pip install pdfplumber}
+
+\subsection{Extracted fields}
+
+\textbf{From minutes documents:}
+
+\begin{center}
+\begin{tabularx}{0.97\textwidth}{l X}
+\toprule
+\textbf{Field} & \textbf{Content} \\
+\midrule
+\texttt{public\_comments} & List of \texttt{\{name, address, topic\}} for citizens who spoke at the meeting \\
+\texttt{vote\_records}    & List of \texttt{\{mover, seconder, yeas, nays, result\}} for each motion \\
+\texttt{resolutions}      & List of resolution/ordinance numbers (e.g., ``Resolution 010-2026'') \\
+\texttt{attendees}        & List of \texttt{\{name, role\}} for officials present \\
+\texttt{page\_count}      & Number of pages in the PDF \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{From agenda documents:}
+
+\begin{center}
+\begin{tabularx}{0.97\textwidth}{l X}
+\toprule
+\textbf{Field} & \textbf{Content} \\
+\midrule
+\texttt{agenda\_items} & List of \texttt{\{section, number, item\}} for numbered agenda entries \\
+\texttt{resolutions}   & Resolution/ordinance numbers referenced in the agenda \\
+\texttt{page\_count}   & Number of pages \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Example extracted record:
+\begin{lstlisting}[language={}]
+"extracted": {
+  "page_count": 6,
+  "public_comments": [
+    { "name": "Perry Beachum", "address": "924 Riverside",
+      "topic": "spoke and congratulated Lowell High School Wrestling Team" },
+    { "name": "Susan Stevens", "address": "610 N. Jefferson",
+      "topic": "views the angled parking and Riverside as two separate issues" }
+  ],
+  "vote_records": [
+    { "mover": "Eric Bartkus", "seconder": "Beryl Bartkus",
+      "yeas": 4, "nays": 0, "result": "MOTION CARRIED" }
+  ],
+  "resolutions": ["010-2026", "011-2026"],
+  "attendees": [
+    { "name": "Mayor Pro-Tem Jim Salzwedel", "role": null },
+    { "name": "Eric Bartkus", "role": null }
+  ]
+}
+\end{lstlisting}
+
+\subsection{PDF accessibility matrix}
+
+Whether PDF content can be extracted depends on whether the host server returns the actual PDF
+bytes (vs. an HTML error page or a JS-rendered portal page).
+
+\begin{center}
+\begin{tabular}{l l l}
+\toprule
+\textbf{Body} & \textbf{Platform} & \textbf{PDF accessible} \\
+\midrule
+Cascade Charter Township    & MuniCMS .aspx         & \textbf{Yes} \\
+City of Lowell              & Revize CDN            & \textbf{Yes} \\
+Alpine Charter Township     & Revize CDN            & \textbf{Yes} \\
+Gaines Charter Township     & Revize CDN            & \textbf{Yes} \\
+City of Rockford            & Revize CDN            & \textbf{Yes} \\
+Ada Township                & Ameriscan DoD         & \textbf{Yes} \\
+Byron Township              & Ameriscan DoD         & \textbf{Yes} \\
+City of Barry County        & Revize CDN            & \textbf{Yes} \\
+Hastings Charter Township   & Static HTML           & \textbf{Yes} \\
+City of Hastings            & WordPress             & \textbf{Yes} \\
+Forest Hills Public Schools & BoardBook             & \textbf{Yes} \\
+\midrule
+Kent County BOC             & Hyland OnBase         & \textbf{No} --- requires auth session \\
+Grand Rapids City Commission& PrimeGov              & \textbf{No} --- API links null; JS-rendered \\
+City of Wyoming             & DNN CMS               & \textbf{No} --- JS-rendered \\
+Grand Rapids Public Schools & BoardDocs             & \textbf{No} --- \texttt{BD-GetPublicFiles} requires auth \\
+Thornapple Kellogg Schools  & BoardDocs             & \textbf{No} --- same \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Future fix for inaccessible bodies: Playwright headless browser for PrimeGov/DNN; OnBase
+session reverse-engineering for Kent County.
+
+\subsection{CLI usage}
+
+\begin{lstlisting}
+# Extract from a single PDF URL
+python -m extract.pdf_extract --url https://... --asset-type minutes
+
+# Enrich all meetings.json under a segment dir
+python -m extract.pdf_extract --segment-dir /output/mi --max-pdfs 100
+
+# Enrich a single org
+python -m extract.pdf_extract --input /output/mi/city/lowell-mi/meetings.json
+\end{lstlisting}
+
+% -----------------------------------------------------------------------
+\section{Platform Scrapers}
+% -----------------------------------------------------------------------
+
+Platform scrapers live in \texttt{scrapers/platforms/} and are reusable across all bodies on
+a given CMS. The registry entry's \texttt{platform} field selects the scraper; constructor
+arguments are extracted from the registry entry by \texttt{run.py}.
+
+\subsection{PrimeGov}
+
+Used by: Grand Rapids City Commission, many mid-size Michigan cities.
+
+Endpoint: \texttt{https://\{platform\_id\}.primegov.com/api/meeting/search}\\
+Constructor arg: \texttt{platform\_id} (subdomain, e.g., \texttt{grandrapidscity})
+
+Returns JSON with meeting metadata. Document links (\texttt{compiledMeetingDocumentFiles[*].link})
+are frequently null in the API response. When null, the scraper emits the public portal meeting
+page URL as the record URL. Each meeting is one record; the scraper emits the agenda and/or
+packet where available, otherwise a generic meeting record.
+
+\subsection{CivicEngage}
+
+Used by: East Grand Rapids, Caledonia Township, 200+ Michigan bodies.
+
+Endpoint: \texttt{platform\_url} (e.g., \texttt{https://www.eastgrmi.gov/AgendaCenter})
+
+Server-side rendered HTML. The scraper finds all \texttt{/AgendaCenter/ViewFile/Item/\{id\}?fileID=\{fid\}}
+links and emits one record per link. Dates are parsed from the link text or surrounding context.
+Typically covers 5--10 sub-bodies per organization.
+
+\subsection{BoardDocs}
+
+Used by: Grand Rapids Public Schools, Thornapple Kellogg Schools, most Michigan school districts.
+
+Endpoint: \texttt{https://go.boarddocs.com/\{board\_code\}/Board.nsf/BD-GETMeetingsListForSEO?open}
+
+The SEO endpoint is public and returns meeting metadata as JSON without requiring authentication.
+\texttt{BD-GetPublicFiles} (document download) requires an auth session and is not used.
+Each meeting is emitted as one asset with \texttt{asset\_type=agenda}, URL pointing to the public
+BoardDocs meeting page.
+
+Board code is extracted from \texttt{platform\_url} (e.g., \texttt{mi/grand} for
+\texttt{go.boarddocs.com/mi/grand/Board.nsf/Public}).
+
+\subsection{BoardBook}
+
+Used by: Forest Hills Public Schools, many rural Michigan districts.
+
+Endpoint: \texttt{https://meetings.boardbook.org/public/Organization/\{org\_id\}}
+
+Full meeting history is server-rendered in an HTML table. No JavaScript rendering needed.
+The scraper parses the table and emits one record per row (agenda, minutes, public notices are
+separate rows with distinct document links).
+
+\texttt{org\_id} is extracted from the \texttt{platform\_url}.
+
+\subsection{Ameriscan Documents-On-Demand}
+
+Used by: Ada Township, Byron Township, 30+ Michigan townships.
+
+Endpoint: POST to \texttt{/Search/AdvancedDocumentSearch} with category filter and year range.
+
+The API has a 500-result cap per query. The scraper works around this by querying year-by-year.
+Document URLs are resolved relative to the base URL. Category codes are body-specific
+(e.g., \texttt{tb-} = Township Board, \texttt{pc-} = Planning Commission).
+
+% -----------------------------------------------------------------------
+\section{Direct Scrapers}
+% -----------------------------------------------------------------------
+
+Direct scrapers live in \texttt{scrapers/direct/} and handle bodies on platforms not covered by
+a reusable scraper. Each file exports one class with a \texttt{scrape(start\_date, end\_date)}
+method returning \texttt{list[MeetingAsset]}.
+
+\begin{center}
+\begin{tabularx}{0.97\textwidth}{l X}
+\toprule
+\textbf{File} & \textbf{Approach} \\
+\midrule
+\texttt{kent\_county.py}   & Hyland OnBase: scrapes HTML listing page; dates from PDF filenames \\
+\texttt{kentwood.py}       & Revize CMS document\_center; single listing page, all sub-bodies \\
+\texttt{wyoming.py}        & DNN COWEventEntry AJAX API; 16 categories, year-by-year queries \\
+\texttt{cascade\_township.py} & MuniCMS: fetches per-board meeting pages, UUID-based .aspx attachment URLs \\
+\texttt{ada\_township.py}  & Ameriscan DoD wrapper; 6 body prefixes \\
+\texttt{byron\_township.py}& Ameriscan DoD wrapper; 3 body prefixes \\
+\texttt{alpine\_township.py} & Revize CMS; two listing pages (Board + Planning Commission) \\
+\texttt{gaines\_township.py} & Revize CMS document center; h4 subsections by body \\
+\texttt{rockford.py}       & Revize CMS; h3-grouped PDFs on single listing page \\
+\texttt{lowell.py}         & Revize CMS document\_center; 965 assets across City Council and DDA \\
+\texttt{barry\_county.py}  & Revize CMS; dynamically follows all 97 board sub-pages \\
+\texttt{barry\_county\_road\_commission.py} & WordPress category page; 570 posts, date from URL slug \\
+\texttt{hastings\_city.py} & WordPress Bluefire theme + WP REST API for public notices \\
+\texttt{hastings\_township.py} & Static HTML; simplest scraper in the codebase \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+% -----------------------------------------------------------------------
+\section{run.py CLI Reference}
+% -----------------------------------------------------------------------
+
+\begin{lstlisting}
+python run.py [OPTIONS]
+
+Filter options:
+  --slug SLUG           Run only this org_slug
+  --place PLACE         Run only bodies where place == PLACE
+  --start YYYY-MM-DD    Earliest meeting_date to include
+  --end   YYYY-MM-DD    Latest meeting_date to include
+
+Output options:
+  --out FILE            Write all results to a single flat JSON file
+  --segment-dir DIR     Write segmented output:
+                          DIR/{level}/{org_slug}/meetings.json
+                          DIR/{level}/{org_slug}/officials.json
+  --officials-dir DIR   Path to officials YAML seed files
+                        (default: officials/mi/)
+  --registry FILE       Path to YAML registry (default: registry/michigan.yaml)
+\end{lstlisting}
+
+\textbf{Note on officials:} Officials are only written when using \texttt{--segment-dir}.
+They do not appear in \texttt{--out} flat output.
+
+\textbf{Note on tagging:} Tags are applied automatically on every run. No flag needed.
+
+\subsection{Output directory layout}
+
+\begin{lstlisting}
+{segment_dir}/
+  county/
+    kent-county-mi/
+      meetings.json
+      officials.json
+    barry-county-mi/
+      meetings.json
+      officials.json
+  city/
+    grand-rapids-mi/
+      meetings.json
+    lowell-mi/
+      meetings.json
+  township/
+    ada-township-mi/
+      meetings.json
+    cascade-township-mi/
+      meetings.json
+  school/
+    forest-hills-public-schools-mi/
+      meetings.json
+\end{lstlisting}
+
+% -----------------------------------------------------------------------
+\section{Docker Reference}
+% -----------------------------------------------------------------------
+
+\begin{lstlisting}
+# Build
+docker build -t opencommunity-scrapers:latest .
+
+# Run all bodies with segmented output
+docker run --rm \
+  -v $(pwd)/output:/output \
+  opencommunity-scrapers:latest
+
+# Single body
+docker run --rm \
+  -v $(pwd)/output:/output \
+  -e SCRAPE_SLUG=grand-rapids-mi \
+  opencommunity-scrapers:latest
+\end{lstlisting}
+
+\subsection{Environment variables}
+
+\begin{center}
+\begin{tabular}{l l l}
+\toprule
+\textbf{Variable} & \textbf{Default} & \textbf{Description} \\
+\midrule
+\texttt{SCRAPE\_SLUG}  & (all)      & Run only this \texttt{org\_slug} \\
+\texttt{SCRAPE\_PLACE} & (all)      & Run only bodies in this place \\
+\texttt{SCRAPE\_START} & 90 days ago & Earliest meeting date (\texttt{YYYY-MM-DD}) \\
+\texttt{SCRAPE\_END}   & today      & Latest meeting date \\
+\texttt{OUTPUT\_DIR}   & /output    & Output directory inside container \\
+\texttt{LOG\_LEVEL}    & INFO       & Python logging level \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% -----------------------------------------------------------------------
+\section{Registry Field Reference}
+% -----------------------------------------------------------------------
+
+The registry (\texttt{registry/michigan.yaml}) is the sole contribution interface. Each entry:
+
+\begin{center}
+\begin{tabularx}{0.97\textwidth}{l l X}
+\toprule
+\textbf{Field} & \textbf{Required} & \textbf{Description} \\
+\midrule
+\texttt{name}         & Yes & Display name of the governing body \\
+\texttt{org\_slug}    & Yes & Unique kebab-case key (e.g., \texttt{ada-township-mi}) \\
+\texttt{place}        & Yes & City or county name (for display and filtering) \\
+\texttt{level}        & Yes & \texttt{county} / \texttt{city} / \texttt{township} / \texttt{school} \\
+\texttt{platform}     & Yes & \texttt{primegov} / \texttt{civicengage} / \texttt{boarddocs} / \texttt{boardbook} / \texttt{direct} \\
+\texttt{scraper}      & direct only & Module name under \texttt{scrapers/direct/} \\
+\texttt{platform\_id} & primegov & Subdomain (e.g., \texttt{grandrapidscity}) \\
+\texttt{platform\_url}& most platforms & Full URL to agenda center or portal \\
+\texttt{priority}     & Yes & \texttt{1}=high population, \texttt{2}=medium, \texttt{3}=rural \\
+\texttt{notes}        & No  & Context for contributors \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\vspace{2em}
+
+\begin{center}
+  \small\color{midgray}
+  See \texttt{docs/contributor-guide.pdf} for a step-by-step guide to adding new bodies.
+\end{center}
+
+\end{document}

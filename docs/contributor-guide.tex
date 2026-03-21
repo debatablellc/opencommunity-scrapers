@@ -1,0 +1,524 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\usepackage{tabularx}
+\usepackage{listings}
+
+\definecolor{accent}{RGB}{30, 80, 160}
+\definecolor{lightgray}{RGB}{245, 245, 245}
+\definecolor{midgray}{RGB}{100, 100, 100}
+\definecolor{codegray}{RGB}{248, 248, 248}
+\definecolor{codeframe}{RGB}{210, 210, 210}
+\definecolor{warnbg}{RGB}{255, 250, 235}
+\definecolor{warnframe}{RGB}{200, 160, 60}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  urlcolor=accent,
+  pdftitle={opencommunity-scrapers: Contributor Guide},
+  pdfauthor={debatable / opencommunity project}
+}
+
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\itshape}{}{0em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{midgray}opencommunity-scrapers}
+\fancyhead[R]{\small\color{midgray}Contributor Guide}
+\fancyfoot[C]{\small\color{midgray}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlist[itemize]{noitemsep, topsep=4pt}
+\setlist[enumerate]{noitemsep, topsep=4pt}
+
+\lstset{
+  backgroundcolor=\color{codegray},
+  frame=single,
+  framerule=0.4pt,
+  rulecolor=\color{codeframe},
+  basicstyle=\small\ttfamily,
+  breaklines=true,
+  columns=fullflexible,
+  keepspaces=true,
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{opencommunity-scrapers}}\\[0.4em]
+  {\large Contributor Guide}\\[0.6em]
+  {\small\color{midgray}Adding bodies, writing scrapers, contributing officials data}\\[0.3em]
+  {\small\color{midgray}Version 1.0 \textemdash{} March 2026}
+\end{center}
+
+\vspace{0.5em}\hrule\vspace{1.2em}
+
+\tableofcontents
+
+\vspace{1em}
+
+% -----------------------------------------------------------------------
+\section{The Registry is the Contribution Surface}
+% -----------------------------------------------------------------------
+
+Adding a new governing body to \textit{opencommunity-scrapers} means adding an entry to
+\texttt{registry/michigan.yaml}. If the body uses a supported platform, that is all that
+is required --- no code. If the body uses a custom site, you also write a small scraper
+in \texttt{scrapers/direct/}.
+
+The registry currently covers Kent and Barry counties. The project is designed to expand
+statewide: if you know a Michigan local government body that is missing, this is where to
+add it.
+
+% -----------------------------------------------------------------------
+\section{Step 1: Identify the Platform}
+% -----------------------------------------------------------------------
+
+Visit the governing body's website and find their agenda or minutes page. Most Michigan
+local governments use one of the platforms below. Identifying the platform tells you which
+scraper (if any) already exists.
+
+\subsection{Platform identification guide}
+
+\begin{description}[leftmargin=0pt]
+
+\item[\textbf{PrimeGov}]
+URL contains \texttt{.primegov.com} or the page title/footer mentions PrimeGov.
+Agenda center at \texttt{https://\{city\}.primegov.com/public/portal}.
+Used by 60+ Michigan cities. Best data quality.
+\textit{Registry field:} \texttt{platform: primegov}, \texttt{platform\_id: \{subdomain\}}
+
+\item[\textbf{CivicEngage}]
+URL path contains \texttt{/AgendaCenter}. Page has ``ViewFile'' links.
+Example: \texttt{https://www.eastgrmi.gov/AgendaCenter}.
+Used by 200+ Michigan bodies.
+\textit{Registry field:} \texttt{platform: civicengage}, \texttt{platform\_url: \{agenda center URL\}}
+
+\item[\textbf{BoardDocs}]
+URL is at \texttt{go.boarddocs.com/mi/\{code\}/Board.nsf/Public}.
+Used by most Michigan school districts.
+\textit{Registry field:} \texttt{platform: boarddocs}, \texttt{platform\_url: \{full boarddocs URL\}}
+
+\item[\textbf{BoardBook}]
+URL is at \texttt{meetings.boardbook.org/public/Organization/\{id\}}.
+Used by 100+ rural Michigan school districts.
+\textit{Registry field:} \texttt{platform: boardbook}, \texttt{platform\_url: \{full boardbook URL\}}
+
+\item[\textbf{Ameriscan Documents-On-Demand}]
+URL contains \texttt{.documents-on-demand.com}. Has a search form for document categories.
+Used by 30+ Michigan townships.
+\textit{Registry field:} \texttt{platform: direct}, custom scraper needed (see Ada Township example).
+
+\item[\textbf{Revize CMS}]
+PDF links resolve to \texttt{cms\{N\}files\{M\}.revize.com/\{site\}/document\_center/...}
+or the page URL contains \texttt{revize.com}. Usually a single listing page with all PDFs
+grouped under headings.
+\textit{Registry field:} \texttt{platform: direct}, custom scraper needed (see Kentwood/Lowell examples).
+
+\item[\textbf{MuniCMS}]
+URLs contain \texttt{/getattachment/\{uuid\}/\{filename\}.aspx}.
+Used by Cascade Township. Small number of Michigan bodies.
+\textit{Registry field:} \texttt{platform: direct}.
+
+\item[\textbf{Legistar}]
+URL contains \texttt{legistar.com}. Used by larger Michigan cities (Detroit, Lansing).
+\textit{Registry field:} \texttt{platform: direct}. Not yet built for v1.
+
+\item[\textbf{WordPress}]
+Standard WordPress install with PDFs as media attachments or post content.
+URL structure: \texttt{/category/\{slug\}/} or \texttt{/boards/}.
+\textit{Registry field:} \texttt{platform: direct}.
+
+\item[\textbf{Static HTML / custom}]
+Everything else. Simple tables or lists of PDF links with no CMS.
+See \texttt{hastings\_township.py} for the simplest possible example.
+
+\end{description}
+
+% -----------------------------------------------------------------------
+\section{Step 2: Add a Registry Entry}
+% -----------------------------------------------------------------------
+
+Open \texttt{registry/michigan.yaml} and append an entry. Examples for each platform:
+
+\subsection{CivicEngage (no code required)}
+
+\begin{lstlisting}[language={}]
+- name: "City of Grandville City Commission"
+  org_slug: "grandville-mi"
+  place: "Grandville"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.grandville.org/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage AgendaCenter. Add sub-body context here.
+\end{lstlisting}
+
+\subsection{PrimeGov (no code required)}
+
+\begin{lstlisting}[language={}]
+- name: "City of Walker City Commission"
+  org_slug: "walker-mi"
+  place: "Walker"
+  level: city
+  platform: primegov
+  platform_id: walkercity
+  priority: 2
+\end{lstlisting}
+
+\subsection{BoardDocs (no code required)}
+
+\begin{lstlisting}[language={}]
+- name: "Hastings Area Schools Board of Education"
+  org_slug: "hastings-area-schools-mi"
+  place: "Hastings"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/hast/Board.nsf/Public"
+  priority: 2
+\end{lstlisting}
+
+\subsection{BoardBook (no code required)}
+
+\begin{lstlisting}[language={}]
+- name: "Delton Kellogg Schools Board of Education"
+  org_slug: "delton-kellogg-schools-mi"
+  place: "Delton"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/public/Organization/1234"
+  priority: 3
+\end{lstlisting}
+
+\subsection{org\_slug conventions}
+
+\begin{itemize}
+  \item Always lowercase, hyphen-separated, ending in \texttt{-mi}
+  \item City: \texttt{city-name-mi} (e.g., \texttt{lowell-mi})
+  \item Township: \texttt{name-township-mi} (e.g., \texttt{ada-township-mi})
+  \item County: \texttt{county-name-mi} (e.g., \texttt{kent-county-mi})
+  \item School: \texttt{district-name-mi} (e.g., \texttt{forest-hills-public-schools-mi})
+  \item Must be unique across the entire registry
+\end{itemize}
+
+% -----------------------------------------------------------------------
+\section{Step 3: Write a Direct Scraper (custom sites)}
+% -----------------------------------------------------------------------
+
+If the body uses a platform not in the supported list, write a direct scraper in
+\texttt{scrapers/direct/}. Start from the simplest example and build up.
+
+\subsection{The simplest scraper: Hastings Township}
+
+\texttt{hastings\_township.py} scrapes a static HTML page with a list of PDF links. It is the
+floor of complexity --- if your target is simple HTML, this is the template to copy.
+
+Key pattern:
+\begin{enumerate}
+  \item Fetch the listing page with httpx
+  \item Find all PDF links with BeautifulSoup4
+  \item Parse the meeting date from the link text or URL
+  \item Return a list of \texttt{MeetingAsset} objects
+\end{enumerate}
+
+\subsection{Scraper boilerplate}
+
+Every direct scraper follows this structure:
+
+\begin{lstlisting}[language=Python]
+"""
+scrapers/direct/my_body.py
+"""
+from __future__ import annotations
+import logging
+from datetime import date
+from typing import Optional
+import httpx
+from bs4 import BeautifulSoup
+from normalize.schema import MeetingAsset
+
+log = logging.getLogger(__name__)
+
+ORG_SLUG  = "my-body-mi"
+BODY_NAME = "My Body Name"
+PLACE     = "My City"
+STATE     = "mi"
+URL       = "https://www.mybody.gov/minutes"
+HEADERS   = {"User-Agent": "debatable-data/0.1 (civic data project)"}
+
+
+class MyBodyScraper:
+    def __init__(self, timeout: int = 30):
+        self._client = httpx.Client(
+            timeout=timeout,
+            follow_redirects=True,
+            headers=HEADERS,
+        )
+
+    def scrape(
+        self,
+        start_date: Optional[str] = None,
+        end_date: Optional[str] = None,
+    ) -> list[MeetingAsset]:
+        assets: list[MeetingAsset] = []
+        # ... fetch and parse ...
+        return assets
+
+    def close(self): self._client.close()
+    def __enter__(self): return self
+    def __exit__(self, *_): self.close()
+\end{lstlisting}
+
+\subsection{Registering a direct scraper in run.py}
+
+After writing the scraper, add it to \texttt{DIRECT\_SCRAPERS} in \texttt{run.py}:
+
+\begin{lstlisting}[language=Python]
+DIRECT_SCRAPERS = {
+    ...
+    "my_body": ("scrapers.direct.my_body", "MyBodyScraper"),
+}
+\end{lstlisting}
+
+And add the registry entry with \texttt{platform: direct} and \texttt{scraper: my\_body}.
+
+\subsection{Date parsing patterns}
+
+Michigan municipal websites use several date formats. Helper functions in most direct scrapers:
+
+\begin{lstlisting}[language=Python]
+from datetime import date, datetime
+from typing import Optional
+
+def _parse_date(raw: str) -> Optional[date]:
+    for fmt in ("%Y-%m-%d", "%m/%d/%Y", "%B %d, %Y", "%b %d, %Y"):
+        try:
+            return datetime.strptime(raw.strip(), fmt).date()
+        except (ValueError, TypeError):
+            continue
+    return None
+\end{lstlisting}
+
+If a date cannot be parsed, set \texttt{meeting\_date=None}. The tagger and the app handle
+null dates gracefully; don't invent a date.
+
+\subsection{Examples by complexity}
+
+\begin{center}
+\begin{tabularx}{0.97\textwidth}{l X}
+\toprule
+\textbf{Scraper} & \textbf{Technique} \\
+\midrule
+\texttt{hastings\_township.py} & Static HTML, single page, minimal parsing \\
+\texttt{alpine\_township.py}   & Revize CMS, two listing pages, CDN URL resolution \\
+\texttt{barry\_county\_road\_commission.py} & WordPress category archive, URL-based date extraction \\
+\texttt{cascade\_township.py}  & MuniCMS, per-board sub-pages, UUID attachment URLs \\
+\texttt{wyoming.py}            & DNN CMS AJAX API, 16 categories, year-by-year pagination \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+% -----------------------------------------------------------------------
+\section{Adding Officials Seed Data}
+% -----------------------------------------------------------------------
+
+Officials are stored as YAML files in \texttt{officials/mi/\{org\_slug\}.yaml}.
+They are loaded by \texttt{run.py} and written to
+\texttt{\{segment\_dir\}/\{level\}/\{org\_slug\}/officials.json}.
+
+\subsection{YAML format}
+
+\begin{lstlisting}[language={}]
+# officials/mi/my-body-mi.yaml
+org_slug: my-body-mi
+body_name: "My Body Name"
+place: "My City"
+state: mi
+officials:
+  - name: "Jane Smith"
+    role: Mayor
+    leadership: null
+    district: null
+    party: null
+    term_start: "2024-01-01"
+    term_end: "2027-12-31"
+    email: "jsmith@mycity.gov"
+
+  - name: "John Doe"
+    role: "Council Member"
+    district: "1st Ward"
+    party: D
+    term_start: "2022-01-01"
+    term_end: "2025-12-31"
+    email: null
+\end{lstlisting}
+
+\subsection{Role values}
+
+Common role values by body type:
+\begin{itemize}
+  \item City/township: \texttt{Mayor}, \texttt{Council Member}, \texttt{Supervisor},
+        \texttt{Trustee}, \texttt{Clerk}, \texttt{Treasurer}
+  \item County: \texttt{Commissioner}
+  \item School: \texttt{Board Member}, \texttt{Board Secretary}, \texttt{Board Treasurer}
+\end{itemize}
+
+Leadership values (optional, for the presiding officer):
+\texttt{Chair}, \texttt{Vice Chair}, \texttt{Mayor Pro Tem}, \texttt{President},
+\texttt{Vice President}
+
+\subsection{Where to find officials data}
+
+\begin{enumerate}
+  \item The body's own website (usually an elected officials or board members page)
+  \item Michigan DTMB and county clerk offices maintain current officeholder records
+  \item For school boards: the district's ``about'' or ``board'' page
+\end{enumerate}
+
+Term dates can be approximate (year only is fine: \texttt{"2024-01-01"}). What matters most
+is name, role, and contact information.
+
+% -----------------------------------------------------------------------
+\section{Testing Your Contribution}
+% -----------------------------------------------------------------------
+
+\subsection{Quick test}
+
+\begin{lstlisting}
+# Run only your new body
+python run.py --slug your-new-slug-mi
+
+# Check the output
+python run.py --slug your-new-slug-mi | python -m json.tool | head -60
+\end{lstlisting}
+
+What to verify:
+\begin{itemize}
+  \item Records are returned (not an empty list)
+  \item \texttt{meeting\_date} is populated on most records (not all null)
+  \item \texttt{url} values look like real document URLs (not just the listing page)
+  \item \texttt{asset\_type} is \texttt{agenda} or \texttt{minutes} (not \texttt{unknown})
+  \item Tags are reasonable for the body type
+\end{itemize}
+
+\subsection{Date coverage check}
+
+\begin{lstlisting}
+python run.py --slug your-new-slug-mi | python -c "
+import json, sys
+data = json.load(sys.stdin)
+dated = sum(1 for r in data if r['meeting_date'])
+print(f'{len(data)} records, {dated} dated ({100*dated//len(data) if data else 0}%)')
+print('Most recent:', max((r['meeting_date'] for r in data if r['meeting_date']), default='none'))
+print('Oldest:', min((r['meeting_date'] for r in data if r['meeting_date']), default='none'))
+"
+\end{lstlisting}
+
+Aim for $>$80\% of records dated. If date parsing fails frequently, the date extraction logic
+needs improvement.
+
+\subsection{PDF accessibility check (optional)}
+
+If the body hosts PDFs directly (not behind a JS portal), test extraction:
+
+\begin{lstlisting}
+# Find a minutes PDF URL from your output
+python run.py --slug your-new-slug-mi | python -c "
+import json, sys
+data = json.load(sys.stdin)
+mins = [r for r in data if r['asset_type']=='minutes' and r['url'].endswith('.pdf')]
+print(mins[0]['url'] if mins else 'no direct PDF URLs')
+"
+
+# Test extraction on that URL
+python -m extract.pdf_extract --url "https://..." --asset-type minutes
+\end{lstlisting}
+
+% -----------------------------------------------------------------------
+\section{PR Checklist}
+% -----------------------------------------------------------------------
+
+Before opening a pull request:
+
+\begin{enumerate}
+  \item \textbf{Registry entry is complete} --- all required fields, \texttt{org\_slug} is unique
+        and follows the naming convention
+  \item \textbf{Scraper returns records} --- \texttt{python run.py --slug your-slug-mi} produces
+        at least 10 records
+  \item \textbf{Date coverage is reasonable} --- $>$80\% of records have a non-null
+        \texttt{meeting\_date}
+  \item \textbf{No hardcoded credentials or private data} --- scrapers must work anonymously
+  \item \textbf{User-Agent header set} --- \texttt{"debatable-data/0.1 (civic data project)"}
+  \item \textbf{Direct scrapers registered in run.py} --- \texttt{DIRECT\_SCRAPERS} dict updated
+  \item \textbf{Officials file added (if known)} --- even a partial list is better than none
+  \item \textbf{Registry notes are informative} --- explain the platform quirks, sub-body
+        structure, and data volume
+\end{enumerate}
+
+% -----------------------------------------------------------------------
+\section{Common Pitfalls}
+% -----------------------------------------------------------------------
+
+\subsection{Relative URLs}
+
+Many sites serve PDF links as relative paths (\texttt{/document\_center/foo.pdf}).
+Always resolve them to absolute URLs:
+
+\begin{lstlisting}[language=Python]
+from urllib.parse import urljoin
+absolute_url = urljoin(base_url, relative_href)
+\end{lstlisting}
+
+\subsection{CDN base URLs}
+
+Revize CMS sites serve PDFs from a CDN with a base URL different from the listing page:
+\begin{lstlisting}[language={}]
+Listing page: https://www.mybody.gov/document_center/...
+PDF URL:      https://cms7files1.revize.com/mybody/document_center/...
+\end{lstlisting}
+Inspect the actual link \texttt{href} in the HTML to find the CDN base. Do not construct
+PDF URLs from the site URL.
+
+\subsection{Server returns HTML with 200 OK}
+
+Some platforms (notably Hyland OnBase) return an HTML page with a 200 status code even
+when the document requires authentication. Check for \texttt{b"\%PDF"} in the first 8 bytes
+of the response to confirm it is a real PDF.
+
+\subsection{500-result caps}
+
+Ameriscan Documents-On-Demand returns at most 500 results per query. If a body has more
+than 500 records, query year-by-year. See \texttt{ada\_township.py} for the pattern.
+
+\subsection{Dates of ``1st of the month''}
+
+If date extraction fails and you fall back to a year/month URL pattern, set day=1 rather
+than leaving the date null. It is better to have an approximate date than no date, as long
+as it is clearly a fallback. Document this in the scraper comments.
+
+\vspace{2em}
+
+\begin{center}
+  \small\color{midgray}
+  Questions? Open an issue on GitHub or see \texttt{docs/technical-reference.pdf}
+  for the full schema and platform internals.
+\end{center}
+
+\end{document}
