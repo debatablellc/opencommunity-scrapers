@@ -67,6 +67,7 @@ DIRECT_SCRAPERS = {
     "byron_township":      ("scrapers.direct.byron_township",      "ByronTownshipScraper"),
     "cascade_township":    ("scrapers.direct.cascade_township",    "CascadeTownshipScraper"),
     "gaines_township":     ("scrapers.direct.gaines_township",     "GainesTownshipScraper"),
+    "grandville":          ("scrapers.direct.grandville",          "GrandvilleScraper"),
     "hastings_city":       ("scrapers.direct.hastings_city",       "HastingsCityScraper"),
     "hastings_township":   ("scrapers.direct.hastings_township",   "HastingsTownshipScraper"),
     "kent_county":         ("scrapers.direct.kent_county",         "KentCountyScraper"),

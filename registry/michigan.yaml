@@ -94,10 +94,12 @@
   level: city
   platform: direct
   scraper: grandville
-  platform_url: "https://www.grandville.org"
+  platform_url: "https://grandvillecitymi.documents-on-demand.com/"
   priority: 3
   notes: >
-    TODO: scraper not yet built. Platform unconfirmed (site redirects).
+    Ameriscan Documents-On-Demand (same platform as Ada/Byron Township).
+    City website is cityofgrandville.com (grandville.org is a parked domain).
+    Bodies include City Commission, Planning Commission, ZBA, DDA.
 
 - name: "City of Rockford"
   org_slug: "rockford-mi"
@@ -323,21 +325,23 @@
   org_slug: "hastings-area-schools-mi"
   place: "Hastings"
   level: school
-  platform: boarddocs
-  platform_url: "https://www.hassk12.org"
+  platform: direct
+  scraper: hastings_area_schools
+  platform_url: "https://www.hassk12.org/page/board-of-education"
   priority: 2
   notes: >
-    TODO: Platform likely BoardDocs but not yet confirmed.
-    Check hassk12.org board of education section.
-    Scraper not yet built.
+    TODO: Platform is Apptegy (school CMS) with Thrillshare document backend,
+    NOT BoardDocs. Documents API: thrillshare-cmsv2.services.thrillshare.com/api/v2/s/465756/documents.
+    Scraper not yet built — requires Thrillshare platform scraper.
 
 - name: "Delton Kellogg Schools Board of Education"
   org_slug: "delton-kellogg-schools-mi"
   place: "Delton"
   level: school
-  platform: direct
-  scraper: delton_kellogg
-  platform_url: "https://www.dkschools.org"
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/delkel/Board.nsf/Public"
   priority: 3
   notes: >
-    TODO: Platform not yet confirmed. Scraper not yet built.
+    BoardDocs Pro. Board code: mi/delkel. Primary website dkschools.org uses
+    Apptegy CMS; meeting documents are on BoardDocs.
+    BD-GETMeetingsListForSEO endpoint used by platform scraper.
