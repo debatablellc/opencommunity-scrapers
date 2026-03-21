@@ -1,0 +1,360 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1.1in]{geometry}
+\usepackage{fontenc}
+\usepackage{inputenc}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+\usepackage{tcolorbox}
+\usepackage{tabularx}
+
+% Colors
+\definecolor{accent}{RGB}{30, 80, 160}
+\definecolor{lightgray}{RGB}{245, 245, 245}
+\definecolor{midgray}{RGB}{100, 100, 100}
+
+% Hyperlink style
+\hypersetup{
+  colorlinks=true,
+  linkcolor=accent,
+  urlcolor=accent,
+  pdftitle={opencommunity-scrapers: Local Government Data Infrastructure for Michigan},
+  pdfauthor={debatable / opencommunity project}
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\itshape}{}{0em}{}
+
+% Header/footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{midgray}opencommunity-scrapers}
+\fancyhead[R]{\small\color{midgray}debatable civic platform}
+\fancyfoot[C]{\small\color{midgray}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Tighter list spacing
+\setlist[itemize]{noitemsep, topsep=4pt}
+\setlist[enumerate]{noitemsep, topsep=4pt}
+
+\begin{document}
+
+% -------------------------------------------------------------------------
+% Title block
+% -------------------------------------------------------------------------
+\begin{center}
+  {\LARGE \textbf{opencommunity-scrapers}}\\[0.4em]
+  {\large Local Government Meeting Data Infrastructure for Michigan}\\[0.6em]
+  {\color{midgray} A component of the \textbf{debatable} civic transparency platform}\\[0.3em]
+  {\small\color{midgray} Version 1.0 --- Kent \& Barry County, Michigan --- March 2026}
+\end{center}
+
+\vspace{0.5em}
+\hrule
+\vspace{1.2em}
+
+% -------------------------------------------------------------------------
+% Abstract
+% -------------------------------------------------------------------------
+\begin{tcolorbox}[colback=lightgray, colframe=lightgray, boxrule=0pt, left=8pt, right=8pt, top=6pt, bottom=6pt]
+\textbf{Summary.}
+\textit{opencommunity-scrapers} is an open-source Python project that collects agendas, minutes, and public notices from local government bodies in Michigan and normalizes them into a single structured data feed. Version~1.0 covers 23 governing bodies across Kent and Barry counties --- county boards, city commissions, charter townships, and school districts --- producing over 8{,}000 meeting records from 140+ sub-bodies. The project is designed to scale statewide across all 83 Michigan counties and to be maintained by a community of contributors. It serves as the local-government data layer for \textit{debatable}, a civic transparency application that shows residents everything their government is doing based on where they live.
+\end{tcolorbox}
+
+\vspace{1em}
+
+% -------------------------------------------------------------------------
+\section{The Problem}
+% -------------------------------------------------------------------------
+
+Residents of Michigan cities and townships have little practical visibility into the decisions being made on their behalf. City commissions vote on zoning variances. Township boards approve road millages. School boards adopt curricula and budgets. County commissions authorize expenditures affecting entire regions. All of this is legally required to be public --- and most of it is --- but it is published across hundreds of incompatible platforms with no unified access point.
+
+A single Kent County resident may be governed by:
+\begin{itemize}
+  \item Kent County Board of Commissioners (19 members, 97 sub-bodies)
+  \item Their city or charter township board (e.g., Cascade Township Board of Trustees)
+  \item Their school district board of education (e.g., Forest Hills Public Schools)
+  \item State legislature (covered by OpenStates)
+  \item Federal Congress (covered by OpenStates)
+\end{itemize}
+
+Finding out what any of these bodies are doing on any given week requires knowing each body exists, finding their website, identifying their document platform, and navigating a different interface for each one. No resident does this. The result is a participation gap: local government, which has the most direct impact on daily life, receives the least public scrutiny.
+
+% -------------------------------------------------------------------------
+\section{The Solution: debatable}
+% -------------------------------------------------------------------------
+
+\textit{debatable} is a civic transparency application that answers a single question: \textit{what is your government doing this week?} A resident enters their address. The app identifies every governing body that covers that address --- county, city, township, school district, state legislature, Congress --- and surfaces recent agendas, meeting dates, and (in future versions) plain-language summaries of what is being decided.
+
+The application is built on three data layers:
+
+\begin{center}
+\begin{tabularx}{0.92\textwidth}{l X l}
+\toprule
+\textbf{Layer} & \textbf{Data} & \textbf{Source} \\
+\midrule
+Federal \& state & Bills, votes, legislators, districts & OpenStates API \\
+Local government & Agendas, minutes, officials & opencommunity-scrapers \\
+Geography & Boundary polygons for jurisdiction lookup & Michigan DTMB GIS \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\vspace{0.5em}
+
+\textit{opencommunity-scrapers} is the local government layer. It produces structured JSON keyed by \texttt{org\_slug} --- a stable identifier for each governing body --- which the debatable application consumes alongside OpenStates and GIS data to build each resident's personalized government dashboard.
+
+Content enrichment (PDF text extraction, AI-generated plain-language summaries of agenda items) is handled out-of-band by \textit{debatable-pl}, a Perl module that processes the scraped documents and writes enriched records back to the data store. That pipeline is not part of this repository.
+
+% -------------------------------------------------------------------------
+\section{Architecture}
+% -------------------------------------------------------------------------
+
+\subsection{Repository structure}
+
+The project is organized around a central \textbf{registry} file (\texttt{registry/michigan.yaml}) that is the sole contribution interface. Adding a new governing body to the system requires only a few lines of YAML. Platform scrapers handle the actual HTTP requests and HTML/JSON parsing; they are reusable across all bodies on a given platform.
+
+\begin{verbatim}
+opencommunity-scrapers/
+  run.py                      entrypoint: reads registry, runs scrapers
+  registry/michigan.yaml      one entry per governing body
+  normalize/schema.py         MeetingAsset dataclass (shared output)
+  scrapers/
+    platforms/                reusable scrapers for known CMS platforms
+      boardbook.py            BoardBook Premier (Sparq Data)
+      boarddocs.py            BoardDocs Pro (Diligent)
+      civicengage.py          CivicEngage AgendaCenter
+      documents_on_demand.py  Ameriscan Documents-On-Demand
+      primegov.py             PrimeGov JSON API
+    direct/                   one-off scrapers for custom/novel sites
+      [14 body-specific files]
+  officials/mi/               YAML seed files: elected officials per body
+\end{verbatim}
+
+\subsection{Data flow}
+
+\begin{enumerate}
+  \item \texttt{run.py} reads the registry and instantiates a scraper for each body.
+  \item Each scraper fetches the body's meeting documents via HTTP (httpx) and parses HTML (BeautifulSoup) or JSON.
+  \item Documents are normalized into \texttt{MeetingAsset} objects with a consistent schema.
+  \item Output is written to \texttt{\{segment\_dir\}/\{level\}/\{org\_slug\}/meetings.json}.
+  \item \textit{debatable-pl} reads these files and performs content enrichment on the PDFs.
+\end{enumerate}
+
+\subsection{Output schema}
+
+Every meeting record has the following fields:
+
+\begin{center}
+\begin{tabular}{l l l}
+\toprule
+\textbf{Field} & \textbf{Type} & \textbf{Example} \\
+\midrule
+\texttt{org\_slug}      & string & \texttt{ada-township-mi} \\
+\texttt{body\_name}     & string & \texttt{Ada Township Planning Commission} \\
+\texttt{place}          & string & \texttt{Ada Township} \\
+\texttt{state}          & string & \texttt{mi} \\
+\texttt{asset\_type}    & enum   & \texttt{agenda} / \texttt{minutes} / \texttt{packet} \\
+\texttt{meeting\_date}  & date   & \texttt{2026-03-17} \\
+\texttt{title}          & string & \textit{body name + type + date} \\
+\texttt{url}            & string & direct link to the document or meeting page \\
+\texttt{source\_url}    & string & page the document was found on \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% -------------------------------------------------------------------------
+\section{Version 1.0 --- Kent \& Barry County Coverage}
+% -------------------------------------------------------------------------
+
+Version~1.0 ships with 23 governing bodies across two West Michigan counties, covering the Grand Rapids metropolitan area and the surrounding rural county of Barry. The bodies span all four levels of local government: county, city, township, and school district.
+
+\subsection{Kent County}
+
+\begin{longtable}{p{5.8cm} p{3.4cm} r r}
+\toprule
+\textbf{Body} & \textbf{Platform} & \textbf{Sub-bodies} & \textbf{Records} \\
+\midrule
+Kent County Board of Commissioners & Hyland OnBase & 1 & $\sim$300 \\
+City of Grand Rapids City Commission & PrimeGov & 5+ & $\sim$500 \\
+City of East Grand Rapids & CivicEngage & 5 & $\sim$200 \\
+City of Kentwood & Revize CMS & 10+ & $\sim$200 \\
+City of Wyoming & DNN COWEventEntry & 16 & 1,837 \\
+City of Rockford & Revize CMS & 4 & 222 \\
+City of Lowell & Revize CMS & 2 & 965 \\
+Cascade Charter Township & MuniCMS & 10 & $\sim$150 \\
+Ada Township & Ameriscan DoD & 6 & 1,112 \\
+Alpine Charter Township & Revize CMS & 2 & 164 \\
+Byron Township & Ameriscan DoD & 3 & 970 \\
+Caledonia Charter Township & CivicEngage & 2 & $\sim$100 \\
+Gaines Charter Township & Revize CMS & 3 & 166 \\
+Grand Rapids Public Schools & BoardDocs & 4 committees & 613 \\
+Forest Hills Public Schools & BoardBook & 1 & 905 \\
+\midrule
+\textbf{Kent County total} & & \textbf{74+} & \textbf{$\sim$7,400} \\
+\bottomrule
+\end{longtable}
+
+\subsection{Barry County}
+
+\begin{longtable}{p{5.8cm} p{3.4cm} r r}
+\toprule
+\textbf{Body} & \textbf{Platform} & \textbf{Sub-bodies} & \textbf{Records} \\
+\midrule
+Barry County Board of Commissioners & Revize CMS & 97 & 2,136 \\
+Barry County Road Commission & WordPress & 1 & 570 \\
+City of Hastings & WordPress + REST & 10 & $\sim$200 \\
+Hastings Charter Township & Static HTML & 1 & $\sim$80 \\
+Thornapple Kellogg Schools & BoardDocs & 1 & 62 \\
+\midrule
+\textbf{Barry County total} & & \textbf{110} & \textbf{$\sim$3,000} \\
+\bottomrule
+\end{longtable}
+
+\subsection{What v1.0 does not yet include}
+
+\begin{itemize}
+  \item Officials seed files for 19 of the 23 bodies (4 are complete: Kent County, Barry County, Hastings City, Hastings Township)
+  \item Three registry entries not yet scraped: City of Grandville, Hastings Area Schools, Delton Kellogg Schools
+  \item PDF content extraction --- links to documents are collected but agenda item text is not yet parsed
+  \item AI-generated plain-language summaries (debatable-pl pipeline, not yet deployed)
+\end{itemize}
+
+% -------------------------------------------------------------------------
+\section{Platform Coverage}
+% -------------------------------------------------------------------------
+
+A key design principle of this project is that platform scrapers are written once and reused for every body on that system. Michigan local government documents are distributed across approximately eight major platforms. Version~1.0 has working scrapers for six of them.
+
+\begin{center}
+\begin{tabularx}{0.95\textwidth}{l X l}
+\toprule
+\textbf{Platform} & \textbf{Notes} & \textbf{MI bodies (est.)} \\
+\midrule
+PrimeGov & JSON API, best data quality, fully structured & 60+ \\
+CivicEngage & Server-rendered AgendaCenter, ViewFile links & 200+ \\
+BoardDocs & Public meeting list via SEO endpoint; document files require auth session & 150+ school districts \\
+BoardBook & Full meeting history, no JS rendering needed & 100+ rural districts \\
+Ameriscan DoD & AJAX search API, 500-result cap per query & 30+ townships \\
+Revize CMS & PDF links in HTML, CDN base URL varies per install & 100+ \\
+MuniCMS & UUID-based attachment URLs & 20+ \\
+Legistar & Used by larger cities (Detroit, Lansing) & 5+ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\vspace{0.5em}
+
+The practical implication: once a platform scraper exists, adding new bodies on that platform to the registry is a 6-line YAML contribution with no code required.
+
+% -------------------------------------------------------------------------
+\section{Roadmap to Statewide Coverage}
+% -------------------------------------------------------------------------
+
+Michigan has 83 counties, 533 cities, 1{,}240 townships, and 540+ school districts --- roughly 2{,}400 distinct governing bodies at the local level. The roadmap to full statewide coverage is structured in phases.
+
+\subsection{Phase 1 --- Complete Kent \& Barry (now)}
+
+\begin{itemize}
+  \item Fill officials seed files for remaining 19 bodies
+  \item Build 3 remaining scrapers (Grandville, Hastings Area Schools, Delton Kellogg)
+  \item Ship V1.0 of the debatable GR-area dashboard
+\end{itemize}
+
+\subsection{Phase 2 --- West Michigan expansion (v1.1 -- v1.2)}
+
+Extend to neighboring counties using existing platform scrapers. The platform mix is largely the same, so most bodies can be added via registry entries alone.
+
+\begin{itemize}
+  \item \textbf{Ottawa County} --- Holland, Zeeland, Grand Haven, Hudsonville, Jenison; ~30 bodies
+  \item \textbf{Muskegon County} --- Muskegon, Norton Shores, Fruitport; ~20 bodies
+  \item \textbf{Allegan County} --- Allegan, Otsego, Hamilton; ~25 bodies
+  \item \textbf{Ionia County} --- Ionia, Belding, Portland; ~15 bodies
+  \item \textbf{Montcalm County} --- Stanton, Greenville; ~15 bodies
+\end{itemize}
+
+Target: 130+ bodies covering the full West Michigan media market.
+
+\subsection{Phase 3 --- Major metros (v2.0)}
+
+Prioritized by population and civic impact. These counties have higher platform diversity (more Legistar, more custom systems) and will require the most new direct scrapers.
+
+\begin{center}
+\begin{tabular}{l r l}
+\toprule
+\textbf{County} & \textbf{Population} & \textbf{Key bodies} \\
+\midrule
+Wayne & 1.8M & Detroit, Dearborn, Livonia, Warren \\
+Oakland & 1.3M & Pontiac, Royal Oak, Troy, Southfield \\
+Macomb & 920K & Sterling Heights, Clinton Township, Warren \\
+Washtenaw & 380K & Ann Arbor, Ypsilanti, Saline \\
+Ingham & 290K & Lansing, East Lansing, Mason \\
+Genesee & 400K & Flint, Burton, Flint Township \\
+Kalamazoo & 270K & Kalamazoo, Portage, Oshtemo Township \\
+Saginaw & 190K & Saginaw, Saginaw Township \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Phase 4 --- Full statewide (v3.0)}
+
+All 83 counties. Estimated 500+ bodies with active meeting archives, producing 100{,}000+ records. At this scale the registry becomes a community-maintained artifact --- contributors add their county, maintain their local scrapers, and the CI pipeline validates and runs them.
+
+\subsection{Community infrastructure needed for scale}
+
+\begin{itemize}
+  \item \textbf{GitHub Actions CI} --- nightly scrape runs with artifact storage per body; failure alerts when a site layout changes
+  \item \textbf{\texttt{validate.py}} --- smoke-tests a new registry entry (fetches 3 records, checks schema) before PR merge
+  \item \textbf{DTMB auto-discovery} --- Michigan's Minor Civil Division GIS dataset lists all incorporated places; a script could diff it against the registry to surface unregistered bodies
+  \item \textbf{Contributor documentation} --- platform identification guide, walkthrough for writing a direct scraper, standards for officials seed data
+\end{itemize}
+
+% -------------------------------------------------------------------------
+\section{The Broader Context: Why This Matters}
+% -------------------------------------------------------------------------
+
+Civic engagement research consistently shows that local government has the most direct impact on daily life and the lowest rate of public participation. In most Michigan townships, board meetings are attended by fewer than a dozen residents. School board elections routinely see single-digit turnout percentages. Yet these bodies make decisions about road infrastructure, zoning, school curriculum, tax millages, and public safety.
+
+The barrier is not apathy --- it is friction. Most residents do not know when their township board meets, what is on the agenda, or what was decided last month. The information is public, but practically inaccessible.
+
+\textit{opencommunity-scrapers} removes the technical friction. By collecting and normalizing documents from every body in a region, it enables the application layer to answer the question residents never knew to ask: \textit{what did my government do this week, and what is it about to do?}
+
+As the project expands statewide and as the debatable enrichment pipeline matures --- extracting agenda items, summarizing proposals in plain language, surfacing votes and their context --- the goal is to make local civic participation as effortless as checking the news.
+
+% -------------------------------------------------------------------------
+\section{Technical Summary}
+% -------------------------------------------------------------------------
+
+\begin{description}[leftmargin=2.5cm, labelwidth=2.3cm]
+  \item[Language] Python 3.9+
+  \item[Dependencies] httpx, beautifulsoup4, pyyaml (no heavy frameworks)
+  \item[HTTP client] httpx with follow\_redirects, configurable timeout
+  \item[HTML parsing] BeautifulSoup4
+  \item[Output] JSON (flat or segmented by level/org\_slug)
+  \item[Deployment] Docker container, cron-scheduled or on-demand
+  \item[Registry] YAML file --- contribution surface, no code change needed for supported platforms
+  \item[License] MIT
+  \item[Repository] \url{https://github.com/opencommunity/opencommunity-scrapers}
+\end{description}
+
+\vspace{1em}
+
+\begin{center}
+  \small\color{midgray}
+  opencommunity-scrapers is a component of the debatable civic platform.\\
+  For the application: \url{https://debatable.app}\\
+  To contribute scrapers or officials data: open a pull request on GitHub.
+\end{center}
+
+\end{document}

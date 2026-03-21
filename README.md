@@ -1,274 +1,266 @@
-# debatable-data — Barry / Kent County Scrapers
+# opencommunity-scrapers
 
-Python scrapers for local government meeting data in Hastings, Barry County, and Grand Rapids / Kent County, Michigan.
+Open-source scrapers for local government meeting data in Michigan — the document discovery layer for the [debatable](https://debatable.app) civic transparency platform.
+
+This repository collects agendas, minutes, and public notices from county boards, city commissions, townships, and school districts. It is designed to be contributed to and maintained by the community as coverage expands statewide.
+
+---
+
+## What this is
+
+Local governments post meeting documents on dozens of different platforms — custom PHP sites, WordPress, Revize CMS, CivicEngage, PrimeGov, BoardDocs, BoardBook, and more. There is no unified feed. This project scrapes them all and normalizes the output into a single JSON schema.
+
+The output is consumed by **debatable-pl** (the app), which combines it with state and federal data from OpenStates and GIS boundary data from the Michigan DTMB to show a resident everything their government is doing — county commission, city council, township board, school board — based on where they live.
+
+**This repo's job:** produce `meetings.json` and `officials.json` per governing body, keyed by `org_slug`.
+
+**Not this repo's job:** PDF text extraction, AI enrichment, address-to-jurisdiction lookup, or the app UI. Those live in debatable-pl.
+
+---
+
+## Current coverage — Kent & Barry County, Michigan
+
+**23 bodies | 8,000+ meeting records | 140+ sub-bodies**
+
+### Kent County
+
+| Body | Platform | Sub-bodies | Records |
+|---|---|---|---|
+| Kent County Board of Commissioners | Direct (Hyland OnBase) | 1 | ~300 |
+| City of Grand Rapids City Commission | PrimeGov | 5+ | ~500 |
+| City of East Grand Rapids | CivicEngage | 5 | ~200 |
+| City of Kentwood | Direct (Revize CMS) | 10+ | ~200 |
+| City of Wyoming | Direct (DNN CMS) | 16 | 1,837 |
+| City of Rockford | Direct (Revize CMS) | 4 | 222 |
+| City of Lowell | Direct (Revize CMS) | 2 | 965 |
+| Cascade Charter Township | Direct (MuniCMS) | 10 | ~150 |
+| Ada Township | Direct (Ameriscan DoD) | 6 | 1,112 |
+| Alpine Charter Township | Direct (Revize CMS) | 2 | 164 |
+| Byron Township | Direct (Ameriscan DoD) | 3 | 970 |
+| Caledonia Charter Township | CivicEngage | 2 | ~100 |
+| Gaines Charter Township | Direct (Revize CMS) | 3 | 166 |
+| Grand Rapids Public Schools | BoardDocs | 4 committees | 613 meetings |
+| Forest Hills Public Schools | BoardBook | 1 | 905 |
+
+### Barry County
+
+| Body | Platform | Sub-bodies | Records |
+|---|---|---|---|
+| Barry County Board of Commissioners | Direct (Revize CMS) | 97 | 2,136 |
+| Barry County Road Commission | Direct (WordPress) | 1 | 570 |
+| City of Hastings | Direct (WordPress) | 10 | ~200 |
+| Hastings Charter Township | Direct (static HTML) | 1 | ~80 |
+| Thornapple Kellogg Schools | BoardDocs | 1 | 62 meetings |
+
+> **In registry but scraper not yet built:** City of Grandville, Hastings Area Schools, Delton Kellogg Schools.
+
+---
 
 ## Quick start
 
 ```bash
-pip install -r requirements.txt
+pip install httpx beautifulsoup4 pyyaml
 
-# Run everything
+# Run all bodies
 python run.py --out output.json
 
-# Run just Hastings bodies
-python run.py --place Hastings --out hastings.json
-
-# Run Barry County, last 90 days
-python run.py --place "Barry County" --start 2026-01-01
-
 # Run a single body
-python run.py --slug hastings-township-mi
+python run.py --slug grand-rapids-mi
+
+# Run all Kent County bodies
+python run.py --place "Kent County"
+
+# Date-filtered run
+python run.py --place "Kent County" --start 2026-01-01 --end 2026-03-31
+
+# Segmented output — one file per body (what debatable-pl consumes)
+python run.py --segment-dir /output/mi
+# -> /output/mi/county/kent-county-mi/meetings.json
+# -> /output/mi/city/grand-rapids-mi/meetings.json
+# -> /output/mi/township/ada-township-mi/meetings.json
+# -> /output/mi/school/forest-hills-public-schools-mi/meetings.json
 ```
+
+---
 
 ## Project layout
 
 ```
-debatable-data/
-├── run.py                          ← entrypoint, reads registry + runs scrapers
-├── requirements.txt
+opencommunity-scrapers/
+├── run.py                          <- entrypoint: reads registry, runs scrapers, writes JSON
+├── registry/
+│   └── michigan.yaml               <- contribution interface: one entry per body
 ├── normalize/
-│   └── schema.py                   ← MeetingAsset dataclass (shared output format)
+│   └── schema.py                   <- MeetingAsset dataclass (shared output format)
 ├── scrapers/
-│   ├── platforms/
-│   │   └── primegov.py             ← Grand Rapids (JSON API, works for any PrimeGov body)
-│   └── direct/
-│       ├── barry_county.py         ← Barry County custom PHP site
-│       ├── hastings_city.py        ← City of Hastings WordPress site
-│       ├── hastings_township.py    ← Hastings Charter Township static site
-│       └── kent_county.py          ← Kent County OnBase/AgendaOnline
-└── registry/
-    └── michigan.yaml               ← contribution interface — add a body here
+│   ├── platforms/                  <- reusable scrapers for known CMS platforms
+│   │   ├── boardbook.py            <- BoardBook Premier (Sparq Data)
+│   │   ├── boarddocs.py            <- BoardDocs Pro (Diligent)
+│   │   ├── civicengage.py          <- CivicEngage AgendaCenter
+│   │   ├── documents_on_demand.py  <- Ameriscan Documents-On-Demand
+│   │   └── primegov.py             <- PrimeGov JSON API
+│   └── direct/                     <- one-off scrapers for custom sites
+│       ├── ada_township.py
+│       ├── alpine_township.py
+│       ├── barry_county.py
+│       ├── barry_county_road_commission.py
+│       ├── byron_township.py
+│       ├── cascade_township.py
+│       ├── gaines_township.py
+│       ├── hastings_city.py
+│       ├── hastings_township.py
+│       ├── kent_county.py
+│       ├── kentwood.py
+│       ├── lowell.py
+│       ├── rockford.py
+│       └── wyoming.py
+└── officials/
+    └── mi/                         <- YAML seed files: current elected officials per body
+        ├── kent-county-mi.yaml
+        ├── barry-county-mi.yaml
+        ├── hastings-city-mi.yaml
+        └── hastings-township-mi.yaml
 ```
+
+---
+
+## Output schema
+
+Every scraper returns `list[MeetingAsset]`. Serialized to JSON:
+
+```json
+{
+  "org_slug": "ada-township-mi",
+  "body_name": "Ada Township Planning Commission",
+  "place": "Ada Township",
+  "state": "mi",
+  "asset_type": "agenda",
+  "meeting_date": "2026-03-17",
+  "title": "Ada Township Planning Commission Agenda — 2026-03-17",
+  "url": "https://adatwpmi.documents-on-demand.com/Document/abc123/pc-agenda-03-17-2026.pdf",
+  "source_url": "https://adatwpmi.documents-on-demand.com/"
+}
+```
+
+`asset_type` is one of: `agenda` | `minutes` | `packet` | `notice` | `document`
+
+---
 
 ## Adding a new body
 
-1. Add an entry to `registry/michigan.yaml` (3–6 lines of YAML).
-2. If it's on a known platform (PrimeGov, BoardDocs, etc.) you're done.
-3. If it's a custom site, add a scraper module in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`.
+**If it's on a supported platform** (CivicEngage, PrimeGov, BoardDocs, BoardBook, Ameriscan DoD), add an entry to `registry/michigan.yaml` and you're done:
 
-## What each scraper returns
+```yaml
+- name: "City of Example City Commission"
+  org_slug: "example-city-mi"
+  place: "Example City"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.examplecity.gov/AgendaCenter"
+  priority: 2
+```
 
-Every scraper returns `list[MeetingAsset]`. Each asset has:
+**If it's a custom site**, also write a scraper in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`. See `scrapers/direct/hastings_township.py` for the simplest example or `scrapers/direct/wyoming.py` for a complex multi-category AJAX site.
 
-| Field | Example |
+### Registry fields
+
+| Field | Description |
 |---|---|
-| `org_slug` | `"hastings-city-mi"` |
-| `body_name` | `"Hastings Planning Commission"` |
-| `place` | `"Hastings"` |
-| `asset_type` | `"agenda"` / `"minutes"` / `"notice"` |
-| `meeting_date` | `"2026-02-03"` |
-| `title` | `"Hastings Planning Commission Agenda 2026-02-03"` |
-| `url` | `"https://www.hastingsmi.gov/wp-content/uploads/..."` |
-| `source_url` | page the document was found on |
+| `name` | Display name of the governing body |
+| `org_slug` | Unique kebab-case key used everywhere |
+| `place` | City or county name |
+| `level` | `county` / `city` / `township` / `school` |
+| `platform` | `primegov` / `civicengage` / `boarddocs` / `boardbook` / `direct` |
+| `scraper` | (direct only) module name in `scrapers/direct/` |
+| `platform_url` | Full URL to agenda center or public portal |
+| `priority` | `1` = high-population, `2` = medium, `3` = rural/low volume |
 
-The document URLs are the **document discovery layer** — exactly what civic-scraper provides for CivicPlus bodies. PDF content extraction (individual agenda items, vote records) is the next phase, handled by `parsers/agenda_pdf.py` (not yet built — use pdfplumber).
+---
 
-## Platform notes
+## Platform coverage map
 
-| Body | Platform | Strategy |
+The platform scrapers are reusable across any Michigan body on that system:
+
+| Platform | Used by | Notes |
 |---|---|---|
-| Grand Rapids | PrimeGov | Direct JSON API — structured data, no PDF needed |
-| Kent County | OnBase | HTML scrape of AgendaOnline listing |
-| Barry County | Custom PHP | httpx + BeautifulSoup on meeting materials page |
-| City of Hastings | WordPress | Board pages + WP REST API for notices |
-| Hastings Township | Static HTML | Simple PDF link extraction from /minutes.html |
-
-## Scraping school districts (next step)
-
-Hastings Area Schools and Thornapple Kellogg both likely use BoardDocs.
-Check: `https://go.boarddocs.com/mi/<district_id>/Board.nsf/Public`
-If confirmed, add to registry with `platform: boarddocs` and build
-`scrapers/platforms/boarddocs.py` — one scraper serves all districts.
+| **PrimeGov** | Grand Rapids, many mid-size cities | Clean JSON API, best data quality |
+| **CivicEngage** | East Grand Rapids, Caledonia Township, 200+ MI bodies | Server-rendered HTML, `ViewFile` links |
+| **BoardDocs** | GRPS, Thornapple Kellogg, most MI school districts | Public meeting list via SEO endpoint; documents require auth |
+| **BoardBook** | Forest Hills Schools, many rural districts | Full history, no JS rendering needed |
+| **Ameriscan DoD** | Ada Township, Byron Township | AJAX search API, 500-result cap, search year-by-year |
+| **Revize CMS** | Barry County, Kentwood, Rockford, Lowell, Alpine, Gaines | PDF links in HTML; CDN base URL varies per install |
+| **MuniCMS** | Cascade Township | UUID-based attachment URLs |
 
 ---
 
 ## Docker
 
-### Build
-
 ```bash
-docker build -t debatable-data:latest .
-```
+docker build -t opencommunity-scrapers:latest .
 
-### Run manually (one-shot)
-
-```bash
-# All bodies, last 90 days, dump JSON to ./data/output/
+# All bodies, segmented output
 docker run --rm \
-  -v $(pwd)/data/output:/output \
-  debatable-data:latest
+  -v $(pwd)/output:/output \
+  opencommunity-scrapers:latest
 
-# Just Barry County
+# Single body
 docker run --rm \
-  -v $(pwd)/data/output:/output \
-  -e SCRAPE_PLACE="Barry County" \
-  debatable-data:latest
-
-# Single body + custom date range
-docker run --rm \
-  -v $(pwd)/data/output:/output \
-  -e SCRAPE_SLUG=hastings-township-mi \
-  -e SCRAPE_START=2026-01-01 \
-  debatable-data:latest
+  -v $(pwd)/output:/output \
+  -e SCRAPE_SLUG=grand-rapids-mi \
+  opencommunity-scrapers:latest
 ```
 
-### Run with docker compose (dev / manual)
-
-```bash
-docker compose run --rm scraper
-docker compose run --rm -e SCRAPE_PLACE=Hastings scraper
-```
-
-### Output files
-
-Every run writes two files to the mounted output directory:
-
-```
-/output/debatable-data_20260320_020001.json   ← timestamped archive
-/output/debatable-data_latest.json            ← stable symlink, always the newest run
-```
-
-Your downstream consumer (Perl app, database loader, etc.) should always read `*_latest.json`. The timestamped files are kept for 30 days then rotated by the cron script.
-
----
-
-## Cron setup on your VM
-
-### 1. Copy the project to your VM
-
-```bash
-git clone <your-repo> /opt/debatable-data
-cd /opt/debatable-data
-docker build -t debatable-data:latest .
-```
-
-### 2. Create the output directory
-
-```bash
-sudo mkdir -p /var/data/debatable-data
-sudo chown $USER:$USER /var/data/debatable-data
-```
-
-### 3. Test a manual run
-
-```bash
-OUTPUT_DIR=/var/data/debatable-data \
-  /opt/debatable-data/cron/docker-run-cron.sh
-```
-
-### 4. Add crontab entries
-
-```bash
-crontab -e
-```
-
-Paste the lines you want:
-
-```cron
-# Full scrape nightly at 2 AM
-0 2 * * * /opt/debatable-data/cron/docker-run-cron.sh >> /var/log/debatable-data.log 2>&1
-
-# Hastings-only every 6 hours (for faster turnaround on local community)
-0 */6 * * * SCRAPE_PLACE="Hastings" /opt/debatable-data/cron/docker-run-cron.sh >> /var/log/debatable-data-hastings.log 2>&1
-```
-
-### 5. Re-build after registry changes
-
-When you add a new body to `michigan.yaml`:
-
-```bash
-cd /opt/debatable-data
-git pull
-docker build -t debatable-data:latest .
-```
-
-The registry is also mounted live in docker-compose so you can edit it without rebuilding during dev.
-
-### Environment variable reference
+### Environment variables
 
 | Variable | Default | Description |
 |---|---|---|
 | `SCRAPE_SLUG` | _(all)_ | Run only this `org_slug` |
 | `SCRAPE_PLACE` | _(all)_ | Run only bodies in this place |
-| `SCRAPE_START` | 90 days ago | Earliest meeting date to fetch |
-| `SCRAPE_END` | today | Latest meeting date to fetch |
-| `OUTPUT_DIR` | `/output` (container), `/var/data/debatable-data` (cron script) | Where JSON files are written |
-| `OUTPUT_PREFIX` | `debatable-data` | Filename prefix |
-| `KEEP_DAYS` | `30` | Days of timestamped files to retain before rotation |
-| `LOG_LEVEL` | `INFO` | Python logging level (`DEBUG`, `INFO`, `WARNING`) |
-| `IMAGE` | `debatable-data:latest` | Docker image to run (cron script) |
+| `SCRAPE_START` | 90 days ago | Earliest meeting date |
+| `SCRAPE_END` | today | Latest meeting date |
+| `OUTPUT_DIR` | `/output` | Output directory inside container |
+| `LOG_LEVEL` | `INFO` | Python logging level |
 
 ---
 
-## Docker / cron deployment
+## Roadmap
 
-### Build once
+### Now — Kent & Barry County (current)
+23 bodies across 2 counties. Document discovery layer complete. Officials files exist for 4 of 23 bodies.
 
-```bash
-cd /opt/debatable-data
-docker build -t debatable-data:latest .
-```
+### Next
+- Officials seed files for remaining 19 Kent/Barry bodies
+- Scrapers for 3 bodies currently in registry but not yet built (Grandville, Hastings Area Schools, Delton Kellogg)
 
-### Run manually
+### V1.1 — Expand Kent County
+Add remaining Kent County bodies: City of Walker, Lowell Township, Solon Township, Spencer Township, Vergennes Township, Nelson Township.
 
-```bash
-# Everything, last 90 days → ~/debatable-data/output/
-docker compose run --rm scraper
+### V1.2 — Neighboring counties
+Ottawa County (Holland, Zeeland, Grand Haven), Muskegon County, Allegan County — same platform mix, existing scrapers reuse directly.
 
-# Single body
-docker compose run --rm -e SCRAPE_SLUG=hastings-city-mi scraper
+### V2 — Statewide
+All 83 Michigan counties. Prioritized by population: Wayne (Detroit), Oakland, Macomb, Washtenaw (Ann Arbor), Ingham (Lansing), Genesee (Flint), Kalamazoo, Saginaw, Jackson, Berrien. Target: 500+ bodies, 100,000+ records.
 
-# Custom date range
-docker compose run --rm -e SCRAPE_START=2026-01-01 -e SCRAPE_END=2026-03-31 scraper
-```
+### Future
+- GitHub Actions nightly runs with artifact storage
+- `validate.py` to smoke-test a new registry entry before PR merge
+- Auto-detection of new bodies from Michigan DTMB Minor Civil Division registry
 
-### Install for cron on your VM
+---
 
-```bash
-# 1. Build the image
-docker build -t debatable-data:latest .
+## Contributing
 
-# 2. Create host output dir
-mkdir -p /var/data/debatable-data
+The registry (`registry/michigan.yaml`) is the contribution surface. If you know a Michigan local government body that's missing:
 
-# 3. Install the cron runner
-cp docker-run-cron.sh /usr/local/bin/debatable-data-run
-chmod +x /usr/local/bin/debatable-data-run
+1. Find their agenda/minutes page
+2. Identify the platform (see platform map above)
+3. Add an entry to `michigan.yaml`
+4. Open a pull request
 
-# 4. Add to crontab (crontab -e):
-#    0 2 * * * /usr/local/bin/debatable-data-run >> /var/log/debatable-data.log 2>&1
-```
+If the body uses a platform not yet supported, open an issue with the URL and we'll build the platform scraper so it serves all future bodies on that system.
 
-### Output files
+---
 
-Each run writes two files to the host output dir:
+## License
 
-```
-/var/data/debatable-data/
-  debatable-data_20260320_020015.json   ← timestamped archive
-  debatable-data_latest.json            ← stable symlink, always current
-```
-
-To narrow output by body, pass `SCRAPE_SLUG` — the symlink then carries
-the slug:
-```
-debatable-data_hastings-city-mi_20260320_020015.json
-debatable-data_hastings-city-mi_latest.json
-```
-
-### Re-deploy after editing scrapers
-
-```bash
-docker build -t debatable-data:latest .   # rebuild
-# cron picks up the new image automatically on next run
-```
-
-### Edit michigan.yaml without rebuilding
-
-Mount the registry directory live (already set in docker-compose.yml):
-```yaml
-volumes:
-  - ./registry:/app/registry:ro
-```
-Or set `HOST_REGISTRY_DIR=/opt/debatable-data/registry` in
-`docker-run-cron.sh` and the cron job will use it too.
+MIT. Data produced by the scrapers is public government information with no copyright claim.
