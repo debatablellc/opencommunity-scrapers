@@ -1,616 +1,298 @@
 \documentclass[11pt,letterpaper]{article}
 
-\usepackage[margin=1.1in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
-\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage[margin=1in]{geometry}
 \usepackage{hyperref}
 \usepackage{booktabs}
-\usepackage{longtable}
-\usepackage{array}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{parskip}
 \usepackage{xcolor}
 \usepackage{fancyhdr}
-\usepackage{tcolorbox}
-\usepackage{tabularx}
 \usepackage{amssymb}
-
-\definecolor{accent}{RGB}{30, 80, 160}
-\definecolor{lightgray}{RGB}{245, 245, 245}
-\definecolor{midgray}{RGB}{100, 100, 100}
-\definecolor{darkgray}{RGB}{50, 50, 50}
-\definecolor{calloutbg}{RGB}{235, 243, 255}
-\definecolor{calloutframe}{RGB}{30, 80, 160}
-\definecolor{warnbg}{RGB}{255, 248, 230}
-\definecolor{warnframe}{RGB}{180, 120, 20}
-\definecolor{greenbg}{RGB}{235, 248, 238}
-\definecolor{greenframe}{RGB}{40, 140, 60}
-\definecolor{purplebg}{RGB}{245, 238, 255}
-\definecolor{purpleframe}{RGB}{100, 40, 160}
+\usepackage{listings}
+\usepackage{microtype}
 
 \hypersetup{
   colorlinks=true,
-  linkcolor=accent,
-  urlcolor=accent,
-  pdftitle={debatable.world: Connecting Your Neighborhood to the World},
-  pdfauthor={debatable LLC}
+  linkcolor=black,
+  urlcolor=blue!60!black,
 }
 
-\titleformat{\section}{\large\bfseries\color{accent}}{}{0em}{}[\titlerule]
-\titleformat{\subsection}{\normalsize\bfseries\color{darkgray}}{}{0em}{}
-\titleformat{\subsubsection}{\normalsize\itshape}{}{0em}{}
+\definecolor{ocblue}{RGB}{30,80,160}
+\definecolor{lightgray}{RGB}{245,245,245}
+\definecolor{codegray}{RGB}{100,100,100}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  backgroundcolor=\color{lightgray},
+  frame=single,
+  framerule=0pt,
+  xleftmargin=6pt,
+  xrightmargin=6pt,
+  breaklines=true,
+  breakatwhitespace=true,
+}
+
+\titleformat{\section}{\large\bfseries\color{ocblue}}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\color{midgray}debatable.world}
-\fancyhead[R]{\small\color{midgray}Project Overview}
-\fancyfoot[C]{\small\color{midgray}\thepage}
-\renewcommand{\headrulewidth}{0.4pt}
-
-\setlist[itemize]{noitemsep, topsep=4pt}
-\setlist[enumerate]{noitemsep, topsep=4pt}
+\rhead{\small OpenCommunity Project}
+\lhead{\small \textit{project-overview.pdf}}
+\cfoot{\small \thepage}
 
 \begin{document}
 
-% -----------------------------------------------------------------------
-% Title
-% -----------------------------------------------------------------------
-
+% ──────────────────────────────────────────────────────────────────────────────
 \begin{center}
-  {\LARGE \textbf{debatable.world}}\\[0.5em]
-  {\Large From Your Township to Capitol Hill to the World}\\[0.4em]
-  {\large\color{midgray}A civic intelligence platform for communities at every scale}\\[0.6em]
-  {\small\color{midgray}West Michigan and beyond \textemdash{} March 2026}
+  {\LARGE\bfseries\color{ocblue} OpenCommunity Project}\\[6pt]
+  {\large A Unified, Normalized Data Feed for Local Government Records}\\[4pt]
+  {\small \href{https://opencommunityproject.org}{opencommunityproject.org} \quad
+   \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}}\\[2pt]
+  {\small Version 1.2 \quad March 2026 \quad MIT License}
 \end{center}
 
-\vspace{0.3em}\hrule\vspace{1.2em}
+\bigskip
 
-\begin{tcolorbox}[colback=calloutbg,colframe=calloutframe,boxrule=1pt,left=10pt,right=10pt,top=8pt,bottom=8pt]
-  \textbf{The one question debatable answers:} \textit{What is happening at every level of
-  government that affects my community --- right now?}
+% ──────────────────────────────────────────────────────────────────────────────
+\section{What Is OpenCommunity?}
 
-  \medskip
+OpenCommunity is an open-source pipeline that collects agendas, minutes, packets, and public notices from local government bodies — county boards, city commissions, townships, school districts — normalizes them into a single consistent schema, and exports the result to DuckDB and Parquet for data analysis.
 
-  A resident of Ada Township, Michigan, shouldn't need to visit 12 websites to understand
-  something as consequential as a data center application on the parcel down the road.
-  They should be able to see the local Planning Commission vote, understand the state tax
-  incentive that made it possible, follow the Congressional hearings on AI infrastructure
-  that set the policy context, and read how communities in Ireland and Germany handled the
-  same question years earlier --- all in one place, all connected to where they live.
+The goal is simple: \textbf{every local government meeting record, in one place, in one format, with one license (MIT)}.
 
-  \medskip
+Local governments are legally required to hold public meetings and publish their records. In practice, those records are scattered across hundreds of incompatible CMSes — CivicEngage, PrimeGov, BoardDocs, Ameriscan Documents-on-Demand, Revize, and dozens of custom sites. OpenCommunity bridges that gap.
 
-  \textbf{debatable.world} makes that possible by combining three data layers --- global news
-  intelligence, state and federal legislation, and local government meeting records --- into
-  a single platform personalized to any address in America.
-\end{tcolorbox}
+\subsection{Who is this for?}
 
-\vspace{1em}
-
-% -----------------------------------------------------------------------
-\section{The Problem: Information Exists. Access Doesn't.}
-% -----------------------------------------------------------------------
-
-Every level of government affecting daily life creates a public record. The problem isn't
-that the information doesn't exist --- it does, in enormous volume. The problem is that it
-is scattered, incompatible, and practically inaccessible to the people it concerns most.
-
-Consider what a West Michigan resident needs to understand the data center debate:
-
-\begin{itemize}
-  \item \textbf{Global context}: What happened to Ireland's power grid when hyperscale data
-        centers consumed 20\% of national electricity? What regulations did the EU adopt?
-        What are tech companies building in Singapore, Poland, and Texas?
-
-  \item \textbf{Capitol Hill}: What bills has Congress considered on AI infrastructure and data
-        center energy efficiency? What did witnesses say at Senate Commerce Committee hearings?
-        What federal tax incentives apply to data center construction?
-
-  \item \textbf{Michigan state}: What does PA 198 (the Industrial Facilities Exemption) allow
-        townships to grant --- and for how long? What did the Michigan Strategic Fund approve?
-        How has the state legislature treated data center incentives?
-
-  \item \textbf{Local}: Which parcels have applications pending? What did the Ada Township
-        Planning Commission vote last month? What did residents say at the public hearing?
-        What were the conditions of approval?
+\begin{itemize}[leftmargin=2em]
+  \item \textbf{Researchers and journalists} — query 13,000+ meeting records with SQL; find patterns across bodies and time
+  \item \textbf{Civic technologists} — build applications on a stable, documented schema without scraping infrastructure
+  \item \textbf{Local governments} — reference implementation for open data publication
+  \item \textbf{Residents} — understand what's being decided in their township before the vote
+  \item \textbf{Data scientists} — Parquet-native output works directly with Pandas, Polars, DuckDB, Spark
 \end{itemize}
 
-No one reads four different sources to understand this. No one has time to. The information
-that does reach most people is filtered through national media that has no reason to localize
-it to Barry County, or through local government websites that have no reason to connect their
-permit decisions to global trends.
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Current Coverage — Michigan}
 
-The result is a participation gap that is as structural as it is cultural. Communities make
-consequential, irreversible decisions under-informed. And then they live with the consequences.
-
-% -----------------------------------------------------------------------
-\section{The Solution: Three Layers, One Platform}
-% -----------------------------------------------------------------------
-
-debatable.world connects three existing public data sources --- each covering a different
-scale of governance --- into a single experience organized around where a person lives.
-
-\vspace{0.5em}
+Version 1.2 covers Kent and Barry County, Michigan.
 
 \begin{center}
-\begin{tabularx}{0.95\textwidth}{l X l}
+\begin{tabular}{llrr}
 \toprule
-\textbf{Layer} & \textbf{What it covers} & \textbf{Source} \\
+\textbf{County} & \textbf{Bodies} & \textbf{Records} & \textbf{Sub-bodies} \\
 \midrule
-\textbf{Global} & News events in 100+ languages across 65+ countries; international
-  policy debates; what other communities have decided and experienced &
-  \textbf{GDELT} \\[0.5em]
-\textbf{Federal \& State} & Congressional and state legislature bills, votes, legislators,
-  committee hearings; state incentive programs and energy policy &
-  \textbf{OpenStates} \\[0.5em]
-\textbf{Local} & County boards, city commissions, township boards, Planning Commissions,
-  school districts; agendas, minutes, votes, public comments, permit applications &
-  \textbf{opencommunity-scrapers} \\
-\bottomrule
-\end{tabularx}
-\end{center}
-
-\vspace{0.5em}
-
-The key insight is that these layers are not independent. Every local Planning Commission
-vote happens inside a state policy framework that itself responds to federal legislation
-and global industry trends. Showing all three together --- connected to a specific address
---- is what no existing tool does.
-
-\subsection{Layer 1: GDELT --- Global news intelligence}
-
-The GDELT Project (Global Database of Events, Language, and Tone) monitors news media in
-more than 100 languages across 65 countries, updated continuously. It tracks 300+ event
-categories --- protests, legislation, economic decisions, corporate announcements --- and
-links them to people, organizations, themes, and locations.
-
-For debatable.world, GDELT provides:
-
-\begin{itemize}
-  \item \textbf{Global precedent}: When a community in West Michigan is considering a data
-        center moratorium, GDELT can surface how municipalities in Ireland, the Netherlands,
-        and Singapore have responded to the same pressure --- what they decided, what
-        happened next, what they wish they had known.
-
-  \item \textbf{Capitol Hill coverage}: GDELT tracks Congressional activity through news
-        coverage. When the Senate Commerce Committee holds a hearing on AI infrastructure
-        or data center energy standards, that coverage surfaces in debatable's federal layer
-        --- giving West Michigan residents context for why their state legislature is moving
-        the way it is.
-
-  \item \textbf{Industry tracking}: Announcements of new data center investments, energy
-        agreements, labor disputes, and regulatory responses by major operators (Microsoft,
-        Google, Meta, Switch, Iron Mountain) are captured and tagged. A township planning
-        commissioner can see what a given company has done in other communities before
-        voting on their local application.
-
-  \item \textbf{Tone and trend}: GDELT's sentiment analysis identifies when coverage of
-        a topic is shifting --- from positive economic framing to concern about grid impact,
-        for example. These shifts at the global level often precede local debates by
-        12--18 months.
-\end{itemize}
-
-\textbf{Daily GDELT reports} are ingested automatically and linked to relevant topics and
-geographies in the debatable platform. A data center discussion in a Barry County township
-board meeting can be automatically surfaced alongside the week's most relevant global
-coverage --- without any manual curation.
-
-\subsection{Layer 2: OpenStates --- Federal and state legislation}
-
-OpenStates is the leading open-data source for American state legislative activity, covering
-all 50 state legislatures and the U.S. Congress. debatable.world uses the OpenStates API
-to provide:
-
-\begin{itemize}
-  \item \textbf{Michigan state bills and votes}: Every piece of legislation related to data
-        center incentives, energy infrastructure, zoning preemption, or AI policy in
-        Lansing --- with how every legislator voted.
-
-  \item \textbf{Federal legislation}: Congressional bills, amendments, and committee reports
-        relevant to technology infrastructure, energy grid investment, and AI governance.
-
-  \item \textbf{Legislator profiles}: Who represents a given address in Lansing and Washington.
-        Their recent votes. Their stated positions. Their committee assignments.
-
-  \item \textbf{Policy linkage}: When a township grants an Industrial Facilities Exemption
-        under PA 198, debatable can show the resident: here is the state law that authorized
-        that exemption, here is how it has been amended, here is the legislator who sponsored
-        the most recent change.
-\end{itemize}
-
-\textbf{For the data center debate specifically:} The policy framework that enables and
-constrains local decision-making is built in Lansing. PA 198 tax abatements, Michigan
-Economic Growth Authority (MEGA) credits, state environmental review requirements, and any
-potential preemption of local zoning authority are all state-level matters. OpenStates
-surfaces this context so that local decisions are understood within the framework that
-created them.
-
-\subsection{Layer 3: opencommunity-scrapers --- The local ground truth}
-
-\textit{opencommunity-scrapers} is the open-source community project that collects local
-government meeting records --- the ground level where decisions actually happen.
-
-This is the layer no other platform has built at the local government scale. OpenStates
-covers state legislatures beautifully. GDELT covers global news comprehensively. But the
-Planning Commission meeting in Ada Township where a data center permit is voted on? The
-Hastings City Council session where a tax abatement is negotiated? The Alpine Township Board
-discussion about a moratorium? These records exist only on obscure municipal websites, in
-inconsistent formats, with no API.
-
-opencommunity-scrapers builds the infrastructure to collect, normalize, and make searchable
-what local governments are actually deciding. Version 1.0 covers 23 bodies across Kent and
-Barry County. The roadmap expands to all of West Michigan, then statewide, then national.
-
-\textbf{What makes the local layer uniquely powerful} is its specificity. Global news tells
-you data centers are controversial. OpenStates tells you what the Michigan legislature
-authorized. opencommunity-scrapers tells you the case number of the application before your
-township's Planning Commission, the name of the applicant, the parcel being proposed, the
-vote count, and what your neighbors said at the public hearing. That specificity is what
-turns information into participation.
-
-% -----------------------------------------------------------------------
-\section{What This Looks Like for a West Michigan Resident}
-% -----------------------------------------------------------------------
-
-Here is a concrete illustration. A resident of Cascade Charter Township opens debatable.world,
-enters their address, and wants to understand what is happening with data centers in their area.
-
-\begin{tcolorbox}[colback=greenbg,colframe=greenframe,boxrule=1pt,left=10pt,right=10pt,top=8pt,bottom=8pt]
-  \textbf{Global layer (GDELT):}
-  ``This week in data center news: Ireland's grid operator announces a pause on new data center
-  connections in Dublin. The EU releases draft efficiency standards requiring operators to
-  disclose water use. Microsoft announces a \$3.3B Wisconsin investment while facing backlash
-  in Virginia over grid costs passed to ratepayers.''
-
-  \medskip
-
-  \textbf{Federal/State layer (OpenStates):}
-  ``Senate AI Infrastructure Act (S. 1842) passed committee last month --- it includes a
-  federal tax credit for data centers that meet efficiency benchmarks. Your U.S. Senator
-  voted yes. In Lansing, HB 4801 (introduced March 2026) would extend PA 198 exemptions for
-  data center equipment from 12 to 15 years. Your state representative is a co-sponsor.''
-
-  \medskip
-
-  \textbf{Local layer (opencommunity-scrapers):}
-  ``Cascade Charter Township Planning Commission, March 10, 2026 --- Case \#26-0039: Special
-  Use Permit application for 240 MW computing campus, 5800 Cascade Rd SE. Applicant: NextScale
-  Infrastructure LLC. Public hearing held. 11 residents spoke; 9 opposed, 2 supportive.
-  Vote: 3-2, MOTION DENIED. Applicant has 30 days to appeal to the ZBA.''
-\end{tcolorbox}
-
-\vspace{0.5em}
-
-That resident now knows something that took their township supervisor a week of research
-to piece together --- and they know it the day after it happened. They know the global context,
-the state policy that enabled the application, and the exact local outcome. They can call
-their state representative about the PA 198 extension bill. They can attend the ZBA appeal
-hearing. They can share the Planning Commission vote record with their neighbors.
-
-This is what civic participation looks like when the information barrier is removed.
-
-% -----------------------------------------------------------------------
-\section{The Data Center Debate as a Case Study}
-% -----------------------------------------------------------------------
-
-We built the data center tracking capability first because it is the clearest example of
-a decision being made simultaneously at every layer --- and because West Michigan communities
-are navigating it right now, without adequate information.
-
-\subsection{What is happening globally}
-
-GDELT coverage reveals a pattern that has played out across Europe, Asia, and now the
-American Midwest:
-
-\begin{enumerate}
-  \item \textbf{Rapid site acquisition}: Operators acquire options on large rural parcels,
-        often before local governments have data center-specific zoning standards.
-  \item \textbf{Asymmetric information}: Companies arrive at Planning Commission hearings
-        with engineers, attorneys, and economic impact studies. Townships typically have a
-        part-time planner and three weeks of notice.
-  \item \textbf{Grid surprise}: The utility load implications emerge after approval, not before.
-        Communities in Virginia, Ireland, and the Netherlands have experienced significant
-        rate increases passed to all ratepayers for infrastructure that primarily serves
-        data center operators.
-  \item \textbf{Policy catch-up}: States and localities scramble to update zoning codes,
-        require community benefit agreements, and in some cases impose moratoriums to create
-        breathing room for study.
-\end{enumerate}
-
-West Michigan is in stage 1-2 of this pattern. Communities in Europe are in stage 3-4.
-That gap is exactly why the global layer matters --- not for abstract awareness, but for
-practical foresight.
-
-\subsection{What is happening on Capitol Hill}
-
-Congressional debate on AI infrastructure encompasses several intersecting issues that
-directly affect what townships can and cannot do:
-
-\begin{itemize}
-  \item \textbf{Federal data center energy efficiency standards}: Proposals to require
-        disclosure of power usage effectiveness (PUE) and water use effectiveness (WUE)
-        for facilities above a certain size.
-  \item \textbf{Grid investment and cost allocation}: Who pays for the transmission and
-        distribution upgrades that serve hyperscale facilities? FERC proceedings and
-        legislation are actively debating this.
-  \item \textbf{Preemption risks}: Some federal proposals would limit local zoning authority
-        over ``nationally significant'' infrastructure, which has been interpreted to include
-        large data centers. This is a direct concern for Michigan townships.
-  \item \textbf{Tax incentives}: The data center industry receives significant federal tax
-        treatment (bonus depreciation on equipment, energy investment credits). Understanding
-        the federal subsidy stack is essential context for local tax abatement negotiations.
-\end{itemize}
-
-\subsection{What is happening in Lansing}
-
-Michigan's state-level framework shapes every local decision:
-
-\begin{itemize}
-  \item \textbf{PA 198 Industrial Facilities Exemption}: Allows townships to exempt new
-        manufacturing and industrial equipment from personal property taxes for up to 12 years.
-        Data centers routinely apply. The foregone tax revenue affects township budgets and
-        school district funding.
-  \item \textbf{Michigan Strategic Fund / MEDC}: State-level economic development incentives
-        can be layered on top of local abatements. Understanding the full subsidy stack
-        requires both layers.
-  \item \textbf{Zoning preemption}: Michigan law generally protects local zoning authority,
-        but this could change. Any state legislation affecting township power to regulate data
-        centers would appear in the OpenStates layer.
-  \item \textbf{Energy siting}: Consumers Energy's integrated resource planning and new
-        transmission projects require state regulatory approval. MPSC proceedings are relevant
-        context for township decisions about grid-intensive facilities.
-\end{itemize}
-
-\subsection{What is happening locally}
-
-This is where opencommunity-scrapers operates. The specific permits, the named applicants,
-the parcel numbers, the public hearing testimony, the vote records, and the tax abatement
-requests are all in the local government meeting documents. No other platform collects them.
-
-The goal of the full debatable stack is to make the connection between these layers visible
-to the resident who is most affected and least informed.
-
-% -----------------------------------------------------------------------
-\section{opencommunity-scrapers: Open Source as Community}
-% -----------------------------------------------------------------------
-
-\begin{tcolorbox}[colback=purplebg,colframe=purpleframe,boxrule=1pt,left=10pt,right=10pt,top=8pt,bottom=8pt]
-  \textbf{Open source is our growth strategy.} The local government data layer cannot be
-  built by one team. It requires people with local knowledge --- residents who know their
-  township's website, developers who care about their community, journalists who want better
-  tools for their coverage. We open-sourced \textit{opencommunity-scrapers} so that the
-  people who need this data are also the people who build it.
-\end{tcolorbox}
-
-\vspace{0.5em}
-
-The project is hosted at:\\[0.3em]
-\url{https://github.com/debatablellc/opencommunity-scrapers}
-
-\subsection{What community contributors build}
-
-Every government body added to the registry is a community act. When a developer in Rockford
-adds their township's Planning Commission scraper, they are not just writing code --- they
-are making it possible for every resident of Rockford to see what their Planning Commission
-decided last Tuesday. When a journalist in Muskegon adds Barry County's road commission,
-they are building infrastructure that benefits every reporter who covers West Michigan.
-
-Contributors add:
-\begin{itemize}
-  \item \textbf{New bodies}: Township Planning Commissions, city councils, county boards,
-        school districts not yet covered. Most West Michigan townships with active data center
-        discussions are not yet in the registry.
-  \item \textbf{Data center keywords}: Language specific to Michigan permit applications
-        and West Michigan operators that isn't caught by the current patterns.
-  \item \textbf{Officials data}: Current elected official names, terms, and contact information
-        so votes can be attributed to specific people.
-  \item \textbf{New platform scrapers}: Patterns that recur across many bodies (like
-        Ameriscan Documents-On-Demand or CivicEngage) become reusable scrapers that make
-        adding the next 50 bodies trivial.
-\end{itemize}
-
-\subsection{How open source drives debatable.world}
-
-The relationship between the open-source scraper project and the debatable.world consumer
-product is intentional and symbiotic:
-
-\begin{itemize}
-  \item Every developer who contributes a scraper becomes a user of debatable.world --- they
-        built the data infrastructure that the app runs on.
-  \item Every journalist who uses the data to report a story sends readers to debatable.world
-        to follow the story as it develops.
-  \item Every resident who learns that their township's records are covered tells their
-        neighbors. Local civic engagement is inherently communal.
-  \item Every local official who wants to benchmark their decisions against neighboring
-        townships becomes a user of the data they help generate.
-\end{itemize}
-
-This is community-led growth in the most literal sense: the community builds the data layer,
-and the data layer serves the community.
-
-\subsection{What opencommunity-scrapers covers today}
-
-Version 1.0 covers 23 bodies across Kent and Barry County, Michigan, producing 8{,}000+
-meeting records from 140+ distinct sub-bodies. Every Planning Commission, Zoning Board of
-Appeals, township board, county board, and school district where data center decisions
-are currently being made in West Michigan is in the pipeline.
-
-\begin{center}
-\begin{tabular}{l r r}
-\toprule
-\textbf{Level} & \textbf{Bodies} & \textbf{Records} \\
+Kent County   & 16 & $\approx$10,000 & 110+ \\
+Barry County  &  7 & $\approx$3,000  &  30+ \\
 \midrule
-County boards       &  2 & $\sim$2,400 \\
-Cities              &  7 & $\sim$3,900 \\
-Charter townships   &  7 & $\sim$2,700 \\
-School districts    &  4 & $\sim$1,600 \\
-Road commission     &  1 & 570 \\
-\midrule
-\textbf{Total}      & \textbf{21 active} & \textbf{8,000+} \\
+\textbf{Total} & \textbf{23} & \textbf{13,000+} & \textbf{140+} \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-% -----------------------------------------------------------------------
-\section{What This Means for West Michigan}
-% -----------------------------------------------------------------------
+\subsection{Platform support}
 
-West Michigan is not a test case. It is the first community this platform is fully built for,
-because the people who built it live here, and because the data center debate is happening
-here, now, in a way that demands better tools.
-
-For West Michigan specifically, debatable.world provides:
-
-\begin{itemize}
-  \item \textbf{Full visibility into local data center decisions}: Every Planning Commission
-        agenda, permit application, public hearing, vote, and tax abatement request across
-        Kent and Barry County --- surfaced automatically, the day after it happens.
-
-  \item \textbf{State policy context}: When a township supervisor asks why they can grant a
-        12-year tax abatement for a data center, debatable shows them the state law, the
-        legislators who voted for it, and the history of how it has been applied.
-
-  \item \textbf{Global comparisons}: When a planning commissioner wants to know what happened
-        to communities that approved facilities like the one before them, debatable surfaces
-        GDELT coverage of comparable decisions in other states and countries.
-
-  \item \textbf{Civic infrastructure for the long term}: The data center debate will not be
-        the last consequential decision West Michigan faces. The roads, schools, housing
-        developments, water quality issues, and budget decisions that follow are all in the
-        same pipeline. The infrastructure built for this moment serves every future one.
-\end{itemize}
-
-% -----------------------------------------------------------------------
-\section{What This Means for Other Communities}
-% -----------------------------------------------------------------------
-
-Every community in America faces versions of the same problem: consequential decisions made
-locally, inside a state and federal policy framework, in the context of trends that have
-already played out elsewhere. The barriers are the same: scattered records, no unified
-access, no connection between scales.
-
-\textbf{debatable.world is designed to scale.}
-
-The platform's architecture separates data collection (which is community-specific and
-requires local knowledge) from the consumer experience (which can be applied anywhere once
-the data exists). GDELT and OpenStates already cover the country. opencommunity-scrapers
-is the layer that needs to be built community by community.
-
-\subsection{Roadmap to national coverage}
-
-\begin{description}[leftmargin=0pt]
-  \item[\textbf{Phase 1 --- West Michigan complete (2026)}]
-  Kent and Barry County fully covered. Grandville, Delton Kellogg, and 20+ remaining
-  townships added. Officials data linked to vote records. AI enrichment layer deployed.
-
-  \item[\textbf{Phase 2 --- West Michigan region (2026)}]
-  Ottawa, Muskegon, Allegan, Ionia, and Montcalm counties added using existing platform
-  scrapers. Target: 130+ bodies covering the full West Michigan media market.
-
-  \item[\textbf{Phase 3 --- Michigan major metros (2026--2027)}]
-  Wayne, Oakland, Macomb, Washtenaw, Ingham, and Genesee counties. Detroit, Ann Arbor,
-  Lansing, and Flint have active data center and infrastructure debates underway.
-
-  \item[\textbf{Phase 4 --- Statewide and national (2027+)}]
-  Michigan's 83 counties, 1{,}240 townships, and 540+ school districts. Then the model
-  applied to other states with active communities of contributors.
-\end{description}
-
-The pattern for expansion is consistent: open-source contributors in each new community
-add their local bodies to the registry. The platform scrapers handle the mechanics.
-debatable.world serves the residents. Contributors become users. Users become contributors.
-
-\subsection{A movement, not a product}
-
-The distinction matters. A product optimizes for growth metrics. A movement optimizes for
-community benefit --- and grows because of it.
-
-\textbf{opencommunity-scrapers is the open-source civic infrastructure layer for that
-movement.} It is built in public, maintained by the communities it serves, and designed
-to outlast any single company or product cycle. The data it produces belongs to the public,
-because it came from the public record.
-
-\textbf{debatable.world is the consumer face of that movement.} It takes the infrastructure
-and makes it accessible to anyone with an address --- no technical skill required, no time
-investment beyond curiosity.
-
-The combination is what makes this different from a data project or a civic technology tool.
-It is infrastructure plus experience. Raw access plus human understanding. And it starts
-where civic life actually happens: at the local level, in the public meetings that most
-residents have never attended, where the most consequential decisions get made.
-
-% -----------------------------------------------------------------------
-\section{Current State}
-% -----------------------------------------------------------------------
+The scrapers are parameterized by platform, not by specific body. Any government that uses one of these systems can be added by editing a single YAML registry file:
 
 \begin{center}
-\begin{tabular}{l l}
+\begin{tabular}{ll}
 \toprule
-\textbf{Component} & \textbf{Status} \\
+\textbf{Platform} & \textbf{Used by} \\
 \midrule
-opencommunity-scrapers v1.0 & Deployed, 23 bodies, 8{,}000+ records \\
-Data center extraction pipeline & Deployed (\texttt{extract\_cases()}, case tagging, report tool) \\
-GDELT integration & In design \\
-OpenStates integration & Existing (debatable-pl layer) \\
-debatable.world consumer app & In development \\
-Officials layer & 4 of 23 bodies complete \\
-Hastings Area Schools scraper & Pending Thrillshare platform scraper \\
+CivicEngage          & Municipalities across the US \\
+PrimeGov             & Grand Rapids, larger cities \\
+BoardDocs            & School boards, county commissions \\
+BoardBook            & School boards \\
+Ameriscan Documents-on-Demand & Michigan townships, smaller cities \\
+Revize CMS           & Cities and townships \\
+MuniCMS              & Townships (Cascade) \\
+WordPress / Static   & Small townships (Hastings) \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-% -----------------------------------------------------------------------
-\section{How to Get Involved}
-% -----------------------------------------------------------------------
+Adding a new body that uses a supported platform requires a 6-line YAML entry. No code change.
 
-\subsection{Use it}
+% ──────────────────────────────────────────────────────────────────────────────
+\section{The Three Pipeline Steps}
 
-\begin{itemize}
-  \item Visit \url{https://debatable.world} --- enter your address, see what your government
-        is doing.
-  \item Run the data center report for your West Michigan township (see the README).
-  \item Share what you find. If it's useful, tell someone.
+\subsection{Step 1: Scrape}
+
+\texttt{run.py} reads \texttt{registry/michigan.yaml}, instantiates platform or direct scrapers, and writes per-org JSON:
+
+\begin{lstlisting}
+python run.py --segment-dir output/mi
+\end{lstlisting}
+
+Output: \texttt{output/mi/\{level\}/\{org\_slug\}/meetings.json} for each body.
+
+Each record contains: \texttt{org\_slug}, \texttt{body\_name}, \texttt{place}, \texttt{state}, \texttt{level}, \texttt{asset\_type}, \texttt{meeting\_date}, \texttt{title}, \texttt{url}, \texttt{source\_url}, \texttt{scraped\_at}, \texttt{tags[]}.
+
+Tags are applied at scrape time from title and body name using \texttt{normalize/tagger.py}. Tag vocabulary covers 20+ topics including body type (\texttt{planning-commission}, \texttt{zba}, \texttt{township-board}) and subject matter (\texttt{data-center}, \texttt{moratorium}, \texttt{zoning}, \texttt{tax-abatement}).
+
+\subsection{Step 2: PDF Extraction}
+
+For accessible PDFs (those served from direct URLs without authentication), a second pass extracts structured content:
+
+\begin{lstlisting}
+python -m extract.pdf_extract --segment-dir output/mi
+\end{lstlisting}
+
+This adds an \texttt{extracted} field to each enriched record containing:
+\begin{itemize}[leftmargin=2em, itemsep=2pt]
+  \item \textbf{cases} — planning/zoning case records: case number, applicant, address, parcel, requested action, topic tags
+  \item \textbf{vote\_records} — mover, seconder, yeas, nays, result
+  \item \textbf{public\_comments} — named commenters with address and topic summary
+  \item \textbf{attendees} — officials present at the meeting
+  \item \textbf{agenda\_items} — numbered items with section context
 \end{itemize}
 
-\subsection{Build it}
+Topic tags from cases and agenda items are promoted to record-level \texttt{tags[]} for filtering.
 
-\begin{itemize}
-  \item \url{https://github.com/debatablellc/opencommunity-scrapers} --- the open-source
-        local data layer. Add your township. Improve keyword detection. Build the Thrillshare
-        scraper. Connect vote records to officials.
-  \item See \texttt{CONTRIBUTING.md} for how to add a body in under an hour if it uses
-        a supported platform.
+\subsection{Step 3: Export}
+
+\begin{lstlisting}
+python -m tools.export --segment-dir output/mi --output output/opencommunity --format both
+\end{lstlisting}
+
+Produces:
+\begin{itemize}[leftmargin=2em, itemsep=2pt]
+  \item \texttt{opencommunity.duckdb} — queryable database with pre-built views
+  \item \texttt{opencommunity.parquet} — columnar file for Pandas, Polars, Spark, etc.
 \end{itemize}
 
-\subsection{Report on it}
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Running with Docker}
 
-\begin{itemize}
-  \item The data is public. The records are public. The reporting is yours.
-  \item Use \texttt{--format json} to load records into your analysis tool of choice.
-  \item Contact the project with what you find --- stories about data center decisions
-        in local government help more communities know what to look for.
-\end{itemize}
+The entire pipeline (scrape → extract → export) runs in a single Docker container:
 
-\subsection{Advocate for it}
+\begin{lstlisting}
+docker build -t opencommunity-scrapers:latest .
+docker run --rm \
+  -v $(pwd)/output:/output \
+  opencommunity-scrapers:latest
+\end{lstlisting}
 
-\begin{itemize}
-  \item Ask your township supervisor why their Planning Commission records aren't covered.
-  \item Ask your local library or community foundation to support civic data infrastructure.
-  \item Ask your state representative about the state legislation that shapes what your
-        township can and cannot do --- the policy context is already in the platform.
-\end{itemize}
-
-\vspace{2em}
+Environment variables control scope:
 
 \begin{center}
-  \small\color{midgray}
-  \textbf{debatable.world} \quad|\quad
-  \url{https://debatable.world}\\[0.4em]
-  \textbf{Open source:} \url{https://github.com/debatablellc/opencommunity-scrapers}\\[0.4em]
-  All scraped data is public government information. Scraper code: MIT license.\\[0.4em]
-  \textit{Built in West Michigan. Designed for everywhere.}
+\begin{tabular}{lll}
+\toprule
+\textbf{Variable} & \textbf{Default} & \textbf{Purpose} \\
+\midrule
+\texttt{SCRAPE\_SLUG}    & (all)        & Run a single org \\
+\texttt{SCRAPE\_PLACE}   & (all)        & Run a single county or city \\
+\texttt{SCRAPE\_START}   & 90 days ago  & Start date for records \\
+\texttt{SCRAPE\_END}     & today        & End date \\
+\texttt{EXTRACT\_PDFS}   & true         & Enable/disable PDF extraction \\
+\texttt{EXTRACT\_MAX}    & 200          & Max PDFs to extract per org \\
+\texttt{EXPORT\_FORMAT}  & both         & \texttt{duckdb} | \texttt{parquet} | \texttt{both} | \texttt{none} \\
+\bottomrule
+\end{tabular}
 \end{center}
+
+\subsection{Docker Compose}
+
+\begin{lstlisting}
+docker compose run --rm scraper
+\end{lstlisting}
+
+Edit \texttt{docker-compose.yml} to configure scope, dates, and export format without rebuilding.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Querying the Output}
+
+After export, the DuckDB file is queryable with any DuckDB client. Three views are pre-created:
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+\textbf{View} & \textbf{Contents} \\
+\midrule
+\texttt{planning\_records} & Records tagged \texttt{planning-commission} or \texttt{zba} \\
+\texttt{dc\_activity}      & Records tagged \texttt{data-center}, \texttt{moratorium}, \texttt{tax-abatement}, or \texttt{energy} \\
+\texttt{extracted\_records} & Records with PDF content extracted \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{lstlisting}
+-- Bodies with data center agenda items
+SELECT body_name, meeting_date, title
+FROM dc_activity ORDER BY meeting_date DESC;
+
+-- Planning records by org
+SELECT org_slug, COUNT(*) n
+FROM planning_records GROUP BY 1 ORDER BY 2 DESC;
+
+-- Tag frequency across all records
+SELECT UNNEST(tags) AS tag, COUNT(*) n
+FROM meetings GROUP BY 1 ORDER BY 2 DESC;
+\end{lstlisting}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{The Data Center Use Case}
+
+The immediate focus for West Michigan is tracking AI data center proposals through local government channels. Over the past two years, hyperscale facilities have been proposed across Kent County townships — the same global pattern appearing in Ireland, the Netherlands, and Northern Virginia.
+
+OpenCommunity surfaces the local record: which Planning Commissions have received applications, which townships have discussed moratoriums, how officials voted, and what residents said at public hearings.
+
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item \textbf{Scrape time detection:} \texttt{data-center}, \texttt{moratorium}, \texttt{tax-abatement}, \texttt{energy} tags applied when keywords appear in meeting titles or body names
+  \item \textbf{Extraction time detection:} Planning case records flagged when applicant names or requested actions mention computing facilities; agenda items flagged for ``Data Centers Amendment Discussion'' and similar
+  \item \textbf{Report tool:} \texttt{python -m tools.datacenter\_report --segment-dir output/mi}
+\end{itemize}
+
+In March 2026, OpenCommunity detected Grandville Planning Commission's active work on a data center zoning ordinance amendment — surfaced automatically from an agenda packet that previously would have required manual review of every planning commission meeting across 23 bodies.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Roadmap}
+
+\subsection{Near-term (V1.x)}
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item[$\square$] Thrillshare platform scraper (adds Hastings Area Schools and other Apptegy sites)
+  \item[$\square$] Officials layer connection — link extracted vote records to named commissioners
+  \item[$\square$] Automated scheduling (GitHub Actions workflow for weekly runs)
+  \item[$\square$] Expand Kent County township coverage (Vergennes, Solon, Oakfield, Sparta, Nelson)
+\end{itemize}
+
+\subsection{V2 — Multi-state}
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item[$\square$] State-agnostic registry structure (add \texttt{state} key to YAML)
+  \item[$\square$] Legistar platform scraper (used by Chicago, Seattle, and 300+ cities)
+  \item[$\square$] Granicus/iLegislate platform support
+  \item[$\square$] Wisconsin, Ohio, Indiana coverage (same CivicEngage/BoardDocs platforms)
+\end{itemize}
+
+\subsection{V3 — Enrichment}
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item[$\square$] OCR fallback for image-based PDFs (scanned minutes)
+  \item[$\square$] LLM-assisted case and topic extraction for unstructured documents
+  \item[$\square$] Cross-body application tracking (same applicant, multiple jurisdictions)
+\end{itemize}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Contributing}
+
+OpenCommunity grows by community contribution. The platform scrapers are generic — CivicEngage, BoardDocs, and PrimeGov support is already built. Adding a new community is a YAML entry.
+
+\textbf{Ways to help:}
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item Add a missing Michigan township to \texttt{registry/michigan.yaml}
+  \item Build the Thrillshare platform scraper (API endpoint is documented in \texttt{CONTRIBUTING.md})
+  \item Improve data center keyword detection in \texttt{normalize/tagger.py}
+  \item Write the first \texttt{registry/wisconsin.yaml} or \texttt{registry/ohio.yaml}
+  \item Connect extracted vote records to the officials seed layer
+\end{itemize}
+
+\textbf{GitHub:} \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}\\
+\textbf{Website:} \href{https://opencommunityproject.org}{opencommunityproject.org}
+
+\vfill
+\hrule
+\medskip
+{\small Data sourced from public government websites. Scraper code MIT licensed. Output data is public government information with no additional restrictions.}
 
 \end{document}

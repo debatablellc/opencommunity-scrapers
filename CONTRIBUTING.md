@@ -1,6 +1,9 @@
-# Contributing to opencommunity-scrapers
+# Contributing to OpenCommunity
 
-Thanks for helping build public access to local government records in West Michigan.
+**Website:** [opencommunityproject.org](https://opencommunityproject.org)
+**GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
+
+Thanks for helping build a unified, normalized data feed for local government records.
 
 ---
 
@@ -86,7 +89,7 @@ If a scraper is returning 0 results, returning the wrong documents, or a governm
 ```bash
 git clone https://github.com/debatablellc/opencommunity-scrapers
 cd opencommunity-scrapers
-pip install httpx beautifulsoup4 pyyaml pdfplumber
+pip install httpx beautifulsoup4 pyyaml lxml pdfplumber duckdb pyarrow
 
 # Run a single scraper to test
 python run.py --slug ada-township-mi

@@ -461,11 +461,40 @@ def extract_from_pdf(url: str, asset_type: str) -> Optional[dict]:
     return result
 
 
+_DC_AGENDA_KEYWORDS = [
+    "data center", "data centre", "computing campus", "server farm",
+    "colocation", "co-location", "hyperscale", "crypto mining",
+    "cryptocurrency mining", "bitcoin mining", "moratorium",
+    "pa 198", "industrial facilities exemption", "tax abatement",
+    "megawatt", " mw ", "substation",
+]
+
+_DC_AGENDA_TAG_MAP = [
+    (["data center", "data centre", "computing campus", "server farm",
+      "colocation", "co-location", "hyperscale", "crypto mining",
+      "cryptocurrency mining", "bitcoin mining"], "data-center"),
+    (["moratorium"], "moratorium"),
+    (["pa 198", "industrial facilities exemption", "tax abatement"], "tax-abatement"),
+    (["megawatt", " mw ", "substation"], "energy"),
+]
+
+
+def _tags_from_agenda_items(agenda_items: list[dict]) -> set[str]:
+    """Return DC topic tags triggered by agenda item text."""
+    tags: set[str] = set()
+    for item in agenda_items:
+        text = (item.get("item") or "").lower() + " " + (item.get("section") or "").lower()
+        for keywords, tag in _DC_AGENDA_TAG_MAP:
+            if any(kw in text for kw in keywords):
+                tags.add(tag)
+    return tags
+
+
 def enrich_meetings_file(
     meetings_path: Path,
     output_path: Optional[Path] = None,
     max_pdfs: int = 50,
-    asset_types: tuple[str, ...] = ("minutes",),
+    asset_types: tuple[str, ...] = ("minutes", "agenda", "packet"),
 ) -> list[dict]:
     """
     Load a meetings.json, extract PDF content for accessible records,
@@ -495,11 +524,13 @@ def enrich_meetings_file(
         if content:
             record["extracted"] = content
             enriched += 1
-            # Promote case topics into record-level tags
-            case_topics = {t for c in content.get("cases", []) for t in c.get("topics", [])}
-            if case_topics:
+            # Promote case topics + agenda item DC keywords into record-level tags
+            new_tags: set[str] = set()
+            new_tags.update(t for c in content.get("cases", []) for t in c.get("topics", []))
+            new_tags.update(_tags_from_agenda_items(content.get("agenda_items", [])))
+            if new_tags:
                 existing = set(record.get("tags", []))
-                record["tags"] = sorted(existing | case_topics)
+                record["tags"] = sorted(existing | new_tags)
 
     log.info("Enriched %d / %d records (%d skipped — no PDF URL)",
              enriched, len(records), skipped)
@@ -528,15 +559,23 @@ def main() -> int:
     group.add_argument("--segment-dir",  dest="segment_dir",
                        help="Enrich all meetings.json files under segment dir")
 
-    parser.add_argument("--asset-type",  dest="asset_type", default="minutes",
-                        help="Asset type to extract (default: minutes)")
+    parser.add_argument("--asset-type",  dest="asset_type", default="all",
+                        help="Asset type filter: minutes|agenda|packet|all (default: all)")
     parser.add_argument("--output",      help="Output file (for --input mode)")
     parser.add_argument("--max-pdfs",    dest="max_pdfs", type=int, default=50,
                         help="Max PDFs to process per org (default: 50)")
     args = parser.parse_args()
 
+    # Resolve asset_types tuple
+    _ALL_TYPES = ("minutes", "agenda", "packet", "notice", "document")
+    if args.asset_type == "all":
+        asset_types_filter = _ALL_TYPES
+    else:
+        asset_types_filter = (args.asset_type,)
+
     if args.url:
-        result = extract_from_pdf(args.url, args.asset_type)
+        atype = args.asset_type if args.asset_type != "all" else "minutes"
+        result = extract_from_pdf(args.url, atype)
         if result:
             print(json.dumps(result, indent=2))
             return 0
@@ -546,7 +585,7 @@ def main() -> int:
         input_path = Path(args.input)
         output_path = Path(args.output) if args.output else None
         enrich_meetings_file(input_path, output_path, max_pdfs=args.max_pdfs,
-                             asset_types=(args.asset_type,))
+                             asset_types=asset_types_filter)
         return 0
 
     if args.segment_dir:
@@ -554,7 +593,7 @@ def main() -> int:
         for meetings_file in sorted(segment_dir.rglob("meetings.json")):
             log.info("Processing %s", meetings_file)
             enrich_meetings_file(meetings_file, max_pdfs=args.max_pdfs,
-                                 asset_types=(args.asset_type,))
+                                 asset_types=asset_types_filter)
         return 0
 
     return 0

@@ -9,9 +9,9 @@ Uses the Ameriscan Documents-On-Demand platform
 The city website is https://www.cityofgrandville.com
 (grandville.org is a parked/GoDaddy domain — ignore it).
 
-Bodies expected (common City structure):
-  cc-   → City Commission
-  pc-   → Planning Commission
+Bodies expected (filename prefix → body):
+  cou-  → City Commission (council)
+  plc-  → Planning Commission
   zba-  → Zoning Board of Appeals
   dda-  → Downtown Development Authority
 
@@ -38,11 +38,10 @@ STATE    = "mi"
 
 # Filename prefix → body name (best-effort; may need tuning after first run)
 _BODY_MAP = {
-    "cc":   "Grandville City Commission",
-    "pc":   "Grandville Planning Commission",
+    "cou":  "Grandville City Commission",
+    "plc":  "Grandville Planning Commission",
     "zba":  "Grandville Zoning Board of Appeals",
     "dda":  "Grandville Downtown Development Authority",
-    "bra":  "Grandville Brownfield Redevelopment Authority",
 }
 
 

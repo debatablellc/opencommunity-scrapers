@@ -1,6 +1,12 @@
 httpx>=0.27.0
 beautifulsoup4>=4.12.0
 pyyaml>=6.0.0
-lxml>=5.0.0          # faster BS4 parser
-# Optional — needed only for PDF content extraction (later phase):
-# pdfplumber>=0.11.0
+lxml>=5.0.0
+pdfplumber>=0.11.0
+duckdb>=0.10.0
+pyarrow>=14.0.0
+matplotlib>=3.7.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+numpy>=1.24.0
+pandas>=2.0.0

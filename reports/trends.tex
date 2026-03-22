@@ -1,0 +1,93 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{graphicx}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\definecolor{ocblue}{RGB}{30,80,160}
+\titleformat{\section}{\large\bfseries\color{ocblue}}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small OpenCommunity Project}
+\lhead{\small \textit{Trend Analysis}}
+\cfoot{\small \thepage}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries\color{ocblue} OpenCommunity Project}\\[6pt]
+{\large Trend Analysis Report}\\[4pt]
+{\small Generated March 21, 2026
+}
+\end{center}
+\bigskip
+
+\section{Historical Record Coverage}
+\begin{center}
+\includegraphics[width=\textwidth]{trends_figs/system_growth.png}
+\end{center}
+
+\section{Planning Commission Activity Trend}
+\begin{center}
+\includegraphics[width=\textwidth]{trends_figs/pc_activity_trend.png}
+\end{center}
+
+\section{Topic Tag Trends}
+Quarterly record counts per topic tag with linear trend line. A positive slope indicates increasing discussion of that topic over time.
+\begin{center}
+\includegraphics[width=\textwidth]{trends_figs/topic_trends.png}
+\end{center}
+
+\section{Seasonal Patterns}
+\begin{center}
+\includegraphics[width=0.8\textwidth]{trends_figs/seasonal_pattern.png}
+\end{center}
+
+\section{Tag Co-occurrence}
+How often tags appear together across all records. Values normalized by each tag's total frequency.
+\begin{center}
+\includegraphics[width=0.85\textwidth]{trends_figs/tag_cooccurrence.png}
+\end{center}
+
+\section{Activity Anomalies}
+Months with statistically anomalous (Z-score $>$ 2.5) meeting activity per org.
+\begin{center}
+\includegraphics[width=\textwidth]{trends_figs/anomaly_map.png}
+\end{center}
+
+\subsection{Top Anomalous Months}
+\begin{center}
+\begin{tabular}{llrrl}
+\toprule
+\textbf{Org} & \textbf{Month} & \textbf{Records} & \textbf{Z} & \textbf{Type} \\
+\midrule
+\texttt{ada-township-mi} & 2025-10 & 15 & 5.39 & surge \\
+\texttt{lowell-mi} & 2018-12 & 12 & 4.24 & surge \\
+\texttt{lowell-mi} & 2020-01 & 12 & 4.24 & surge \\
+\texttt{grandville-mi} & 2024-05 & 17 & 4.11 & surge \\
+\texttt{forest-hills-public-schools-mi} & 2024-03 & 18 & 3.76 & surge \\
+\texttt{ada-township-mi} & 2025-12 & 12 & 3.66 & surge \\
+\texttt{grand-rapids-public-schools-mi} & 2021-03 & 14 & 3.48 & surge \\
+\texttt{kent-county-mi} & 2025-11 & 18 & 3.45 & surge \\
+\texttt{rockford-mi} & 2025-01 & 9 & 3.43 & surge \\
+\texttt{barry-county-road-commission-mi} & 2004-06 & 4 & 3.31 & surge \\
+\texttt{barry-county-road-commission-mi} & 2018-10 & 4 & 3.31 & surge \\
+\texttt{barry-county-road-commission-mi} & 2005-08 & 4 & 3.31 & surge \\
+\texttt{barry-county-road-commission-mi} & 2006-06 & 4 & 3.31 & surge \\
+\texttt{alpine-township-mi} & 2026-02 & 7 & 3.30 & surge \\
+\texttt{alpine-township-mi} & 2025-09 & 7 & 3.30 & surge \\
+\texttt{byron-township-mi} & 2017-06 & 14 & 3.24 & surge \\
+\texttt{lowell-mi} & 2018-11 & 10 & 3.23 & surge \\
+\texttt{lowell-mi} & 2019-02 & 10 & 3.23 & surge \\
+\texttt{lowell-mi} & 2017-11 & 10 & 3.23 & surge \\
+\texttt{forest-hills-public-schools-mi} & 2023-05 & 16 & 3.11 & surge \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}

@@ -1,7 +1,10 @@
 # michigan.yaml
 # -------------
-# Registry of Michigan government bodies for debatable-data.
-# This is the contribution interface — adding a new body is a few lines here.
+# OpenCommunity Project — registry of Michigan government bodies.
+# Website: https://opencommunityproject.org
+#
+# This is the primary contribution interface.
+# Adding a body on a supported platform takes a 6-line YAML entry.
 #
 # Fields:
 #   name         — display name of the governing body

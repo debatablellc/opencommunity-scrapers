@@ -1,32 +1,38 @@
 # docker-compose.yml
 # ------------------
-# For local dev and manual one-off runs.
-# For scheduled cron use docker-run-cron.sh instead.
+# OpenCommunity Project — local dev and one-off runs.
 #
-# Usage:
-#   docker compose run --rm scraper                                   # run all
-#   docker compose run --rm -e SCRAPE_PLACE="Barry County" scraper
-#   docker compose run --rm -e SCRAPE_SLUG=hastings-township-mi scraper
-#   docker compose run --rm -e SCRAPE_START=2026-01-01 scraper
+# Quick start:
+#   docker compose run --rm scraper                         # all bodies, last 90 days
+#   docker compose run --rm -e SCRAPE_PLACE="Kent County" scraper
+#   docker compose run --rm -e SCRAPE_SLUG=ada-township-mi scraper
+#   docker compose run --rm -e SCRAPE_START=2024-01-01 scraper
+#
+# Outputs land in ./output:
+#   ./output/opencommunity_YYYYMMDD.json    flat newline-delimited JSON
+#   ./output/opencommunity.duckdb           queryable database
+#   ./output/opencommunity.parquet          columnar file for Pandas/Polars
+#   ./output/mi/{level}/{slug}/meetings.json per-org segmented files
 
 services:
   scraper:
     build: .
-    image: debatable-data:latest
+    image: opencommunity-scrapers:latest
     volumes:
-      # Left side = host path where JSON files will land.
-      # Change ~/debatable-data/output to wherever you want on your VM.
-      - ~/debatable-data/output:/output
+      - ./output:/output
       # Mount registry live so you can edit michigan.yaml without rebuilding
       - ./registry:/app/registry:ro
     environment:
-      OUTPUT_DIR: /output
-      OUTPUT_PREFIX: debatable-data
-      LOG_LEVEL: INFO
-      # Uncomment to restrict date range:
-      # SCRAPE_START: "2026-01-01"
+      OUTPUT_DIR:    /output
+      SEGMENT_DIR:   /output/mi
+      EXTRACT_PDFS:  "true"
+      EXTRACT_MAX:   "200"
+      EXPORT_FORMAT: "both"
+      LOG_LEVEL:     INFO
+      # Date range (default: last 90 days):
+      # SCRAPE_START: "2024-01-01"
       # SCRAPE_END:   "2026-12-31"
-      # Uncomment to run a single body or place:
-      # SCRAPE_SLUG:  hastings-city-mi
-      # SCRAPE_PLACE: "Barry County"
+      # Single body or place:
+      # SCRAPE_SLUG:  ada-township-mi
+      # SCRAPE_PLACE: "Kent County"
     restart: "no"
