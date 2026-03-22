@@ -197,6 +197,97 @@ def fig_meeting_gap(org_df: pd.DataFrame, output_path: Path) -> None:
     _savefig(fig, output_path)
 
 
+# ── Analysis helpers ──────────────────────────────────────────────────────────
+
+def _body_coverage(org_df: pd.DataFrame) -> pd.DataFrame:
+    """Per-body: total records, last date, records in last 12 months, doc types present."""
+    cutoff = pd.Timestamp.today() - pd.DateOffset(months=12)
+    rows = []
+    for body, grp in org_df.groupby("body_name"):
+        dated = grp.dropna(subset=["meeting_date"])
+        last_date = dated["meeting_date"].max()
+        recent = grp[grp["meeting_date"] >= cutoff]
+        asset_types = set(grp["asset_type"].dropna().str.lower().unique())
+        rows.append({
+            "body_name": body,
+            "total": len(grp),
+            "last_date": last_date,
+            "last_12mo": len(recent),
+            "has_agenda": "Y" if "agenda" in asset_types else "–",
+            "has_minutes": "Y" if "minutes" in asset_types else "–",
+        })
+    if not rows:
+        return pd.DataFrame()
+    return pd.DataFrame(rows).sort_values("total", ascending=False)
+
+
+def _topic_signals(org_df: pd.DataFrame) -> pd.DataFrame:
+    """Detected topic tags with record counts and most recent date."""
+    from tools.analyze import TOPIC_TAGS
+    rows = []
+    for tag in TOPIC_TAGS:
+        tagged = org_df[org_df["tags"].apply(lambda t: tag in t)]
+        if len(tagged):
+            last = tagged.dropna(subset=["meeting_date"])["meeting_date"].max()
+            rows.append({"topic": tag, "records": len(tagged), "last_seen": last})
+    if not rows:
+        return pd.DataFrame()
+    return pd.DataFrame(rows).sort_values("records", ascending=False)
+
+
+def _at_a_glance(org_df: pd.DataFrame) -> list[str]:
+    """Return a list of LaTeX \\item strings for the at-a-glance section."""
+    items = []
+    six_months_ago = pd.Timestamp.today() - pd.DateOffset(months=6)
+    last_date = org_df.dropna(subset=["meeting_date"])["meeting_date"].max()
+
+    if pd.notna(last_date):
+        if last_date >= six_months_ago:
+            items.append(
+                rf"\item \textbf{{Active:}} most recent record {last_date.strftime('%Y-%m-%d')}"
+            )
+        else:
+            items.append(
+                rf"\item \textbf{{Stale:}} last record was {last_date.strftime('%Y-%m-%d')} "
+                r"— no data in 6+ months"
+            )
+
+    coverage = _body_coverage(org_df)
+    if not coverage.empty:
+        inactive = coverage[coverage["last_12mo"] == 0]
+        if not inactive.empty:
+            names = ", ".join(
+                _tex_escape(str(b)) for b in inactive["body_name"].head(3)
+            )
+            suffix = "…" if len(inactive) > 3 else ""
+            label = "body" if len(inactive) == 1 else "bodies"
+            items.append(
+                rf"\item \textbf{{Coverage gap:}} {len(inactive)} {label} with no records "
+                rf"in the last 12 months: {names}{suffix}"
+            )
+        no_minutes = coverage[coverage["has_minutes"] == "–"]
+        if not no_minutes.empty and len(no_minutes) < len(coverage):
+            names = ", ".join(
+                _tex_escape(str(b)) for b in no_minutes["body_name"].head(3)
+            )
+            suffix = "…" if len(no_minutes) > 3 else ""
+            items.append(
+                rf"\item \textbf{{No minutes:}} {names}{suffix}"
+            )
+
+    topics = _topic_signals(org_df)
+    if not topics.empty:
+        top = ", ".join(
+            _tex_escape(r["topic"]) + rf" ({int(r['records'])})"
+            for _, r in topics.head(5).iterrows()
+        )
+        items.append(rf"\item \textbf{{Topics detected:}} {top}")
+
+    if not items:
+        items.append(r"\item No notable signals detected.")
+    return items
+
+
 # ── LaTeX ─────────────────────────────────────────────────────────────────────
 
 def _tex_escape(s: str) -> str:
@@ -213,29 +304,20 @@ def generate_latex(
     slug: str, figs_dir: Path, output_tex: Path,
     since: str = None,
 ) -> None:
-    from tools.analyze import tag_frequencies, tfidf_notable, DC_TAGS
-
     place = org_df["place"].iloc[0] if len(org_df) else slug
     level = org_df["level"].iloc[0] if len(org_df) else ""
-    bodies = org_df["body_name"].nunique()
     total = len(org_df)
     dated = org_df["meeting_date"].notna().sum()
-
     first = org_df["meeting_date"].min()
     last = org_df["meeting_date"].max()
-
-    pc_records = org_df["tags"].apply(lambda t: "planning-commission" in t).sum()
-    dc_records = org_df["tags"].apply(lambda t: bool(set(t) & DC_TAGS)).sum()
-    extracted = org_df.get("has_extracted", pd.Series([False]*len(org_df))).sum() if "has_extracted" in org_df.columns else 0
+    bodies = org_df["body_name"].nunique()
     pdf_urls = org_df["url"].apply(lambda u: str(u or "").endswith(".pdf")).sum()
+    extracted = org_df["has_extracted"].sum() if "has_extracted" in org_df.columns else 0
 
     figs_rel = figs_dir.name
-    notable = tfidf_notable(org_df, n=10)
-
-    # Recent records
-    recent = org_df.dropna(subset=["meeting_date"]).sort_values(
-        "meeting_date", ascending=False
-    ).head(25)
+    coverage = _body_coverage(org_df)
+    topics = _topic_signals(org_df)
+    glance_items = _at_a_glance(org_df)
 
     lines = [
         r"\documentclass[11pt,letterpaper]{article}",
@@ -268,6 +350,7 @@ def generate_latex(
         r"\end{center}",
         r"\bigskip",
         "",
+        # ── Summary ──────────────────────────────────────────────────────────
         r"\section{Summary}",
         r"\begin{center}",
         r"\begin{tabular}{lr}",
@@ -276,21 +359,28 @@ def generate_latex(
         r"\midrule",
         rf"Total records & {total:,} \\",
         rf"Dated records & {dated:,} ({100*dated//total if total else 0}\%) \\",
-        rf"Date range & {first.strftime('%Y-%m-%d') if pd.notna(first) else '--'} -- {last.strftime('%Y-%m-%d') if pd.notna(last) else '--'} \\",
-        rf"Sub-bodies & {bodies} \\",
-        rf"Planning Commission records & {pc_records:,} \\",
-        rf"DC-related records & {dc_records} \\",
-        rf"PDF-accessible records & {pdf_urls:,} \\",
+        rf"Date range & {first.strftime('%Y-%m-%d') if pd.notna(first) else '--'}"
+        rf" -- {last.strftime('%Y-%m-%d') if pd.notna(last) else '--'} \\",
+        rf"Sub-bodies tracked & {bodies} \\",
+        rf"PDF-linked records & {pdf_urls:,} ({100*pdf_urls//total if total else 0}\%) \\",
         rf"PDF-extracted records & {extracted:,} \\",
         r"\bottomrule",
         r"\end{tabular}",
         r"\end{center}",
         "",
+        # ── At a Glance ───────────────────────────────────────────────────────
+        r"\section{At a Glance}",
+        r"\begin{itemize}",
+    ] + glance_items + [
+        r"\end{itemize}",
+        "",
+        # ── Activity Timeline ─────────────────────────────────────────────────
         r"\section{Activity Timeline}",
         r"\begin{center}",
         rf"\includegraphics[width=\textwidth]{{{figs_rel}/activity_timeline.png}}",
         r"\end{center}",
         "",
+        # ── Sub-bodies and Tag Profile ────────────────────────────────────────
         r"\section{Sub-bodies and Tag Profile}",
         r"\begin{center}",
         r"\begin{minipage}{0.46\textwidth}",
@@ -302,43 +392,56 @@ def generate_latex(
         r"\end{minipage}",
         r"\end{center}",
         "",
+        # ── Meeting Gaps ──────────────────────────────────────────────────────
         r"\section{Meeting Gaps}",
         r"\begin{center}",
         rf"\includegraphics[width=0.9\textwidth]{{{figs_rel}/meeting_gap.png}}",
         r"\end{center}",
         "",
-        r"\section{Recent Activity}",
-        r"\begin{longtable}{llp{3cm}p{7cm}}",
-        r"\toprule",
-        r"\textbf{Date} & \textbf{Type} & \textbf{Body} & \textbf{Title} \\",
-        r"\midrule",
-        r"\endhead",
     ]
 
-    for _, row in recent.iterrows():
-        date = row["meeting_date"].strftime("%Y-%m-%d") if pd.notna(row["meeting_date"]) else "--"
-        atype = str(row.get("asset_type", ""))
-        body = _tex_escape(str(row.get("body_name", ""))[:35])
-        title = _tex_escape(str(row.get("title", ""))[:75])
-        lines.append(rf"{date} & {atype} & {body} & {title} \\")
-
-    lines += [r"\bottomrule", r"\end{longtable}", ""]
-
-    if not notable.empty:
+    # ── Body Coverage Table ───────────────────────────────────────────────────
+    if not coverage.empty:
         lines += [
-            r"\section{Notable Records (TF-IDF)}",
+            r"\section{Body Coverage}",
             r"\begin{center}",
-            r"\begin{tabular}{llp{8cm}}",
+            r"\begin{tabular}{lrrrcc}",
             r"\toprule",
-            r"\textbf{Date} & \textbf{Type} & \textbf{Title} \\",
+            r"\textbf{Body} & \textbf{Records} & \textbf{Last 12mo} & \textbf{Last meeting} & \textbf{Agenda} & \textbf{Minutes} \\",
             r"\midrule",
         ]
-        for _, row in notable.iterrows():
-            date = row["meeting_date"].strftime("%Y-%m-%d") if pd.notna(row["meeting_date"]) else "--"
-            atype = str(row.get("asset_type", ""))
-            title = _tex_escape(str(row.get("title", ""))[:85])
-            lines.append(rf"{date} & {atype} & {title} \\")
+        for _, row in coverage.iterrows():
+            body = _tex_escape(str(row["body_name"])[:45])
+            last = row["last_date"].strftime("%Y-%m-%d") if pd.notna(row["last_date"]) else "--"
+            rec_12 = int(row["last_12mo"])
+            # Highlight inactive bodies
+            rec_12_str = rf"\textcolor{{red}}{{{rec_12}}}" if rec_12 == 0 else str(rec_12)
+            lines.append(
+                rf"{body} & {int(row['total']):,} & {rec_12_str} & {last} & {row['has_agenda']} & {row['has_minutes']} \\"
+            )
         lines += [r"\bottomrule", r"\end{tabular}", r"\end{center}", ""]
+
+    # ── Topic Signals ─────────────────────────────────────────────────────────
+    if not topics.empty:
+        lines += [
+            r"\section{Topic Signals}",
+            r"\begin{center}",
+            r"\begin{tabular}{lrl}",
+            r"\toprule",
+            r"\textbf{Topic} & \textbf{Records} & \textbf{Last seen} \\",
+            r"\midrule",
+        ]
+        for _, row in topics.iterrows():
+            topic = _tex_escape(str(row["topic"]))
+            last = row["last_seen"].strftime("%Y-%m-%d") if pd.notna(row["last_seen"]) else "--"
+            lines.append(rf"{topic} & {int(row['records'])} & {last} \\")
+        lines += [r"\bottomrule", r"\end{tabular}", r"\end{center}", ""]
+    else:
+        lines += [
+            r"\section{Topic Signals}",
+            r"\textit{No topic tags detected in this org's records.}",
+            "",
+        ]
 
     lines.append(r"\end{document}")
     output_tex.write_text("\n".join(lines))

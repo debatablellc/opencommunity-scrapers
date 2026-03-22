@@ -20,7 +20,6 @@
 
 \definecolor{ocblue}{RGB}{30,80,160}
 \definecolor{lightgray}{RGB}{245,245,245}
-\definecolor{codegray}{RGB}{100,100,100}
 
 \lstset{
   basicstyle=\ttfamily\small,
@@ -47,7 +46,7 @@
 % ──────────────────────────────────────────────────────────────────────────────
 \begin{center}
   {\LARGE\bfseries\color{ocblue} OpenCommunity Project}\\[6pt]
-  {\large A Unified, Normalized Data Feed for Local Government Records}\\[4pt]
+  {\large Local Government Records as Queryable Data}\\[4pt]
   {\small \href{https://opencommunityproject.org}{opencommunityproject.org} \quad
    \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}}\\[2pt]
   {\small Version 1.2 \quad March 2026 \quad MIT License}
@@ -56,28 +55,107 @@
 \bigskip
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{What Is OpenCommunity?}
+\section{What gets decided in public, unseen}
 
-OpenCommunity is an open-source pipeline that collects agendas, minutes, packets, and public notices from local government bodies — county boards, city commissions, townships, school districts — normalizes them into a single consistent schema, and exports the result to DuckDB and Parquet for data analysis.
+Every week in West Michigan, planning commissions vote on special use permits. Township boards negotiate tax abatements. Zoning Boards of Appeals hear variance requests. The full record --- case numbers, applicant names, vote counts, who spoke in opposition and what they said --- is required by law to be public. Almost none of it is read by the people it affects.
 
-The goal is simple: \textbf{every local government meeting record, in one place, in one format, with one license (MIT)}.
+The reason is structural, not intentional. Public records are scattered across dozens of incompatible municipal websites: CivicEngage portals, PrimeGov calendars, BoardDocs repositories, Ameriscan document vaults, Revize CMSes, static HTML pages. Each has a different structure, different search interface, different notification system. Residents who want to track what's happening across more than one body face a choice: invest hours every week in manual monitoring, or miss most of what's happening.
 
-Local governments are legally required to hold public meetings and publish their records. In practice, those records are scattered across hundreds of incompatible CMSes — CivicEngage, PrimeGov, BoardDocs, Ameriscan Documents-on-Demand, Revize, and dozens of custom sites. OpenCommunity bridges that gap.
+OpenCommunity closes that gap. It collects agendas, minutes, packets, and public notices from county boards, city commissions, townships, and school districts --- normalizes them into a single queryable schema --- and exports to DuckDB and Parquet. What previously required visiting 23 different websites becomes a SQL query.
 
-\subsection{Who is this for?}
-
-\begin{itemize}[leftmargin=2em]
-  \item \textbf{Researchers and journalists} — query 13,000+ meeting records with SQL; find patterns across bodies and time
-  \item \textbf{Civic technologists} — build applications on a stable, documented schema without scraping infrastructure
-  \item \textbf{Local governments} — reference implementation for open data publication
-  \item \textbf{Residents} — understand what's being decided in their township before the vote
-  \item \textbf{Data scientists} — Parquet-native output works directly with Pandas, Polars, DuckDB, Spark
-\end{itemize}
+This is not a West Michigan problem. It is the national condition of local government transparency: public in theory, invisible in practice. OpenCommunity is designed to be the layer that makes it accessible.
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{Current Coverage — Michigan}
+\section{What the data surfaces}
 
-Version 1.2 covers Kent and Barry County, Michigan.
+In March 2026, OpenCommunity flagged Grandville Planning Commission actively drafting a data center zoning ordinance amendment --- surfaced automatically from a meeting packet posted to a municipal site, without anyone knowing to look for it. A single query across all 23 covered bodies showed three other townships had mentioned data centers or moratoriums in agenda titles in the same 90-day window. Two had already voted.
+
+Without this pipeline, finding the same information would require someone to already know to check, visiting each municipal site individually, hoping documents were posted and searchable, and recognizing the pattern only after the fact. The kind of cross-body signal that shows a regional issue in motion would simply be invisible.
+
+After PDF extraction, the data goes deeper: planning case numbers with applicant names, addresses, and parcel IDs; vote records with mover and seconder; named public commenters and the concerns they raised; the exact motion language and how it resolved. This is the primary source record of local governance, structured and queryable.
+
+The value grows with scale and time. A single body's records answer narrow questions. All 23 bodies together answer regional ones: which townships approved similar applications, which negotiated conditions, which denied, which haven't discussed the issue at all. The same corpus over multiple years shows whether meeting activity is growing or shrinking, whether minutes are consistently published, whether public engagement is increasing around specific issues.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Three layers: local, state, global}
+
+The local record is the most specific --- it names names, records votes, and documents exactly what was decided. But a local vote gains its full meaning only in context. Two companion data sources provide that context.
+
+\subsection{OpenStates --- what Lansing is doing}
+
+\href{https://openstates.org/}{OpenStates} tracks every bill, amendment, and floor vote in state legislatures. For a West Michigan township navigating a data center permit, the Lansing layer matters directly:
+
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item \textbf{PA 198 Industrial Facilities Exemption} --- the statute under which data centers routinely request personal property tax abatements for up to 12 years, reducing what the township and its school district collect annually. OpenStates tracks every amendment to this law and every legislator who voted on it.
+  \item \textbf{Zoning preemption} --- any bill that would limit townships' authority to regulate data center locations through zoning and special use permits would appear in the OpenStates layer before it changes local authority. Several such proposals have been introduced nationally; Michigan has not yet passed one.
+  \item \textbf{Michigan Strategic Fund and MEDC incentives} --- state economic development subsidies can stack on top of local abatements. The full subsidy picture --- what a developer is actually receiving from all levels of government --- requires both layers.
+\end{itemize}
+
+The question ``what is this township actually authorized to negotiate?'' is answered in Lansing, not in the township hall. The local record and the state record are the same conversation at different levels.
+
+\subsection{GDELT --- what has already happened elsewhere}
+
+The \href{https://www.gdeltproject.org/}{GDELT Project} monitors news in 100+ languages across 65 countries. For questions that have already been settled elsewhere, the global layer turns local decisions into empirical ones --- there is evidence in the record, not just projection.
+
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item \textbf{Ireland} approved hyperscale data centers without adequate grid planning standards. By 2023, they consumed roughly 20\% of national electricity. Grid operator EirGrid paused new connections in the Dublin region. Communities that approved facilities a decade earlier are now experiencing constraints and rate pressure that weren't modeled in the original approvals.
+  \item \textbf{Amsterdam} imposed a moratorium on new data centers in 2019 and has extended it multiple times. The city found that job creation projections were consistently overstated relative to actual land use, water consumption, and grid impact.
+  \item \textbf{Northern Virginia}, home to the world's largest data center concentration, required billions in grid upgrades --- costs distributed across all Dominion Energy ratepayers in Virginia, including those in counties that host no facilities.
+  \item \textbf{Singapore} used a three-year moratorium (2019--2022) to develop mandatory efficiency and disclosure standards that now govern all new approvals.
+\end{itemize}
+
+These are not arguments against data centers. They are the empirical record of outcomes when communities approve without adequate standards, and outcomes when they take time to develop standards first. A planning commissioner in West Michigan in 2026 can look at what Dublin approved in 2014 and ask whether the same commitments proved adequate. The precedent exists. GDELT makes it searchable.
+
+\subsection{opencommunity-scrapers --- what your township is deciding}
+
+This is where permits are granted or denied. The local layer shows which bodies have received data center applications, what conditions were attached, how officials voted, what residents said on the record, and which townships have considered or enacted moratoriums. Connected to the state and global layers through the same policy questions, the full picture becomes visible: local decision, state policy context, global precedent.
+
+\textbf{opencommunityproject.org} brings all three layers together in a single interface, organized by where you live.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Pipeline}
+
+\subsection{Step 1: Scrape}
+
+\texttt{run.py} reads the registry, instantiates platform scrapers, and writes per-org JSON to \texttt{output/mi/\{level\}/\{org\_slug\}/meetings.json}.
+
+Each record contains: \texttt{org\_slug}, \texttt{body\_name}, \texttt{place}, \texttt{state}, \texttt{level}, \texttt{asset\_type}, \texttt{meeting\_date}, \texttt{title}, \texttt{url}, \texttt{source\_url}, \texttt{scraped\_at}, \texttt{tags[]}.
+
+Tags are applied at scrape time from document titles and body names. The vocabulary covers body types (\texttt{planning-commission}, \texttt{zba}, \texttt{township-board}, \texttt{school-board}) and subject matter (\texttt{data-center}, \texttt{moratorium}, \texttt{zoning}, \texttt{tax-abatement}, \texttt{housing}, \texttt{budget}, \texttt{public-safety}).
+
+\subsection{Step 2: PDF extraction}
+
+For accessible PDFs (direct URLs, no authentication required), a second pass extracts structured content and adds an \texttt{extracted} field:
+
+\begin{itemize}[leftmargin=2em, itemsep=2pt]
+  \item \textbf{cases} --- planning/zoning case records: case number, applicant, address, parcel, requested action, topic tags
+  \item \textbf{vote\_records} --- mover, seconder, yeas, nays, result
+  \item \textbf{public\_comments} --- named commenters with address and topic summary
+  \item \textbf{agenda\_items} --- numbered items with section context
+\end{itemize}
+
+Topic tags from cases and agenda items are promoted to record-level \texttt{tags[]} for filtering. A data center special use application becomes findable at the query level without reading every document.
+
+\subsection{Step 3: Export}
+
+Exports to \texttt{opencommunity.duckdb} with pre-built views and to \texttt{opencommunity.parquet} for Pandas, Polars, Spark, and other analytics tools. Pre-built views:
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+\textbf{View} & \textbf{Contents} \\
+\midrule
+\texttt{planning\_records} & Records tagged \texttt{planning-commission} or \texttt{zba} \\
+\texttt{dc\_activity}      & Records tagged \texttt{data-center}, \texttt{moratorium}, \texttt{tax-abatement}, or \texttt{energy} \\
+\texttt{extracted\_records} & Records with PDF content extracted \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Current coverage}
+
+Version 1.2 covers 23 government bodies across Kent and Barry County, Michigan --- 13,000+ records and 140+ sub-bodies.
 
 \begin{center}
 \begin{tabular}{llrr}
@@ -94,7 +172,7 @@ Barry County  &  7 & $\approx$3,000  &  30+ \\
 
 \subsection{Platform support}
 
-The scrapers are parameterized by platform, not by specific body. Any government that uses one of these systems can be added by editing a single YAML registry file:
+The scrapers are parameterized by platform, not by specific body. Any government using one of these systems can be added with a 6-line YAML entry --- no code change:
 
 \begin{center}
 \begin{tabular}{ll}
@@ -107,145 +185,13 @@ BoardDocs            & School boards, county commissions \\
 BoardBook            & School boards \\
 Ameriscan Documents-on-Demand & Michigan townships, smaller cities \\
 Revize CMS           & Cities and townships \\
-MuniCMS              & Townships (Cascade) \\
-WordPress / Static   & Small townships (Hastings) \\
+MuniCMS              & Townships \\
+WordPress / Static   & Small townships \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Adding a new body that uses a supported platform requires a 6-line YAML entry. No code change.
-
-% ──────────────────────────────────────────────────────────────────────────────
-\section{The Three Pipeline Steps}
-
-\subsection{Step 1: Scrape}
-
-\texttt{run.py} reads \texttt{registry/michigan.yaml}, instantiates platform or direct scrapers, and writes per-org JSON:
-
-\begin{lstlisting}
-python run.py --segment-dir output/mi
-\end{lstlisting}
-
-Output: \texttt{output/mi/\{level\}/\{org\_slug\}/meetings.json} for each body.
-
-Each record contains: \texttt{org\_slug}, \texttt{body\_name}, \texttt{place}, \texttt{state}, \texttt{level}, \texttt{asset\_type}, \texttt{meeting\_date}, \texttt{title}, \texttt{url}, \texttt{source\_url}, \texttt{scraped\_at}, \texttt{tags[]}.
-
-Tags are applied at scrape time from title and body name using \texttt{normalize/tagger.py}. Tag vocabulary covers 20+ topics including body type (\texttt{planning-commission}, \texttt{zba}, \texttt{township-board}) and subject matter (\texttt{data-center}, \texttt{moratorium}, \texttt{zoning}, \texttt{tax-abatement}).
-
-\subsection{Step 2: PDF Extraction}
-
-For accessible PDFs (those served from direct URLs without authentication), a second pass extracts structured content:
-
-\begin{lstlisting}
-python -m extract.pdf_extract --segment-dir output/mi
-\end{lstlisting}
-
-This adds an \texttt{extracted} field to each enriched record containing:
-\begin{itemize}[leftmargin=2em, itemsep=2pt]
-  \item \textbf{cases} — planning/zoning case records: case number, applicant, address, parcel, requested action, topic tags
-  \item \textbf{vote\_records} — mover, seconder, yeas, nays, result
-  \item \textbf{public\_comments} — named commenters with address and topic summary
-  \item \textbf{attendees} — officials present at the meeting
-  \item \textbf{agenda\_items} — numbered items with section context
-\end{itemize}
-
-Topic tags from cases and agenda items are promoted to record-level \texttt{tags[]} for filtering.
-
-\subsection{Step 3: Export}
-
-\begin{lstlisting}
-python -m tools.export --segment-dir output/mi --output output/opencommunity --format both
-\end{lstlisting}
-
-Produces:
-\begin{itemize}[leftmargin=2em, itemsep=2pt]
-  \item \texttt{opencommunity.duckdb} — queryable database with pre-built views
-  \item \texttt{opencommunity.parquet} — columnar file for Pandas, Polars, Spark, etc.
-\end{itemize}
-
-% ──────────────────────────────────────────────────────────────────────────────
-\section{Running with Docker}
-
-The entire pipeline (scrape → extract → export) runs in a single Docker container:
-
-\begin{lstlisting}
-docker build -t opencommunity-scrapers:latest .
-docker run --rm \
-  -v $(pwd)/output:/output \
-  opencommunity-scrapers:latest
-\end{lstlisting}
-
-Environment variables control scope:
-
-\begin{center}
-\begin{tabular}{lll}
-\toprule
-\textbf{Variable} & \textbf{Default} & \textbf{Purpose} \\
-\midrule
-\texttt{SCRAPE\_SLUG}    & (all)        & Run a single org \\
-\texttt{SCRAPE\_PLACE}   & (all)        & Run a single county or city \\
-\texttt{SCRAPE\_START}   & 90 days ago  & Start date for records \\
-\texttt{SCRAPE\_END}     & today        & End date \\
-\texttt{EXTRACT\_PDFS}   & true         & Enable/disable PDF extraction \\
-\texttt{EXTRACT\_MAX}    & 200          & Max PDFs to extract per org \\
-\texttt{EXPORT\_FORMAT}  & both         & \texttt{duckdb} | \texttt{parquet} | \texttt{both} | \texttt{none} \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-\subsection{Docker Compose}
-
-\begin{lstlisting}
-docker compose run --rm scraper
-\end{lstlisting}
-
-Edit \texttt{docker-compose.yml} to configure scope, dates, and export format without rebuilding.
-
-% ──────────────────────────────────────────────────────────────────────────────
-\section{Querying the Output}
-
-After export, the DuckDB file is queryable with any DuckDB client. Three views are pre-created:
-
-\begin{center}
-\begin{tabular}{ll}
-\toprule
-\textbf{View} & \textbf{Contents} \\
-\midrule
-\texttt{planning\_records} & Records tagged \texttt{planning-commission} or \texttt{zba} \\
-\texttt{dc\_activity}      & Records tagged \texttt{data-center}, \texttt{moratorium}, \texttt{tax-abatement}, or \texttt{energy} \\
-\texttt{extracted\_records} & Records with PDF content extracted \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-\begin{lstlisting}
--- Bodies with data center agenda items
-SELECT body_name, meeting_date, title
-FROM dc_activity ORDER BY meeting_date DESC;
-
--- Planning records by org
-SELECT org_slug, COUNT(*) n
-FROM planning_records GROUP BY 1 ORDER BY 2 DESC;
-
--- Tag frequency across all records
-SELECT UNNEST(tags) AS tag, COUNT(*) n
-FROM meetings GROUP BY 1 ORDER BY 2 DESC;
-\end{lstlisting}
-
-% ──────────────────────────────────────────────────────────────────────────────
-\section{The Data Center Use Case}
-
-The immediate focus for West Michigan is tracking AI data center proposals through local government channels. Over the past two years, hyperscale facilities have been proposed across Kent County townships — the same global pattern appearing in Ireland, the Netherlands, and Northern Virginia.
-
-OpenCommunity surfaces the local record: which Planning Commissions have received applications, which townships have discussed moratoriums, how officials voted, and what residents said at public hearings.
-
-\begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item \textbf{Scrape time detection:} \texttt{data-center}, \texttt{moratorium}, \texttt{tax-abatement}, \texttt{energy} tags applied when keywords appear in meeting titles or body names
-  \item \textbf{Extraction time detection:} Planning case records flagged when applicant names or requested actions mention computing facilities; agenda items flagged for ``Data Centers Amendment Discussion'' and similar
-  \item \textbf{Report tool:} \texttt{python -m tools.datacenter\_report --segment-dir output/mi}
-\end{itemize}
-
-In March 2026, OpenCommunity detected Grandville Planning Commission's active work on a data center zoning ordinance amendment — surfaced automatically from an agenda packet that previously would have required manual review of every planning commission meeting across 23 bodies.
+The same platform support that covers Kent County covers CivicEngage municipalities in Wisconsin, Ohio, and Indiana. Only the registry file is state-specific.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Roadmap}
@@ -253,20 +199,19 @@ In March 2026, OpenCommunity detected Grandville Planning Commission's active wo
 \subsection{Near-term (V1.x)}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
   \item[$\square$] Thrillshare platform scraper (adds Hastings Area Schools and other Apptegy sites)
-  \item[$\square$] Officials layer connection — link extracted vote records to named commissioners
+  \item[$\square$] Officials layer --- link extracted vote records to named commissioners across time
   \item[$\square$] Automated scheduling (GitHub Actions workflow for weekly runs)
   \item[$\square$] Expand Kent County township coverage (Vergennes, Solon, Oakfield, Sparta, Nelson)
 \end{itemize}
 
-\subsection{V2 — Multi-state}
+\subsection{V2 --- Multi-state}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
   \item[$\square$] State-agnostic registry structure (add \texttt{state} key to YAML)
   \item[$\square$] Legistar platform scraper (used by Chicago, Seattle, and 300+ cities)
-  \item[$\square$] Granicus/iLegislate platform support
-  \item[$\square$] Wisconsin, Ohio, Indiana coverage (same CivicEngage/BoardDocs platforms)
+  \item[$\square$] Wisconsin, Ohio, Indiana coverage (same platforms, new registries)
 \end{itemize}
 
-\subsection{V3 — Enrichment}
+\subsection{V3 --- Enrichment}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
   \item[$\square$] OCR fallback for image-based PDFs (scanned minutes)
   \item[$\square$] LLM-assisted case and topic extraction for unstructured documents
@@ -276,12 +221,12 @@ In March 2026, OpenCommunity detected Grandville Planning Commission's active wo
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Contributing}
 
-OpenCommunity grows by community contribution. The platform scrapers are generic — CivicEngage, BoardDocs, and PrimeGov support is already built. Adding a new community is a YAML entry.
+OpenCommunity grows by contribution. The hard infrastructure --- platform scrapers for CivicEngage, BoardDocs, PrimeGov, and five other systems --- is already built. Adding a new community is a YAML entry. Adding a new state is a new registry file.
 
-\textbf{Ways to help:}
+\textbf{Where help is most needed:}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item Add a missing Michigan township to \texttt{registry/michigan.yaml}
-  \item Build the Thrillshare platform scraper (API endpoint is documented in \texttt{CONTRIBUTING.md})
+  \item Add missing Michigan townships to \texttt{registry/michigan.yaml}
+  \item Build the Thrillshare platform scraper (API endpoint documented in \texttt{CONTRIBUTING.md})
   \item Improve data center keyword detection in \texttt{normalize/tagger.py}
   \item Write the first \texttt{registry/wisconsin.yaml} or \texttt{registry/ohio.yaml}
   \item Connect extracted vote records to the officials seed layer

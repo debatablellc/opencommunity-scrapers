@@ -1,8 +1,10 @@
-# OpenCommunity Project
+# OpenCommunity
 
-**A unified, normalized data feed for local government meeting records.**
+In March 2026, OpenCommunity flagged Grandville Planning Commission actively drafting a data center zoning amendment — surfaced automatically from a meeting packet, without anyone knowing to look for it. A query across all 23 covered bodies showed three other townships had mentioned data centers or moratoriums in the previous 90 days. Two had already voted.
 
-opencommunity-scrapers collects agendas, minutes, packets, and public notices from county boards, city commissions, townships, and school districts — normalizes everything into a single JSON schema — and exports to DuckDB and Parquet for data analysis.
+This is what local government transparency looks like when the data is actually accessible.
+
+OpenCommunity collects agendas, minutes, packets, and public notices from county boards, city commissions, townships, and school districts — normalizes everything into a single schema — and exports to DuckDB and Parquet. 13,000+ records across 23 Michigan governments, queryable in seconds.
 
 **Website:** [opencommunityproject.org](https://opencommunityproject.org)
 **GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
@@ -10,18 +12,20 @@ opencommunity-scrapers collects agendas, minutes, packets, and public notices fr
 
 ---
 
-## What this is
+## What this data can tell you
 
-Local governments publish consequential decisions — rezonings, permit applications, tax abatements, votes — across hundreds of municipal websites in incompatible formats. Most are buried behind different CMSes, PDF portals, and agenda systems.
+Local governments make the decisions that shape where people live — who gets a rezoning, what tax breaks a developer receives, whether a data center can be built near a school. The records are public. They're posted online. Most of them go unread, because tracking 23 different bodies across 23 different CMSes is work nobody has time for.
 
-OpenCommunity scrapers these sources and produces:
+With the full corpus queryable:
 
-- **A normalized JSON record** for every meeting document: agenda, minutes, packet, notice
-- **Structured tags** applied at scrape time: body type, topic keywords, asset type
-- **PDF content extraction**: planning/zoning cases, vote records, public comments extracted from document text
-- **DuckDB + Parquet export** for data analysis — query 13,000+ records with SQL in seconds
+- Which townships discussed moratoriums in the same quarter a large operator filed for permits
+- Bodies that haven't posted minutes in six months — a transparency gap visible only when you can see all of them at once
+- How planning commissions vote by body over time, once vote records are extracted from PDFs
+- Every record mentioning a specific applicant name, parcel, or case number across all jurisdictions
 
-The output schema is stable and designed to be the same whether the source is a Michigan township using Ameriscan Documents-on-Demand or a California city using Legistar.
+After PDF extraction, you're querying the primary source — case numbers, applicant names, vote records with mover and seconder, public comment text by named speaker.
+
+This is the local layer. Paired with [OpenStates](https://openstates.org/) (state legislation — PA 198 tax abatements, zoning preemption bills) and [GDELT](https://www.gdeltproject.org/) (global news — what happened in Ireland and the Netherlands when they approved the same facilities a decade ago), it becomes a full vertical slice through a policy question: what is this community actually deciding, in what context, with what precedent?
 
 ---
 
@@ -66,7 +70,7 @@ The output schema is stable and designed to be the same whether the source is a 
 
 </details>
 
-**Platform support** (any body on these platforms can be added in minutes):
+**Platform support** — any body on these platforms can be added with a 6-line YAML entry:
 
 | Platform | Used by |
 |---|---|
@@ -96,14 +100,13 @@ python run.py --slug ada-township-mi --segment-dir output/mi
 # Run a county
 python run.py --place "Kent County" --segment-dir output/mi
 
-# Run with a full date range (first-time historical pull)
+# Historical pull
 python run.py --start 2020-01-01 --segment-dir output/mi
 ```
 
 ### Docker (zero setup)
 
 ```bash
-# Build
 docker build -t opencommunity-scrapers:latest .
 
 # Run everything: scrape → extract PDFs → export DuckDB + Parquet
@@ -111,30 +114,15 @@ docker run --rm \
   -v $(pwd)/output:/output \
   opencommunity-scrapers:latest
 
-# Single body
-docker run --rm \
-  -v $(pwd)/output:/output \
-  -e SCRAPE_SLUG=ada-township-mi \
-  opencommunity-scrapers:latest
-
-# Single county
+# Scoped run
 docker run --rm \
   -v $(pwd)/output:/output \
   -e SCRAPE_PLACE="Barry County" \
-  opencommunity-scrapers:latest
-
-# Date range
-docker run --rm \
-  -v $(pwd)/output:/output \
   -e SCRAPE_START=2024-01-01 \
   opencommunity-scrapers:latest
-
-# Skip PDF extraction (faster, just meeting metadata)
-docker run --rm \
-  -v $(pwd)/output:/output \
-  -e EXTRACT_PDFS=false \
-  opencommunity-scrapers:latest
 ```
+
+Environment variables: `SCRAPE_SLUG`, `SCRAPE_PLACE`, `SCRAPE_START`, `SCRAPE_END`, `EXTRACT_PDFS`, `EXTRACT_MAX`, `EXPORT_FORMAT`.
 
 ### Docker Compose (recommended for local dev)
 
@@ -142,13 +130,11 @@ docker run --rm \
 docker compose run --rm scraper
 ```
 
-Edit `docker-compose.yml` to set `SCRAPE_PLACE`, `SCRAPE_SLUG`, or date ranges without rebuilding.
+Edit `docker-compose.yml` to set scope, dates, and export format without rebuilding.
 
 ---
 
 ## Outputs
-
-Every run produces three output types:
 
 ### 1. Per-org segmented JSON
 
@@ -158,10 +144,7 @@ output/mi/
   city/grand-rapids-mi/meetings.json
   township/ada-township-mi/meetings.json
   school/forest-hills-public-schools-mi/meetings.json
-  ...
 ```
-
-Each `meetings.json` is a list of records conforming to the output schema below.
 
 ### 2. DuckDB database
 
@@ -169,25 +152,20 @@ Each `meetings.json` is a list of records conforming to the output schema below.
 output/opencommunity.duckdb
 ```
 
-Query with `duckdb` CLI or any DuckDB client. Pre-built views:
+Pre-built views:
 
 ```sql
 -- All planning commission records
 SELECT body_name, meeting_date, title FROM planning_records ORDER BY meeting_date DESC;
 
--- Data center activity (after PDF extraction)
+-- Data center activity
 SELECT body_name, meeting_date, title FROM dc_activity ORDER BY meeting_date DESC;
 
 -- Records with extracted PDF content
 SELECT body_name, COUNT(*) FROM extracted_records GROUP BY 1;
 
--- Tag frequency
-SELECT tag, COUNT(*) AS n FROM (SELECT UNNEST(tags) AS tag FROM meetings) GROUP BY 1 ORDER BY 2 DESC;
-
--- Planning commission records by org
-SELECT org_slug, COUNT(*) FROM meetings
-WHERE list_contains(tags, 'planning-commission')
-GROUP BY 1 ORDER BY 2 DESC;
+-- Tag frequency across all records
+SELECT UNNEST(tags) AS tag, COUNT(*) AS n FROM meetings GROUP BY 1 ORDER BY 2 DESC;
 ```
 
 ### 3. Parquet file
@@ -196,19 +174,7 @@ GROUP BY 1 ORDER BY 2 DESC;
 output/opencommunity.parquet
 ```
 
-Works directly with Pandas, Polars, DuckDB, Spark, or any analytics tool:
-
-```python
-import pandas as pd
-df = pd.read_parquet("output/opencommunity.parquet")
-print(df[df["tags"].apply(lambda t: "planning-commission" in t)])
-```
-
-```python
-import polars as pl
-df = pl.read_parquet("output/opencommunity.parquet")
-df.filter(pl.col("tags").list.contains("data-center"))
-```
+Works with Pandas, Polars, DuckDB, Spark, or any analytics tool.
 
 ---
 
@@ -254,9 +220,6 @@ After PDF extraction, records gain an `extracted` field:
     ],
     "public_comments": [
       { "name": "Jane Resident", "address": "123 Main St", "topic": "expressed concerns about noise and water use" }
-    ],
-    "agenda_items": [
-      { "section": "New Business", "number": "2", "item": "Data Centers Amendment Discussion" }
     ]
   }
 }
@@ -268,10 +231,9 @@ See `normalize/tagger.py` for the full tag vocabulary.
 
 ## PDF extraction
 
-Most meeting records link to PDFs. For accessible PDFs (those not behind authentication or JavaScript rendering), the extraction pipeline parses document text and adds structured content to each record:
+For accessible PDFs (served from direct URLs without authentication), a second pass extracts structured content:
 
 ```bash
-# Run after scraping
 python -m extract.pdf_extract --segment-dir output/mi
 
 # Single org
@@ -280,8 +242,6 @@ python -m extract.pdf_extract --input output/mi/township/ada-township-mi/meeting
 # Test a single URL
 python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type minutes
 ```
-
-**PDF accessibility by platform:**
 
 | Platform | PDF accessible | Notes |
 |---|---|---|
@@ -298,27 +258,17 @@ python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type
 
 ## Data center tracking
 
-The pipeline has first-class support for tracking data center activity in local government records. This is the current focus for West Michigan — hyperscale AI data centers are being proposed across Kent County townships, with the same global pattern appearing in Ireland, the Netherlands, Northern Virginia, and Singapore.
+The pipeline has first-class support for tracking data center activity through local government channels. West Michigan is seeing the same pattern — hyperscale AI facilities proposed in rapid succession, in townships whose zoning ordinances predate the technology — that Ireland, the Netherlands, and Northern Virginia worked through a decade ago, often without adequate standards in place before approvals were granted.
 
-**At scrape time** (from document titles and body names):
-- `data-center` — agendas mentioning data centers, server farms, hyperscale computing
-- `moratorium` — discussions of temporary permit pauses
-- `tax-abatement` — PA 198 Industrial Facilities Exemptions, MEGA credits
-- `energy` — megawatt-scale discussions, substation upgrades
+Tags applied at scrape time from document titles: `data-center`, `moratorium`, `tax-abatement`, `energy`.
 
-**After PDF extraction** (from document text):
-- Planning case numbers: applicant, address, parcel, requested action
-- Case topics tagged: `data-center`, `rezoning`, `special-use`, `site-plan`, `variance`
-- Vote records with mover/seconder and result
-- Public comment text from named speakers
-
-**Generate a report:**
+After extraction: planning case numbers, applicant names, parcel addresses, vote records, public comment text.
 
 ```bash
 # All DC activity
 python -m tools.datacenter_report --segment-dir output/mi
 
-# Recent only
+# Since a date
 python -m tools.datacenter_report --segment-dir output/mi --since 2024-01-01
 
 # Moratoriums only
@@ -326,17 +276,48 @@ python -m tools.datacenter_report --segment-dir output/mi --tag moratorium
 
 # Machine-readable JSON
 python -m tools.datacenter_report --segment-dir output/mi --format json
+```
 
-# Query via DuckDB after export
-duckdb output/opencommunity.duckdb \
-  "SELECT body_name, meeting_date, title FROM dc_activity ORDER BY meeting_date DESC"
+See [`docs/data-center-context.md`](docs/data-center-context.md) for the policy context: costs, benefits, questions every community should be asking, and how the local/state/global layers connect.
+
+---
+
+## Analysis examples
+
+```sql
+-- Bodies with data center agenda items, most recent first
+SELECT DISTINCT body_name, meeting_date, title
+FROM dc_activity ORDER BY meeting_date DESC;
+
+-- Planning commission votes by body and result
+SELECT body_name, result, COUNT(*) n
+FROM (
+  SELECT body_name, json_extract_string(v, '$.result') AS result
+  FROM (
+    SELECT body_name, UNNEST(json_extract(vote_records, '$[*]')) AS v
+    FROM extracted_records WHERE vote_records IS NOT NULL
+  )
+)
+GROUP BY 1, 2 ORDER BY 1, 3 DESC;
+
+-- What co-occurs with 'data-center' in tags?
+SELECT co_tag, COUNT(*) n
+FROM (SELECT UNNEST(tags) AS co_tag FROM meetings WHERE list_contains(tags, 'data-center'))
+GROUP BY 1 ORDER BY 2 DESC;
+
+-- Bodies that haven't posted minutes in 6+ months
+SELECT org_slug, MAX(meeting_date) last_minutes
+FROM meetings WHERE list_contains(tags, 'minutes')
+GROUP BY 1
+HAVING last_minutes < CURRENT_DATE - INTERVAL 6 MONTHS
+ORDER BY last_minutes;
 ```
 
 ---
 
 ## Adding a body
 
-**If it's on a supported platform**, add an entry to `registry/michigan.yaml`:
+**Supported platform** — add to `registry/michigan.yaml`:
 
 ```yaml
 - name: "Vergennes Charter Township Board"
@@ -348,7 +329,7 @@ duckdb output/opencommunity.duckdb \
   priority: 2
 ```
 
-**If it's a custom site**, write a scraper in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`. See `scrapers/direct/hastings_township.py` for the simplest example.
+**Custom site** — write a scraper in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`. See `scrapers/direct/hastings_township.py` for the simplest example.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
@@ -356,69 +337,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
 ## Scheduled runs
 
-### cron
-
 ```bash
-# Every Monday at 6am — scrape + extract + export
-0 6 * * 1 cd /opt/opencommunity-scrapers && python run.py --start $(date -d '14 days ago' +%Y-%m-%d) --segment-dir output/mi && python -m extract.pdf_extract --segment-dir output/mi && python -m tools.export --segment-dir output/mi --output output/opencommunity --format both
-```
-
-### Docker cron
-
-```bash
-# Build once
-docker build -t opencommunity-scrapers:latest .
-
-# Run weekly (add to system crontab or use your scheduler)
-0 6 * * 1 docker run --rm \
-  -v /data/opencommunity:/output \
-  -e SCRAPE_START=$(date -d '14 days ago' +%Y-%m-%d) \
-  opencommunity-scrapers:latest
-```
-
----
-
-## Analysis examples
-
-After running the full pipeline, the DuckDB file enables fast SQL analysis:
-
-```bash
-# Open interactive DuckDB shell
-duckdb output/opencommunity.duckdb
-
-# Record counts by body
-SELECT org_slug, COUNT(*) n FROM meetings GROUP BY 1 ORDER BY 2 DESC;
-
-# All planning commission records since 2024
-SELECT body_name, meeting_date, title
-FROM planning_records
-WHERE meeting_date >= '2024-01-01'
-ORDER BY meeting_date DESC;
-
-# How many records have been PDF-extracted?
-SELECT org_slug, COUNT(*) extracted
-FROM extracted_records GROUP BY 1 ORDER BY 2 DESC;
-
-# Bodies with data center activity
-SELECT DISTINCT body_name, meeting_date, title
-FROM dc_activity
-ORDER BY meeting_date DESC;
-
-# Tag co-occurrence: what usually appears with 'data-center'?
-SELECT co_tag, COUNT(*) n
-FROM (SELECT UNNEST(tags) AS co_tag FROM meetings WHERE list_contains(tags, 'data-center'))
-GROUP BY 1 ORDER BY 2 DESC;
-
-# Voting patterns in extracted minutes
-SELECT body_name, result, COUNT(*) n
-FROM (
-  SELECT body_name, json_extract_string(v, '$.result') AS result
-  FROM (
-    SELECT body_name, UNNEST(json_extract(vote_records, '$[*]')) AS v
-    FROM extracted_records WHERE vote_records IS NOT NULL
-  )
-)
-GROUP BY 1, 2 ORDER BY 1, 3 DESC;
+# Weekly cron: scrape → extract → export
+0 6 * * 1 cd /opt/opencommunity-scrapers && \
+  python run.py --start $(date -d '14 days ago' +%Y-%m-%d) --segment-dir output/mi && \
+  python -m extract.pdf_extract --segment-dir output/mi && \
+  python -m tools.export --segment-dir output/mi --output output/opencommunity --format both
 ```
 
 ---
@@ -427,8 +351,8 @@ GROUP BY 1, 2 ORDER BY 1, 3 DESC;
 
 | Document | Contents |
 |---|---|
-| [`docs/data-center-context.md`](docs/data-center-context.md) | West Michigan AI data center debate: costs, benefits, community responses, how to engage |
-| [`docs/project-overview.pdf`](docs/project-overview.pdf) | What is OpenCommunity, why it matters, coverage and roadmap |
+| [`docs/data-center-context.md`](docs/data-center-context.md) | West Michigan data center debate: costs, benefits, community responses, local/state/global context |
+| [`docs/project-overview.pdf`](docs/project-overview.pdf) | What OpenCommunity is, why it matters, coverage and roadmap |
 | [`docs/technical-reference.pdf`](docs/technical-reference.pdf) | Output schema, tag vocabulary, PDF extraction, platform internals, DuckDB/Parquet export, CLI reference |
 | [`docs/contributor-guide.pdf`](docs/contributor-guide.pdf) | How to add a body, write a scraper, extend the tag vocabulary |
 
@@ -436,16 +360,15 @@ GROUP BY 1, 2 ORDER BY 1, 3 DESC;
 
 ## Contributing
 
-OpenCommunity grows by community contribution. Every township Planning Commission added is public infrastructure for the people who live there.
+OpenCommunity grows by contribution. The platform scrapers (CivicEngage, BoardDocs, PrimeGov) are already built — adding a new community is a YAML entry.
 
-We especially want help with:
-- **Adding Michigan townships** not yet covered (Vergennes, Solon, Oakfield, Sparta, Nelson, Assyria, etc.)
-- **Building the Thrillshare platform scraper** (needed for Hastings Area Schools and other Apptegy sites)
-- **Expanding to other states** — the platform scrapers (CivicEngage, BoardDocs, PrimeGov) work anywhere; only the registry entries are state-specific
-- **Improving keyword detection** for data center permit applications, tax abatements, moratoriums
-- **Connecting vote records to named officials** so votes can be attributed by person over time
+Areas where help is most needed:
+- **Michigan townships** not yet covered — Vergennes, Solon, Oakfield, Sparta, Nelson, Assyria, and others
+- **Thrillshare platform scraper** — adds Hastings Area Schools and other Apptegy sites
+- **State expansion** — the platform scrapers work anywhere; only the registry is state-specific
+- **Vote attribution** — connecting extracted vote records to named officials across time
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Issues and PRs welcome.
+Issues and PRs welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
