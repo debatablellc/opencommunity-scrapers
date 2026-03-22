@@ -46,7 +46,7 @@
 % ──────────────────────────────────────────────────────────────────────────────
 \begin{center}
   {\LARGE\bfseries\color{ocblue} OpenCommunity Project}\\[6pt]
-  {\large Local Government Records as Queryable Data}\\[4pt]
+  {\large Making local government records accessible}\\[4pt]
   {\small \href{https://opencommunityproject.org}{opencommunityproject.org} \quad
    \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}}\\[2pt]
   {\small Version 1.2 \quad March 2026 \quad MIT License}
@@ -55,107 +55,78 @@
 \bigskip
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{What gets decided in public, unseen}
+\section{The problem}
 
-Every week in West Michigan, planning commissions vote on special use permits. Township boards negotiate tax abatements. Zoning Boards of Appeals hear variance requests. The full record --- case numbers, applicant names, vote counts, who spoke in opposition and what they said --- is required by law to be public. Almost none of it is read by the people it affects.
+Imagine a large tech company proposes building a data center in your township. The application goes to the Planning Commission. A public hearing is scheduled. Residents can comment. Officials vote. The outcome --- approved, denied, approved with conditions --- shapes your community for decades.
 
-The reason is structural, not intentional. Public records are scattered across dozens of incompatible municipal websites: CivicEngage portals, PrimeGov calendars, BoardDocs repositories, Ameriscan document vaults, Revize CMSes, static HTML pages. Each has a different structure, different search interface, different notification system. Residents who want to track what's happening across more than one body face a choice: invest hours every week in manual monitoring, or miss most of what's happening.
+All of this is public. It is recorded in the meeting minutes. Those minutes are posted on the township website, somewhere in the agenda archive, in a PDF.
 
-OpenCommunity closes that gap. It collects agendas, minutes, packets, and public notices from county boards, city commissions, townships, and school districts --- normalizes them into a single queryable schema --- and exports to DuckDB and Parquet. What previously required visiting 23 different websites becomes a SQL query.
+If you don't already know to look for it, you won't find it.
 
-This is not a West Michigan problem. It is the national condition of local government transparency: public in theory, invisible in practice. OpenCommunity is designed to be the layer that makes it accessible.
+Now multiply that by 23 governments, each with its own website and document system, each updating on its own schedule. A resident following a single issue --- a data center, a rezoning, a tax abatement --- would need to check two dozen sites regularly, knowing exactly which body has jurisdiction, to have any confidence they're seeing the full picture. Nobody does this. The records are public, and they are effectively invisible.
+
+This isn't a failure of intent. Local governments are, for the most part, making genuine efforts to publish what they're required to publish. The problem is structural: there is no common infrastructure connecting these records into something people can actually use.
+
+OpenCommunity is that infrastructure.
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{What the data surfaces}
+\section{What changes when the data is accessible}
 
-In March 2026, OpenCommunity flagged Grandville Planning Commission actively drafting a data center zoning ordinance amendment --- surfaced automatically from a meeting packet posted to a municipal site, without anyone knowing to look for it. A single query across all 23 covered bodies showed three other townships had mentioned data centers or moratoriums in agenda titles in the same 90-day window. Two had already voted.
+In March 2026, OpenCommunity flagged Grandville Planning Commission actively drafting a data center zoning amendment --- surfaced automatically from a meeting packet, without anyone knowing to look for it. At the same time, a search across all 23 covered governments showed three other townships had mentioned data centers or moratoriums in the previous 90 days. Two had already voted.
 
-Without this pipeline, finding the same information would require someone to already know to check, visiting each municipal site individually, hoping documents were posted and searchable, and recognizing the pattern only after the fact. The kind of cross-body signal that shows a regional issue in motion would simply be invisible.
+The residents in those townships had a legal right to that information. In practice, they had no way to know it existed.
 
-After PDF extraction, the data goes deeper: planning case numbers with applicant names, addresses, and parcel IDs; vote records with mover and seconder; named public commenters and the concerns they raised; the exact motion language and how it resolved. This is the primary source record of local governance, structured and queryable.
+This is what becomes possible when government records are collected, organized, and searchable:
 
-The value grows with scale and time. A single body's records answer narrow questions. All 23 bodies together answer regional ones: which townships approved similar applications, which negotiated conditions, which denied, which haven't discussed the issue at all. The same corpus over multiple years shows whether meeting activity is growing or shrinking, whether minutes are consistently published, whether public engagement is increasing around specific issues.
+\begin{itemize}[leftmargin=2em, itemsep=4pt]
+  \item \textbf{Journalists} can monitor 23 governments for an emerging issue without manually checking 23 websites. A story about regional data center approvals, or a pattern of late permit filings, becomes findable rather than accidental.
+
+  \item \textbf{Residents} can see not just what their township decided, but what neighboring townships decided on the same question --- and whether conditions were negotiated, denied, or waved through.
+
+  \item \textbf{Researchers} can ask longitudinal questions: Has public hearing participation increased over the past three years? Which bodies consistently publish minutes on time? Are moratorium discussions clustered around specific industries or years?
+
+  \item \textbf{Advocates and organizers} can track an issue --- a specific applicant, a type of permit, a policy question --- across the full region, not just the one meeting they happened to attend.
+\end{itemize}
+
+For those who want to go deeper into the documents themselves, the pipeline also reads the PDFs: extracting case numbers, applicant names, vote records, and public comment text --- the named people who showed up, what they said, how officials responded.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Three layers: local, state, global}
 
-The local record is the most specific --- it names names, records votes, and documents exactly what was decided. But a local vote gains its full meaning only in context. Two companion data sources provide that context.
+A local vote is specific, but it doesn't happen in isolation. What a township is legally allowed to decide is shaped by state law. Whether a decision is wise is informed by what has already happened in other places. Two companion data sources complete the picture.
 
-\subsection{OpenStates --- what Lansing is doing}
+\subsection{OpenStates --- what the state legislature is doing}
 
-\href{https://openstates.org/}{OpenStates} tracks every bill, amendment, and floor vote in state legislatures. For a West Michigan township navigating a data center permit, the Lansing layer matters directly:
+\href{https://openstates.org/}{OpenStates} tracks every bill, amendment, and vote in state legislatures. For communities navigating data center proposals, this matters directly.
 
-\begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item \textbf{PA 198 Industrial Facilities Exemption} --- the statute under which data centers routinely request personal property tax abatements for up to 12 years, reducing what the township and its school district collect annually. OpenStates tracks every amendment to this law and every legislator who voted on it.
-  \item \textbf{Zoning preemption} --- any bill that would limit townships' authority to regulate data center locations through zoning and special use permits would appear in the OpenStates layer before it changes local authority. Several such proposals have been introduced nationally; Michigan has not yet passed one.
-  \item \textbf{Michigan Strategic Fund and MEDC incentives} --- state economic development subsidies can stack on top of local abatements. The full subsidy picture --- what a developer is actually receiving from all levels of government --- requires both layers.
-\end{itemize}
+Michigan law currently allows townships to grant personal property tax exemptions to industrial facilities --- including data centers --- for up to 12 years. That foregone tax revenue reduces what the township collects, what the county collects, and what the local school district collects. OpenStates tracks every change to these statutes and every legislator who voted. State economic development incentives can stack on top of local abatements, meaning the full picture of what a developer receives requires understanding both layers.
 
-The question ``what is this township actually authorized to negotiate?'' is answered in Lansing, not in the township hall. The local record and the state record are the same conversation at different levels.
+It also tracks the risks. Proposals that would limit local zoning authority --- removing a township's ability to regulate data center locations through special use permits --- appear in the OpenStates layer before they change what communities can decide. Knowing what's moving in Lansing or any other capital is part of knowing what's actually at stake locally.
 
 \subsection{GDELT --- what has already happened elsewhere}
 
-The \href{https://www.gdeltproject.org/}{GDELT Project} monitors news in 100+ languages across 65 countries. For questions that have already been settled elsewhere, the global layer turns local decisions into empirical ones --- there is evidence in the record, not just projection.
+The \href{https://www.gdeltproject.org/}{GDELT Project} monitors news coverage in 100+ languages across 65 countries. For questions that have already played out in other places, this turns local decisions into empirical ones --- there is evidence in the record, not just projection.
 
-\begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item \textbf{Ireland} approved hyperscale data centers without adequate grid planning standards. By 2023, they consumed roughly 20\% of national electricity. Grid operator EirGrid paused new connections in the Dublin region. Communities that approved facilities a decade earlier are now experiencing constraints and rate pressure that weren't modeled in the original approvals.
-  \item \textbf{Amsterdam} imposed a moratorium on new data centers in 2019 and has extended it multiple times. The city found that job creation projections were consistently overstated relative to actual land use, water consumption, and grid impact.
-  \item \textbf{Northern Virginia}, home to the world's largest data center concentration, required billions in grid upgrades --- costs distributed across all Dominion Energy ratepayers in Virginia, including those in counties that host no facilities.
-  \item \textbf{Singapore} used a three-year moratorium (2019--2022) to develop mandatory efficiency and disclosure standards that now govern all new approvals.
-\end{itemize}
+Ireland approved hyperscale data centers without adequate planning for grid impact. By 2023, they consumed roughly 20\% of national electricity, and the grid operator paused new connections in the Dublin area. Communities that approved facilities a decade earlier hadn't anticipated what that growth would mean for energy costs and infrastructure. Amsterdam studied the same pattern and imposed a moratorium, finding that job creation projections were consistently overstated relative to actual land use and resource consumption. Northern Virginia became home to the world's largest data center concentration --- and the associated grid upgrades were distributed across all regional ratepayers, including those far from any facility.
 
-These are not arguments against data centers. They are the empirical record of outcomes when communities approve without adequate standards, and outcomes when they take time to develop standards first. A planning commissioner in West Michigan in 2026 can look at what Dublin approved in 2014 and ask whether the same commitments proved adequate. The precedent exists. GDELT makes it searchable.
+These aren't arguments for or against data centers. They're the record of what conditions led to which outcomes. A planning commissioner reviewing an application in 2026 can ask whether the same commitments made in Dublin in 2014 proved adequate, and what was different about the places that fared better. GDELT makes that record searchable.
 
-\subsection{opencommunity-scrapers --- what your township is deciding}
+\subsection{opencommunity-scrapers --- what your government is deciding}
 
-This is where permits are granted or denied. The local layer shows which bodies have received data center applications, what conditions were attached, how officials voted, what residents said on the record, and which townships have considered or enacted moratoriums. Connected to the state and global layers through the same policy questions, the full picture becomes visible: local decision, state policy context, global precedent.
+This is where permits are granted or denied. The local layer names names, records votes, and captures exactly what was proposed and decided. Connected to the state and global layers, the full picture comes into view: the local decision, the state policy framework around it, and the precedent from places that faced the same question first.
 
 \textbf{opencommunityproject.org} brings all three layers together in a single interface, organized by where you live.
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{Pipeline}
+\section{How it works}
 
-\subsection{Step 1: Scrape}
+OpenCommunity runs as an automated pipeline: it collects meeting records from government websites, reads the content of accessible documents, and organizes everything into a format that can be searched and analyzed.
 
-\texttt{run.py} reads the registry, instantiates platform scrapers, and writes per-org JSON to \texttt{output/mi/\{level\}/\{org\_slug\}/meetings.json}.
+The collection is continuous --- the pipeline can run weekly, pulling the latest records from every covered government and adding them to the dataset. The output is a single file containing every record from every body, with consistent fields (date, title, document type, body name, topic tags) regardless of which platform the original government uses.
 
-Each record contains: \texttt{org\_slug}, \texttt{body\_name}, \texttt{place}, \texttt{state}, \texttt{level}, \texttt{asset\_type}, \texttt{meeting\_date}, \texttt{title}, \texttt{url}, \texttt{source\_url}, \texttt{scraped\_at}, \texttt{tags[]}.
+For documents that are publicly accessible as PDFs, the pipeline reads them: extracting planning case records, vote outcomes with mover and seconder, the names and comments of residents who spoke at public hearings. These details, buried in document text, become part of the searchable record.
 
-Tags are applied at scrape time from document titles and body names. The vocabulary covers body types (\texttt{planning-commission}, \texttt{zba}, \texttt{township-board}, \texttt{school-board}) and subject matter (\texttt{data-center}, \texttt{moratorium}, \texttt{zoning}, \texttt{tax-abatement}, \texttt{housing}, \texttt{budget}, \texttt{public-safety}).
-
-\subsection{Step 2: PDF extraction}
-
-For accessible PDFs (direct URLs, no authentication required), a second pass extracts structured content and adds an \texttt{extracted} field:
-
-\begin{itemize}[leftmargin=2em, itemsep=2pt]
-  \item \textbf{cases} --- planning/zoning case records: case number, applicant, address, parcel, requested action, topic tags
-  \item \textbf{vote\_records} --- mover, seconder, yeas, nays, result
-  \item \textbf{public\_comments} --- named commenters with address and topic summary
-  \item \textbf{agenda\_items} --- numbered items with section context
-\end{itemize}
-
-Topic tags from cases and agenda items are promoted to record-level \texttt{tags[]} for filtering. A data center special use application becomes findable at the query level without reading every document.
-
-\subsection{Step 3: Export}
-
-Exports to \texttt{opencommunity.duckdb} with pre-built views and to \texttt{opencommunity.parquet} for Pandas, Polars, Spark, and other analytics tools. Pre-built views:
-
-\begin{center}
-\begin{tabular}{ll}
-\toprule
-\textbf{View} & \textbf{Contents} \\
-\midrule
-\texttt{planning\_records} & Records tagged \texttt{planning-commission} or \texttt{zba} \\
-\texttt{dc\_activity}      & Records tagged \texttt{data-center}, \texttt{moratorium}, \texttt{tax-abatement}, or \texttt{energy} \\
-\texttt{extracted\_records} & Records with PDF content extracted \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-% ──────────────────────────────────────────────────────────────────────────────
-\section{Current coverage}
-
-Version 1.2 covers 23 government bodies across Kent and Barry County, Michigan --- 13,000+ records and 140+ sub-bodies.
+The current coverage is Kent and Barry County, Michigan --- 23 government bodies, 13,000+ meeting records dating back several years, across city commissions, county boards, townships, and school districts.
 
 \begin{center}
 \begin{tabular}{llrr}
@@ -170,65 +141,48 @@ Barry County  &  7 & $\approx$3,000  &  30+ \\
 \end{tabular}
 \end{center}
 
-\subsection{Platform support}
-
-The scrapers are parameterized by platform, not by specific body. Any government using one of these systems can be added with a 6-line YAML entry --- no code change:
-
-\begin{center}
-\begin{tabular}{ll}
-\toprule
-\textbf{Platform} & \textbf{Used by} \\
-\midrule
-CivicEngage          & Municipalities across the US \\
-PrimeGov             & Grand Rapids, larger cities \\
-BoardDocs            & School boards, county commissions \\
-BoardBook            & School boards \\
-Ameriscan Documents-on-Demand & Michigan townships, smaller cities \\
-Revize CMS           & Cities and townships \\
-MuniCMS              & Townships \\
-WordPress / Static   & Small townships \\
-\bottomrule
-\end{tabular}
-\end{center}
-
-The same platform support that covers Kent County covers CivicEngage municipalities in Wisconsin, Ohio, and Indiana. Only the registry file is state-specific.
+The underlying collection tools are built around the platforms that local governments actually use --- eight different systems currently supported. Because the scrapers work at the platform level rather than being custom-built for each individual site, adding a new government body is usually a matter of registering it in a configuration file. Adding a new state requires only a new registry of that state's bodies.
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{Roadmap}
+\section{What comes next}
 
-\subsection{Near-term (V1.x)}
+\subsection{Near-term}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item[$\square$] Thrillshare platform scraper (adds Hastings Area Schools and other Apptegy sites)
-  \item[$\square$] Officials layer --- link extracted vote records to named commissioners across time
-  \item[$\square$] Automated scheduling (GitHub Actions workflow for weekly runs)
-  \item[$\square$] Expand Kent County township coverage (Vergennes, Solon, Oakfield, Sparta, Nelson)
+  \item[$\square$] Add support for Thrillshare, the platform used by Hastings Area Schools and other districts
+  \item[$\square$] Link extracted vote records to named officials, so voting history becomes attributable to specific people over time
+  \item[$\square$] Automated weekly runs via GitHub Actions
+  \item[$\square$] Expand Michigan township coverage (Vergennes, Solon, Oakfield, Sparta, Nelson, and others)
 \end{itemize}
 
-\subsection{V2 --- Multi-state}
+\subsection{Expanding beyond Michigan}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item[$\square$] State-agnostic registry structure (add \texttt{state} key to YAML)
-  \item[$\square$] Legistar platform scraper (used by Chicago, Seattle, and 300+ cities)
-  \item[$\square$] Wisconsin, Ohio, Indiana coverage (same platforms, new registries)
+  \item[$\square$] Add support for Legistar, the platform used by Chicago, Seattle, and hundreds of other cities
+  \item[$\square$] Expand to other states --- the collection tools already work nationally; what's needed is the registry of bodies in each state
 \end{itemize}
 
-\subsection{V3 --- Enrichment}
+\subsection{Deeper understanding}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item[$\square$] OCR fallback for image-based PDFs (scanned minutes)
-  \item[$\square$] LLM-assisted case and topic extraction for unstructured documents
-  \item[$\square$] Cross-body application tracking (same applicant, multiple jurisdictions)
+  \item[$\square$] Read scanned PDFs (older minutes that exist only as images)
+  \item[$\square$] Track applications across jurisdictions --- the same developer, filing in multiple townships
 \end{itemize}
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{Contributing}
+\section{How to get involved}
 
-OpenCommunity grows by contribution. The hard infrastructure --- platform scrapers for CivicEngage, BoardDocs, PrimeGov, and five other systems --- is already built. Adding a new community is a YAML entry. Adding a new state is a new registry file.
+OpenCommunity is open source and grows by contribution. The foundational collection tools are already built. Adding coverage for a new community is straightforward, and the pipeline is designed so that people with local knowledge --- knowing which township bodies matter, which issues are live --- are as valuable as people with technical skills.
 
-\textbf{Where help is most needed:}
+\textbf{For anyone:}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item Add missing Michigan townships to \texttt{registry/michigan.yaml}
-  \item Build the Thrillshare platform scraper (API endpoint documented in \texttt{CONTRIBUTING.md})
-  \item Improve data center keyword detection in \texttt{normalize/tagger.py}
-  \item Write the first \texttt{registry/wisconsin.yaml} or \texttt{registry/ohio.yaml}
+  \item Know of a township or school board that should be covered but isn't? Open an issue.
+  \item See a local policy issue --- a permit, a zoning change, a tax abatement --- that isn't being tracked? Help us add the right keywords.
+  \item Have documents obtained through public records requests that aren't posted online? Get in touch.
+\end{itemize}
+
+\textbf{For developers:}
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item Add a missing Michigan township to the registry
+  \item Build the Thrillshare scraper (API endpoint is documented in \texttt{CONTRIBUTING.md})
+  \item Write the first registry for another state
   \item Connect extracted vote records to the officials seed layer
 \end{itemize}
 
