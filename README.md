@@ -14,18 +14,18 @@ OpenCommunity collects agendas, minutes, packets, and public notices from county
 
 ## What this data can tell you
 
-Local governments make the decisions that shape where people live — who gets a rezoning, what tax breaks a developer receives, whether a data center can be built near a school. The records are public. They're posted online. Most of them go unread, because tracking 23 different bodies across 23 different CMSes is work nobody has time for.
+Local governments make the decisions that shape where people live — zoning approvals, tax abatements, special use permits. The records are legally public. They're posted online. Most of them go unread, because tracking 23 different bodies across 23 different portals is work nobody has time for.
 
 With the full corpus queryable:
 
 - Which townships discussed moratoriums in the same quarter a large operator filed for permits
-- Bodies that haven't posted minutes in six months — a transparency gap visible only when you can see all of them at once
+- Bodies that haven't posted minutes in six months — a transparency gap only visible when you can see all of them at once
 - How planning commissions vote by body over time, once vote records are extracted from PDFs
 - Every record mentioning a specific applicant name, parcel, or case number across all jurisdictions
 
 After PDF extraction, you're querying the primary source — case numbers, applicant names, vote records with mover and seconder, public comment text by named speaker.
 
-This is the local layer. Paired with [OpenStates](https://openstates.org/) (state legislation — PA 198 tax abatements, zoning preemption bills) and [GDELT](https://www.gdeltproject.org/) (global news — what happened in Ireland and the Netherlands when they approved the same facilities a decade ago), it becomes a full vertical slice through a policy question: what is this community actually deciding, in what context, with what precedent?
+This is the local layer. Paired with [OpenStates](https://openstates.org/) (state legislation — PA 198 tax abatements, zoning preemption bills) and [GDELT](https://www.gdeltproject.org/) (global news patterns from communities that faced the same decisions years earlier), it becomes a full vertical slice through a policy question: what is this community actually deciding, in what context, with what precedent?
 
 ---
 
@@ -258,8 +258,6 @@ python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type
 
 ## Data center tracking
 
-The pipeline has first-class support for tracking data center activity through local government channels. West Michigan is seeing the same pattern — hyperscale AI facilities proposed in rapid succession, in townships whose zoning ordinances predate the technology — that Ireland, the Netherlands, and Northern Virginia worked through a decade ago, often without adequate standards in place before approvals were granted.
-
 Tags applied at scrape time from document titles: `data-center`, `moratorium`, `tax-abatement`, `energy`.
 
 After extraction: planning case numbers, applicant names, parcel addresses, vote records, public comment text.
@@ -278,7 +276,7 @@ python -m tools.datacenter_report --segment-dir output/mi --tag moratorium
 python -m tools.datacenter_report --segment-dir output/mi --format json
 ```
 
-See [`docs/data-center-context.md`](docs/data-center-context.md) for the policy context: costs, benefits, questions every community should be asking, and how the local/state/global layers connect.
+See [`docs/west-mi-data-centers.pdf`](docs/west-mi-data-centers.pdf) for the full context: how debatable.world connects local meeting records, state legislation, and global precedent to surface what's actually at stake in the West Michigan data center debate.
 
 ---
 
@@ -351,7 +349,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
 | Document | Contents |
 |---|---|
-| [`docs/data-center-context.md`](docs/data-center-context.md) | West Michigan data center debate: costs, benefits, community responses, local/state/global context |
+| [`docs/west-mi-data-centers.pdf`](docs/west-mi-data-centers.pdf) | A live local debate seen through three layers: local meeting records, state legislation, and global news — debatable.world in practice |
 | [`docs/project-overview.pdf`](docs/project-overview.pdf) | What OpenCommunity is, why it matters, coverage and roadmap |
 | [`docs/technical-reference.pdf`](docs/technical-reference.pdf) | Output schema, tag vocabulary, PDF extraction, platform internals, DuckDB/Parquet export, CLI reference |
 | [`docs/contributor-guide.pdf`](docs/contributor-guide.pdf) | How to add a body, write a scraper, extend the tag vocabulary |
