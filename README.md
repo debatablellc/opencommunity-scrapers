@@ -1,20 +1,28 @@
 # opencommunity-scrapers
 
-Open-source scrapers for local government meeting data in Kent and Barry County, Michigan.
+The open-source local government data layer for **[debatable.world](https://debatable.world)** — a civic intelligence platform connecting local meeting records, state and federal legislation (OpenStates), and global news (GDELT) into a single view organized around where you live.
 
-Collects agendas, minutes, and public notices from county boards, city commissions, townships, and school districts. Normalizes everything into a single JSON schema. Includes PDF content extraction to surface planning/zoning case details — including data center applications, moratoriums, and tax abatement requests.
+This repository covers Kent and Barry County, Michigan. It collects agendas, minutes, and public notices from county boards, city commissions, townships, and school districts — normalizes everything into a single JSON schema — and extracts structured content from PDFs including planning/zoning case details, vote records, public comments, and data center permit applications.
 
-Built to help West Michigan residents track decisions that affect their communities, from the public record that already exists.
+**The local layer is open source. The community maintains it. debatable.world runs on it.**
 
 ---
 
 ## Why this project
 
-Local governments make consequential decisions in Planning Commission meetings that most residents never see. Data center proposals, rezonings, tax abatements, moratoriums — these are debated and voted on in public, but the records are buried across dozens of municipal websites in inconsistent formats.
+Local governments make consequential decisions in Planning Commission meetings that most residents never see. Data center proposals, rezonings, tax abatements, moratoriums — these are debated and voted on in public, but the records are buried across dozens of municipal websites in incompatible formats.
 
-This project collects, normalizes, and makes searchable the meeting records of 23 bodies across Kent and Barry County. The data center debate is an immediate focus — see [`docs/data-center-context.md`](docs/data-center-context.md) for background on the issue and how to use this tool to follow it.
+opencommunity-scrapers is the **local ground truth layer** of a three-layer civic intelligence stack:
 
-The broader goal is an informed community: who bears the cost, who benefits, and how did elected officials actually vote.
+| Layer | What it covers | Source |
+|---|---|---|
+| Global | News in 100+ languages from 65 countries; international data center debates; Capitol Hill coverage | GDELT |
+| Federal & State | Bills, votes, legislators; Michigan PA 198, MEGA incentives, energy policy | OpenStates |
+| **Local** | County boards, city commissions, township planning commissions, school districts | **this project** |
+
+All three layers feed [debatable.world](https://debatable.world), personalized to any address.
+
+The data center debate is the immediate focus — a resident of Ada Township can see the global pattern (Ireland's grid crisis, EU moratoriums), the state policy that enables local tax abatements (PA 198, MEGA credits), and the exact vote at their Planning Commission — all connected. See [`docs/data-center-context.md`](docs/data-center-context.md) for the full picture.
 
 ---
 
@@ -236,10 +244,12 @@ MIT. Data produced by the scrapers is public government information.
 
 ## Contributing
 
-We especially want help with:
-- Adding township Planning Commissions not yet covered (Vergennes, Solon, Oakfield, Sparta, Byron, Nelson, etc.)
-- Improving keyword detection for data center and moratorium language
-- Building the Thrillshare platform scraper (needed for Hastings Area Schools)
-- Connecting vote records to the officials seed layer (so votes can be attributed to named officials)
+opencommunity-scrapers grows by community contribution. Every township Planning Commission added is civic infrastructure for the people who live there. Every scraper written by someone who cares about their community is a multiplier for everyone who follows.
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+We especially want help with:
+- Adding Kent and Barry County townships not yet covered (Vergennes, Solon, Oakfield, Sparta, Nelson, Byron, Assyria, etc.)
+- Improving keyword detection for data center and moratorium language specific to West Michigan permit applications
+- Building the Thrillshare platform scraper (needed for Hastings Area Schools)
+- Connecting vote records to the officials seed layer so votes can be attributed to named commissioners by name over time
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md). **GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)

@@ -84,7 +84,7 @@ If a scraper is returning 0 results, returning the wrong documents, or a governm
 ## Development setup
 
 ```bash
-git clone https://github.com/opencommunity/opencommunity-scrapers
+git clone https://github.com/debatablellc/opencommunity-scrapers
 cd opencommunity-scrapers
 pip install httpx beautifulsoup4 pyyaml pdfplumber
 

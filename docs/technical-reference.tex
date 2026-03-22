@@ -75,7 +75,32 @@
 \section{System Architecture}
 % -----------------------------------------------------------------------
 
-\subsection{Data flow}
+\subsection{debatable.world data architecture}
+
+opencommunity-scrapers is the \textbf{local government layer} of a three-layer civic intelligence
+stack. Understanding where it fits helps clarify what it is and is not responsible for:
+
+\begin{center}
+\begin{tabularx}{0.95\textwidth}{l X l}
+\toprule
+\textbf{Layer} & \textbf{Coverage} & \textbf{Source} \\
+\midrule
+Global & News events in 100+ languages from 65+ countries; international policy debates;
+  Capitol Hill coverage via news tracking & GDELT \\
+Federal \& State & Congressional and state legislature bills, votes, legislators,
+  committees & OpenStates API \\
+Local & County boards, city commissions, townships, school districts; agendas, minutes,
+  permit applications, votes, public comments & \textbf{opencommunity-scrapers} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\vspace{0.5em}
+
+GDELT daily reports are ingested separately and tagged by geography and topic. OpenStates
+is queried via API. opencommunity-scrapers produces the local JSON feed consumed by debatable.
+
+\subsection{Local pipeline data flow}
 
 \begin{enumerate}
   \item \texttt{run.py} reads \texttt{registry/michigan.yaml} and instantiates a scraper for each entry
@@ -703,7 +728,8 @@ docker run --rm \
 \begin{center}
   \small\color{midgray}
   See \texttt{docs/contributor-guide.pdf} for a step-by-step guide to adding new bodies.\\
-  See \texttt{docs/data-center-context.md} for the West Michigan data center issue background.
+  See \texttt{docs/data-center-context.md} for the West Michigan data center issue background.\\
+  \url{https://github.com/debatablellc/opencommunity-scrapers}
 \end{center}
 
 \end{document}

@@ -1,18 +1,57 @@
 # West Michigan AI Data Center Debate: A Community Guide
 
-> This document is part of the [opencommunity-scrapers](https://github.com/opencommunity/opencommunity-scrapers) project, which collects and surfaces local government meeting records for Kent and Barry County, Michigan. It is intended to help residents, journalists, elected officials, and community organizations understand the full picture of the data center issue — so that West Michigan can make well-informed decisions about its own future.
+> This document is part of **[debatable.world](https://debatable.world)** — a civic intelligence platform connecting local government records, state and federal legislation, and global news into a single view organized around where you live. The local government layer is open source at [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers).
 
 ---
 
-## What's happening
+## This is a local debate with global stakes
 
-Over the past several years, hyperscale data centers — the massive warehouse-scale facilities that power AI models, cloud storage, and large-scale computing — have been expanding rapidly into West Michigan. Microsoft, Google, and Meta have all made substantial investments in the region. Smaller operators and cryptocurrency mining companies have also proposed facilities in rural townships.
+Over the past several years, hyperscale data centers — the massive warehouse-scale facilities that power AI models, cloud storage, and large-scale computing — have expanded rapidly into West Michigan. Microsoft, Google, and Meta have made substantial investments in the region. Smaller operators and cryptocurrency mining companies have also proposed facilities in rural townships.
 
 These are not the small server rooms of the past. A single modern AI data center can consume 100–500 megawatts of electricity — equivalent to the power demand of tens of thousands of homes. Some proposed facilities cover hundreds of acres.
 
-The decisions about whether these facilities get built, where, on what terms, and at whose expense are being made in planning commission meetings, township board sessions, and county commission chambers — often with little public awareness that they are happening at all.
+What makes this moment different from other large industrial development debates is the simultaneity: the same companies, the same facilities, and the same community questions are appearing in Kent County, Michigan and in County Dublin, Ireland and in Singapore and in Northern Virginia — all at once, all driven by the same global surge in AI computing demand. Communities that look at what has already happened elsewhere are better equipped to make decisions here.
 
-This project exists to change that.
+**This project exists to make all three levels — local, national, and global — visible to the people making and living with these decisions.**
+
+---
+
+## The three levels of this debate
+
+### At the global level (what GDELT tracks)
+
+The [GDELT Project](https://www.gdeltproject.org/) monitors news in 100+ languages across 65 countries. For the data center debate, global coverage reveals patterns that have already played out in communities that are a few years ahead of West Michigan:
+
+- **Ireland**: Hyperscale data centers grew to consume roughly 20% of Ireland's national electricity by 2023. Grid operator EirGrid paused new connections in the Dublin region. Communities that approved facilities a decade ago are now experiencing grid constraints and rate pressure that weren't modeled in the original approvals.
+- **Netherlands**: Amsterdam imposed a moratorium on new data centers in 2019 and has extended it multiple times. The city found that job creation claims were overstated relative to land consumption, water use, and grid impact.
+- **Northern Virginia**: The world's largest concentration of data centers, in Loudoun County, has required billions in transmission upgrades — costs distributed across all Dominion Energy ratepayers in Virginia and beyond.
+- **Singapore**: A three-year moratorium on new data centers (2019–2022) was used to develop mandatory efficiency standards that now govern all approvals.
+
+These are not arguments against data centers. They are the empirical record of what happens when communities approve facilities without adequate standards — and what happens when they take time to develop them first.
+
+### At the federal and state level (what OpenStates tracks)
+
+The policy framework that governs what West Michigan townships can and cannot do is built in Lansing and Washington. [OpenStates](https://openstates.org/) tracks every bill, vote, and legislator in both chambers:
+
+**On Capitol Hill:**
+- **Energy standards**: Proposals in Congress would require disclosure of power usage effectiveness (PUE) and water use effectiveness (WUE) for facilities above a certain capacity threshold. Mandatory federal reporting would give communities real data rather than operator-supplied estimates.
+- **Grid cost allocation**: FERC proceedings are actively debating who pays for the transmission and distribution infrastructure that serves hyperscale facilities. The outcome will affect whether Michigan ratepayers subsidize data center connections or whether operators bear the cost.
+- **Tax treatment**: Bonus depreciation on data center equipment and energy investment tax credits are significant federal subsidies. Understanding the federal subsidy stack is essential context for local tax abatement negotiations — communities are sometimes asked to give local abatements on top of federal incentives the operator is already receiving.
+- **Preemption risk**: Some proposals would limit local zoning authority over infrastructure deemed "nationally significant." This is a direct concern for Michigan townships, which currently have broad authority to regulate data centers through zoning and special use permits.
+
+**In Lansing:**
+- **PA 198 Industrial Facilities Exemption**: Michigan law allows townships to exempt new manufacturing and industrial equipment from personal property taxes for up to 12 years. Data centers routinely apply under this statute. The foregone tax revenue reduces what the township and school district collect annually. OpenStates tracks every amendment to this statute and every legislator who voted on it.
+- **Michigan Strategic Fund / MEDC incentives**: State-level economic development incentives can be stacked on top of local abatements. The full subsidy picture requires both layers.
+- **Zoning preemption**: Michigan currently protects local zoning authority. Any bill that would weaken townships' ability to regulate data center locations or densities would appear in the OpenStates layer before it affects local decisions.
+- **Consumers Energy and MPSC**: State utility regulation governs how Consumers Energy plans and prices its grid infrastructure. When a data center proposal requires a new substation or transmission upgrade, the Michigan Public Service Commission's proceedings are relevant context.
+
+### At the local level (what opencommunity-scrapers tracks)
+
+This is where permits are granted or denied. Planning Commissions vote on special use applications. Township boards negotiate tax abatements. ZBAs hear appeals. And the full record — case numbers, applicant names, parcel addresses, vote counts, named public commenters — is in the meeting documents.
+
+opencommunity-scrapers collects those documents automatically from 23 bodies across Kent and Barry County and makes them searchable. The sections below explain what to look for and how to engage.
+
+---
 
 ---
 
@@ -145,17 +184,27 @@ The decisions about data centers are being made in public — in agendas, minute
 
 **Public notices** often appear weeks before the Planning Commission meeting — this is the earliest opportunity for residents to engage.
 
-Run this project's data center report to see what's in the record across Kent and Barry County:
+### Using the full stack
+
+**Visit debatable.world** — enter your address and see local, state, and global layers connected to where you live: [debatable.world](https://debatable.world)
+
+**Run the local data pipeline yourself:**
 
 ```bash
 # Run the scrapers to collect meeting records
 python run.py --segment-dir output/mi
 
-# Optionally: extract content from accessible PDFs
+# Optionally: extract content from accessible PDFs (vote records, case details, public comments)
 python -m extract.pdf_extract --segment-dir output/mi
 
 # Generate the data center activity report
 python -m tools.datacenter_report --segment-dir output/mi
+
+# Kent County only, since 2024
+python -m tools.datacenter_report --segment-dir output/mi --county kent --since 2024-01-01
+
+# Just moratorium discussions
+python -m tools.datacenter_report --segment-dir output/mi --tag moratorium
 ```
 
 ---
@@ -194,15 +243,16 @@ The goal of this project is not to tell communities what to decide. It is to mak
 
 ## Contributing local knowledge
 
-If you are a West Michigan resident, journalist, local official, or community organizer and you want to contribute to this project:
+This is a community project. The data is only as complete as the people who know their local government contribute.
 
-- **Add a body:** If your township's meeting records aren't covered yet, see `CONTRIBUTING.md`
-- **Improve keyword detection:** If you know of case language or permit terminology specific to West Michigan data center applications, open an issue or PR
-- **Share documents:** If you have obtained documents through FOIA that aren't in the public record yet, contact the project maintainers
-- **Report errors:** If a record is mislabeled or a link is broken, open an issue
+- **Add a body:** If your township's Planning Commission records aren't covered yet, see [`CONTRIBUTING.md`](../CONTRIBUTING.md). Most Michigan townships can be added in under an hour if they use a supported platform.
+- **Improve keyword detection:** If you know of case language or permit terminology specific to West Michigan data center applications that isn't being caught, open an issue or PR.
+- **Share documents:** If you have obtained documents through FOIA that aren't posted publicly, contact the project.
+- **Report errors:** If a record is mislabeled or a link is broken, open an issue.
 
-See [CONTRIBUTING.md](../CONTRIBUTING.md) for technical details.
+**GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
+**App:** [debatable.world](https://debatable.world)
 
 ---
 
-*Data sourced from public government meeting records. No warranty is made as to completeness. Always verify with the originating government body.*
+*Local meeting records sourced from public government websites. Global news context provided by the [GDELT Project](https://www.gdeltproject.org/). State and federal legislation from [OpenStates](https://openstates.org/). No warranty as to completeness of local records — always verify with the originating government body.*
