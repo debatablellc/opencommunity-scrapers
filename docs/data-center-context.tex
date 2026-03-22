@@ -1,0 +1,292 @@
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{amssymb}
+\usepackage{listings}
+\usepackage{microtype}
+\usepackage{mdframed}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=blue!60!black,
+}
+
+\definecolor{dwblue}{RGB}{20,60,140}
+\definecolor{lightgray}{RGB}{245,245,245}
+\definecolor{accentgray}{RGB}{230,234,240}
+\definecolor{warnyellow}{RGB}{255,248,220}
+\definecolor{warnyellowborder}{RGB}{200,170,80}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  backgroundcolor=\color{lightgray},
+  frame=single,
+  framerule=0pt,
+  xleftmargin=6pt,
+  xrightmargin=6pt,
+  breaklines=true,
+  breakatwhitespace=true,
+}
+
+\titleformat{\section}{\large\bfseries\color{dwblue}}{}{0em}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\itshape}{}{0em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small debatable.world}
+\lhead{\small \textit{data-center-context.pdf}}
+\cfoot{\small \thepage}
+
+\begin{document}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\begin{center}
+  {\LARGE\bfseries\color{dwblue} The West Michigan Data Center Debate}\\[6pt]
+  {\large How debatable.world connects local, state, and global layers}\\[4pt]
+  {\small \href{https://debatable.world}{debatable.world} \quad
+   \href{https://opencommunityproject.org}{opencommunityproject.org}}\\[2pt]
+  {\small March 2026}
+\end{center}
+
+\bigskip
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{This is a local debate with global stakes}
+
+Over the past several years, hyperscale data centers --- the massive warehouse-scale facilities that power AI models, cloud storage, and large-scale computing --- have expanded rapidly into West Michigan. Microsoft, Google, and Meta have made substantial investments in the region. Smaller operators and cryptocurrency mining companies have proposed facilities in rural townships.
+
+These are not the small server rooms of the past. A single modern AI data center can consume 100--500 megawatts of electricity --- equivalent to the power demand of tens of thousands of homes. Some proposed facilities cover hundreds of acres. The decisions about whether and how to permit them are happening right now, in Planning Commission meetings and Township Board sessions across Kent and Barry County.
+
+What makes this moment different from other large industrial development debates is the simultaneity: the same companies, the same facilities, and the same community questions are appearing in Kent County, Michigan and in County Dublin, Ireland and in Singapore and in Northern Virginia --- all at once, all driven by the same global surge in AI computing demand. Communities that look at what has already happened elsewhere are better equipped to make decisions here.
+
+\begin{mdframed}[backgroundcolor=accentgray, linewidth=0pt, innerleftmargin=10pt, innerrightmargin=10pt, innertopmargin=8pt, innerbottommargin=8pt]
+\textbf{debatable.world} is a civic intelligence platform designed for exactly this kind of decision. Enter your address and see the local meeting records where permits are voted on, the state legislation that sets the legal framework, and the global news record of how communities that approved similar facilities a decade ago are faring today --- all connected to where you live.
+\end{mdframed}
+
+\bigskip
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Three levels, one debate}
+
+The data center debate doesn't happen at a single level of government. It plays out simultaneously across local zoning boards, the state legislature, federal regulatory proceedings, and global news. Engaging with only one level produces an incomplete picture. debatable.world connects all three.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\subsection{The global level --- what GDELT tracks}
+
+The \href{https://www.gdeltproject.org/}{GDELT Project} monitors news in 100+ languages across 65 countries. For the data center debate, global coverage reveals patterns that have already played out in communities a few years ahead of West Michigan:
+
+\textbf{Ireland.} Hyperscale data centers grew to consume roughly 20\% of Ireland's national electricity by 2023. Grid operator EirGrid paused new connections in the Dublin region. Communities that approved facilities a decade ago are now experiencing grid constraints and rate pressure that were not modeled in the original approvals.
+
+\textbf{The Netherlands.} Amsterdam imposed a moratorium on new data centers in 2019 and has extended it multiple times. The city found that job creation claims were overstated relative to land consumption, water use, and grid impact.
+
+\textbf{Northern Virginia.} The world's largest concentration of data centers, in Loudoun County, has required billions in transmission upgrades --- costs distributed across all Dominion Energy ratepayers in Virginia and beyond.
+
+\textbf{Singapore.} A three-year moratorium on new data centers (2019--2022) was used to develop mandatory efficiency standards that now govern all approvals.
+
+\begin{mdframed}[backgroundcolor=warnyellow, linecolor=warnyellowborder, linewidth=1pt, innerleftmargin=10pt, innerrightmargin=10pt, innertopmargin=8pt, innerbottommargin=8pt]
+These are not arguments against data centers. They are the empirical record of what happens when communities approve facilities without adequate standards --- and what happens when they take time to develop them first.
+\end{mdframed}
+
+\bigskip
+
+% ──────────────────────────────────────────────────────────────────────────────
+\subsection{The state and federal level --- what OpenStates tracks}
+
+The policy framework that governs what West Michigan townships can and cannot do is built in Lansing and Washington. \href{https://openstates.org/}{OpenStates} tracks every bill, vote, and legislator in both chambers.
+
+\subsubsection{At the federal level}
+
+\textbf{Energy standards.} Proposals in Congress would require disclosure of power usage effectiveness (PUE) and water use effectiveness (WUE) for facilities above a certain capacity threshold. Mandatory federal reporting would give communities real data rather than operator-supplied estimates.
+
+\textbf{Grid cost allocation.} FERC proceedings are actively debating who pays for the transmission and distribution infrastructure that serves hyperscale facilities. The outcome will affect whether Michigan ratepayers subsidize data center connections or whether operators bear the cost directly.
+
+\textbf{Tax treatment.} Bonus depreciation on data center equipment and energy investment tax credits are significant federal subsidies. Understanding the federal subsidy stack is essential context for local tax abatement negotiations --- communities are sometimes asked to give local abatements on top of federal incentives the operator is already receiving.
+
+\textbf{Preemption risk.} Some proposals would limit local zoning authority over infrastructure deemed ``nationally significant.'' This is a direct concern for Michigan townships, which currently have broad authority to regulate data centers through zoning and special use permits.
+
+\subsubsection{In Lansing}
+
+\textbf{PA 198 Industrial Facilities Exemption.} Michigan law allows townships to exempt new manufacturing and industrial equipment from personal property taxes for up to 12 years. Data centers routinely apply under this statute. The foregone tax revenue reduces what the township and school district collect annually. OpenStates tracks every amendment to this statute and every legislator who voted on it.
+
+\textbf{Michigan Strategic Fund / MEDC incentives.} State-level economic development incentives can be stacked on top of local abatements. The full subsidy picture requires both layers.
+
+\textbf{Zoning preemption.} Michigan currently protects local zoning authority. Any bill that would weaken townships' ability to regulate data center locations or densities would appear in the OpenStates layer before it affects local decisions.
+
+\textbf{Consumers Energy and the MPSC.} State utility regulation governs how Consumers Energy plans and prices its grid infrastructure. When a data center proposal requires a new substation or transmission upgrade, the Michigan Public Service Commission's proceedings are relevant context.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\subsection{The local level --- what OpenCommunity tracks}
+
+This is where permits are granted or denied. Planning Commissions vote on special use applications. Township Boards negotiate tax abatements. Zoning Boards of Appeals hear variances. And the full record --- case numbers, applicant names, parcel addresses, vote counts, named public commenters --- is in the meeting documents.
+
+\href{https://opencommunityproject.org}{OpenCommunity} collects those documents automatically from 23 bodies across Kent and Barry County and makes them queryable. The local layer is the one that ultimately controls what gets built.
+
+\begin{center}
+\begin{tabular}{llrr}
+\toprule
+\textbf{County} & \textbf{Bodies} & \textbf{Records} & \textbf{Sub-bodies} \\
+\midrule
+Kent County   & 16 & $\approx$10,000 & 110+ \\
+Barry County  &  7 & $\approx$3,000  &  30+ \\
+\midrule
+\textbf{Total} & \textbf{23} & \textbf{13,000+} & \textbf{140+} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{The questions that are actually being debated}
+
+These are not rhetorical. Each has concrete, answerable dimensions that local governments should be requiring answers to before any approval.
+
+\subsection{Who bears the costs?}
+
+\textbf{Infrastructure costs.} What grid upgrades are required? Who pays --- the operator, the utility, or all ratepayers? Are road improvements needed for construction traffic? What new water or sewer capacity is required?
+
+\textbf{Tax abatements.} Has the operator requested an Industrial Facilities Exemption (PA 198) or Personal Property Tax exemption? If so, for how many years, and what is the estimated foregone revenue? Do abatements flow through to the school district? What community benefit agreements were negotiated in exchange?
+
+\textbf{Environmental and resource costs.} How many gallons per day does the facility use for cooling? Is this consumptive use --- water not returned to the watershed? What are the stormwater management obligations? What are the noise, light, and air quality impacts on neighboring properties?
+
+\subsection{Who benefits?}
+
+\textbf{Construction jobs} are real but temporary. How many, for how long, and are they local or brought-in contractors?
+
+\textbf{Permanent jobs} are often far fewer than claimed. Many large data centers employ fewer than 50 full-time staff per 100 megawatts.
+
+\textbf{Tax revenue} after abatements may be substantially lower than the gross assessed value suggests. The net number is what matters.
+
+\textbf{Whose interests are actually served?} Landowners who sell, the operator's shareholders, state economic development metrics, and the local tax base (net of abatements) are different beneficiaries with different weights.
+
+\subsection{Is this the right use of land?}
+
+What is the current zoning and land use? What does the community's master plan say about this area? Once agricultural land is converted, how likely is conversion back? What is the cumulative impact of multiple facilities on the character of the township?
+
+\subsection{Are we equipped to evaluate this?}
+
+Does the township's zoning ordinance have specific standards for data centers? Does the Planning Commission have technical expertise to evaluate megawatt-scale power demands, cooling systems, and noise modeling? Has an independent third-party review been required? Has a moratorium been considered to allow time for proper study?
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{The spectrum of community responses}
+
+West Michigan townships have responded to data center proposals differently. There is no single right answer, but understanding the range of responses helps communities evaluate their options.
+
+\textbf{Standard special use permit approval.} The facility meets existing zoning and the Planning Commission approves. Risk: ordinances written before hyperscale data centers existed may not address their specific impacts.
+
+\textbf{Approval with conditions.} The Planning Commission attaches binding conditions --- noise limits, water use caps, landscaping buffers, traffic management plans, community benefit payments. Quality varies significantly by what conditions are actually enforced.
+
+\textbf{Moratorium.} A temporary pause on new data center permits, typically 6--18 months, to allow the township to study the issue, consult with experts, and update its zoning ordinance with data center-specific standards. Does not prevent future approval. Several Kent County townships have discussed or passed moratoriums.
+
+\textbf{Zoning amendment with specific standards.} The township adopts data center-specific standards --- setbacks, noise limits, energy capacity disclosures, water use reporting, decommissioning requirements --- before any permit is issued. This is widely considered best practice.
+
+\textbf{Denial.} The Planning Commission or Township Board denies the special use permit, typically because the application does not meet existing standards or the board finds it incompatible with the master plan.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Energy: the dimension that scales everything else}
+
+Energy consumption is arguably the most consequential aspect of the data center debate --- and the one most often underweighted in local permit processes.
+
+\textbf{Scale.} A single hyperscale facility can require 100--500 MW of new electrical capacity. Michigan's entire statewide generation capacity is roughly 30,000 MW. A single county hosting multiple hyperscale data centers could add a substantial fraction of current county-level demand.
+
+\textbf{Grid infrastructure.} New high-voltage transmission lines, substations, and distribution upgrades are typically required. Consumers Energy and DTE, as regulated utilities, can pass infrastructure upgrade costs through to all ratepayers via rate cases --- meaning every Michigan electricity customer may contribute to the infrastructure that serves data centers, even in counties that host none.
+
+\textbf{Renewable energy claims.} Most major operators make public commitments to match their power consumption with renewable energy certificates (RECs) or power purchase agreements (PPAs). These commitments are real but should be evaluated carefully:
+
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item RECs can be purchased from distant renewable projects, not necessarily new local generation
+  \item ``Matching'' is often annual average, not real-time --- the facility still draws from the same fossil-fuel-inclusive grid moment to moment
+  \item Some operators are building dedicated renewable projects, which is more substantive than certificate purchasing
+\end{itemize}
+
+\textbf{What to require.} Before any approval, townships should require a formal load study from the utility confirming grid capacity, a disclosure of planned power sources, and a statement of who bears grid upgrade costs.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Water: the less-visible resource impact}
+
+Many data centers use evaporative cooling --- water evaporates to remove heat. A large facility can consume millions of gallons per day. In West Michigan, where water is plentiful relative to arid states, this is sometimes treated as a non-issue. It is not.
+
+Consumptive water use reduces local aquifer levels and affects nearby wells. Discharge of warm water or treatment chemicals affects local streams. Water use is a long-term commitment --- facilities operate for 20+ years. Michigan's water use reporting requirements should be verified and enforced.
+
+\textbf{What to require.} Disclosure of daily water withdrawal and consumptive use volumes. Confirmation of compliance with Michigan's Water Withdrawal Assessment (Part 327, PA 451).
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{What the local record shows}
+
+The decisions about data centers are being made in public --- in agendas, minutes, and public hearing records. The OpenCommunity pipeline collects those records from 23 bodies across Kent and Barry County. Here is what the record surfaces:
+
+\textbf{Planning Commission records} are the front line. Special use permit applications, public hearings, staff reports, and votes are all documented here. This is where applicants present their case, residents speak, and commissioners ask questions.
+
+\textbf{Zoning Board of Appeals records} surface when applicants seek variances from standard requirements.
+
+\textbf{Township Board records} show tax abatement requests, utility agreements, and formal approvals that follow Planning Commission recommendations.
+
+\textbf{County Board records} show county-level incentives and infrastructure commitments.
+
+\textbf{Public notices} often appear weeks before the Planning Commission meeting --- the earliest opportunity for residents to engage before a decision is made.
+
+\subsection{Running the local data pipeline}
+
+\begin{lstlisting}
+# Collect meeting records from all covered bodies
+python run.py --segment-dir output/mi
+
+# Extract content from accessible PDFs
+python -m extract.pdf_extract --segment-dir output/mi
+
+# Generate the data center activity report across all covered bodies
+python -m tools.datacenter_report --segment-dir output/mi
+
+# Kent County only, since 2024
+python -m tools.datacenter_report --segment-dir output/mi \
+  --county kent --since 2024-01-01
+
+# Filter by specific topic tag
+python -m tools.datacenter_report --segment-dir output/mi --tag moratorium
+\end{lstlisting}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{How to engage}
+
+\subsection{Before the meeting}
+
+Sign up for your township's agenda notification list --- most sites have one, and it is the earliest way to know a decision is coming. Read the staff report when it is posted; it summarizes the application and the staff recommendation. Look up the applicant: who are they, what other facilities do they operate, what is their track record in other communities?
+
+\subsection{At public hearings}
+
+You have a right to speak. Most Planning Commissions allow 3--5 minutes per speaker. Focus on specific, factual questions the commissioners have to answer. Ask what conditions will be attached and how they will be enforced. Ask what the tax abatement request is and what the net annual revenue to the township will be after abatements.
+
+\subsection{After the vote}
+
+Minutes are public record. If not posted promptly, request them. If you believe due process was not followed, consult Michigan's Open Meetings Act. Track whether conditions attached to an approval are actually being enforced.
+
+\subsection{Using the full stack}
+
+\textbf{Visit debatable.world} at \href{https://debatable.world}{debatable.world} --- enter your address and see local, state, and global layers connected to where you live.
+
+\textbf{Access the open data} at \href{https://opencommunityproject.org}{opencommunityproject.org} and \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{A note on balance}
+
+Data centers are not inherently good or bad for West Michigan. The right answer depends on which facility, in which location, on which terms --- and whether the township has adequate standards to protect neighbors and public resources, and whether the economic benefits are real and flow to the community, not just to the operator.
+
+The goal of this project is not to tell communities what to decide. It is to make sure that when decisions are made, they are made with complete information: with the full record of what was said, what was promised, and how officials voted, available to every resident who wants it.
+
+A decision made with complete information may still divide a community. That is fine. Reasonable people can weigh jobs, tax revenue, environmental impact, and community character differently. What is not fine is a decision made with incomplete information --- one where the record wasn't accessible, the global precedents weren't visible, the state subsidy stack wasn't disclosed, or the public hearing passed before most residents knew it was happening.
+
+That is the gap debatable.world and OpenCommunity are built to close.
+
+\vfill
+\hrule
+\medskip
+{\small Local meeting records sourced from public government websites via the OpenCommunity project (MIT licensed). Global news context provided by the \href{https://www.gdeltproject.org/}{GDELT Project}. State and federal legislation from \href{https://openstates.org/}{OpenStates}. No warranty as to completeness of local records --- always verify with the originating government body.}
+
+\end{document}

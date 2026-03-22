@@ -11,6 +11,7 @@
 \usepackage{amssymb}
 \usepackage{listings}
 \usepackage{microtype}
+\usepackage{mdframed}
 
 \hypersetup{
   colorlinks=true,
@@ -20,6 +21,7 @@
 
 \definecolor{ocblue}{RGB}{30,80,160}
 \definecolor{lightgray}{RGB}{245,245,245}
+\definecolor{accentgray}{RGB}{230,234,240}
 
 \lstset{
   basicstyle=\ttfamily\small,
@@ -55,37 +57,112 @@
 \bigskip
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{What this is}
+\section{The problem}
 
-OpenCommunity is a set of web scrapers and reporting tools that collect public meeting records from local government websites --- agendas, minutes, packets, and public notices --- and organize them into a consistent, queryable dataset.
+Local government is where most consequential decisions actually get made. Zoning approvals, special use permits, tax abatements, school budgets, road projects, environmental permits, public safety contracts --- these decisions happen at the township, city, county, and school district level. They affect what gets built next door, what your property taxes fund, and what your children are taught.
 
-Local governments in Michigan (and across the US) are required to publish their meeting records. In practice, those records are spread across dozens of incompatible platforms and document portals, each organized differently, with no common structure or search capability across bodies. OpenCommunity collects from 23 government bodies in Kent and Barry County and puts the records in one place, in one format, under an open license.
+All of these decisions are made in public. State law requires public meetings with advance notice. State law requires that meeting minutes be recorded and preserved. State law requires that formal votes be documented. The full record --- agendas, minutes, packets, public hearing transcripts, and notices --- is legally public.
 
-The goal is straightforward: public records should be usable, not just technically available.
+In practice, most of it is functionally inaccessible.
+
+Local governments publish their records through a patchwork of incompatible platforms, custom-built portals, and static file directories, each organized differently, each requiring a different workflow to navigate. There is no common search across bodies. There is no consistent structure. A resident who wants to understand how their township has voted on data center permits over the past three years faces a maze of PDFs, agenda management systems, and government websites --- if those records are posted at all.
+
+\begin{mdframed}[backgroundcolor=accentgray, linewidth=0pt, innerleftmargin=10pt, innerrightmargin=10pt, innertopmargin=8pt, innerbottommargin=8pt]
+\textbf{``Technically available'' and ``actually usable'' are not the same thing.} A record published as a scanned PDF on an obscure government portal, with no search capability and no consistent naming, is public in a formal legal sense. It is not public in any meaningful civic sense. OpenCommunity exists to close that gap.
+\end{mdframed}
+
+\bigskip
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{What gets collected}
+\section{Why this matters}
 
-The pipeline collects four types of documents:
+\subsection{Accountability requires a legible record}
 
-\textbf{Agendas} list what a body will consider at an upcoming meeting. They give residents notice of pending decisions and are often the first indication that an issue is coming before a body.
+Officials are accountable for their votes. But accountability only functions when the record of those votes is findable. When a Planning Commissioner votes to approve a special use permit after making specific assurances about conditions, the public's ability to hold that official accountable depends on being able to locate the minutes from that meeting, read what was said, and compare it to what happened afterward. When records are scattered across dozens of inaccessible portals, that accountability chain breaks.
 
-\textbf{Minutes} are the official record of what happened --- who was present, what was moved and seconded, how votes fell, what residents said during public comment. They are the authoritative account of a public decision.
+OpenCommunity makes the record legible. Search across every covered body at once. Find every meeting where a specific topic was discussed. Read the vote counts, the mover and seconder, the named public commenters. The record becomes something a person can actually use.
 
-\textbf{Packets} are the full meeting materials: staff reports, applications, site plans, financial analyses. For a zoning application, a packet might include the applicant's project description, staff recommendations, and any conditions proposed. Most of the substantive detail is here.
+\subsection{Residents can't engage with decisions they don't know are happening}
 
-\textbf{Public notices} are formal announcements of upcoming hearings, required by law and often posted in advance of the agenda.
+Public hearings are constitutionally significant. They are the moment when residents have a formal right to speak before a decision is made. But a public hearing that a resident discovers two days after it happened is no hearing at all.
 
-For documents available as PDFs, a second pass reads the text and extracts structured information: planning case numbers, applicant names, parcel addresses, vote records with mover and seconder, and named public commenters. This pulls detail out of document text and into the queryable dataset.
+Most local governments publish notice of upcoming hearings on their websites and in local newspapers. In practice, residents who are not actively monitoring those sources miss them. OpenCommunity collects public notices and agendas as they are posted, making it possible to surface upcoming decisions before they are made --- not after.
+
+\subsection{Researchers and journalists need machine-readable data}
+
+Investigative journalism that covers local government --- the kind that documents patterns of zoning favoritism, tax abatement concentration, or infrastructure investment disparities --- requires data. A reporter who must manually visit 23 different government websites, each organized differently, to compile a complete picture of data center approvals across Kent County is functionally blocked. Most don't have time. Most don't try.
+
+OpenCommunity produces a dataset that can be queried like a database. That changes the scope of what's investigable. Pattern questions that would have required months of manual records requests become answerable in minutes.
+
+\subsection{Local policy is where federal and state decisions land}
+
+State and federal legislation establishes the framework --- what subsidies are available, what utilities can charge, what environmental standards apply. But the application of that framework to a specific parcel of land happens at the local level. Understanding local decisions in the context of state and federal policy requires connecting those layers. The local record is the missing piece.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{What OpenCommunity collects}
+
+The pipeline collects four types of documents from local government websites:
+
+\textbf{Agendas} list what a body will consider at an upcoming meeting. They are the earliest public signal that an issue is coming before a decision-making body --- often weeks before any vote.
+
+\textbf{Minutes} are the official record of what happened: who was present, what was moved and seconded, how votes fell, what residents said during public comment. They are the authoritative account of a public decision.
+
+\textbf{Packets} are the full meeting materials: staff reports, applications, site plans, financial analyses. Most of the substantive detail is here. For a zoning application, a packet might include the applicant's project description, staff recommendations, proposed conditions, and any third-party studies.
+
+\textbf{Public notices} are formal announcements of upcoming hearings, required by law and typically posted in advance of the agenda.
+
+\subsection{Structured extraction from PDFs}
+
+For documents available as PDFs, a second-pass extraction reads document text and pulls out structured information: planning case numbers, applicant names, parcel addresses, vote records (with mover and seconder), and named public commenters. This moves detail out of unstructured document text and into the queryable dataset.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{The dataset}
 
-After collection, the records are exported as a single dataset --- currently around 13,000 records across 23 bodies, with consistent fields across all of them: the date, the government body, the document type, the title, a URL to the source document, and a set of topic tags.
+After collection, records are exported as a single structured dataset --- currently around 13,000 records across 23 bodies, with consistent fields across all of them:
 
-The dataset can be queried with standard SQL. For example: all records mentioning a moratorium in the past year; all planning commission meetings across all covered townships; all records where the PDF content includes a named applicant. These queries run locally on a laptop in under a second --- no server, no external service.
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+\textbf{Field} & \textbf{Description} \\
+\midrule
+\texttt{date}          & Meeting or publication date \\
+\texttt{body}          & Government body name \\
+\texttt{county}        & County \\
+\texttt{doc\_type}     & Agenda, Minutes, Packet, Notice \\
+\texttt{title}         & Document title as published \\
+\texttt{url}           & Link to source document \\
+\texttt{tags}          & Topic tags (data centers, moratorium, tax abatement, \ldots) \\
+\texttt{case\_number}  & Extracted planning case number (where present) \\
+\texttt{applicant}     & Extracted applicant name (where present) \\
+\texttt{vote\_record}  & Extracted vote with mover/seconder (where present) \\
+\bottomrule
+\end{tabular}
+\end{center}
 
-The same data is also available in a format that works directly with Python, R, and other analysis tools. Journalists, researchers, and analysts can work with it using whatever tools they already use.
+\bigskip
+
+The dataset is queryable with standard SQL and compatible with Python, R, and standard data analysis tools. It runs locally --- no server, no external service. For example:
+
+\begin{lstlisting}
+-- All records mentioning a moratorium in the past year
+SELECT date, body, title, url
+FROM records
+WHERE 'moratorium' = ANY(tags)
+  AND date >= '2025-01-01'
+ORDER BY date DESC;
+
+-- All planning commission meetings across all covered townships
+SELECT date, body, title
+FROM records
+WHERE body LIKE '%Planning Commission%'
+ORDER BY date DESC;
+
+-- All records with an extracted applicant name
+SELECT date, body, applicant, case_number, title
+FROM records
+WHERE applicant IS NOT NULL
+ORDER BY applicant, date;
+\end{lstlisting}
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Current coverage}
@@ -105,20 +182,33 @@ Barry County  &  7 & $\approx$3,000  &  30+ \\
 \end{tabular}
 \end{center}
 
-The scrapers are built around the platforms local governments use to publish records --- eight platforms currently supported. Adding a new body on a supported platform is a configuration entry, not a code change. Adding coverage for a new state means registering the bodies in that state; the underlying scrapers already work beyond Michigan.
+The scrapers are built around the platforms local governments use to publish records --- eight platforms currently supported. Adding a new body on a supported platform is a configuration entry, not a code change. Adding coverage for a new state requires registering the bodies in that state; the underlying scrapers are not Michigan-specific.
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{Reporting tools}
+\section{Who this is for}
 
-Alongside the scraper pipeline, the project includes reporting tools that generate summaries of the collected data:
+\textbf{Residents} who want to understand what their township, city, or county has decided --- and when those decisions are coming. OpenCommunity makes it possible to follow a specific issue across multiple meetings and bodies without manually tracking each one.
+
+\textbf{Journalists and researchers} who need structured, queryable records to investigate patterns across many bodies over time. The dataset replaces months of manual records requests with a local query.
+
+\textbf{Advocates and organizers} who want to document patterns, prepare public comments with reference to the full record, or understand what conditions were attached to past approvals.
+
+\textbf{Local officials and planners} who want to see how peer townships have handled similar issues --- what conditions other Planning Commissions required, what language other moratorium resolutions used, what precedents exist in the region.
+
+\textbf{Civic technologists} who want to build applications on top of open local government data. The dataset and the scraper code are both openly licensed.
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Analysis and reporting}
+
+Alongside the scraper pipeline, the project includes reporting tools that generate structured summaries:
 
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item \textbf{Per-org reports} --- coverage, activity timeline, body breakdown, topic signals, and data quality for a single government body
-  \item \textbf{Data center report} --- all records across covered bodies tagged with data center, moratorium, tax abatement, or energy topics
-  \item \textbf{County-level summary} --- activity and coverage across all bodies in a county
+  \item \textbf{Per-org reports} --- coverage timeline, body breakdown, topic signals, data quality, and gap analysis for a single government body
+  \item \textbf{Thematic reports} --- all records across covered bodies tagged with a specific topic (data centers, moratoriums, tax abatements, energy infrastructure)
+  \item \textbf{County-level summaries} --- activity and coverage across all bodies in a county
 \end{itemize}
 
-These are practical tools for reviewing what has been collected and spotting gaps in coverage or data quality.
+These are practical tools for reviewing what has been collected, identifying gaps in coverage or data quality, and surfacing patterns across bodies.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Roadmap}
@@ -133,28 +223,47 @@ These are practical tools for reviewing what has been collected and spotting gap
 
 \subsection{Broader coverage}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item[$\square$] Legistar support, which would add hundreds of cities that use that platform
-  \item[$\square$] Expansion to other states --- the scrapers are not Michigan-specific; what each state needs is a registry of bodies to collect from
+  \item[$\square$] Legistar support --- hundreds of cities use this platform and are not currently covered
+  \item[$\square$] Expansion to other states --- the scrapers are not Michigan-specific; what each state requires is a registry of bodies to collect from
 \end{itemize}
 
 \subsection{Document depth}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
   \item[$\square$] OCR support for scanned PDFs (older records that exist only as images)
-  \item[$\square$] Cross-body application tracking (same applicant filing in multiple jurisdictions)
+  \item[$\square$] Cross-body application tracking (same applicant or parcel appearing in multiple jurisdictions)
+  \item[$\square$] Structured voting records linked to official profiles
 \end{itemize}
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{Contributing}
+\section{How to get involved}
 
-The project is open source (MIT) and accepts contributions. Local knowledge is useful: knowing which bodies are missing, which issues are active in a community, whether records look correct for a given government.
+OpenCommunity is open source (MIT) and accepts contributions. The most valuable contributions are often not code --- they are local knowledge.
 
-\begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item Add missing government bodies to the registry
-  \item Build scrapers for platforms not yet supported
-  \item Improve topic tag coverage in the tagger
-  \item Write a registry for another state
-  \item Report errors or coverage gaps via GitHub issues
-\end{itemize}
+\subsection{Expand coverage}
+
+\textbf{Add a missing body.} If your township's Planning Commission, school board, or county commission isn't covered yet, adding it is often a configuration entry if the platform is already supported. See the contributor guide.
+
+\textbf{Write a registry for another state.} The scraper infrastructure works beyond Michigan. Each state needs a registry of bodies with their platform, URL, and body type. If you know your state's local government landscape, you can bootstrap coverage for a new state.
+
+\textbf{Add a platform.} If your local government uses a meeting management system not yet supported, adding a scraper for it expands coverage for every body on that platform.
+
+\subsection{Improve the data}
+
+\textbf{Improve topic tag coverage.} The tagger detects topics from document text. If you know of relevant case language, permit terminology, or local terminology that isn't being caught, open an issue or PR.
+
+\textbf{Report errors.} If a record is mislabeled, a link is broken, or a body's records look incomplete, open a GitHub issue. Local knowledge is how we know when something is wrong.
+
+\textbf{Contribute FOIA'd documents.} If you have obtained records through public records requests that aren't posted on the government's website, contact the project.
+
+\subsection{Use and share the data}
+
+\textbf{Build something on it.} The dataset and scraper code are MIT licensed. Journalists, researchers, developers, and civic organizations are welcome to build on top of it.
+
+\textbf{Write about it.} If you use OpenCommunity data in a story, analysis, or public comment, let us know. Real-world use cases help others understand what it's for.
+
+\textbf{Spread it locally.} If you know a journalist, planner, researcher, or advocacy organization who would benefit from this data, connect them to the project.
+
+\bigskip
 
 \textbf{GitHub:} \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}\\
 \textbf{Website:} \href{https://opencommunityproject.org}{opencommunityproject.org}
@@ -162,6 +271,6 @@ The project is open source (MIT) and accepts contributions. Local knowledge is u
 \vfill
 \hrule
 \medskip
-{\small Data sourced from public government websites. Scraper code MIT licensed. Output data is public government information with no additional restrictions.}
+{\small Data sourced from public government websites. Scraper code MIT licensed. Output data is public government information with no additional restrictions imposed by this project.}
 
 \end{document}
