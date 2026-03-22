@@ -1,6 +1,6 @@
 # OpenCommunity
 
-In March 2026, OpenCommunity flagged Grandville Planning Commission actively drafting a data center zoning amendment — surfaced automatically from a meeting packet, without anyone knowing to look for it. A query across all 23 covered bodies showed three other townships had mentioned data centers or moratoriums in the previous 90 days. Two had already voted.
+In March 2026, a township planning commission's work on a data center zoning amendment surfaced automatically from a meeting packet — without anyone knowing to look for it. A query across all 23 covered bodies showed three other townships had mentioned data centers or moratoriums in the previous 90 days. Two had already voted.
 
 This is what local government transparency looks like when the data is actually accessible.
 
