@@ -157,6 +157,9 @@ class KentCountyScraper:
                 continue
             seen.add(href)
 
+            # AgendaOnline serves a JS redirect page at /DownloadFile/; the real
+            # PDF endpoint is /DownloadFileBytes/ (same path, different segment).
+            href = href.replace("/DownloadFile/", "/DownloadFileBytes/")
             abs_url = BASE_URL + href if href.startswith("/") else href
             fname   = href.split("/")[-1].split("?")[0]
             parsed  = _parse_kent_filename(fname)

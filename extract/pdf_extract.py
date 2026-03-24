@@ -43,13 +43,14 @@ ACCESSIBLE (returns real PDFs):
   - Barry County        (Revize CDN)
   - Hastings City       (WordPress PDF attachments)
 
+NOW ACCESSIBLE (fixes applied 2026-03):
+  - Kent County         (OnBase: /DownloadFileBytes/ endpoint works directly)
+  - Grand Rapids        (PrimeGov: /Public/CompiledDocument?meetingTemplateId=ID works directly)
+  - Wyoming City        (DNN AttachmentDownload URLs return PDFs directly)
+
 INACCESSIBLE (requires auth / JS-rendered):
-  - Kent County         (OnBase session required — returns HTML)
-  - Grand Rapids        (PrimeGov portal page — JS-rendered, API document
-                         links are null)
   - Grand Rapids PS     (BoardDocs — requires auth for document download)
   - Thornapple Kellogg  (BoardDocs — same)
-  - Wyoming City        (DNN portal — JS-rendered)
 
 Usage
 -----
@@ -893,9 +894,21 @@ def enrich_meetings_file(
         if record.get("asset_type") not in asset_types:
             continue
         url = record.get("url", "")
-        # Accept .pdf and .aspx (MuniCMS serves PDFs via .aspx URLs)
         url_lower = url.lower()
-        if not url or not (url_lower.endswith(".pdf") or url_lower.endswith(".aspx") or url_lower.endswith(".pdf.aspx")):
+        # Accept URLs that are known to return PDFs even without a .pdf extension:
+        #   .pdf / .aspx (MuniCMS)
+        #   AttachmentDownload  — Wyoming DNN direct downloads
+        #   DownloadFileBytes   — Kent County OnBase real endpoint
+        #   CompiledDocument    — Grand Rapids PrimeGov compiled PDFs
+        _pdf_url = (
+            url_lower.endswith(".pdf")
+            or url_lower.endswith(".aspx")
+            or url_lower.endswith(".pdf.aspx")
+            or "attachmentdownload" in url_lower
+            or "downloadfilebytes" in url_lower
+            or "compileddocument" in url_lower
+        )
+        if not url or not _pdf_url:
             skipped += 1
             continue
         if enriched >= max_pdfs:

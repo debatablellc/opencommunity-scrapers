@@ -259,8 +259,16 @@ Examples:
                         help="Load a saved profile")
     parser.add_argument("--list-profiles", dest="list_profiles", action="store_true",
                         help="List saved profiles")
+    parser.add_argument("--interactive", "-I", action="store_true",
+                        help="Interactive natural-language search mode (non-technical users)")
 
     args = parser.parse_args()
+
+    # Interactive mode — natural language REPL
+    if args.interactive:
+        if not args.segment_dir:
+            parser.error("--segment-dir is required for interactive mode")
+        return _interactive_mode(Path(args.segment_dir))
 
     # List profiles
     if args.list_profiles:
@@ -354,6 +362,241 @@ Examples:
             out.close()
 
     return 0
+
+
+# ── Interactive (natural-language) mode ───────────────────────────────────────
+
+# Keyword → tag mapping for plain English queries
+_NL_TAG_MAP: dict[str, list[str]] = {
+    "data center":          ["data-center"],
+    "data centres":         ["data-center"],
+    "datacenter":           ["data-center"],
+    "moratorium":           ["moratorium"],
+    "ai":                   ["ai"],
+    "artificial intelligence": ["ai"],
+    "broadband":            ["broadband"],
+    "internet":             ["broadband"],
+    "energy":               ["energy"],
+    "solar":                ["energy"],
+    "zoning":               ["zoning"],
+    "rezoning":             ["zoning"],
+    "tax abatement":        ["tax-abatement"],
+    "abatement":            ["tax-abatement"],
+    "development":          ["development"],
+    "housing":              ["housing"],
+    "budget":               ["budget"],
+    "ordinance":            ["ordinance"],
+    "public safety":        ["public-safety"],
+    "safety":               ["public-safety"],
+    "environment":          ["environment"],
+    "planning":             ["planning-commission"],
+    "planning commission":  ["planning-commission"],
+    "board of commissioners": ["county-board"],
+    "commissioners":        ["county-board"],
+    "city council":         ["city-council"],
+    "council":              ["city-council"],
+    "township board":       ["township-board"],
+    "school board":         ["school-board"],
+    "schools":              ["school-board"],
+    "zba":                  ["zba"],
+    "variance":             ["zba"],
+    "minutes":              None,  # handled as asset_type
+    "agenda":               None,  # handled as asset_type
+    "packet":               None,
+    "special use":          ["special-use"],
+    "special-use":          ["special-use"],
+    "public hearing":       ["public-hearing"],
+}
+
+_PLACE_HINTS: list[str] = [
+    "grand rapids", "grandville", "kentwood", "wyoming", "lowell",
+    "rockford", "cascade", "ada", "caledonia", "alpine", "byron",
+    "gaines", "grattan", "algoma", "cannon", "plainfield", "nelson",
+    "kent county", "barry county", "hastings", "east grand rapids",
+]
+
+_LEVEL_MAP: dict[str, str] = {
+    "township": "township", "townships": "township",
+    "city": "city", "cities": "city",
+    "county": "county", "counties": "county",
+    "school": "school", "schools": "school", "district": "school",
+}
+
+
+def _parse_nl(query: str) -> dict:
+    """Parse a natural language query string into search parameters."""
+    q = query.lower().strip()
+    params: dict = {}
+
+    # Date extraction: "last N days/weeks/months", "this week", etc.
+    import re
+    from datetime import date, timedelta
+
+    m = re.search(r"last\s+(\d+)\s+(day|days|week|weeks|month|months)", q)
+    if m:
+        n, unit = int(m.group(1)), m.group(2)
+        delta = {"day": 1, "days": 1, "week": 7, "weeks": 7,
+                 "month": 30, "months": 30}[unit] * n
+        params["since"] = (date.today() - timedelta(days=delta)).isoformat()
+        q = re.sub(r"last\s+\d+\s+\w+", "", q)
+
+    for phrase, delta_days in [
+        ("this week",  7), ("last week",  7),
+        ("this month", 30), ("last month", 30),
+        ("this year",  365), ("last year", 365),
+        ("recently",   14), ("recent",    14),
+    ]:
+        if phrase in q:
+            params["since"] = (date.today() - timedelta(days=delta_days)).isoformat()
+            q = q.replace(phrase, "")
+            break
+
+    # Asset type (remove matched words from q to avoid them becoming freetext)
+    if "minutes" in q:
+        params["asset_type"] = "minutes"
+        q = q.replace("minutes", "")
+    elif "packet" in q:
+        params["asset_type"] = "packet"
+        q = q.replace("packet", "")
+    elif re.search(r"\bagendas?\b", q) and "packet" not in q:
+        params["asset_type"] = "agenda"
+        q = re.sub(r"\bagendas?\b", "", q)
+
+    # Level
+    for word, level in _LEVEL_MAP.items():
+        if word in q:
+            params["level"] = level
+            break
+
+    # Place hints (partial — passed as `place` for partial match)
+    for place in _PLACE_HINTS:
+        if place in q:
+            params["place"] = place.title()
+            break
+
+    # Tags: match longest phrase first to avoid partial matches
+    sorted_map = sorted(_NL_TAG_MAP.items(), key=lambda x: -len(x[0]))
+    found_tags: list[str] = []
+    for phrase, mapped_tags in sorted_map:
+        if phrase in q and mapped_tags:
+            found_tags.extend(mapped_tags)
+            q = q.replace(phrase, "")
+    if found_tags:
+        params["tags"] = list(dict.fromkeys(found_tags))  # deduplicate
+
+    # Leftover words as freetext query (strip common filler)
+    filler = {
+        "show", "me", "find", "search", "what", "happened", "in", "at",
+        "from", "about", "with", "the", "a", "an", "and", "or", "of",
+        "all", "any", "recent", "new", "latest", "get", "list", "give",
+        "everything", "stuff", "things", "items", "records", "meetings",
+        "documents", "docs", "for", "related", "to", "county", "city",
+        "township", "votes", "voted", "vote", "passed", "approved",
+        "action", "activity", "update", "updates", "news", "info",
+    }
+    remaining = [w for w in q.split() if w.strip() and w not in filler and len(w) > 2]
+    if remaining:
+        params["query"] = " ".join(remaining)
+
+    return params
+
+
+def _interactive_mode(segment_dir: Path) -> int:
+    """Simple REPL for non-technical users to search meeting records."""
+    print("Loading records...", end=" ", flush=True)
+    records = _load_records(segment_dir)
+    print(f"{len(records):,} records loaded.\n")
+
+    print("OpenCommunity Search")
+    print("────────────────────────────────────────────────────────────")
+    print("Type a question or keywords. Press Ctrl-C or type 'quit' to exit.\n")
+    print("Examples:")
+    print("  data centers last month")
+    print("  planning commissions in cascade")
+    print("  moratorium votes")
+    print("  what happened in kent county this year")
+    print("  broadband minutes")
+    print("  school board agendas last 30 days")
+    print("  help  — show available topics")
+    print("────────────────────────────────────────────────────────────\n")
+
+    help_text = """
+Available topics (use any of these in your query):
+  data center / moratorium / ai / broadband / energy / zoning
+  tax abatement / development / housing / budget / ordinance
+  public safety / environment / planning / city council / school board
+
+Places (Kent County area):
+  Grand Rapids / Kentwood / Wyoming / Grandville / Cascade / Ada
+  Alpine / Byron / Caledonia / Gaines / Grattan / Algoma / Cannon
+  Lowell / Rockford / Kent County / Barry County / Hastings
+
+Time filters:
+  last 7 days / last 30 days / this week / this month / this year
+
+Document types:
+  agenda / minutes / packet
+
+Levels:
+  township / city / county / school
+
+Type 'quit' to exit.
+"""
+
+    while True:
+        try:
+            raw = input("\n> ").strip()
+        except (EOFError, KeyboardInterrupt):
+            print("\nBye.")
+            return 0
+
+        if not raw:
+            continue
+        if raw.lower() in ("quit", "exit", "q"):
+            print("Bye.")
+            return 0
+        if raw.lower() in ("help", "?", "h"):
+            print(help_text)
+            continue
+
+        params = _parse_nl(raw)
+
+        if not params:
+            print("  Couldn't parse that. Try: 'data center last 30 days' or type 'help'")
+            continue
+
+        # Show what we understood
+        desc_parts = []
+        if params.get("tags"):
+            desc_parts.append("tags: " + ", ".join(params["tags"]))
+        if params.get("query"):
+            desc_parts.append(f"text: \"{params['query']}\"")
+        if params.get("place"):
+            desc_parts.append(f"place: {params['place']}")
+        if params.get("level"):
+            desc_parts.append(f"level: {params['level']}")
+        if params.get("asset_type"):
+            desc_parts.append(f"type: {params['asset_type']}")
+        if params.get("since"):
+            desc_parts.append(f"since: {params['since']}")
+        print(f"  Searching: {' | '.join(desc_parts) or '(all records)'} ...")
+
+        results = search(
+            records,
+            query=params.get("query"),
+            tags=params.get("tags"),
+            place=params.get("place"),
+            level=params.get("level"),
+            asset_type=params.get("asset_type"),
+            since=params.get("since"),
+            limit=25,
+        )
+
+        if not results:
+            print("  No results. Try broader terms or type 'help' for topic list.")
+            continue
+
+        _print_table(results)
 
 
 if __name__ == "__main__":

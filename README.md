@@ -1,14 +1,41 @@
 # OpenCommunity
 
-In March 2026, a township planning commission's work on a data center zoning amendment surfaced automatically from a meeting packet — without anyone knowing to look for it. A query across all covered bodies showed three other townships had mentioned data centers or moratoriums in the previous 90 days. Two had already voted.
+> **Not a developer?** Start here: [docs/for-newcomers.md](docs/for-newcomers.md)
+> **Want to use the tools?** See: [docs/user-guide.md](docs/user-guide.md)
 
-This is what local government transparency looks like when the data is actually accessible.
+---
 
-OpenCommunity collects agendas, minutes, packets, and public notices from county boards, city commissions, townships, and school districts — normalizes everything into a single schema — and exports to DuckDB and Parquet. 14,000+ records across 67 registered Michigan governments, queryable in seconds.
+In March 2026, three companies filed applications to build data centers in Cascade Township, Michigan. The township board voted on a 6-month construction moratorium. The vote happened. The applicants were named in the meeting packet. Nobody covered it.
+
+OpenCommunity found it automatically.
+
+This project watches every city council, township board, county commission, and school board in West Michigan so you don't have to. When something important happens — a moratorium passes, a tax abatement is proposed, a $215 million development is approved — it surfaces automatically and gets turned into a publishable story brief.
+
+**What it is:** A scraper pipeline that collects, normalizes, and extracts text from government meeting records across 50+ Michigan jurisdictions. Built for [debatable](https://opencommunityproject.org), a local civic news brand.
+
+**What you get:** Meeting agendas, packets, and minutes — with extracted case numbers, applicant names, dollar amounts, vote records, and public comment text — queryable as a single dataset in DuckDB or Parquet, updated twice daily.
+
+**What you can do with it:** Search across all 50 bodies at once, generate social media posts and email newsletters automatically, get notified when something notable happens, or just download the data and ask your own questions.
 
 **Website:** [opencommunityproject.org](https://opencommunityproject.org)
 **GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
 **License:** MIT
+
+---
+
+### Get started in 3 commands
+
+```bash
+pip install -r requirements.txt
+
+# Interactive search — no technical knowledge needed
+python3 -m tools.search --interactive --segment-dir output/mi
+
+# Generate this week's news brief
+python3 -m tools.digest --segment-dir output/mi --since 7
+```
+
+See [docs/for-newcomers.md](docs/for-newcomers.md) for the full introduction, or [docs/user-guide.md](docs/user-guide.md) for all tools.
 
 ---
 
@@ -277,10 +304,10 @@ python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type
 | CivicClerk (Plainfield Township) | Yes | Granicus CDN direct download |
 | Static HTML / WordPress (Hastings bodies, Nelson Twp) | Yes | Direct links |
 | Google Drive (East Grand Rapids PS) | Yes | export=download URL |
+| PrimeGov (Grand Rapids) | Yes | `/Public/CompiledDocument?meetingTemplateId=ID` — no auth required |
+| OnBase (Kent County) | Yes | `/DownloadFileBytes/` endpoint — direct PDF, no session required |
+| DNN (Wyoming) | Yes | `AttachmentDownload` URLs return PDFs directly |
 | BoardDocs (school boards) | No | Requires auth |
-| PrimeGov (Grand Rapids) | No | JS-rendered |
-| OnBase (Kent County) | No | Session auth required |
-| DNN (Wyoming) | No | JS-rendered |
 
 ---
 
@@ -289,6 +316,8 @@ python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type
 Tags applied at scrape time from document titles: `data-center`, `moratorium`, `tax-abatement`, `energy`, `ai`, `broadband`.
 
 After extraction: planning case numbers, applicant names, parcel addresses, vote records, public comment text.
+
+All major West Michigan bodies now support full PDF extraction — Grand Rapids (PrimeGov), Kent County (OnBase), and Wyoming (DNN) were fixed in March 2026 by identifying direct PDF endpoints that bypass the JS-rendered portal layer.
 
 ```bash
 # All DC activity
@@ -373,10 +402,25 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
 ## Docs
 
-| Document | Contents |
+| Document | Audience | Contents |
+|---|---|---|
+| [`docs/for-newcomers.md`](docs/for-newcomers.md) | Everyone | What OpenCommunity is, real story examples, how to get started |
+| [`docs/user-guide.md`](docs/user-guide.md) | All users | Complete guide to every tool: search, digest, alert, feed, reports, DuckDB queries |
+| [`docs/project-overview.pdf`](docs/project-overview.pdf) | Everyone | Project overview, coverage, and roadmap (PDF) |
+| [`docs/technical-reference.pdf`](docs/technical-reference.pdf) | Developers | Output schema, tag vocabulary, PDF extraction, platform internals, CLI reference (PDF) |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contributors | How to add a new body (YAML) or write a new scraper |
+| [`ROADMAP.md`](ROADMAP.md) | Contributors | Open issues, good first PRs, near-term priorities |
+
+## Examples
+
+Pre-generated examples from the March 2026 dataset:
+
+| File | What it is |
 |---|---|
-| [`docs/project-overview.pdf`](docs/project-overview.pdf) | What OpenCommunity is, why it matters, coverage and roadmap |
-| [`docs/technical-reference.pdf`](docs/technical-reference.pdf) | Output schema, tag vocabulary, PDF extraction, platform internals, DuckDB/Parquet export, CLI reference |
+| [`examples/newsletter.pdf`](examples/newsletter.pdf) | Story-forward PDF newsletter (LaTeX compiled) |
+| [`examples/digest_newsletter.html`](examples/digest_newsletter.html) | HTML email newsletter with debatable branding |
+| [`examples/digest_social.txt`](examples/digest_social.txt) | Social media posts, ready to paste |
+| [`examples/digest_brief.txt`](examples/digest_brief.txt) | Internal news briefing (terminal format) |
 
 ---
 

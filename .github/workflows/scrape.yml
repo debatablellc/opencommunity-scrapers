@@ -125,6 +125,37 @@ jobs:
           echo "upcoming_count=$UPC_COUNT" >> $GITHUB_OUTPUT
           echo "Found $NEW_COUNT new items, $UPC_COUNT upcoming meetings"
 
+      - name: Generate news digest (social posts + newsletter)
+        run: |
+          # Terminal briefing (logged to GitHub step summary)
+          python -m tools.digest \
+            --segment-dir output/mi \
+            --since 14 \
+            --format text \
+            --output output/digest_brief.txt
+
+          # Social media posts (ready-to-paste copy)
+          python -m tools.digest \
+            --segment-dir output/mi \
+            --checkpoint output/alert_state.json \
+            --new-only \
+            --format social \
+            --output output/digest_social.txt
+
+          # HTML email newsletter
+          python -m tools.digest \
+            --segment-dir output/mi \
+            --since 14 \
+            --format html \
+            --output output/newsletter.html
+
+          # Show briefing in step summary
+          echo "### Debatable Briefing" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          head -60 output/digest_brief.txt >> $GITHUB_STEP_SUMMARY || true
+          echo '```' >> $GITHUB_STEP_SUMMARY
+        continue-on-error: true
+
       - name: Generate activity feed (data-center + AI focus)
         run: |
           python -m tools.feed \
@@ -184,6 +215,9 @@ jobs:
             output/alert_new_items.json
             output/alert_upcoming.json
             output/alert_combined.json
+            output/digest_brief.txt
+            output/digest_social.txt
+            output/newsletter.html
             output/dc_ai_feed.json
             output/dc_ai_feed.rss
             output/all_activity.rss

@@ -84,29 +84,29 @@ class PrimeGovScraper:
         mid = m.get("id", "")
         portal_url = f"{self.base_url}/public/portal?meeting={mid}" if mid else ""
 
-        # Try to find real document URLs from templates
+        # Build direct PDF download URLs from meetingTemplateId.
+        # The portal renders /Public/CompiledDocument?meetingTemplateId=ID&compileOutputType=1
+        # which returns real PDFs without authentication.
         found_any = False
         for template in m.get("templates", []):
             t_title = template.get("title", "").lower()
-            if "minute" in t_title:
+            if "minute" in t_title or "proceeding" in t_title:
                 atype = "minutes"
             elif "packet" in t_title:
                 atype = "packet"
             else:
                 atype = "agenda"
-            # compiledMeetingDocumentFiles link is often null; use portal URL as fallback
-            for f in template.get("compiledMeetingDocumentFiles", []):
-                doc_url = f.get("link") or portal_url
-                if doc_url and f.get("publishStatus") == 1:
-                    assets.append(MeetingAsset(
-                        org_slug=self.org_slug, body_name=body, place=self.place,
-                        state=self.state, asset_type=atype, meeting_date=meeting_date,
-                        title=f"{body} {atype.title()} {date_str}".strip(),
-                        url=_abs(doc_url, self.base_url),
-                        source_url=portal_url or f"{self.base_url}/api/meeting/search",
-                    ))
-                    found_any = True
-                    break  # one asset per template
+            template_id = template.get("id")
+            if template_id:
+                doc_url = f"{self.base_url}/Public/CompiledDocument?meetingTemplateId={template_id}&compileOutputType=1"
+                assets.append(MeetingAsset(
+                    org_slug=self.org_slug, body_name=body, place=self.place,
+                    state=self.state, asset_type=atype, meeting_date=meeting_date,
+                    title=f"{body} {atype.title()} {date_str}".strip(),
+                    url=doc_url,
+                    source_url=portal_url or f"{self.base_url}/api/meeting/search",
+                ))
+                found_any = True
 
         # Also check legacy top-level URL fields
         for atype, keys in [

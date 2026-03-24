@@ -142,6 +142,18 @@ The normalized `MeetingAsset` schema and tagger are already state-agnostic.
 
 ---
 
+## Fixed (March 2026)
+
+These were previously listed as inaccessible but direct PDF endpoints were found:
+
+| Body | Fix |
+|---|---|
+| Grand Rapids (PrimeGov) | `/Public/CompiledDocument?meetingTemplateId=ID&compileOutputType=1` — no auth, redirects to Azure blob storage |
+| Kent County (OnBase) | `/DownloadFileBytes/` endpoint — the portal JS redirects from `/DownloadFile/` to this; skip the redirect and hit it directly |
+| Wyoming (DNN) | `AttachmentDownload` URLs return real PDFs; the extractor URL filter just needed to accept them |
+
+---
+
 ## Known non-starters
 
 | Body | Reason |
