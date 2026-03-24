@@ -39,7 +39,7 @@
 \begin{center}
   {\LARGE\bfseries\color{ocblue} OpenCommunity Project}\\[4pt]
   {\large Technical Reference}\\[2pt]
-  {\small \href{https://opencommunityproject.org}{opencommunityproject.org} \quad Version 1.2 \quad March 2026}
+  {\small \href{https://opencommunityproject.org}{opencommunityproject.org} \quad Version 1.3 \quad March 2026}
 \end{center}
 
 \tableofcontents
@@ -130,7 +130,9 @@ Tags are applied at scrape time by \texttt{normalize/tagger.py} based on \texttt
 \toprule
 \textbf{Tag} & \textbf{Trigger keywords} \\
 \midrule
-\texttt{data-center}   & data center, server farm, colocation, hyperscale, computing campus, crypto mining, digital infrastructure \\
+\texttt{data-center}   & data center, server farm, colocation, hyperscale, computing campus, crypto mining, digital infrastructure, Amazon/Apple/Nvidia + data center \\
+\texttt{ai}            & artificial intelligence, machine learning, LLM, generative AI, ChatGPT, OpenAI, AI policy, AI use policy, AI tools, AI in classrooms, AI workforce \\
+\texttt{broadband}     & broadband, fiber internet, digital divide, ISP, fixed wireless, high-speed internet \\
 \texttt{moratorium}    & moratorium, temporary ban, study period \\
 \texttt{tax-abatement} & tax abatement, industrial facilities exemption, PA 198, MEGA credit, tax incentive \\
 \texttt{energy}        & megawatt, MW, substation, electrical capacity, Consumers Energy \\
@@ -146,27 +148,94 @@ Tags are applied at scrape time by \texttt{normalize/tagger.py} based on \texttt
 \end{tabular}
 \end{center}
 
-Tags from PDF extraction (promoted from \texttt{extracted.cases[].topics} and \texttt{extracted.agenda\_items}):
-\texttt{data-center}, \texttt{moratorium}, \texttt{tax-abatement}, \texttt{energy}, \texttt{rezoning}, \texttt{special-use}, \texttt{site-plan}, \texttt{variance}, \texttt{environment}
+Tags are applied in three layers:
+\begin{enumerate}
+  \item \textbf{Title scan} (\texttt{normalize/tagger.py}) --- applied at scrape time from \texttt{body\_name} and document title
+  \item \textbf{Agenda item keywords} --- promoted during PDF extraction from agenda item text (\texttt{\_DC\_AGENDA\_TAG\_MAP})
+  \item \textbf{Full-text NLP} (\texttt{derived\_tags}) --- extracted from entire PDF body text and promoted to record-level tags
+\end{enumerate}
+
+Tags from PDF extraction (promoted to record-level \texttt{tags} array):
+\texttt{data-center}, \texttt{ai}, \texttt{broadband}, \texttt{moratorium}, \texttt{tax-abatement}, \texttt{energy}, \texttt{housing}, \texttt{budget}, \texttt{environment}, \texttt{public-safety}, \texttt{rezoning}, \texttt{special-use}, \texttt{site-plan}, \texttt{variance}
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{PDF Content Extraction}
 \label{sec:extraction}
 
-\texttt{extract/pdf\_extract.py} uses \texttt{pdfplumber} to extract structured content from accessible PDFs.
+\texttt{extract/pdf\_extract.py} uses \texttt{pdfplumber} for text extraction and \texttt{scikit-learn} TF-IDF for NLP enrichment. Every extracted PDF now produces both structured fields and NLP-derived fields.
 
 \subsection{The extracted object}
 
 \begin{lstlisting}
 {
   "page_count": 22,
-  "cases": [...],
-  "vote_records": [...],
+
+  // NLP enrichment (all asset types)
+  "key_phrases":    ["data center amendment", "special use permit", "megawatt"],
+  "dollar_amounts": [{"amount": "$2.4 million", "context": "...bond issuance of $2.4 million for..."}],
+  "named_orgs":     ["Consumers Energy", "Amazon Development LLC"],
+  "derived_tags":   ["data-center", "energy"],
+  "summary":        "Grandville Planning Commission - 2026-03-04. Data Centers Amendment...",
+
+  // Minutes-specific
+  "vote_records":    [...],
   "public_comments": [...],
-  "attendees": [...],
-  "agenda_items": [...]
+  "comment_summary": {"count": 8, "in_favor": 2, "opposed": 5, "neutral": 1,
+                       "highlights": [{"name": "Jane Resident", "topic": "expressed concerns about noise and water use", "sentiment": "opposed"}]},
+  "attendees":       [...],
+  "resolutions":     [...],
+  "action_items":    [...],
+
+  // Agenda/packet-specific
+  "agenda_items": [...],
+  "cases":        [...],
+  "action_items": [...]
 }
 \end{lstlisting}
+
+\subsection{NLP enrichment fields}
+
+\begin{center}
+\begin{tabular}{lp{9.5cm}}
+\toprule
+\textbf{Field} & \textbf{Description} \\
+\midrule
+\texttt{key\_phrases}    & Top 15 TF-IDF-ranked terms/phrases across sentence chunks. Seeds social media tags and newsletter topic labels. \\
+\texttt{dollar\_amounts} & Up to 20 financial figures (\$X million, \$X,XXX) with $\sim$120-char context window. \\
+\texttt{named\_orgs}     & Company/organization names detected via corporate suffix patterns (LLC, Energy, Development, etc.). \\
+\texttt{derived\_tags}   & Topic tags derived from full body text; promoted to record-level \texttt{tags} array. Catches topics buried in PDF body that title-scanning misses. \\
+\texttt{summary}         & 1--3 sentence extractive summary (boilerplate filtered, TF-IDF sentence scoring, reading-order reconstruction). Ready for social media draft or newsletter blurb. \\
+\texttt{action\_items}   & Formal board decisions: \{action: ``Approved'', subject: ``special use permit for...''\} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Public opinion summary (\texttt{comment\_summary})}
+
+Minutes documents also produce a \texttt{comment\_summary} object alongside the raw \texttt{public\_comments} list. It aggregates all speaker sentiment into a single rollup:
+
+\begin{lstlisting}
+{
+  "count":    8,
+  "in_favor": 2,
+  "opposed":  5,
+  "neutral":  1,
+  "highlights": [
+    {"name": "Jane Resident",
+     "topic": "expressed concerns about noise and water use near Beltline corridor",
+     "sentiment": "opposed"},
+    {"name": "Mark Applicant",
+     "topic": "noted project will bring 200 construction jobs to the area",
+     "sentiment": "support"}
+  ]
+}
+\end{lstlisting}
+
+Sentiment is classified by keyword matching against each speaker's recorded topic text. \texttt{highlights} surfaces up to two opposed and one in-favor speaker with substantive topic text --- ready to pull into a story or newsletter as representative quotes without manual review.
+
+\textbf{Reporting value:} A single call to \texttt{tools.datacenter\_report} or a DuckDB query on \texttt{extracted.comment\_summary} across all Kent County planning commission minutes gives you the public sentiment arc on data center applications over time --- how many residents spoke for or against at each meeting, and what their stated concerns were.
+
+\textbf{Key insight:} Meeting document titles are generic (``Planning Commission Agenda --- 2026-03-04''). Zero notable topic tags come from title scanning alone. All meaningful signal --- data center discussion, AI policy, broadband proposals --- is inside the PDF body text. \texttt{derived\_tags} + \texttt{summary} are the critical path for the alert and social media system.
 
 \subsection{Case record schema}
 
@@ -310,11 +379,17 @@ The \texttt{meetings} table mirrors the output schema with JSON columns for extr
 \texttt{org\_slug} \ldots \texttt{scraped\_at} & as per output schema \\
 \texttt{tags}            & \texttt{VARCHAR[]} \\
 \texttt{page\_count}     & \texttt{INTEGER} \\
+\texttt{summary}         & \texttt{VARCHAR} \\
+\texttt{key\_phrases}    & \texttt{JSON} \\
+\texttt{dollar\_amounts} & \texttt{JSON} \\
+\texttt{named\_orgs}     & \texttt{JSON} \\
+\texttt{derived\_tags}   & \texttt{JSON} \\
 \texttt{cases}           & \texttt{JSON} \\
 \texttt{vote\_records}   & \texttt{JSON} \\
 \texttt{public\_comments}& \texttt{JSON} \\
 \texttt{attendees}       & \texttt{JSON} \\
 \texttt{agenda\_items}   & \texttt{JSON} \\
+\texttt{action\_items}   & \texttt{JSON} \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -389,15 +464,19 @@ result = con.execute("SELECT * FROM dc_activity").df()
 \subsection{Supported platforms}
 
 \begin{center}
-\begin{tabular}{lll}
+\begin{tabular}{llp{6cm}}
 \toprule
 \textbf{Platform} & \textbf{Module} & \textbf{Notes} \\
 \midrule
-CivicEngage     & \texttt{scrapers/platforms/civicengage.py}     & AgendaCenter URL pattern \\
-PrimeGov        & \texttt{scrapers/platforms/primegov.py}        & JSON API \\
-BoardDocs       & \texttt{scrapers/platforms/boarddocs.py}       & GETMeetingsListForSEO endpoint \\
-BoardBook       & \texttt{scrapers/platforms/boardbook.py}       & meetings.boardbook.org HTML table \\
-Ameriscan DoD   & \texttt{scrapers/platforms/documents\_on\_demand.py} & POST search, body map by filename prefix \\
+CivicEngage   & \texttt{scrapers/platforms/civicengage.py}           & AgendaCenter URL pattern. JS-rendered SPA variant (Walker city) not supported. \\
+CivicClerk    & \texttt{scrapers/platforms/civicclerk.py}            & Granicus product. OData API at \texttt{\{tenant\}.api.civicclerk.com/v1}. Walks \texttt{/Events} via cursor pagination (\texttt{\$skiptoken}), fetches \texttt{/Meetings/\{id\}} for \texttt{publishedFiles}. Used by Plainfield Charter Township. \\
+CivicWeb      & \texttt{scrapers/platforms/civicweb.py}              & iCompass/Diligent portal. Walk-ID strategy, filepro folder links for classification. Used by 4 Kent County townships. \\
+PrimeGov      & \texttt{scrapers/platforms/primegov.py}              & JSON API \\
+Granicus      & \texttt{scrapers/platforms/granicus.py}              & Classic Granicus ViewPublisher RSS feed. Extracts MetaViewer PDF links per clip. \textbf{No active Michigan bodies found} — all MI governments have migrated to new Granicus platform or CivicClerk. \\
+BoardDocs     & \texttt{scrapers/platforms/boarddocs.py}             & \texttt{BD-GETMeetingsListForSEO} endpoint. \textbf{Pro/LT only} — BoardDocs PL (policy library) returns empty list. \\
+BoardBook     & \texttt{scrapers/platforms/boardbook.py}             & meetings.boardbook.org HTML table \\
+Ameriscan DoD & \texttt{scrapers/platforms/documents\_on\_demand.py} & POST search, body map by filename prefix \\
+Thrillshare   & \texttt{scrapers/platforms/thrillshare.py}           & Apptegy school sites. \texttt{GET /api/v2/s/\{site\_id\}/documents}. Response uses \texttt{items} (folders) not \texttt{documents} — requires folder traversal. Currently returns 0 for Hastings Area Schools. \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -409,16 +488,33 @@ Ameriscan DoD   & \texttt{scrapers/platforms/documents\_on\_demand.py} & POST se
 \toprule
 \textbf{Org} & \textbf{Module} & \textbf{Platform} \\
 \midrule
-Kent County          & \texttt{scrapers/direct/kent\_county.py}     & OnBase (Hyland) \\
-Grand Rapids         & \texttt{scrapers/direct/grand\_rapids.py}    & PrimeGov \\
-Wyoming              & \texttt{scrapers/direct/wyoming.py}          & DNN portal \\
-Barry County         & \texttt{scrapers/direct/barry\_county.py}    & Revize CMS \\
-Cascade Township     & \texttt{scrapers/direct/cascade\_township.py} & MuniCMS \\
-Ada Township         & \texttt{scrapers/direct/ada\_township.py}    & Ameriscan DoD \\
-Byron Township       & \texttt{scrapers/direct/byron\_township.py}  & Ameriscan DoD \\
-Grandville           & \texttt{scrapers/direct/grandville.py}       & Ameriscan DoD \\
-Hastings City        & \texttt{scrapers/direct/hastings\_city.py}   & WordPress \\
-Hastings Township    & \texttt{scrapers/direct/hastings\_township.py} & Static HTML \\
+Kent County              & \texttt{scrapers/direct/kent\_county.py}              & OnBase (Hyland) \\
+Kent County Road Comm.   & \texttt{scrapers/direct/kent\_county\_road\_commission.py} & Revize CMS \\
+Grand Rapids             & \texttt{scrapers/direct/grand\_rapids.py}             & PrimeGov \\
+Wyoming                  & \texttt{scrapers/direct/wyoming.py}                   & DNN portal \\
+Barry County             & \texttt{scrapers/direct/barry\_county.py}             & Revize CMS \\
+Cascade Township         & \texttt{scrapers/direct/cascade\_township.py}         & MuniCMS \\
+Ada Township             & \texttt{scrapers/direct/ada\_township.py}             & Ameriscan DoD \\
+Byron Township           & \texttt{scrapers/direct/byron\_township.py}           & Ameriscan DoD \\
+Grand Rapids Charter Twp & \texttt{scrapers/direct/grand\_rapids\_township.py}   & Revize CMS \\
+Nelson Township          & \texttt{scrapers/direct/nelson\_township.py}          & Weebly static HTML \\
+Grandville               & \texttt{scrapers/direct/grandville.py}                & Ameriscan DoD \\
+Hastings City            & \texttt{scrapers/direct/hastings\_city.py}            & WordPress \\
+Hastings Township        & \texttt{scrapers/direct/hastings\_township.py}        & Static HTML \\
+East Grand Rapids PS     & \texttt{scrapers/direct/east\_grand\_rapids\_public\_schools.py} & Google Drive links \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Bodies registered but not yet scraped}
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+\textbf{Body} & \textbf{Platform} & \textbf{Blocker} \\
+\midrule
+Walker city           & CivicEngage SPA & JS-rendered SPA — incompatible with current scraper \\
+Grandville Public Schools & Edlio CMS   & No scraper built; PDFs at \texttt{4.files.edl.io/} CDN \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -465,6 +561,36 @@ python -m tools.export --segment-dir DIR --output PATH
                        [--tags TAG [TAG ...]]
 \end{lstlisting}
 
+\subsection{tools.alert}
+
+Checkpoint-based new-item detector and upcoming meeting reminder. Designed for continuous monitoring and social media alerting.
+
+\begin{lstlisting}
+# New items since last checkpoint (default interests: data-center, ai, broadband...)
+python -m tools.alert --segment-dir output/mi --save --format json
+
+# Upcoming meetings in next 3 days with published agendas
+python -m tools.alert --segment-dir output/mi --mode upcoming --within-days 3
+
+# Combined payload (new items + upcoming) for debatable-pl
+python -m tools.alert --segment-dir output/mi --mode both --within-days 3 \
+  --checkpoint output/alert_state.json --save --format json \
+  --output output/alert_combined.json
+\end{lstlisting}
+
+Alert scoring weights: \texttt{data-center=10}, \texttt{ai=9}, \texttt{moratorium=8}, \texttt{tax-abatement=6}, \texttt{energy=4}, \texttt{broadband=3}, \texttt{zoning=2}, \texttt{development=1}
+
+\subsection{tools.feed}
+
+Filtered activity feed for social/newsletter content. Outputs JSON or RSS.
+
+\begin{lstlisting}
+python -m tools.feed --segment-dir output/mi \
+  --interests data-center ai moratorium tax-abatement energy broadband \
+  --format rss --feed-title "West Michigan Data Center & AI Watch" \
+  --output output/dc_ai_feed.rss
+\end{lstlisting}
+
 \subsection{tools.datacenter\_report}
 
 \begin{lstlisting}
@@ -474,6 +600,136 @@ python -m tools.datacenter_report --segment-dir DIR
                                   [--tag TAG]
                                   [--format text|json]
 \end{lstlisting}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Registry Coverage}
+
+Version 1.4 (March 2026) covers 67 registered bodies across Michigan — 38 in Kent County, 7 in Barry County, and 22 statewide. The table below shows active record counts by level for the current scrape.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Level} & \textbf{Registered} & \textbf{Active} & \textbf{Records} \\
+\midrule
+County       &  4 &  4 &  1,249 \\
+City         &  9 &  7 &  5,353 \\
+Township     & 13 & 13 &  4,478 \\
+School       & 14 &  6 &  1,877 \\
+\midrule
+\textbf{Kent County total} & \textbf{40} & \textbf{30} & \textbf{$\sim$12,957} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection*{Kent County body-level coverage}
+
+\begin{center}
+\begin{longtable}{llrp{4.5cm}}
+\toprule
+\textbf{Body} & \textbf{Platform} & \textbf{Records} & \textbf{Notes} \\
+\midrule
+\multicolumn{4}{l}{\textit{County}} \\
+Kent County Board of Commissioners   & OnBase (direct)   & 989  & \\
+Kent County Road Commission          & Revize (direct)   & 130  & \\
+\midrule
+\multicolumn{4}{l}{\textit{Cities}} \\
+Grand Rapids City Commission         & PrimeGov          & 360  & Doc links null in API; source\_url only \\
+East Grand Rapids City Commission    & CivicEngage       &  34  & \\
+City of Kentwood                     & Revize (direct)   & 198  & \\
+City of Wyoming                      & DNN (direct)      & 1,837 & 16 boards, 2002--present \\
+City of Grandville                   & Ameriscan DoD     & 1,737 & 30--50\% image PDFs (pre-2015) \\
+City of Rockford                     & Revize (direct)   & 222  & \\
+City of Lowell                       & Revize (direct)   & 965  & \\
+\textit{City of Walker}              & \textit{CivicEngage SPA} & \textit{0} & \textit{JS-rendered — scraper not built} \\
+\midrule
+\multicolumn{4}{l}{\textit{Townships}} \\
+Cascade Charter Township             & MuniCMS (direct)  & 252  & \\
+Ada Township                         & Ameriscan DoD     & 1,112 & \\
+Alpine Charter Township              & Revize (direct)   & 164  & \\
+Byron Township                       & Ameriscan DoD     & 970  & \\
+Caledonia Charter Township           & CivicEngage       &  28  & \\
+Gaines Charter Township              & Revize (direct)   & 167  & \\
+Grand Rapids Charter Township        & Revize (direct)   & 1,082 & Long archive \\
+Nelson Township                      & Weebly (direct)   & 169  & Minutes only, back to 2015 \\
+Algoma Township                      & CivicWeb          &  79  & 2024--present via CivicWeb \\
+Cannon Township                      & CivicWeb          &  94  & \\
+Grattan Township                     & CivicWeb          & 127  & \\
+Lowell Charter Township              & CivicWeb          &  66  & \\
+Plainfield Charter Township          & CivicClerk        & 168  & Board of Trustees, Planning Comm., ZBA, BRA, CIA \\
+\midrule
+\multicolumn{4}{l}{\textit{School districts (active)}} \\
+Grand Rapids Public Schools          & BoardDocs Pro     & 613  & \\
+Forest Hills Public Schools          & BoardBook         & 905  & \\
+Northview Public Schools             & BoardDocs Pro     & 130  & \\
+Cedar Springs Public Schools         & BoardBook         &  52  & \\
+Byron Center Public Schools          & BoardBook         &  48  & \\
+East Grand Rapids Public Schools     & Google Drive (direct) & 129 & 2022--present \\
+\midrule
+\multicolumn{4}{l}{\textit{School districts (0 records — BoardDocs PL policy library)}} \\
+Rockford Public Schools              & BoardDocs PL      &  0   & \multirow{7}{*}{\parbox{4.5cm}{BD-GETMeetingsListForSEO returns []. Meeting docs live elsewhere.}} \\
+Kenowa Hills Public Schools          & BoardDocs PL      &  0   & \\
+Caledonia Community Schools          & BoardDocs PL      &  0   & \\
+Godwin Heights Public Schools        & BoardDocs PL      &  0   & \\
+Godfrey-Lee Public Schools           & BoardDocs PL      &  0   & \\
+Lowell Area Schools                  & BoardDocs PL      &  0   & \\
+Sparta Area Schools                  & BoardDocs PL      &  0   & \\
+\textit{Grandville Public Schools}   & \textit{Edlio CMS} & \textit{0} & \textit{Scraper not built} \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\subsection*{Barry County coverage}
+
+All 7 registered Barry County bodies are active: Barry County (2,137 records), Barry County Road Commission (570), Hastings City (178), Hastings Township (30), Thornapple Kellogg Schools (62), Delton Kellogg Schools, and Hastings Area Schools (Thrillshare — currently 0, scraper fix pending).
+
+\subsection*{Statewide bodies}
+
+22 additional Michigan bodies registered on existing platforms (CivicEngage counties and cities, BoardDocs schools, BoardBook schools). Not yet run as part of the primary Kent/Barry County scrape cycle.
+
+Platforms in use: BoardDocs (16), direct scrapers (14), CivicEngage (14), BoardBook (9), CivicWeb (4), CivicClerk (1), PrimeGov (1), Thrillshare (1).
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Known Issues and Limitations}
+
+\subsection{BoardDocs PL vs Pro/LT}
+
+Seven registered Kent County school districts use \textbf{BoardDocs PL} (Policy Library), not BoardDocs Pro or LT meeting management. The \texttt{BD-GETMeetingsListForSEO} endpoint always returns an empty array for PL sites. Their meeting documents exist on district websites in formats not yet scraped. Affected districts:
+
+\begin{itemize}
+  \item Rockford Public Schools (\texttt{mi/rocf})
+  \item Kenowa Hills Public Schools (\texttt{mi/keno})
+  \item Caledonia Community Schools (\texttt{mi/cal})
+  \item Godwin Heights Public Schools (\texttt{mi/godwin})
+  \item Godfrey-Lee Public Schools (\texttt{mi/godfrey})
+  \item Lowell Area Schools (\texttt{mi/lowell})
+  \item Sparta Area Schools (\texttt{mi/sparta})
+\end{itemize}
+
+Note: Northview Public Schools (\texttt{mi/nview}) appears similar but actually uses BoardDocs Pro/LT and returns 130 records normally.
+
+\subsection{Thrillshare scraper returns 0}
+
+The Thrillshare platform scraper (\texttt{scrapers/platforms/thrillshare.py}) connects successfully (HTTP 200) but returns 0 documents for Hastings Area Schools (\texttt{site\_id=465756}). Root cause: the \texttt{GET /api/v2/s/465756/documents} endpoint returns \texttt{\{"documents":[], "items":[...]\}} where \texttt{items} is a list of folder objects (not documents). The school's board meeting files live inside one of these folders, requiring a second-level API call with a \texttt{parent\_id} parameter to traverse into each folder. Fix needed: add folder traversal logic to the Thrillshare scraper.
+
+\subsection{PDF accessibility gaps}
+
+The following orgs cannot have their PDFs extracted without additional work:
+
+\begin{itemize}
+  \item \textbf{Kent County} --- OnBase session authentication required (returns HTML)
+  \item \textbf{Grand Rapids} --- PrimeGov portal JS-rendered; document API links are null
+  \item \textbf{Wyoming} --- DNN portal JS-rendered
+  \item \textbf{All BoardDocs school boards} --- document download requires authentication
+  \item \textbf{Grandville (30--50\% of docs)} --- older records are scanned image PDFs; no extractable text
+\end{itemize}
+
+\subsection{Title-only scanning misses all notable content}
+
+Zero \texttt{data-center}, \texttt{ai}, or \texttt{broadband} tags appear from title scanning alone — meeting document titles are always generic (``Planning Commission Agenda --- 2026-03-04''). All meaningful signal is inside PDF body text. \textbf{PDF extraction must run on every cron cycle} for the alert and social media system to be useful.
+
+\subsection{GitHub cron: DEBATABLE\_WEBHOOK\_URL not yet configured}
+
+The GitHub Actions workflow (\texttt{.github/workflows/scrape.yml}) generates \texttt{output/alert\_combined.json} on every run but the webhook push to debatable-pl is commented out pending \texttt{secrets.DEBATABLE\_WEBHOOK\_URL} being set in the repository secrets.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Docker Reference}

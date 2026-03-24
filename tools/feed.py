@@ -115,9 +115,11 @@ def _notable_score(r: dict) -> int:
     score = 0
     tags = set(r.get("tags", []))
     if "data-center" in tags: score += 10
+    if "ai" in tags: score += 9
     if "moratorium" in tags: score += 8
     if "tax-abatement" in tags: score += 6
     if "energy" in tags: score += 4
+    if "broadband" in tags: score += 3
     if "packet" in r.get("asset_type", ""): score += 2
     if r.get("extracted"): score += 3
     return score
@@ -221,7 +223,7 @@ def format_text_digest(records: list[dict], period: str, interests: list[str] | 
                 atype = r.get("asset_type", "")
                 title = r.get("title", "")[:60]
                 tags = r.get("tags", [])
-                notable_tags = [t for t in tags if t in {"data-center","moratorium","tax-abatement","energy","zoning","development"}]
+                notable_tags = [t for t in tags if t in {"data-center","ai","broadband","moratorium","tax-abatement","energy","zoning","development"}]
                 tag_str = " [" + ",".join(notable_tags) + "]" if notable_tags else ""
                 lines.append(f"    {date}  {atype:<8}  {title}{tag_str}")
             if len(org_records) > 5:

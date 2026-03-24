@@ -41,7 +41,7 @@
   {\large Open data for local government meeting records}\\[4pt]
   {\small \href{https://opencommunityproject.org}{opencommunityproject.org} \quad
    \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}}\\[2pt]
-  {\small Version 1.2 \quad March 2026 \quad MIT License}
+  {\small Version 1.3 \quad March 2026 \quad MIT License}
 \end{center}
 
 \bigskip
@@ -99,27 +99,35 @@ The project collects four types of documents from local government websites:
 
 \textbf{Public notices} are formal announcements of upcoming hearings, required by law and typically posted in advance of the agenda. Catching these early is often the difference between being able to engage and finding out too late.
 
-When documents are available as PDFs, a second pass reads the text and extracts structured information: planning case numbers, applicant names, parcel addresses, vote records with mover and seconder, and named public commenters. This pulls detail out of unstructured document text and into the searchable record.
+When documents are available as PDFs, a second pass reads the text and extracts two layers of information:
+
+\textbf{Structured fields} --- planning case numbers, applicant names, parcel addresses, vote records with mover and seconder, named public commenters. These pull specific facts out of unstructured document text.
+
+\textbf{NLP enrichment} --- TF-IDF key phrases, financial figures with context, corporate organization names, full-text topic tags (data-center, AI, broadband, etc.), a 1--3 sentence extractive meeting summary ready for social media or newsletter use, and a public opinion summary: for every meeting with a public comment period, the system counts speakers in favor, opposed, and neutral, and surfaces highlights --- the two most substantive objections and the strongest statement of support --- as representative quotes ready to pull into a story without manual review.
+
+The NLP layer is critical: meeting document titles are always generic. All meaningful signal --- a data center rezoning application, an AI use policy proposal, a broadband infrastructure grant --- is buried in the PDF body text. Without full-text extraction, these items are invisible to the alert system.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Current coverage}
 
-Version 1.2 covers Kent and Barry County, Michigan --- 23 government bodies, more than 13,000 meeting records, and over 140 distinct sub-bodies including planning commissions, zoning boards, school boards, and county committees.
+Version 1.3 covers Kent and Barry County, Michigan --- 37 registered bodies (24 actively returning records), more than 13,800 meeting records, and over 140 distinct sub-bodies including planning commissions, zoning boards, school boards, and county committees.
 
 \begin{center}
 \begin{tabular}{llrr}
 \toprule
-\textbf{County} & \textbf{Bodies} & \textbf{Records} & \textbf{Sub-bodies} \\
+\textbf{County} & \textbf{Bodies registered} & \textbf{Active} & \textbf{Records} \\
 \midrule
-Kent County   & 16 & $\approx$10,000 & 110+ \\
-Barry County  &  7 & $\approx$3,000  &  30+ \\
+Kent County   & 28 & 17 & $\approx$10,500 \\
+Barry County  &  9 &  7 & $\approx$3,300  \\
 \midrule
-\textbf{Total} & \textbf{23} & \textbf{13,000+} & \textbf{140+} \\
+\textbf{Total} & \textbf{37} & \textbf{24} & \textbf{13,800+} \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-The scrapers are built around the platforms local governments use to publish records --- eight platforms currently supported. Adding a new government body on a supported platform requires only a configuration entry, not new code. Adding coverage for a new state requires registering the bodies in that state; the underlying scrapers are not Michigan-specific.
+13 registered bodies return 0 records: 7 use BoardDocs PL (policy library, not meeting management), 2 need custom scrapers not yet built (CivicClerk, Google Drive), and 2 are pending investigation (Thrillshare, Edlio).
+
+The scrapers are built around the platforms local governments use to publish records --- six platforms currently supported. Adding a new government body on a supported platform requires only a configuration entry, not new code. Adding coverage for a new state requires registering the bodies in that state; the underlying scrapers are not Michigan-specific.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Who this is for}
@@ -137,24 +145,32 @@ The scrapers are built around the platforms local governments use to publish rec
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Roadmap}
 
-\subsection{Near-term}
+\subsection{Immediate priorities}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item[$\square$] Support for additional school district platforms not yet covered
-  \item[$\square$] Link extracted vote records to named officials over time
-  \item[$\square$] Automated weekly collection via GitHub Actions
-  \item[$\square$] Expand Michigan township coverage
+  \item[$\square$] Fix 7 BoardDocs PL schools --- identify the actual meeting management system each district uses
+  \item[$\square$] Fix Thrillshare scraper --- inspect raw API response format (currently returns 0 documents)
+  \item[$\square$] Connect \texttt{tools.alert} output to debatable-pl webhook (\texttt{secrets.DEBATABLE\_WEBHOOK\_URL})
+  \item[$\checkmark$] GitHub Actions cron running 6am/6pm UTC --- scrape + extract + export + alert + RSS feeds
+  \item[$\checkmark$] NLP enrichment: key phrases, dollar amounts, named orgs, derived tags, meeting summaries
+  \item[$\checkmark$] \texttt{ai} and \texttt{broadband} topic tags added to both title scanner and full-text extraction
+\end{itemize}
+
+\subsection{Near-term scrapers needed}
+\begin{itemize}[leftmargin=2em, itemsep=3pt]
+  \item[$\square$] \textbf{Plainfield Charter Township} --- CivicClerk (Granicus) portal; fully JS-rendered
+  \item[$\square$] \textbf{Walker city} --- CivicEngage SPA variant; requires API reverse-engineering
+  \item[$\square$] \textbf{Grandville Public Schools} --- Edlio CMS (\texttt{gpsbulldogs.org}); PDFs at \texttt{4.files.edl.io/}
+  \item[$\square$] \textbf{East Grand Rapids PS} --- Google Drive document links at \texttt{egrps.org}
+  \item[$\square$] Other Kent County townships: Algoma, Cannon, Courtland, Grand Rapids Twp, and 8 others
 \end{itemize}
 
 \subsection{Broader coverage}
 \begin{itemize}[leftmargin=2em, itemsep=3pt]
   \item[$\square$] Support for Legistar, which would add hundreds of cities currently not covered
   \item[$\square$] Expansion to other states --- the scrapers are not Michigan-specific; each state needs only a registry of bodies to collect from
-\end{itemize}
-
-\subsection{Document depth}
-\begin{itemize}[leftmargin=2em, itemsep=3pt]
-  \item[$\square$] OCR support for scanned PDFs (older records that exist only as images)
-  \item[$\square$] Cross-body application tracking --- the same applicant or parcel appearing in multiple jurisdictions
+  \item[$\square$] OCR support for scanned PDFs (older records that exist only as images; $\sim$30--50\% of Grandville docs)
+  \item[$\square$] Cross-body application tracking --- same applicant or parcel appearing in multiple jurisdictions
+  \item[$\square$] Link extracted vote records to named officials over time (voting history by official)
 \end{itemize}
 
 % ──────────────────────────────────────────────────────────────────────────────

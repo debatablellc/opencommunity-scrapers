@@ -54,8 +54,12 @@ OFFICIALS_DIR    = Path(__file__).parent / "officials" / "mi"
 PLATFORM_SCRAPERS = {
     "boardbook":   ("scrapers.platforms.boardbook",   "BoardBookScraper"),
     "boarddocs":   ("scrapers.platforms.boarddocs",   "BoardDocsScraper"),
+    "civicclerk":  ("scrapers.platforms.civicclerk",  "CivicClerkScraper"),
     "civicengage": ("scrapers.platforms.civicengage", "CivicEngageScraper"),
+    "civicweb":    ("scrapers.platforms.civicweb",    "CivicWebScraper"),
+    "granicus":    ("scrapers.platforms.granicus",    "GranicusScraper"),
     "primegov":    ("scrapers.platforms.primegov",    "PrimeGovScraper"),
+    "thrillshare": ("scrapers.platforms.thrillshare", "ThrillshareScraper"),
 }
 
 # Map direct scraper names to their module + class
@@ -67,7 +71,10 @@ DIRECT_SCRAPERS = {
     "byron_township":      ("scrapers.direct.byron_township",      "ByronTownshipScraper"),
     "cascade_township":    ("scrapers.direct.cascade_township",    "CascadeTownshipScraper"),
     "gaines_township":     ("scrapers.direct.gaines_township",     "GainesTownshipScraper"),
+    "east_grand_rapids_public_schools": ("scrapers.direct.east_grand_rapids_public_schools", "EastGrandRapidsPublicSchoolsScraper"),
+    "grand_rapids_township": ("scrapers.direct.grand_rapids_township", "GrandRapidsTownshipScraper"),
     "grandville":          ("scrapers.direct.grandville",          "GrandvilleScraper"),
+    "nelson_township":     ("scrapers.direct.nelson_township",     "NelsonTownshipScraper"),
     "hastings_city":       ("scrapers.direct.hastings_city",       "HastingsCityScraper"),
     "hastings_township":   ("scrapers.direct.hastings_township",   "HastingsTownshipScraper"),
     "kent_county":         ("scrapers.direct.kent_county",         "KentCountyScraper"),
@@ -75,6 +82,7 @@ DIRECT_SCRAPERS = {
     "lowell":              ("scrapers.direct.lowell",              "LowellScraper"),
     "rockford":            ("scrapers.direct.rockford",            "RockfordScraper"),
     "wyoming":             ("scrapers.direct.wyoming",             "WyomingScraper"),
+    "kent_county_road_commission": ("scrapers.direct.kent_county_road_commission", "KentCountyRoadCommissionScraper"),
 }
 
 
@@ -151,8 +159,62 @@ def build_scraper(entry: dict):
                 board_code=board_code,
                 state=entry.get("state", "mi"),
             )
+        # CivicWeb needs org context + platform_url (portal base)
+        if platform == "civicweb":
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                platform_url=entry["platform_url"],
+                state=entry.get("state", "mi"),
+            )
+        # Granicus needs view_id and subdomain extracted from platform_url
+        if platform == "granicus":
+            import re
+            url = entry.get("platform_url", "")
+            m_view = re.search(r"[?&]view_id=(\d+)", url)
+            view_id = int(m_view.group(1)) if m_view else 0
+            m_sub = re.search(r"https?://([^.]+)\.granicus\.com", url)
+            subdomain = m_sub.group(1) if m_sub else ""
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                view_id=view_id,
+                subdomain=subdomain,
+                state=entry.get("state", "mi"),
+            )
+        # CivicClerk needs tenant name extracted from portal URL subdomain
+        if platform == "civicclerk":
+            import re
+            url = entry.get("platform_url", "")
+            m = re.search(r"https?://([^.]+)\.portal\.civicclerk\.com", url)
+            tenant = m.group(1) if m else ""
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                tenant=tenant,
+                state=entry.get("state", "mi"),
+            )
+        # Thrillshare needs site_id from platform_url
+        if platform == "thrillshare":
+            import re
+            url = entry.get("platform_url", "")
+            m = re.search(r"/s/(\d+)/", url)
+            site_id = int(m.group(1)) if m else 0
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                site_id=site_id,
+                state=entry.get("state", "mi"),
+            )
         return cls()
 
+    elif platform == "unsupported":
+        log.debug("Platform not yet supported for %s — skipping", entry.get("org_slug"))
+        return None
     else:
         log.warning("Unknown platform '%s' for %s — skipping", platform, entry.get("org_slug"))
         return None

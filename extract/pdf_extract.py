@@ -1,24 +1,31 @@
 """
 extract/pdf_extract.py
 ----------------------
-PDF content extraction for meeting documents.
+PDF content extraction and NLP enrichment for meeting documents.
 
-Uses pdfplumber to extract structured content from accessible PDFs.
-This runs as a post-scrape enrichment step — after meetings.json has been
-written by run.py — because PDF downloads are slow and shouldn't block
-the discovery pipeline.
+Uses pdfplumber for text extraction and scikit-learn TF-IDF for NLP.
+Runs as a post-scrape enrichment step after run.py writes meetings.json.
 
 What we extract
 ---------------
+From ALL document types:
+  - key_phrases       : TF-IDF-ranked significant terms and phrases (NLP)
+  - dollar_amounts    : Financial figures with surrounding context
+  - named_orgs        : Company/organization names via pattern matching
+  - derived_tags      : Topic tags detected in full text (ai, broadband, data-center…)
+  - summary           : 1–3 sentence structured meeting summary for debatable-pl
+
 From MINUTES documents (asset_type = "minutes"):
   - public_comments   : list of {name, address, topic} for citizens who spoke
   - vote_records      : list of {motion, mover, seconder, yes, no, result}
   - resolutions       : list of resolution/ordinance numbers mentioned
   - attendees         : list of {name, role} for officials present
+  - action_items      : formal decisions (approved/denied/tabled) with subjects
 
-From AGENDA documents (asset_type = "agenda"):
-  - agenda_items      : list of {section, item, description} for the meeting
-  - (no votes/comments — agenda is pre-meeting)
+From AGENDA / PACKET documents:
+  - agenda_items      : list of {section, number, item} for the meeting
+  - action_items      : proposed actions and recommendations
+  - cases             : planning/zoning case records with topic tags
 
 PDF accessibility matrix (confirmed working as of 2026-03)
 ----------------------------------------------------------
@@ -404,9 +411,17 @@ def extract_cases(text: str) -> list[dict]:
 # Main extraction dispatcher
 # ---------------------------------------------------------------------------
 
-def extract_from_pdf(url: str, asset_type: str) -> Optional[dict]:
+def extract_from_pdf(
+    url: str,
+    asset_type: str,
+    record: Optional[dict] = None,
+) -> Optional[dict]:
     """
     Download and extract structured content from a PDF.
+
+    record  — the parent meeting record dict (used to generate summary header).
+              Optional; pass None when calling standalone via --url.
+
     Returns a dict of extracted fields, or None if extraction failed.
     """
     try:
@@ -443,20 +458,42 @@ def extract_from_pdf(url: str, asset_type: str) -> Optional[dict]:
     full_text = "\n".join(text_pages)
     result: dict = {"page_count": len(text_pages)}
 
+    # --- NLP enrichment (all asset types) ---
+    result["key_phrases"]    = extract_key_phrases(full_text)
+    result["dollar_amounts"] = extract_dollar_amounts(full_text)
+    result["derived_tags"]   = sorted(_tags_from_full_text(full_text))
+
+    # Named orgs: raw list + known-actor enrichment
+    raw_orgs = extract_named_orgs(full_text)
+    result["named_orgs"] = raw_orgs
+    try:
+        from normalize.known_orgs import enrich_named_orgs
+        result["known_actors"] = enrich_named_orgs(raw_orgs)
+    except ImportError:
+        result["known_actors"] = [{"name": n} for n in raw_orgs]
+
+    # --- Asset-type-specific extraction ---
     if asset_type == "minutes":
-        result["public_comments"] = extract_public_comments(full_text)
-        result["vote_records"]    = extract_vote_records(full_text)
-        result["resolutions"]     = extract_resolutions(full_text)
-        result["attendees"]       = extract_attendees(full_text)
-        result["cases"]           = extract_cases(full_text)
+        comments = extract_public_comments(full_text)
+        result["public_comments"]  = comments
+        result["comment_summary"]  = summarize_public_comments(comments)
+        result["vote_records"]     = extract_vote_records(full_text)
+        result["resolutions"]      = extract_resolutions(full_text)
+        result["attendees"]        = extract_attendees(full_text)
+        result["cases"]            = extract_cases(full_text)
+        result["action_items"]     = extract_action_items(full_text)
     elif asset_type in ("agenda", "packet"):
         result["agenda_items"] = extract_agenda_items(full_text)
         result["resolutions"]  = extract_resolutions(full_text)
         result["cases"]        = extract_cases(full_text)
+        result["action_items"] = extract_action_items(full_text)
     else:
         result["resolutions"]  = extract_resolutions(full_text)
         result["agenda_items"] = extract_agenda_items(full_text)
         result["cases"]        = extract_cases(full_text)
+
+    # --- Meeting summary (generated last so it can reference extracted fields) ---
+    result["summary"] = generate_meeting_summary(full_text, record or {}, result)
 
     return result
 
@@ -467,6 +504,8 @@ _DC_AGENDA_KEYWORDS = [
     "cryptocurrency mining", "bitcoin mining", "moratorium",
     "pa 198", "industrial facilities exemption", "tax abatement",
     "megawatt", " mw ", "substation",
+    "artificial intelligence", "machine learning", "ai policy",
+    "broadband", "fiber internet", "digital divide",
 ]
 
 _DC_AGENDA_TAG_MAP = [
@@ -476,11 +515,15 @@ _DC_AGENDA_TAG_MAP = [
     (["moratorium"], "moratorium"),
     (["pa 198", "industrial facilities exemption", "tax abatement"], "tax-abatement"),
     (["megawatt", " mw ", "substation"], "energy"),
+    (["artificial intelligence", "machine learning", "ai policy",
+      "ai use policy", "ai tools", "chatgpt", "generative ai"], "ai"),
+    (["broadband", "fiber internet", "digital divide", "high-speed internet",
+      "fixed wireless"], "broadband"),
 ]
 
 
 def _tags_from_agenda_items(agenda_items: list[dict]) -> set[str]:
-    """Return DC topic tags triggered by agenda item text."""
+    """Return topic tags triggered by agenda item text."""
     tags: set[str] = set()
     for item in agenda_items:
         text = (item.get("item") or "").lower() + " " + (item.get("section") or "").lower()
@@ -488,6 +531,346 @@ def _tags_from_agenda_items(agenda_items: list[dict]) -> set[str]:
             if any(kw in text for kw in keywords):
                 tags.add(tag)
     return tags
+
+
+# ---------------------------------------------------------------------------
+# NLP enrichment — key phrases, financial figures, decisions, named orgs
+# ---------------------------------------------------------------------------
+
+# Dollar / financial figure regex
+_DOLLAR_RE = re.compile(
+    r"\$[\d,]+(?:\.\d+)?\s*(?:million|billion|thousand|M|B|K)?"
+    r"|[\d,]+(?:\.\d+)?\s*(?:million|billion)\s+dollars?",
+    re.IGNORECASE,
+)
+
+# Formal decision / action outcome pattern for minutes
+_OUTCOME_VERBS = (
+    "approved", "denied", "tabled", "authorized", "adopted",
+    "rejected", "accepted", "rescinded", "awarded", "amended",
+)
+
+_DECISION_RE = re.compile(
+    r"\b(" + "|".join(_OUTCOME_VERBS) + r")\s+"
+    r"(?:the\s+|a\s+|an\s+)?"
+    r"([A-Z][^.\n]{15,120}?)(?=[.;\n]|$)",
+    re.IGNORECASE | re.MULTILINE,
+)
+
+# Organization name suffix pattern (companies, utilities, developers appearing in meeting docs)
+_ORG_SUFFIX_RE = re.compile(
+    r"\b([A-Z][a-zA-Z&.,\-]{1,30}(?:\s+[A-Z][a-zA-Z&.,\-]{1,30}){0,4})\s+"
+    r"(?:LLC|L\.L\.C\.|Inc\.?|Corp\.?|Company|Co\.|Association|"
+    r"Energy|Electric|Power|Networks?|Communications?|Wireless|Solar|"
+    r"Development|Properties|Investments?|Holdings?|Ventures?|Group|Partners?)\b"
+)
+
+# Full-text topic patterns for NLP-based tag derivation from PDF body text
+_FULL_TEXT_TOPIC_PATTERNS: list[tuple[str, list[str]]] = [
+    ("data-center", [
+        "data center", "data centre", "computing campus", "server farm",
+        "colocation", "co-location", "hyperscale", "crypto mining",
+        "cryptocurrency mining", "bitcoin mining", "cloud computing facility",
+        "digital infrastructure", "cloud infrastructure",
+    ]),
+    ("ai", [
+        "artificial intelligence", "machine learning", "large language model",
+        r"generative ai", "chatgpt", "openai", r"\bai policy\b",
+        r"\bai use policy\b", r"\bai tools?\b", "ai in the classroom",
+        "ai in classrooms", "ai workforce", "ai governance",
+        "ai regulation", "ai strategy",
+    ]),
+    ("broadband", [
+        r"\bbroadband\b", "fiber internet", "internet infrastructure",
+        "digital divide", "high-speed internet", "high speed internet",
+        r"\bfixed wireless\b", "internet access",
+    ]),
+    ("moratorium", [r"\bmoratorium\b", "temporary ban", "study period"]),
+    ("tax-abatement", [
+        "tax abatement", "industrial facilities exemption", r"\bpa 198\b",
+        "mega credit", "tax incentive", "tax capture", "tax increment financing",
+    ]),
+    ("energy", [
+        r"\bmegawatt\b", r"\b mw \b", r"\bsubstation\b",
+        "electrical capacity", "consumers energy", "power demand",
+        "utility upgrade", "power grid",
+    ]),
+    ("housing", [
+        "affordable housing", "workforce housing", "residential development",
+        "apartment complex", "housing units", "low-income housing",
+    ]),
+    ("environment", [
+        r"\bpfas\b", r"\bcontamination\b", "wetland mitigation",
+        r"\bstormwater\b", "environmental impact", r"\bgroundwater\b",
+    ]),
+    ("budget", [
+        r"\bmillage\b", "general fund", "capital improvement plan",
+        "fiscal year budget", r"\bappropriation\b",
+    ]),
+    ("public-safety", [
+        "police department", "fire department", "emergency services",
+        "public safety", "law enforcement",
+    ]),
+]
+
+
+def _tags_from_full_text(text: str) -> set[str]:
+    """Return topic tags triggered by full PDF body text (case-insensitive)."""
+    tags: set[str] = set()
+    text_lower = text.lower()
+    for tag, patterns in _FULL_TEXT_TOPIC_PATTERNS:
+        for pattern in patterns:
+            if re.search(pattern, text_lower):
+                tags.add(tag)
+                break
+    return tags
+
+
+def extract_key_phrases(text: str, n: int = 15) -> list[str]:
+    """Extract top N key phrases using TF-IDF over sentence chunks.
+
+    Treats each sentence as a mini-document, ranks multi-word phrases by their
+    cumulative TF-IDF weight. Returns the most document-distinctive terms —
+    useful as social media hashtag seeds or newsletter topic labels.
+    """
+    try:
+        from sklearn.feature_extraction.text import TfidfVectorizer
+    except ImportError:
+        log.debug("scikit-learn not installed; skipping key_phrases extraction")
+        return []
+
+    sentences = [s.strip() for s in re.split(r"[.\n]+", text) if len(s.strip()) > 20]
+    if len(sentences) < 3:
+        return []
+    sentences = sentences[:300]  # performance cap
+
+    try:
+        vec = TfidfVectorizer(
+            ngram_range=(1, 3),
+            stop_words="english",
+            max_features=1000,
+            min_df=1,
+            sublinear_tf=True,
+        )
+        tfidf = vec.fit_transform(sentences)
+        scores = tfidf.sum(axis=0).A1
+        feature_names = vec.get_feature_names_out()
+        top_indices = scores.argsort()[-(n * 2):][::-1]
+        phrases = [feature_names[i] for i in top_indices if len(feature_names[i]) >= 4]
+        return phrases[:n]
+    except Exception as exc:
+        log.debug("key_phrases extraction failed: %s", exc)
+        return []
+
+
+def extract_dollar_amounts(text: str) -> list[dict]:
+    """Extract financial figures with surrounding context.
+
+    Returns up to 20 unique dollar amounts, each with a ~120-character context
+    window so downstream consumers know what each figure refers to.
+    """
+    results: list[dict] = []
+    seen: set[str] = set()
+    for m in _DOLLAR_RE.finditer(text):
+        amount = m.group(0).strip()
+        if amount in seen:
+            continue
+        seen.add(amount)
+        start = max(0, m.start() - 60)
+        end   = min(len(text), m.end() + 60)
+        context = text[start:end].replace("\n", " ").strip()
+        results.append({"amount": amount, "context": context})
+        if len(results) >= 20:
+            break
+    return results
+
+
+def extract_action_items(text: str) -> list[dict]:
+    """Extract formal board decisions from minutes text.
+
+    Looks for outcome verbs (approved, denied, tabled, adopted, …) followed
+    by the subject of the decision. Returns up to 20 unique decisions.
+    """
+    items: list[dict] = []
+    seen: set[str] = set()
+    for m in _DECISION_RE.finditer(text):
+        action  = m.group(1).strip().title()
+        subject = m.group(2).strip()
+        key     = subject[:40].lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        items.append({"action": action, "subject": subject[:120]})
+        if len(items) >= 20:
+            break
+    return items
+
+
+def extract_named_orgs(text: str, n: int = 10) -> list[str]:
+    """Extract company / organization names via org-suffix pattern matching.
+
+    Finds proper-noun sequences immediately before known corporate suffixes
+    (LLC, Inc., Energy, Development, etc.). Returns the N most-mentioned names.
+    Filters generic government body names to avoid noise.
+    """
+    _GENERIC = re.compile(
+        r"^(?:City|Township|County|Village|State|Federal|Board|"
+        r"Commission|Committee|Department|Office|District)\b",
+        re.IGNORECASE,
+    )
+    counts: dict[str, int] = {}
+    for m in _ORG_SUFFIX_RE.finditer(text):
+        name = m.group(0).strip()
+        if _GENERIC.match(name) or len(name) < 5:
+            continue
+        counts[name] = counts.get(name, 0) + 1
+    return [k for k, _ in sorted(counts.items(), key=lambda x: -x[1])][:n]
+
+
+# ---------------------------------------------------------------------------
+# Public comment sentiment
+# ---------------------------------------------------------------------------
+
+_FAVOR_RE = re.compile(
+    r"\b(?:support|in favor|favor|appreciate|agree|endorse|thank|glad|"
+    r"pleased|welcome|positive|benefit|great|good|excellent|approve)\b",
+    re.IGNORECASE,
+)
+_OPPOSE_RE = re.compile(
+    r"\b(?:oppos|against|concern|object|disagree|not support|worried|worry|"
+    r"fear|danger|impact|problem|issue|traffic|noise|safety|flood|drain|"
+    r"value|property value|too many|too much|too large|too tall|too close|"
+    r"incompatible|inappropriate|should not|should be denied)\b",
+    re.IGNORECASE,
+)
+
+
+def _comment_sentiment(topic: str) -> str:
+    if not topic:
+        return "neutral"
+    has_favor  = bool(_FAVOR_RE.search(topic))
+    has_oppose = bool(_OPPOSE_RE.search(topic))
+    if has_oppose and not has_favor:
+        return "opposed"
+    if has_favor and not has_oppose:
+        return "support"
+    return "neutral"
+
+
+def summarize_public_comments(comments: list[dict]) -> dict:
+    """Aggregate public comment list into a sentiment summary with highlights.
+
+    Returns:
+        {count, in_favor, opposed, neutral, highlights: [{name, topic, sentiment}]}
+
+    Highlights are selected to show the range of opinion — up to 2 opposed
+    and 1 in-favor, prioritizing comments with substantive topic text.
+    """
+    if not comments:
+        return {}
+
+    sentiments = [_comment_sentiment(c.get("topic") or "") for c in comments]
+    in_favor = sentiments.count("support")
+    opposed  = sentiments.count("opposed")
+    neutral  = sentiments.count("neutral")
+
+    highlights: list[dict] = []
+    opp_count = fav_count = 0
+    for c, s in zip(comments, sentiments):
+        topic = (c.get("topic") or "").strip()
+        if not topic:
+            continue
+        if s == "opposed" and opp_count < 2:
+            highlights.append({"name": c["name"], "topic": topic[:120], "sentiment": s})
+            opp_count += 1
+        elif s == "support" and fav_count < 1:
+            highlights.append({"name": c["name"], "topic": topic[:120], "sentiment": s})
+            fav_count += 1
+        if len(highlights) >= 3:
+            break
+
+    return {
+        "count":     len(comments),
+        "in_favor":  in_favor,
+        "opposed":   opposed,
+        "neutral":   neutral,
+        "highlights": highlights,
+    }
+
+
+_BILLING_LINE_RE = re.compile(
+    r"^\s*\d{3,}-\d{3,}"            # account code: 101-265-756
+    r"|ACCT\s*#"                     # ACCT#: 9900 117276
+    r"|INVOICE\s*#"
+    r"|\bPO\s*#\s*\d"
+    r"|\bVENDOR\b.*\d{4}"
+    r"|^\s*\d+\s+\d{3,}-\d{3,}"     # line number + account code
+    r"|^\s*\$[\d,]+\.\d{2}\s*$",    # bare dollar amount line
+    re.IGNORECASE | re.MULTILINE,
+)
+
+
+def generate_meeting_summary(text: str, record: dict, extracted: dict) -> str:
+    """Generate a 1–3 sentence extractive meeting summary for social/newsletter use.
+
+    For large/omnibus packets, focuses on the first 40% of the document
+    (where substantive agenda items appear) and filters billing table lines
+    so the summary reflects actual decisions rather than line-item financials.
+    Sentence TF-IDF scoring picks the most document-distinctive content.
+    """
+    body   = record.get("body_name", "Meeting")
+    date   = (record.get("meeting_date") or "")[:10]
+    header = f"{body}" + (f" — {date}" if date else "")
+
+    try:
+        from sklearn.feature_extraction.text import TfidfVectorizer
+    except ImportError:
+        return header
+
+    sentences = [
+        s.strip()
+        for s in re.split(r"(?<=[.!?])\s+|\n", text)
+        if len(s.strip()) > 40
+    ]
+    if not sentences:
+        return header
+
+    _BOILERPLATE = re.compile(
+        r"(?:call to order|roll call|pledge of allegiance|"
+        r"approval of (?:the )?(?:agenda|minutes)|"
+        r"next (?:regular )?meeting|meeting (?:was )?adjourned|"
+        r"there being no further|open to the public|"
+        r"meeting was called to order|public notice)",
+        re.IGNORECASE,
+    )
+
+    # For large docs (>80 sentences), focus on the first 40% — billing
+    # appendices at the back dominate TF-IDF on omnibus city council packets
+    cap = max(40, len(sentences) * 2 // 5) if len(sentences) > 80 else len(sentences)
+    filtered = [
+        s for s in sentences[:cap]
+        if not _BOILERPLATE.search(s) and not _BILLING_LINE_RE.search(s)
+    ]
+    if not filtered:
+        filtered = sentences[:15]
+
+    if len(filtered) < 2:
+        snippet = filtered[0][:300] if filtered else ""
+        return (header + ". " + snippet).strip()
+
+    try:
+        vec = TfidfVectorizer(
+            stop_words="english", max_features=300, sublinear_tf=True,
+        )
+        tfidf = vec.fit_transform(filtered)
+        scores = tfidf.mean(axis=1).A1
+        top_idx = sorted(
+            sorted(range(len(filtered)), key=lambda i: scores[i], reverse=True)[:3]
+        )  # re-order by document position for readability
+        summary_text = " ".join(filtered[i] for i in top_idx)
+        return (header + ". " + summary_text[:500]).strip()
+    except Exception:
+        return header
 
 
 def enrich_meetings_file(
@@ -520,14 +903,15 @@ def enrich_meetings_file(
             break
 
         log.info("Extracting: %s", url[:80])
-        content = extract_from_pdf(url, record["asset_type"])
+        content = extract_from_pdf(url, record["asset_type"], record=record)
         if content:
             record["extracted"] = content
             enriched += 1
-            # Promote case topics + agenda item DC keywords into record-level tags
+            # Promote tags from: case topics, agenda item keywords, full-text NLP
             new_tags: set[str] = set()
             new_tags.update(t for c in content.get("cases", []) for t in c.get("topics", []))
             new_tags.update(_tags_from_agenda_items(content.get("agenda_items", [])))
+            new_tags.update(content.get("derived_tags", []))
             if new_tags:
                 existing = set(record.get("tags", []))
                 record["tags"] = sorted(existing | new_tags)

@@ -214,6 +214,130 @@
     166 assets total.
 
 # -----------------------------------------------------------------------
+# KENT COUNTY — additional townships
+# -----------------------------------------------------------------------
+
+- name: "Grand Rapids Charter Township"
+  org_slug: "grand-rapids-township-mi"
+  place: "Grand Rapids Charter Township"
+  level: township
+  platform: direct
+  scraper: grand_rapids_township
+  platform_url: "https://www.grandrapidstwp.org/government/agendas_and_minutes/township_board.php"
+  priority: 1
+  notes: >
+    Revize CMS, documents served from township domain (not Revize CDN).
+    PDF URLs: /document_center/{filename}?t={timestamp} — strip ?t= for canonical.
+    Township Board confirmed returning records. Planning Commission and ZBA pages
+    currently 404 — scraper handles gracefully and will pick them up when published.
+    High priority: GR Charter Township borders the US-131/M-44 industrial corridor
+    where data center and large-site development applications are most likely.
+
+- name: "Nelson Township"
+  org_slug: "nelson-township-mi"
+  place: "Nelson Township"
+  level: township
+  platform: direct
+  scraper: nelson_township
+  platform_url: "https://www.nelsontownship.org/township-meeting-minutes.html"
+  priority: 3
+  notes: >
+    Weebly static site. All minutes on single listing page with direct PDF links
+    at /uploads/1/4/2/8/142816264/. One body: Township Board of Trustees.
+    Archive back to 2015. No agendas published online.
+
+- name: "Algoma Township"
+  org_slug: "algoma-township-mi"
+  place: "Algoma Township"
+  level: township
+  platform: civicweb
+  platform_url: "https://algomatwporg.civicweb.net/Portal/"
+  priority: 2
+  notes: >
+    CivicWeb (iCompass/Diligent) portal. Bodies: Township Board, Planning
+    Commission, ZBA, Board of Review. Northern Kent County rural/suburban
+    corridor; growing development pressure along M-37 and M-44.
+
+- name: "Cannon Township"
+  org_slug: "cannon-township-mi"
+  place: "Cannon Township"
+  level: township
+  platform: civicweb
+  platform_url: "https://cannontwp.civicweb.net/Portal/"
+  priority: 2
+  notes: >
+    CivicWeb portal. Bodies: Township Board (type 19), Planning Commission
+    (type 16), ZBA (type 20), Special Board Meeting (type 22). Northeast Kent
+    County; Cannonsburg corridor with rural residential and agricultural land.
+
+- name: "Grattan Township"
+  org_slug: "grattan-township-mi"
+  place: "Grattan Township"
+  level: township
+  platform: civicweb
+  platform_url: "https://grattantownship.civicweb.net/Portal/"
+  priority: 3
+  notes: >
+    CivicWeb portal. Bodies: Township Board (type 10), Planning Commission
+    (type 18), ZBA (type 19), Board of Review (type 23) and others.
+    East-central Kent County rural township.
+
+- name: "Lowell Charter Township"
+  org_slug: "lowell-charter-township-mi"
+  place: "Lowell Charter Township"
+  level: township
+  platform: civicweb
+  platform_url: "https://lowell.civicweb.net/Portal/"
+  priority: 3
+  notes: >
+    CivicWeb portal. Bodies: Township Board, Planning Commission, ZBA, Parks.
+    Large document archive (1.5GB per research). East Kent County bordering
+    Lowell city; covers Grand River corridor development.
+
+- name: "Plainfield Charter Township"
+  org_slug: "plainfield-township-mi"
+  place: "Plainfield Township"
+  level: township
+  platform: civicclerk
+  platform_url: "https://plainfieldchartertwpmi.portal.civicclerk.com/"
+  priority: 1
+  notes: >
+    CivicClerk (Granicus) OData API at plainfieldchartertwpmi.api.civicclerk.com/v1.
+    Tenant: plainfieldchartertwpmi. Bodies: Board of Trustees, Planning Commission,
+    ZBA, Brownfield Redevelopment Authority, Plainfield Avenue CIA, Board of Review.
+    High priority: US-131 north corridor, major data center and industrial development
+    zone. API walks /Events (cursor pagination via $skiptoken), fetches /Meetings/{id}
+    for publishedFiles (Agenda/Minutes/Packet direct download URLs).
+
+- name: "City of Walker"
+  org_slug: "walker-mi"
+  place: "Walker"
+  level: city
+  platform: unsupported
+  platform_url: "https://walker.city/agendacenter"
+  priority: 1
+  notes: >
+    CivicEngage Agenda Center — JS-rendered SPA (NOT compatible with standard
+    CivicEngage scraper). Walker borders Plainfield Township and is part of the
+    industrial corridor. Bodies include City Council, Planning Commission, ZBA,
+    Parks & Recreation.
+    TODO: Build JS-rendered CivicEngage scraper or use API endpoint discovery.
+
+- name: "Kent County Road Commission"
+  org_slug: "kent-county-road-commission-mi"
+  place: "Kent County"
+  level: county
+  platform: direct
+  scraper: kent_county_road_commission
+  platform_url: "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php"
+  priority: 2
+  notes: >
+    Revize CMS (cms3.revize.com/revize/kentcountyroads). Meets 2nd and 4th
+    Tuesday at 8 a.m. at 1900 4 Mile Road NW, Walker MI. Road decisions directly
+    affect large-site development (data centers require road access and upgrades).
+    PDF documents: yearly bundles and individual agenda/minutes PDFs.
+
+# -----------------------------------------------------------------------
 # KENT COUNTY — schools
 # -----------------------------------------------------------------------
 
@@ -241,6 +365,136 @@
     BoardBook Premier (Sparq Data). Organization ID: 691. Public listing page
     contains full meeting history as server-rendered HTML table — no JS needed.
     905 assets (467 agendas, 333 minutes, 105 public notices), all dated.
+
+- name: "Rockford Public Schools Board of Education"
+  org_slug: "rockford-public-schools-mi"
+  place: "Rockford"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/rocf/Board.nsf/Public"
+  priority: 1
+  notes: >
+    BoardDocs PL (policy library — BD-GETMeetingsListForSEO returns []). Board code: mi/rocf. Large suburban district north of GR;
+    covers areas adjacent to data center development corridors (US-131, M-44).
+    Comprehensive board coverage including policy and meeting archives.
+
+- name: "Northview Public Schools Board of Education"
+  org_slug: "northview-public-schools-mi"
+  place: "Northview"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/nview/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs LT. Board code: mi/nview. Serves northeast Grand Rapids area
+    (Plainfield Township corridor — relevant for infrastructure development debates).
+
+- name: "Kenowa Hills Public Schools Board of Education"
+  org_slug: "kenowa-hills-public-schools-mi"
+  place: "Kenowa Hills"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/keno/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs PL (policy library — BD-GETMeetingsListForSEO returns []). Board code: mi/keno. Serves Walker and Alpine Township areas
+    (Walker industrial corridor — relevant for data center discussions).
+
+- name: "Caledonia Community Schools Board of Education"
+  org_slug: "caledonia-community-schools-mi"
+  place: "Caledonia"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/cal/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs PL. Board code: mi/cal. Serves Caledonia Township and surrounding
+    rural areas. Growing district with active development discussions.
+
+- name: "Cedar Springs Public Schools Board of Education"
+  org_slug: "cedar-springs-public-schools-mi"
+  place: "Cedar Springs"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/public/Organization/1484"
+  priority: 3
+  notes: >
+    BoardBook Premier (Sparq Data). Organization ID: 1484. Northern Kent County
+    district. Also has BoardDocs (mi/csps) — BoardBook preferred for full history.
+
+- name: "Godwin Heights Public Schools Board of Education"
+  org_slug: "godwin-heights-public-schools-mi"
+  place: "Godwin Heights"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/godwin/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs PL. Board code: mi/godwin. Serves Wyoming area (southeast Grand
+    Rapids) — Wyoming is active for industrial/commercial rezoning near data
+    center discussions.
+
+- name: "Godfrey-Lee Public Schools Board of Education"
+  org_slug: "godfrey-lee-public-schools-mi"
+  place: "Wyoming"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/godfrey/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs PL (policy library — BD-GETMeetingsListForSEO returns []). Board code: mi/godfrey. Small district in Wyoming area.
+    Also has Diligent Community portal (godfrey-lee.community.diligentoneplatform.com).
+
+- name: "Lowell Area Schools Board of Education"
+  org_slug: "lowell-area-schools-mi"
+  place: "Lowell"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/lowell/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs PL. Board code: mi/lowell. Serves Lowell, Lowell Township, and
+    eastern Kent County rural areas.
+
+- name: "Sparta Area Schools Board of Education"
+  org_slug: "sparta-area-schools-mi"
+  place: "Sparta"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/sparta/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs PL. Board code: mi/sparta. Serves Sparta city and township in
+    northern Kent County. Rural agricultural community with growing interest
+    in broadband and digital infrastructure.
+
+- name: "Grandville Public Schools Board of Education"
+  org_slug: "grandville-public-schools-mi"
+  place: "Grandville"
+  level: school
+  platform: unsupported
+  platform_url: "https://www.gpsbulldogs.org/apps/pages/minutes"
+  priority: 2
+  notes: >
+    Edlio CMS (gpsbulldogs.org). Direct PDF links served from 4.files.edl.io/
+    CDN. Minutes page at /apps/pages/minutes. Board meets 1st and 3rd Monday
+    at 7 p.m. at Administration Building, 3839 Prairie St. SW.
+    TODO: Build Edlio scraper for direct PDF links.
+
+- name: "East Grand Rapids Public Schools Board of Education"
+  org_slug: "east-grand-rapids-public-schools-mi"
+  place: "East Grand Rapids"
+  level: school
+  platform: direct
+  scraper: east_grand_rapids_public_schools
+  platform_url: "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive"
+  priority: 2
+  notes: >
+    East GR Public Schools hosts meeting documents via Google Drive links on
+    their district website. Scraper parses date strings ("August 12, 2025 - 9:00 a.m.")
+    and adjacent Google Drive links from static HTML. Direct download URL:
+    drive.google.com/uc?export=download&id={file_id}. 129 assets, 2022–present.
+    One body: Board of Education.
 
 # -----------------------------------------------------------------------
 # BARRY COUNTY — county government
@@ -328,14 +582,13 @@
   org_slug: "hastings-area-schools-mi"
   place: "Hastings"
   level: school
-  platform: direct
-  scraper: hastings_area_schools
-  platform_url: "https://www.hassk12.org/page/board-of-education"
+  platform: thrillshare
+  platform_url: "https://thrillshare-cmsv2.services.thrillshare.com/api/v2/s/465756/documents"
   priority: 2
   notes: >
-    TODO: Platform is Apptegy (school CMS) with Thrillshare document backend,
-    NOT BoardDocs. Documents API: thrillshare-cmsv2.services.thrillshare.com/api/v2/s/465756/documents.
-    Scraper not yet built — requires Thrillshare platform scraper.
+    Apptegy school CMS with Thrillshare document backend (site ID: 465756).
+    API returns paginated JSON with direct file URLs. Now using Thrillshare
+    platform scraper (scrapers/platforms/thrillshare.py).
 
 - name: "Delton Kellogg Schools Board of Education"
   org_slug: "delton-kellogg-schools-mi"
@@ -348,3 +601,285 @@
     BoardDocs Pro. Board code: mi/delkel. Primary website dkschools.org uses
     Apptegy CMS; meeting documents are on BoardDocs.
     BD-GETMeetingsListForSEO endpoint used by platform scraper.
+
+# -----------------------------------------------------------------------
+# MICHIGAN STATEWIDE — additional bodies on supported platforms
+# -----------------------------------------------------------------------
+# Confirmed working on existing scrapers; no new code required.
+
+# ---- CivicEngage counties ----
+
+- name: "Grand Traverse County Board of Commissioners"
+  org_slug: "grand-traverse-county-mi"
+  place: "Grand Traverse County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.gtcountymi.gov/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. NW Michigan regional hub (Traverse City
+    metro). Active broadband, tourism-economy, and land-use policy.
+
+- name: "Muskegon County Board of Commissioners"
+  org_slug: "muskegon-county-mi"
+  place: "Muskegon County"
+  level: county
+  platform: civicengage
+  platform_url: "https://co.muskegon.mi.us/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. W Michigan Lake Michigan port county.
+    Industrial development and energy infrastructure activity.
+
+- name: "Kalamazoo County Board of Commissioners"
+  org_slug: "kalamazoo-county-mi"
+  place: "Kalamazoo County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.kalcounty.gov/agendacenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. SW Michigan economic hub.
+    Pharma and biotech industrial base; active economic development policy.
+
+# ---- CivicEngage cities ----
+
+- name: "City of Holland City Council"
+  org_slug: "holland-mi"
+  place: "Holland"
+  level: city
+  platform: civicengage
+  platform_url: "https://cityofholland.com/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. W Michigan regional city on Lake
+    Michigan. Ottawa County seat-adjacent; active development and zoning.
+
+# ---- BoardDocs school districts ----
+
+- name: "Detroit Public Schools Community District Board of Education"
+  org_slug: "detroit-public-schools-mi"
+  place: "Detroit"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/detroit/Board.nsf/Public"
+  priority: 1
+  notes: >
+    BoardDocs Plus. Board code: mi/detroit. Michigan's largest public school
+    district. High-profile budget, facilities, and AI/technology policy decisions.
+
+- name: "Ann Arbor Public Schools Board of Education"
+  org_slug: "ann-arbor-public-schools-mi"
+  place: "Ann Arbor"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/aaps/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs PL. Board code: mi/aaps. University-adjacent district with active
+    policy board; AI in education, broadband, and data privacy discussions.
+
+# ---- BoardBook school districts ----
+
+- name: "Byron Center Public Schools Board of Education"
+  org_slug: "byron-center-public-schools-mi"
+  place: "Byron Center"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/930"
+  priority: 2
+  notes: >
+    BoardBook Premier. Organization ID: 930. SW Kent County district bordering
+    Gaines and Byron townships — directly adjacent to data center development
+    corridors along M-6 and I-196.
+
+- name: "Byron Area Schools Board of Education"
+  org_slug: "byron-area-schools-mi"
+  place: "Byron"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/1428"
+  priority: 3
+  notes: >
+    BoardBook Premier. Organization ID: 1428. Shiawassee County rural district.
+
+- name: "Saginaw Public Schools Board of Education"
+  org_slug: "saginaw-public-schools-mi"
+  place: "Saginaw"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/1662"
+  priority: 2
+  notes: >
+    BoardBook Premier. Organization ID: 1662. Urban Saginaw district.
+    Mid-Michigan regional coverage.
+
+# ---- Additional CivicEngage counties ----
+
+- name: "Berrien County Board of Commissioners"
+  org_slug: "berrien-county-mi"
+  place: "Berrien County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.berriencounty.org/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. SW Michigan, borders Indiana.
+    Harbor Country shoreline; active wind/solar energy and development.
+
+- name: "Eaton County Board of Commissioners"
+  org_slug: "eaton-county-mi"
+  place: "Eaton County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.eatoncounty.org/agendacenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. Adjacent to Ingham/Lansing.
+    State capital corridor; broadband and energy infrastructure activity.
+
+- name: "Monroe County Board of Commissioners"
+  org_slug: "monroe-county-mi"
+  place: "Monroe County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.co.monroe.mi.us/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. SE Michigan, Lake Erie corridor.
+    Industrial waterfront; energy and manufacturing zoning activity.
+
+- name: "Montcalm County Board of Commissioners"
+  org_slug: "montcalm-county-mi"
+  place: "Montcalm County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.montcalm.us/agendacenter"
+  priority: 3
+  notes: >
+    CivicEngage server-side AgendaCenter. Central Michigan, north of Kent
+    County. Rural agricultural county with renewable energy development.
+
+- name: "Cass County Board of Commissioners"
+  org_slug: "cass-county-mi"
+  place: "Cass County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.casscountymi.org/agendacenter"
+  priority: 3
+  notes: >
+    CivicEngage server-side AgendaCenter. SW Michigan, borders Indiana.
+
+# ---- CivicEngage road commissions (statewide) ----
+
+- name: "Grand Traverse County Road Commission"
+  org_slug: "grand-traverse-road-commission-mi"
+  place: "Grand Traverse County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.gtcrc.org/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. Road decisions directly affect
+    large-site development in NW Michigan. Covers M-72, US-31 corridors.
+
+- name: "Monroe County Road Commission"
+  org_slug: "monroe-county-road-commission-mi"
+  place: "Monroe County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.mcrc-mi.org/AgendaCenter"
+  priority: 3
+  notes: >
+    CivicEngage server-side AgendaCenter. SE Michigan road commission.
+
+# ---- CivicEngage cities (statewide) ----
+
+- name: "City of Ionia City Council"
+  org_slug: "ionia-mi"
+  place: "Ionia"
+  level: city
+  platform: civicengage
+  platform_url: "https://cityofionia.org/agendacenter"
+  priority: 3
+  notes: >
+    CivicEngage server-side AgendaCenter. Ionia County seat. Central
+    Michigan small city; state correctional facility corridor.
+
+# ---- Additional BoardDocs school districts ----
+
+- name: "Troy School District Board of Education"
+  org_slug: "troy-school-district-mi"
+  place: "Troy"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/troysd/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs LT. Board code: mi/troysd. Large Metro Detroit suburban
+    district (Oakland County). High-income district with active AI/tech
+    policy and school security discussions.
+
+- name: "Berkley School District Board of Education"
+  org_slug: "berkley-school-district-mi"
+  place: "Berkley"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/bsdmi/Board.nsf/Public"
+  priority: 3
+  notes: >
+    BoardDocs. Board code: mi/bsdmi. Metro Detroit, Oakland County.
+
+- name: "West Bloomfield School District Board of Education"
+  org_slug: "west-bloomfield-school-district-mi"
+  place: "West Bloomfield"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/wbsd/Board.nsf/Public"
+  priority: 3
+  notes: >
+    BoardDocs LT. Board code: mi/wbsd. Metro Detroit, Oakland County.
+
+# ---- Additional BoardBook school districts ----
+
+- name: "Saginaw Township Community Schools Board of Education"
+  org_slug: "saginaw-township-community-schools-mi"
+  place: "Saginaw Township"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/public/Organization/1171"
+  priority: 3
+  notes: >
+    BoardBook Premier. Organization ID: 1171. Suburban Saginaw district.
+
+- name: "Pontiac School District Board of Education"
+  org_slug: "pontiac-school-district-mi"
+  place: "Pontiac"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/public/Organization/1112"
+  priority: 2
+  notes: >
+    BoardBook Premier. Organization ID: 1112. Oakland County urban district.
+
+- name: "Marquette Area Public Schools Board of Education"
+  org_slug: "marquette-area-public-schools-mi"
+  place: "Marquette"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/public/Organization/1492"
+  priority: 2
+  notes: >
+    BoardBook Premier. Organization ID: 1492. Upper Peninsula regional hub.
+    Marquette is the largest UP city; broadband and remote work infrastructure.
+
+- name: "Eaton County RESA Board of Education"
+  org_slug: "eaton-resa-mi"
+  place: "Charlotte"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/1639"
+  priority: 3
+  notes: >
+    BoardBook Premier. Organization ID: 1639. Eaton County regional
+    educational service agency. State capital corridor.

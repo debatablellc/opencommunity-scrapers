@@ -22,8 +22,8 @@ Body-type tags (from body_name):
 Topic tags (from title + body_name):
   zoning, budget, roads, parks, public-safety, environment,
   housing, development, ordinance, personnel, water, schools,
-  public-hearing, election, data-center, moratorium,
-  tax-abatement, energy, tax
+  public-hearing, election, data-center, ai, broadband,
+  moratorium, tax-abatement, energy, tax
 
 Document-type tag (from asset_type — always added):
   agenda, minutes, packet, notice, document
@@ -105,7 +105,24 @@ _TOPIC_TAGS: list[tuple[str, list[str]]] = [
                          r"\bcloud facilit", r"\bcomputing campus\b",
                          r"\bcrypto(?:currency)? mining\b", r"\bbitcoin mining\b",
                          r"\bdigital infrastructure\b",
-                         r"Microsoft.*data", r"Google.*data", r"Meta.*data"]),
+                         r"\bAmazon.*data", r"\bMicrosoft.*data",
+                         r"\bGoogle.*data", r"\bMeta.*data",
+                         r"\bApple.*data", r"\bNvidia.*data"]),
+    ("ai",              [r"\bartificial intelligence\b", r"\bmachine learning\b",
+                         r"\bdeep learning\b", r"\blarge language model\b",
+                         r"\bLLM\b", r"\bgenerative AI\b", r"\bgen(?:erative)? AI\b",
+                         r"\bChatGPT\b", r"\bOpenAI\b", r"\bGemini\b",
+                         r"\bCopilot\b.*\bAI\b", r"\bAI\b.*\bpolicy\b",
+                         r"\bAI\b.*\buse policy\b", r"\bAI\b.*\btools?\b",
+                         r"\bAI\b.*\bclassroom\b", r"\bAI\b.*\bworkforce\b",
+                         r"\bautomation\b.*\bjobs?\b", r"\bAI\b.*\bgovernance\b",
+                         r"\bAI\b.*\bregulat", r"\bAI\b.*\bstrategy\b",
+                         r"\bAI\b.*\binfrastructure\b"]),
+    ("broadband",       [r"\bbroadband\b", r"\bfiber\b.*\binternet\b",
+                         r"\binternet\b.*\binfrastructure\b",
+                         r"\bdigital divide\b", r"\binternet access\b",
+                         r"\bhigh.speed internet\b", r"\btelecommunication\b",
+                         r"\bISP\b", r"\bfixed wireless\b"]),
     ("moratorium",      [r"\bmoratorium\b", r"\btemporary ban\b",
                          r"\bpause.*permit\b", r"\bstudy period\b"]),
     ("tax-abatement",   [r"\btax abatement\b", r"\bpersonal property tax exemption\b",

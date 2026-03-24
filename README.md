@@ -1,10 +1,10 @@
 # OpenCommunity
 
-In March 2026, a township planning commission's work on a data center zoning amendment surfaced automatically from a meeting packet — without anyone knowing to look for it. A query across all 23 covered bodies showed three other townships had mentioned data centers or moratoriums in the previous 90 days. Two had already voted.
+In March 2026, a township planning commission's work on a data center zoning amendment surfaced automatically from a meeting packet — without anyone knowing to look for it. A query across all covered bodies showed three other townships had mentioned data centers or moratoriums in the previous 90 days. Two had already voted.
 
 This is what local government transparency looks like when the data is actually accessible.
 
-OpenCommunity collects agendas, minutes, packets, and public notices from county boards, city commissions, townships, and school districts — normalizes everything into a single schema — and exports to DuckDB and Parquet. 13,000+ records across 23 Michigan governments, queryable in seconds.
+OpenCommunity collects agendas, minutes, packets, and public notices from county boards, city commissions, townships, and school districts — normalizes everything into a single schema — and exports to DuckDB and Parquet. 14,000+ records across 67 registered Michigan governments, queryable in seconds.
 
 **Website:** [opencommunityproject.org](https://opencommunityproject.org)
 **GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
@@ -29,20 +29,24 @@ This is the local layer. Paired with [OpenStates](https://openstates.org/) (stat
 
 ---
 
-## Current coverage — Michigan (Kent & Barry County)
+## Current coverage — Michigan
 
-**23 bodies | 13,000+ meeting records | 140+ sub-bodies**
+**67 registered bodies | 14,000+ meeting records**
 
-| County | Bodies | Records | Planning Commission Records |
-|---|---|---|---|
-| Kent County | 16 (incl. Grandville) | ~10,000+ | ~1,800+ |
-| Barry County | 7 | ~3,000+ | ~300+ |
+| County | Bodies active | Records |
+|---|---|---|
+| Kent County | 30 | ~13,000 |
+| Barry County | 6 | ~3,000 |
+| Statewide (CivicEngage, BoardDocs, BoardBook) | 22 | varies |
 
 <details>
-<summary>Full body list</summary>
+<summary>Full Kent County body list</summary>
 
-**Kent County**
-- Kent County Board of Commissioners
+**County**
+- Kent County Board of Commissioners (OnBase)
+- Kent County Road Commission (Revize CMS)
+
+**Cities**
 - Grand Rapids City Commission (PrimeGov)
 - East Grand Rapids City Commission (CivicEngage)
 - City of Kentwood (Revize CMS)
@@ -50,23 +54,42 @@ This is the local layer. Paired with [OpenStates](https://openstates.org/) (stat
 - City of Grandville (Ameriscan DoD)
 - City of Rockford (Revize CMS)
 - City of Lowell (Revize CMS)
+
+**Townships**
 - Cascade Charter Township — 10 sub-bodies (MuniCMS)
 - Ada Township — 6 sub-bodies (Ameriscan DoD)
 - Alpine Charter Township (Revize CMS)
 - Byron Township — 3 sub-bodies (Ameriscan DoD)
 - Caledonia Charter Township (CivicEngage)
 - Gaines Charter Township (Revize CMS)
+- Grand Rapids Charter Township (Revize CMS)
+- Nelson Township (Static HTML)
+- Algoma Township (CivicWeb)
+- Cannon Township (CivicWeb)
+- Grattan Township (CivicWeb)
+- Lowell Charter Township (CivicWeb)
+- Plainfield Charter Township (CivicClerk)
+
+**Schools**
 - Grand Rapids Public Schools (BoardDocs)
 - Forest Hills Public Schools (BoardBook)
+- Northview Public Schools (BoardDocs)
+- Cedar Springs Public Schools (BoardBook)
+- Byron Center Public Schools (BoardBook)
+- East Grand Rapids Public Schools (Google Drive)
 
-**Barry County**
+</details>
+
+<details>
+<summary>Barry County body list</summary>
+
 - Barry County Board of Commissioners — 97 sub-bodies (Revize CMS)
 - Barry County Road Commission (WordPress)
 - City of Hastings (WordPress)
 - Hastings Charter Township (Static HTML)
 - Thornapple Kellogg Schools (BoardDocs)
 - Delton Kellogg Schools (BoardDocs)
-- Hastings Area Schools — *pending Thrillshare scraper*
+- Hastings Area Schools — *pending Thrillshare folder-traversal fix*
 
 </details>
 
@@ -75,6 +98,8 @@ This is the local layer. Paired with [OpenStates](https://openstates.org/) (stat
 | Platform | Used by |
 |---|---|
 | CivicEngage | Municipalities statewide |
+| CivicClerk (Granicus) | Plainfield Twp and many others |
+| CivicWeb (iCompass) | Algoma, Cannon, Grattan, Lowell Charter townships |
 | PrimeGov | Grand Rapids, larger cities |
 | BoardDocs | School boards, county commissions |
 | BoardBook | School boards |
@@ -89,9 +114,9 @@ This is the local layer. Paired with [OpenStates](https://openstates.org/) (stat
 ### Python (local)
 
 ```bash
-pip install httpx beautifulsoup4 pyyaml pdfplumber duckdb pyarrow
+pip install -r requirements.txt
 
-# Run all bodies (last 90 days)
+# Run all bodies (last 30 days)
 python run.py --segment-dir output/mi
 
 # Run a single body
@@ -246,9 +271,12 @@ python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type
 | Platform | PDF accessible | Notes |
 |---|---|---|
 | Ameriscan DoD (Ada, Byron, Grandville) | Yes | Direct PDF URLs |
-| Revize CMS (Kentwood, Alpine, Gaines, Rockford, Lowell) | Yes | CDN-hosted PDFs |
+| Revize CMS (Kentwood, Alpine, Gaines, Rockford, Lowell, GR Township) | Yes | CDN-hosted PDFs |
 | MuniCMS (Cascade Township) | Yes | .aspx URLs serve PDFs |
-| Static HTML / WordPress (Hastings bodies) | Yes | Direct links |
+| CivicWeb (Algoma, Cannon, Grattan, Lowell Charter) | Yes | Direct PDF links |
+| CivicClerk (Plainfield Township) | Yes | Granicus CDN direct download |
+| Static HTML / WordPress (Hastings bodies, Nelson Twp) | Yes | Direct links |
+| Google Drive (East Grand Rapids PS) | Yes | export=download URL |
 | BoardDocs (school boards) | No | Requires auth |
 | PrimeGov (Grand Rapids) | No | JS-rendered |
 | OnBase (Kent County) | No | Session auth required |
@@ -258,7 +286,7 @@ python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type
 
 ## Data center tracking
 
-Tags applied at scrape time from document titles: `data-center`, `moratorium`, `tax-abatement`, `energy`.
+Tags applied at scrape time from document titles: `data-center`, `moratorium`, `tax-abatement`, `energy`, `ai`, `broadband`.
 
 After extraction: planning case numbers, applicant names, parcel addresses, vote records, public comment text.
 
@@ -275,8 +303,6 @@ python -m tools.datacenter_report --segment-dir output/mi --tag moratorium
 # Machine-readable JSON
 python -m tools.datacenter_report --segment-dir output/mi --format json
 ```
-
-See [`docs/west-mi-data-centers.pdf`](docs/west-mi-data-centers.pdf) for the full context: how debatable.world connects local meeting records, state legislation, and global precedent to surface what's actually at stake in the West Michigan data center debate.
 
 ---
 
@@ -327,7 +353,7 @@ ORDER BY last_minutes;
   priority: 2
 ```
 
-**Custom site** — write a scraper in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`. See `scrapers/direct/hastings_township.py` for the simplest example.
+**Custom site** — write a scraper in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`. See `scrapers/direct/hastings_township.py` for the simplest example (static HTML) or `scrapers/direct/east_grand_rapids_public_schools.py` for parsing an embedded document list.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
@@ -349,20 +375,20 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
 
 | Document | Contents |
 |---|---|
-| [`docs/west-mi-data-centers.pdf`](docs/west-mi-data-centers.pdf) | A live local debate seen through three layers: local meeting records, state legislation, and global news — debatable.world in practice |
 | [`docs/project-overview.pdf`](docs/project-overview.pdf) | What OpenCommunity is, why it matters, coverage and roadmap |
 | [`docs/technical-reference.pdf`](docs/technical-reference.pdf) | Output schema, tag vocabulary, PDF extraction, platform internals, DuckDB/Parquet export, CLI reference |
-| [`docs/contributor-guide.pdf`](docs/contributor-guide.pdf) | How to add a body, write a scraper, extend the tag vocabulary |
 
 ---
 
 ## Contributing
 
-OpenCommunity grows by contribution. The platform scrapers (CivicEngage, BoardDocs, PrimeGov) are already built — adding a new community is a YAML entry.
+OpenCommunity grows by contribution. The platform scrapers (CivicEngage, CivicClerk, CivicWeb, BoardDocs, PrimeGov) are already built — adding a new community is a YAML entry.
 
 Areas where help is most needed:
-- **Michigan townships** not yet covered — Vergennes, Solon, Oakfield, Sparta, Nelson, Assyria, and others
-- **Thrillshare platform scraper** — adds Hastings Area Schools and other Apptegy sites
+- **Michigan townships** not yet covered — Vergennes, Solon, Oakfield, Sparta Township, and others in Kent County
+- **Thrillshare folder traversal** — the scraper connects but needs to walk the folder API to find board meeting files (affects Hastings Area Schools)
+- **Walker city** — CivicEngage JS-rendered SPA; standard scraper incompatible
+- **BoardDocs PL school districts** — 7 Kent County districts publish meeting docs on their own websites rather than BoardDocs; each needs a direct scraper
 - **State expansion** — the platform scrapers work anywhere; only the registry is state-specific
 - **Vote attribution** — connecting extracted vote records to named officials across time
 

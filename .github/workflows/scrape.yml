@@ -1,0 +1,199 @@
+name: Scrape & Alert
+
+on:
+  schedule:
+    # 6 AM and 6 PM UTC daily (1am/1pm EST, 2am/2pm EDT)
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Run only this org_slug (leave blank for all)"
+        required: false
+      place:
+        description: "Run only bodies in this place (e.g. Kent County)"
+        required: false
+      start:
+        description: "Start date YYYY-MM-DD (default: 30 days ago)"
+        required: false
+      extract_pdfs:
+        description: "Run PDF extraction (true/false)"
+        required: false
+        default: "true"
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # Use the data branch for output (keeps main clean)
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download previous output (if exists)
+        uses: actions/cache@v4
+        with:
+          path: output/
+          key: opencommunity-output-${{ github.run_id }}
+          restore-keys: |
+            opencommunity-output-
+
+      - name: Compute date range
+        id: dates
+        run: |
+          START="${{ github.event.inputs.start }}"
+          if [ -z "$START" ]; then
+            START=$(date -d "30 days ago" +%Y-%m-%d 2>/dev/null || date -v-30d +%Y-%m-%d)
+          fi
+          echo "start=$START" >> $GITHUB_OUTPUT
+          echo "end=$(date +%Y-%m-%d)" >> $GITHUB_OUTPUT
+
+      - name: Run scrapers
+        env:
+          LOG_LEVEL: INFO
+        run: |
+          ARGS="--segment-dir output/mi"
+          if [ -n "${{ github.event.inputs.slug }}" ]; then
+            ARGS="$ARGS --slug ${{ github.event.inputs.slug }}"
+          fi
+          if [ -n "${{ github.event.inputs.place }}" ]; then
+            ARGS="$ARGS --place '${{ github.event.inputs.place }}'"
+          fi
+          ARGS="$ARGS --start ${{ steps.dates.outputs.start }} --end ${{ steps.dates.outputs.end }}"
+          python run.py $ARGS
+
+      - name: Extract PDFs
+        if: ${{ github.event.inputs.extract_pdfs != 'false' }}
+        run: |
+          python -m extract.pdf_extract \
+            --segment-dir output/mi \
+            --max-pdfs 200 \
+            --asset-types minutes agenda packet
+        continue-on-error: true
+
+      - name: Export to DuckDB + Parquet
+        run: |
+          python -m tools.export \
+            --segment-dir output/mi \
+            --output output/opencommunity \
+            --format both
+
+      - name: Generate alert (new items + upcoming meetings)
+        id: alert
+        run: |
+          # New items since last checkpoint
+          python -m tools.alert \
+            --segment-dir output/mi \
+            --checkpoint output/alert_state.json \
+            --save \
+            --format json \
+            --output output/alert_new_items.json
+
+          # Upcoming meetings in the next 3 days (for reminder posts)
+          python -m tools.alert \
+            --segment-dir output/mi \
+            --mode upcoming \
+            --within-days 3 \
+            --all-tags \
+            --format json \
+            --output output/alert_upcoming.json
+
+          # Combined payload (new + upcoming) for debatable-pl
+          python -m tools.alert \
+            --segment-dir output/mi \
+            --checkpoint output/alert_state.json \
+            --mode both \
+            --within-days 3 \
+            --all-tags \
+            --format json \
+            --output output/alert_combined.json
+
+          NEW_COUNT=$(python3 -c "import json; data=json.load(open('output/alert_new_items.json')); print(len(data))")
+          UPC_COUNT=$(python3 -c "import json; data=json.load(open('output/alert_upcoming.json')); print(len(data))")
+          echo "new_item_count=$NEW_COUNT" >> $GITHUB_OUTPUT
+          echo "upcoming_count=$UPC_COUNT" >> $GITHUB_OUTPUT
+          echo "Found $NEW_COUNT new items, $UPC_COUNT upcoming meetings"
+
+      - name: Generate activity feed (data-center + AI focus)
+        run: |
+          python -m tools.feed \
+            --segment-dir output/mi \
+            --interests data-center ai moratorium tax-abatement energy broadband \
+            --format json \
+            --output output/dc_ai_feed.json
+
+          python -m tools.feed \
+            --segment-dir output/mi \
+            --interests data-center ai moratorium tax-abatement energy broadband \
+            --format rss \
+            --feed-title "West Michigan Data Center & AI Watch" \
+            --output output/dc_ai_feed.rss
+
+      - name: Generate full activity feed (RSS)
+        run: |
+          python -m tools.feed \
+            --segment-dir output/mi \
+            --format rss \
+            --feed-title "OpenCommunity — West Michigan Government Activity" \
+            --output output/all_activity.rss
+
+      - name: Summary
+        run: |
+          echo "### OpenCommunity Scrape Summary" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "- **Date range:** ${{ steps.dates.outputs.start }} → ${{ steps.dates.outputs.end }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **New items found:** ${{ steps.alert.outputs.new_item_count }}" >> $GITHUB_STEP_SUMMARY
+          echo "- **Upcoming meetings (3 days):** ${{ steps.alert.outputs.upcoming_count }}" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+
+          # Show notable new items inline
+          python -c "
+          import json
+          data = json.load(open('output/alert_new_items.json'))
+          notable = [x for x in data if x.get('alert_score', 0) >= 4]
+          if notable:
+              print('#### Notable new items')
+              print('')
+              for item in notable[:10]:
+                  tags = ', '.join(item.get('notable_tags', []))
+                  print(f\"- **{item['place']}** — {item['body_name']}\")
+                  print(f\"  {item['title'][:80]}\")
+                  print(f\"  Tags: {tags}\")
+                  print(f\"  {item['url']}\")
+                  print()
+          " >> $GITHUB_STEP_SUMMARY
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: opencommunity-data-${{ github.run_number }}
+          path: |
+            output/opencommunity.duckdb
+            output/opencommunity.parquet
+            output/alert_new_items.json
+            output/alert_upcoming.json
+            output/alert_combined.json
+            output/dc_ai_feed.json
+            output/dc_ai_feed.rss
+            output/all_activity.rss
+          retention-days: 30
+
+      - name: Notify if notable items found
+        if: ${{ steps.alert.outputs.new_item_count > 0 }}
+        run: |
+          echo "Found ${{ steps.alert.outputs.new_item_count }} new items — check alert_new_items.json artifact"
+          # TODO: Add webhook call to debatable-pl when notable items are found
+          # curl -X POST ${{ secrets.DEBATABLE_WEBHOOK_URL }} \
+          #   -H "Content-Type: application/json" \
+          #   -d @output/alert_new_items.json
