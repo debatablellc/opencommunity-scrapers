@@ -10,7 +10,8 @@
 \usepackage{fancyhdr}
 \usepackage{listings}
 \usepackage{longtable}
-\usepackage{microtype}
+\usepackage[activate=false]{microtype}
+\usepackage{mdframed}
 
 \hypersetup{colorlinks=true, linkcolor=black, urlcolor=blue!60!black}
 
@@ -34,13 +35,49 @@
 \lhead{\small \textit{technical-reference.pdf}}
 \cfoot{\small \thepage}
 
+\definecolor{ocnavy}{RGB}{30,58,95}
+\definecolor{accentblue}{RGB}{220,232,248}
+
+\newmdenv[
+  backgroundcolor=accentblue,
+  linewidth=2pt,
+  linecolor=ocblue,
+  topline=false,
+  bottomline=false,
+  rightline=false,
+  innerleftmargin=12pt,
+  innerrightmargin=12pt,
+  innertopmargin=8pt,
+  innerbottommargin=8pt,
+]{callout}
+
 \begin{document}
 
 \begin{center}
   {\LARGE\bfseries\color{ocblue} OpenCommunity Project}\\[4pt]
   {\large Technical Reference}\\[2pt]
-  {\small \href{https://opencommunityproject.org}{opencommunityproject.org} \quad Version 1.3 \quad March 2026}
+  {\small \href{https://opencommunityproject.org}{opencommunityproject.org}
+    \quad$\cdot$\quad Version 1.4
+    \quad$\cdot$\quad March 2026
+    \quad$\cdot$\quad MIT License}
 \end{center}
+
+\medskip
+
+\begin{callout}
+\textbf{What this document covers.} Schema reference for every field produced by the
+scraper pipeline. Tag vocabulary and tagging logic. PDF extraction internals: structured
+fields, NLP enrichment, public opinion summary. Upcoming meeting calendar. Platform
+scraper notes. DuckDB/Parquet export and query reference. Full CLI reference.
+Known issues and current limitations.
+
+\medskip
+\noindent\textbf{Data at a glance (March 2026):} 84 registered bodies $\cdot$
+43 actively returning records $\cdot$ 14,000+ meeting records $\cdot$
+800+ PDFs fully extracted $\cdot$ updated twice daily.
+\end{callout}
+
+\medskip
 
 \tableofcontents
 \newpage
@@ -320,10 +357,11 @@ Lowell           & Revize CMS    & Yes \\
 Barry County     & Revize CMS    & Partial \\
 Cascade Township & MuniCMS       & Yes (.aspx URLs serve PDFs) \\
 Hastings bodies  & Static/WordPress & Yes \\
-Kent County      & OnBase        & No (session auth) \\
-Grand Rapids     & PrimeGov      & No (JS-rendered) \\
-Wyoming          & DNN           & No (JS-rendered) \\
-School boards    & BoardDocs     & No (auth required) \\
+Kent County      & OnBase        & Yes --- \texttt{/DownloadFileBytes/} endpoint, no session required \\
+Grand Rapids     & PrimeGov      & Yes --- \texttt{/Public/CompiledDocument?meetingTemplateId=ID} \\
+Wyoming          & DNN           & Yes --- \texttt{AttachmentDownload} URLs return PDFs directly \\
+School boards    & BoardDocs Pro/LT & No --- document download requires auth \\
+School boards    & BoardDocs PL  & N/A --- no meeting data returned from API \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -346,6 +384,74 @@ python -m extract.pdf_extract --segment-dir output/mi --max-pdfs 200
 # Only extract minutes
 python -m extract.pdf_extract --segment-dir output/mi --asset-type minutes
 \end{lstlisting}
+
+% ──────────────────────────────────────────────────────────────────────────────
+\section{Upcoming Meeting Calendar}
+
+\texttt{tools/report\_calendar.py} scans all records for agenda, packet, and notice
+documents dated in the coming days and formats them as pre-meeting alerts. This is
+the prospective layer of the system --- the civic participation path, as opposed to
+the retrospective (what happened) path handled by the digest and extract tools.
+
+Bodies that post their agendas typically do so 48--72 hours before the meeting.
+Pre-meeting posts on Facebook and NextDoor consistently produce higher engagement
+than post-meeting coverage because residents can still act on them.
+
+\subsection{Output formats}
+
+\begin{center}
+\begin{tabular}{lp{10cm}}
+\toprule
+\textbf{Format} & \textbf{What it produces} \\
+\midrule
+\texttt{text}   & Terminal listing grouped by date: body name, tags, agenda link \\
+\texttt{social} & One Facebook/NextDoor post per upcoming meeting, with urgency label (TONIGHT / TOMORROW / weekday), agenda items if extracted, hashtags \\
+\texttt{html}   & Branded weekly calendar (email-ready; TODAY and TOMORROW highlighted) \\
+\texttt{ical}   & \texttt{.ics} file importable into Google Calendar or Outlook \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{CLI reference}
+
+\begin{lstlisting}
+# What's on the agenda this week
+python -m tools.report_calendar --segment-dir output/mi
+
+# Social posts for upcoming meetings
+python -m tools.report_calendar --segment-dir output/mi --format social
+
+# HTML weekly calendar
+python -m tools.report_calendar --segment-dir output/mi \
+    --format html --output reports/calendar.html
+
+# iCal file for Google Calendar import
+python -m tools.report_calendar --segment-dir output/mi \
+    --format ical --output reports/upcoming.ics
+
+# Extend window (next 14 days)
+python -m tools.report_calendar --segment-dir output/mi --days 14
+
+# Only meetings tagged with notable topics
+python -m tools.report_calendar --segment-dir output/mi --notable-only
+\end{lstlisting}
+
+\subsection{Notable tag filter}
+
+When \texttt{--notable-only} is passed, only meetings whose agendas contain at least
+one of the following tags are included:
+\texttt{data-center}, \texttt{moratorium}, \texttt{ai}, \texttt{tax-abatement},
+\texttt{broadband}, \texttt{energy}, \texttt{housing}, \texttt{ordinance},
+\texttt{public-hearing}, \texttt{special-use}, \texttt{environment},
+\texttt{budget}, \texttt{public-safety}.
+
+\subsection{Roadmap: virtual attendance links}
+
+Many government bodies include Zoom or Teams URLs in their agenda documents. The
+current implementation surfaces the agenda PDF link but does not parse the document
+to extract the virtual attendance URL. Adding this requires a URL extraction pass
+in the PDF extractor --- a pattern match for \texttt{zoom.us/j/}, \texttt{meet.google.com/},
+or \texttt{teams.microsoft.com/l/meetup-join/} within extracted PDF text.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{DuckDB and Parquet Export}

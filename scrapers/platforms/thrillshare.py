@@ -5,18 +5,20 @@ Platform scraper for Thrillshare (Apptegy school CMS).
 
 Thrillshare powers school websites built on the Apptegy platform.
 Documents (board minutes, agendas, policies) are served through the
-Thrillshare document API, which returns a paginated JSON response.
+Thrillshare document API.
 
-API endpoint:
+API endpoint (folder/document tree):
   GET https://thrillshare-cmsv2.services.thrillshare.com/api/v2/s/{site_id}/documents
-  Params: page=N&per_page=100&q=&type=document
+  Returns: {"items": [...], "meta": {...}}
+
+  Each item has:
+    id, parent_id, name, content_type (or type), file_url (null for folders)
+
+  Strategy: fetch all items (paginated), skip items with null file_url (folders),
+  yield items with a file_url as documents.
 
 Known site IDs:
   465756  — Hastings Area Schools (hassk12.org)
-
-URL pattern for public documents:
-  https://thrillshare-cmsv2.services.thrillshare.com/api/v2/s/{site_id}/documents/{doc_id}
-  Direct download: the 'file_url' field in each document record.
 
 Registry entry example:
   platform: thrillshare
@@ -92,12 +94,15 @@ class ThrillshareScraper:
         page = 1
 
         while True:
-            docs = self._fetch_page(page)
-            if not docs:
+            items, has_more = self._fetch_page(page)
+            if not items:
                 break
 
-            for doc in docs:
-                asset = self._to_asset(doc)
+            for item in items:
+                # Skip folders (no downloadable file)
+                if not _has_file(item):
+                    continue
+                asset = self._to_asset(item)
                 if asset is None:
                     continue
                 if start and asset.meeting_date and asset.meeting_date < start:
@@ -106,7 +111,7 @@ class ThrillshareScraper:
                     continue
                 assets.append(asset)
 
-            if len(docs) < _PER_PAGE:
+            if not has_more:
                 break
             page += 1
 
@@ -115,22 +120,39 @@ class ThrillshareScraper:
 
     # ------------------------------------------------------------------
 
-    def _fetch_page(self, page: int) -> list[dict]:
+    def _fetch_page(self, page: int) -> tuple[list[dict], bool]:
+        """Return (items, has_more). items includes both folders and files; caller filters."""
         url = f"{self.BASE_URL}/api/v2/s/{self.site_id}/documents"
-        params = {"page": page, "per_page": _PER_PAGE, "q": "", "type": "document"}
+        params = {"page": page, "per_page": _PER_PAGE}
         try:
             resp = self._client.get(url, params=params)
             resp.raise_for_status()
             data = resp.json()
-            # Response may be {"documents": [...]} or just a list
+            # Response shape: {"items": [...], "meta": {"total_pages": N, ...}}
+            # Fallback: plain list, or {"documents":[...]}, or {"data":[...]}
             if isinstance(data, list):
-                return data
+                return data, len(data) == _PER_PAGE
             if isinstance(data, dict):
-                return data.get("documents", data.get("data", []))
-            return []
+                items = (
+                    data.get("items")
+                    or data.get("documents")
+                    or data.get("data")
+                    or []
+                )
+                # Try to determine if more pages from meta
+                meta = data.get("meta") or data.get("pagination") or {}
+                total_pages = (
+                    meta.get("total_pages")
+                    or meta.get("totalPages")
+                    or meta.get("pages")
+                    or 0
+                )
+                has_more = (total_pages > page) if total_pages else (len(items) == _PER_PAGE)
+                return items, has_more
+            return [], False
         except Exception as exc:
             log.error("Thrillshare [%s] page %d: %s", self.org_slug, page, exc)
-            return []
+            return [], False
 
     def _to_asset(self, doc: dict) -> Optional[MeetingAsset]:
         title = (doc.get("title") or doc.get("name") or "").strip()
@@ -196,6 +218,27 @@ class ThrillshareScraper:
 # ------------------------------------------------------------------
 # Helpers
 # ------------------------------------------------------------------
+
+def _has_file(item: dict) -> bool:
+    """True if this item is a downloadable document (not a folder)."""
+    # Folders have null/missing file_url; files have a non-empty string
+    url = (
+        item.get("file_url")
+        or item.get("url")
+        or item.get("download_url")
+        or item.get("attachment_url")
+        or ""
+    )
+    if url:
+        return True
+    # Some APIs use content_type or type to distinguish
+    ctype = (item.get("content_type") or item.get("type") or "").lower()
+    if ctype in ("folder", "directory", "category"):
+        return False
+    # If there's a name ending in a known extension, treat as file
+    name = (item.get("name") or item.get("title") or "")
+    return bool(re.search(r"\.(pdf|docx?|xlsx?|pptx?|txt)$", name, re.IGNORECASE))
+
 
 def _classify(text: str) -> str:
     t = text.lower()

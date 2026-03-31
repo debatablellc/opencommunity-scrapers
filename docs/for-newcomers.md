@@ -1,137 +1,147 @@
-# Welcome to OpenCommunity
+# OpenCommunity — Start Here
 
-**Your local government makes decisions that directly affect your life — where warehouses get built, whether your neighborhood gets broadband, how your tax dollars are spent, who gets a special deal. Those decisions happen in public meetings. The records are legally required to be posted online. Almost nobody reads them.**
-
-OpenCommunity changes that.
+You don't need to know how to code to understand what this project does or why it matters. Start here.
 
 ---
 
-## A real example
+## The short version
 
-In March 2026, three companies applied for permits to build data centers in Cascade Township, Michigan. The township board voted on a 6-month moratorium halting all new data center construction. Two of the three applications were already in the pipeline when the vote happened.
+Every city council, township board, county commission, and school board in Michigan is legally required to post their meeting agendas and minutes online. Most of them do. Almost no one reads them — because tracking dozens of different websites, each with a different format and schedule, is a full-time job that nobody has.
 
-Nobody covered this. It wasn't in any newspaper. The applicants were named in the meeting packet — a 40-page PDF posted to the township website that received zero media attention.
-
-OpenCommunity found it automatically. The data center moratorium, the applicant names, the vote record, the public comments — all extracted from the packet and surfaced within hours of the document going live.
-
-That's what this project does.
+OpenCommunity does that job automatically. It reads the documents, extracts what matters, and makes it searchable — so a journalist, a resident, or a researcher can find out what's happening in their community without spending hours hunting through government websites.
 
 ---
 
-## What OpenCommunity collects
+## A real story
 
-Meeting records from Michigan local governments:
+In March 2026, three companies filed applications to build data centers in Cascade Township, Michigan — a suburb of Grand Rapids. The township board voted to halt all new data center construction for six months while they figured out what to do.
 
-- **County boards** — Kent County, Barry County, Berrien County
-- **City commissions** — Grand Rapids, Kentwood, Wyoming, Grandville, Rockford, Lowell, East Grand Rapids, Hastings
-- **Township boards** — Cascade, Ada, Alpine, Byron, Caledonia, Gaines, Grattan, Algoma, Cannon, Lowell Charter, Plainfield, and more
-- **School boards** — Forest Hills, Byron Center, Cedar Springs, East Grand Rapids, and others statewide
+This vote happened. It was a real decision that affected real people and real businesses. The applicants' names were in the meeting packet — a 156-page PDF that the township posted to their website.
 
-For each, we collect every **agenda**, **meeting packet**, and **minutes document** — and for many of them, we extract the full text: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said.
+Nobody covered it. It wasn't in the newspaper, wasn't on TV, wasn't anywhere.
 
-Currently: **2,600+ records across 50 jurisdictions**, updated twice daily.
+OpenCommunity found it automatically. Within hours of that PDF going live, the system had extracted the case numbers, the applicant names, the vote record ("moved by Trustee Shipley — motion carried unanimously"), and formatted it into a story brief.
 
----
+That's useful. But here's what's more useful:
 
-## Why it matters
+**The system also caught the agenda before the meeting happened.**
 
-Local government is where the real decisions get made — not in Washington, not in Lansing. It's where:
+Forty-eight hours before that vote, the township posted their agenda. OpenCommunity surfaced it: "Township Board meets Tuesday — data center moratorium discussion on the agenda." That's the window where a resident can show up. Where a journalist can make calls. Where something can actually change.
 
-- A warehouse developer files for a special use permit on land next to your neighborhood
-- A township votes to ban a type of business before any residents know it's coming
-- A school board approves a budget that cuts programs
-- A county commission gives a tax break worth millions to a corporation
-
-These are public records. They are supposed to be accessible. In practice, tracking 50 different bodies across 50 different websites — each with a different format, different URL pattern, different meeting schedule — is a full-time job. Nobody has time for it.
-
-OpenCommunity automates the watching so humans can do the thinking.
+That's what this project is built for.
 
 ---
 
-## What you can do with this
+## What it finds — recent examples
 
-### For community members
-- Search for anything happening in your township or city: `python3 -m tools.search --interactive --segment-dir output/mi`
-- Get a weekly briefing of notable actions: see the [examples folder](../examples/)
-- Find out if your local government is actually posting its meeting minutes
+These were surfaced automatically in the last 90 days. None were reported elsewhere.
 
-### For journalists and reporters
-- Run a search for any topic across all 50 jurisdictions at once
-- Get notified automatically when something notable appears (data center, tax abatement, moratorium, zoning change)
-- Pull a story brief with source documents already linked
-
-### For civic technologists and developers
-- Add your community in 6 lines of YAML — no code required for 90% of Michigan municipalities
-- Build on top of the DuckDB or Parquet export
-- The full pipeline is open source (MIT license)
-
----
-
-## The three paths forward
-
-### 1. Just use the data
-Download the latest export, open it in DuckDB or Excel, and start asking questions. See [User Guide](user-guide.md) for how.
-
-### 2. Add your community
-If your township or city isn't covered, adding it takes about 5 minutes. Most Michigan municipalities use one of eight platforms we already support. See [Contributing](../CONTRIBUTING.md) → Path A.
-
-### 3. Help us grow the story
-We're a local news brand called **debatable** using this data to cover West Michigan civic issues. If you're a journalist, researcher, or community organizer who wants to use this data, reach out.
-
----
-
-## What's in the data right now
-
-Some stories the data surfaced automatically in the last 90 days:
-
-| Story | What happened | Source |
+| What happened | Where | When |
 |---|---|---|
-| **Cascade Township data center moratorium** | 6-month construction halt, 3 pending applications | Board packet, Mar 11, 2026 |
-| **Kent County $20M opioid settlement** | $855K to prevention programs in FY26, through 2038 | Executive Committee minutes |
-| **Ada Township $215M development** | Mosaic Properties / Oxbow Ada LLC PUD approved | Planning Commission, Nov 2025 |
-| **Grand Rapids solar + RNG energy deals** | City Commission approved renewable energy procurement | City Commission packet |
-| **Grattan Township double meetings** | Both regular and special planning meetings every month for 7+ months | CivicWeb records |
-| **7 school districts: no minutes** | Active bodies publishing agendas but zero minutes | Cross-jurisdiction analysis |
-| **Wyoming $6.5M brownfield** | Plan approved at 3738 52nd Street SE | City Council records |
+| 6-month construction halt on data centers; 3 pending applications | Cascade Township Board | March 2026 |
+| $215 million mixed-use development approved | Ada Township Planning Commission | November 2025 |
+| $20 million opioid settlement — $855K allocated to county prevention programs | Kent County Executive Committee | February 2026 |
+| City Commission approved major solar and renewable natural gas deals | Grand Rapids City Commission | January 2026 |
+| Township held both a regular and special planning meeting every single month for 7+ months | Grattan Township | Aug 2025–Mar 2026 |
+| 7 school districts: actively posting agendas but no meeting minutes for months | Cross-jurisdiction analysis | — |
+| $6.5 million brownfield redevelopment approved | Wyoming City Council | March 2026 |
 
-These were not reported anywhere else. They came from PDFs.
+All of these came from PDFs. Most of them came from documents that were publicly posted and never read.
 
 ---
 
-## Frequently asked questions
+## What it does with the documents
 
-**Is this legal?** Yes. All records collected are public government documents legally required to be posted online under the Michigan Open Meetings Act.
+When the system finds a PDF, it doesn't just save a link to it. It reads the document and pulls out:
 
-**Who runs this?** OpenCommunity is a project of [debatable](https://opencommunityproject.org), a West Michigan local news brand focused on civic data journalism.
+- **Case numbers and applicant names** — so you can search for "Finko LLC" and find every document across every jurisdiction that mentions that applicant
+- **Dollar amounts with context** — "$61,818.75 for the Local Roads Program contract"
+- **Vote records** — who moved, who seconded, how many yeas and nays, whether it carried
+- **Public comment** — who spoke, whether they were in favor or opposed, what they said
 
-**How current is the data?** The scrapers run twice daily. Documents typically appear within hours of being posted to the government's website.
+This is the difference between knowing "a meeting happened" and knowing "a 4-2 vote approved a $215 million development, 11 residents spoke in opposition, and the attorney for the applicant was present."
 
-**Is this only Michigan?** For now, yes. The platform scrapers (which cover 90% of bodies) work for any state — only the registry is Michigan-specific. Expansion to other states is on the roadmap.
+---
 
-**Can I use this for my own project?** Yes. MIT license. The data comes from public records.
+## What it does before the meeting
 
-**My city isn't covered. What do I do?** See [CONTRIBUTING.md](../CONTRIBUTING.md). If your city uses CivicEngage, CivicClerk, CivicWeb, PrimeGov, BoardDocs, BoardBook, Revize, Ameriscan, or MuniCMS, you can add it yourself in 5 minutes.
+Meeting agendas typically get posted 48-72 hours before the meeting. The system catches them as soon as they appear and can:
+
+- Send a "Meeting Alert" post for Facebook or NextDoor: *"Ada Township Board meets Thursday. Agenda includes budget amendment and rezoning request. Link →"*
+- Generate an iCal file so residents can subscribe to upcoming meeting dates in their calendar app
+- Surface Zoom or Teams links when they appear in agenda documents
+
+The goal is simple: give people enough notice to actually attend. Most public meetings are sparsely attended not because people don't care but because they didn't know.
+
+---
+
+## Who this is for
+
+### Community members
+You want to know what your township board is voting on before it happens. You want to know if your school board is actually posting its meeting minutes. You want to search for anything that mentions your neighborhood, your street, or a company you've heard about.
+
+### Journalists and local reporters
+You want to cover 43 jurisdictions without 43 tabs open. You want story leads that come to you, already sourced, with the primary document linked. You want to run a search for "tax abatement" across all of Kent County at once and see every result from the last two years.
+
+### Civic technologists and developers
+The full pipeline is open source (MIT license). The platform scrapers work for any state. The data exports to DuckDB or Parquet. Adding a new community is 6 lines of YAML if they're on a supported platform. See [CONTRIBUTING.md](../CONTRIBUTING.md).
+
+### AI and data teams
+Local civic data at this granularity — structured, normalized, linked to primary sources — is not available through any other feed. This covers the layer that sits below state legislation (OpenStates) and above individual unstructured government portals. 2,374 records, 801 PDFs fully extracted, updated twice daily.
+
+---
+
+## What's in the dataset right now
+
+**43 government bodies** across Michigan, including:
+
+- Kent County Board of Commissioners and its committees
+- 8 cities: Grand Rapids, Kentwood, Wyoming, Grandville, Rockford, Lowell, East Grand Rapids, Hastings
+- 15 townships: Cascade, Ada, Alpine, Byron, Caledonia, Gaines, Grattan, Algoma, Cannon, and more
+- 12 school districts: Forest Hills, Byron Center, Cedar Springs, Grand Rapids Public Schools, and others
+- 12 counties statewide: Barry, Ottawa, Grand Traverse, Muskegon, Monroe, Montcalm, Berrien, and more
+
+**2,374 meeting records** — agendas, packets, and minutes going back several years.
+
+**801 PDFs fully extracted** — case numbers, applicants, dollar amounts, vote records, public comment text.
+
+---
+
+## Current limitations
+
+This is an honest assessment of where the project stands today:
+
+- **Coverage is concentrated in Kent and Barry County.** Statewide bodies (Ottawa, Muskegon, Grand Traverse) are in the dataset but less thoroughly scraped.
+- **BoardDocs school districts require authentication** for PDF download — those records are collected but not extracted.
+- **Virtual attendance links** (Zoom, Teams) are not yet automatically extracted from agenda documents. This is the next major feature.
+- **Vote attribution** (connecting vote records to named officials over time) is built but not yet connected to a public-facing view.
+- **Michigan only** for now. The platform scrapers work in any state; only the registry is Michigan-specific.
 
 ---
 
 ## Get started
 
 ```bash
-# Clone and install
 git clone https://github.com/debatablellc/opencommunity-scrapers
 cd opencommunity-scrapers
 pip install -r requirements.txt
 
-# Search what's in the current dataset (interactive mode)
-python3 -m tools.search --interactive --segment-dir output/mi
+# See upcoming meetings this week
+python -m tools.report_calendar --segment-dir output/mi
+
+# Search the current dataset
+python -m tools.search --interactive --segment-dir output/mi
 
 # Generate a news briefing
-python3 -m tools.digest --segment-dir output/mi --since 14
-
-# See example outputs
-open examples/newsletter.pdf         # PDF newsletter
-open examples/digest_newsletter.html # HTML email newsletter
-cat examples/digest_social.txt       # Social media posts
+python -m tools.digest --segment-dir output/mi --since 7
 ```
 
-See the full [User Guide](user-guide.md) for everything the tools can do.
+For the full tool reference — search, alerts, newsletters, reports, DuckDB queries — see the [User Guide](user-guide.md).
+
+To add your community to the dataset, see [CONTRIBUTING.md](../CONTRIBUTING.md). If your municipality uses CivicEngage, CivicClerk, CivicWeb, BoardDocs, BoardBook, PrimeGov, Revize, Ameriscan, or Foxbright, you can add it in about 5 minutes with no code.
+
+---
+
+**Questions?** Open an issue on GitHub. Coverage requests, broken scrapers, and story tips welcome.
+
+**Website:** [opencommunityproject.org](https://opencommunityproject.org)

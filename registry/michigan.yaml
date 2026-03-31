@@ -35,6 +35,23 @@
     Documents parsed from filename: Body_meetingId_DocType_M_D_Y_H_Min_S_AMPM.pdf
 
 # -----------------------------------------------------------------------
+# OTTAWA COUNTY — county government
+# -----------------------------------------------------------------------
+
+- name: "Ottawa County Board of Commissioners"
+  org_slug: "ottawa-county-mi"
+  place: "Ottawa County"
+  level: county
+  platform: direct
+  scraper: ottawa_county
+  platform_url: "https://boards.miottawa.org/board/board-of-commissioners/"
+  priority: 1
+  notes: >
+    Custom WordPress site at boards.miottawa.org. All PDFs linked from the
+    board page. Filenames encode date/type: MMDDYYYY-BOC-Agenda[-Packet].pdf
+    for agendas/packets; BC{MMDDYY}.pdf for minutes.
+
+# -----------------------------------------------------------------------
 # KENT COUNTY — cities
 # -----------------------------------------------------------------------
 
@@ -188,6 +205,18 @@
     Ameriscan Documents-On-Demand (same platform as Ada Township). 970 assets
     covering Township Board (tb-), Planning Commission (pc-), and ZBA (zba-).
 
+- name: "Georgetown Charter Township"
+  org_slug: "georgetown-township-mi"
+  place: "Georgetown Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://georgetown-mi.gov/AgendaCenter"
+  priority: 1
+  notes: >
+    CivicEngage server-side AgendaCenter. Ottawa County's largest township
+    (~55K residents). Active planning/zoning; significant residential growth
+    pressure. Bodies include Township Board and Planning Commission.
+
 - name: "Caledonia Charter Township"
   org_slug: "caledonia-township-mi"
   place: "Caledonia Township"
@@ -313,13 +342,13 @@
   org_slug: "walker-mi"
   place: "Walker"
   level: city
-  platform: unsupported
-  platform_url: "https://walker.city/agendacenter"
+  platform: civicweb
+  platform_url: "https://ciwalkermi.civicweb.net/Portal/"
   priority: 1
   notes: >
-    CivicEngage Agenda Center — JS-rendered SPA (NOT compatible with standard
-    CivicEngage scraper). Walker borders Plainfield Township and is part of the
-    industrial corridor. Bodies include City Council, Planning Commission, ZBA,
+    CivicWeb portal (ciwalkermi.civicweb.net). walker.city links out to this CivicWeb
+    portal for all agendas/minutes. Walker borders Plainfield Township and is part of
+    the industrial corridor. Bodies include City Council, Planning Commission, ZBA,
     Parks & Recreation.
     TODO: Build JS-rendered CivicEngage scraper or use API endpoint discovery.
 
@@ -370,13 +399,12 @@
   org_slug: "rockford-public-schools-mi"
   place: "Rockford"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/rocf/Board.nsf/Public"
+  platform: foxbright
+  platform_url: "https://www.rockfordschools.org/our-district/board-of-education/"
   priority: 1
   notes: >
-    BoardDocs PL (policy library — BD-GETMeetingsListForSEO returns []). Board code: mi/rocf. Large suburban district north of GR;
-    covers areas adjacent to data center development corridors (US-131, M-44).
-    Comprehensive board coverage including policy and meeting archives.
+    Foxbright CMS. PDFs on rockford-cdn.fxbrt.com. Board page links to agendas,
+    packets, and minutes sub-pages. BoardDocs (mi/rocf) is policy-library only.
 
 - name: "Northview Public Schools Board of Education"
   org_slug: "northview-public-schools-mi"
@@ -393,23 +421,25 @@
   org_slug: "kenowa-hills-public-schools-mi"
   place: "Kenowa Hills"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/keno/Board.nsf/Public"
+  platform: direct
+  scraper: kenowa_hills_public_schools
+  platform_url: "https://www.khps.org/board-of-education"
   priority: 2
   notes: >
-    BoardDocs PL (policy library — BD-GETMeetingsListForSEO returns []). Board code: mi/keno. Serves Walker and Alpine Township areas
-    (Walker industrial corridor — relevant for data center discussions).
+    Custom site (khps.org). PDFs at /storage/docs/. Filename patterns vary widely;
+    date extracted from link text. Archive also at conferences.khps.org/board-archive.
+    BoardDocs (mi/keno) is policy-library only. Serves Walker/Alpine Township areas.
 
 - name: "Caledonia Community Schools Board of Education"
   org_slug: "caledonia-community-schools-mi"
   place: "Caledonia"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/cal/Board.nsf/Public"
+  platform: foxbright
+  platform_url: "https://www.calschools.org/our-district/board-of-education/"
   priority: 2
   notes: >
-    BoardDocs PL. Board code: mi/cal. Serves Caledonia Township and surrounding
-    rural areas. Growing district with active development discussions.
+    Foxbright CMS. PDFs on caledonia-cdn.fxbrt.com. Filename pattern MM.DD.YY_type.pdf.
+    Has archived-board-minutes sub-page. BoardDocs (mi/cal) is policy-library only.
 
 - name: "Cedar Springs Public Schools Board of Education"
   org_slug: "cedar-springs-public-schools-mi"
@@ -426,60 +456,66 @@
   org_slug: "godwin-heights-public-schools-mi"
   place: "Godwin Heights"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/godwin/Board.nsf/Public"
+  platform: direct
+  scraper: godwin_heights_public_schools
+  platform_url: "https://www.godwinschools.org/apps/pages/index.jsp?uREC_ID=4388532&type=d&pREC_ID=2597718"
   priority: 2
   notes: >
-    BoardDocs PL. Board code: mi/godwin. Serves Wyoming area (southeast Grand
-    Rapids) — Wyoming is active for industrial/commercial rezoning near data
-    center discussions.
+    Edlio CMS. Minutes PDFs at 4.files.edl.io (UUIDs). Scrapes board minutes page
+    for edl.io links. BoardDocs (mi/godwin) is policy-library only. Serves Wyoming
+    area (southeast Grand Rapids) — relevant for industrial/commercial rezoning.
 
 - name: "Godfrey-Lee Public Schools Board of Education"
   org_slug: "godfrey-lee-public-schools-mi"
   place: "Wyoming"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/godfrey/Board.nsf/Public"
+  platform: direct
+  scraper: godfrey_lee_public_schools
+  platform_url: "https://godfrey-lee.community.diligentoneplatform.com/Portal/"
   priority: 2
   notes: >
-    BoardDocs PL (policy library — BD-GETMeetingsListForSEO returns []). Board code: mi/godfrey. Small district in Wyoming area.
-    Also has Diligent Community portal (godfrey-lee.community.diligentoneplatform.com).
+    Diligent Community platform. Meeting list is JS-rendered but individual
+    MeetingInformation.aspx?Id=N pages are server-rendered and contain signed
+    minutes download URLs (DOCX + handle token). Scraper walks integer IDs 1-300.
+    Documents are DOCX format (not PDF). BoardDocs (mi/godfrey) is policy-library only.
 
 - name: "Lowell Area Schools Board of Education"
   org_slug: "lowell-area-schools-mi"
   place: "Lowell"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/lowell/Board.nsf/Public"
+  platform: foxbright
+  platform_url: "https://www.lowellschools.com/our-district/board-of-education/"
   priority: 2
   notes: >
-    BoardDocs PL. Board code: mi/lowell. Serves Lowell, Lowell Township, and
-    eastern Kent County rural areas.
+    Foxbright CMS. PDFs on lowellschools-cdn.fxbrt.com. Posts board briefs and
+    meeting schedule. Full agendas/minutes also in Google Drive (separate link).
+    BoardDocs (mi/lowell) is policy-library only.
 
 - name: "Sparta Area Schools Board of Education"
   org_slug: "sparta-area-schools-mi"
   place: "Sparta"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/sparta/Board.nsf/Public"
+  platform: foxbright
+  platform_url: "https://www.spartaschools.org/about/departments/boardofeducation/boardbriefs/"
   priority: 2
   notes: >
-    BoardDocs PL. Board code: mi/sparta. Serves Sparta city and township in
-    northern Kent County. Rural agricultural community with growing interest
+    Foxbright CMS. PDFs on spartaschools-cdn.fxbrt.com. Scraper fetches boardbriefs
+    and boardmeetingnotice sub-pages. BoardDocs (mi/sparta) is policy-library only.
+    Serves Sparta city and township in northern Kent County. Rural agricultural community with growing interest
     in broadband and digital infrastructure.
 
 - name: "Grandville Public Schools Board of Education"
   org_slug: "grandville-public-schools-mi"
   place: "Grandville"
   level: school
-  platform: unsupported
+  platform: direct
+  scraper: grandville_public_schools
   platform_url: "https://www.gpsbulldogs.org/apps/pages/minutes"
   priority: 2
   notes: >
-    Edlio CMS (gpsbulldogs.org). Direct PDF links served from 4.files.edl.io/
-    CDN. Minutes page at /apps/pages/minutes. Board meets 1st and 3rd Monday
-    at 7 p.m. at Administration Building, 3839 Prairie St. SW.
-    TODO: Build Edlio scraper for direct PDF links.
+    Edlio CMS (gpsbulldogs.org). PDFs at 4.files.edl.io. Minutes page at
+    /apps/pages/minutes (~80 PDFs back to 2023). Link text: "Jan. 5 2026
+    Organizational mtg. minutes". Board meets 1st and 3rd Monday.
 
 - name: "East Grand Rapids Public Schools Board of Education"
   org_slug: "east-grand-rapids-public-schools-mi"
@@ -883,3 +919,208 @@
   notes: >
     BoardBook Premier. Organization ID: 1639. Eaton County regional
     educational service agency. State capital corridor.
+
+# -----------------------------------------------------------------------
+# OTTAWA COUNTY — cities and townships
+# -----------------------------------------------------------------------
+
+- name: "City of Grand Haven City Council"
+  org_slug: "grand-haven-mi"
+  place: "Grand Haven"
+  level: city
+  platform: html_board
+  platform_url: "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/"
+  priority: 2
+  notes: >
+    Custom site (grandhaven.org). PDFs at /downloads/_news_/MMDDYY*.pdf (agendas)
+    and /downloads/minutes/city-council/MMDDYYYY*.pdf (minutes). Ottawa County
+    lakeshore city. Active waterfront redevelopment and harbor infrastructure.
+
+- name: "City of Zeeland City Council"
+  org_slug: "zeeland-mi"
+  place: "Zeeland"
+  level: city
+  platform: civicengage
+  platform_url: "https://ci.zeeland.mi.us/AgendaCenter"
+  priority: 3
+  notes: >
+    CivicEngage server-side AgendaCenter (ci.zeeland.mi.us — NOT cityofzeeland.com).
+    Small Ottawa County manufacturing city (Herman Miller corporate HQ).
+
+- name: "Zeeland Charter Township"
+  org_slug: "zeeland-township-mi"
+  place: "Zeeland Township"
+  level: township
+  platform: direct
+  scraper: zeeland_township
+  platform_url: "https://zeelandchartertwpmi.documents-on-demand.com/"
+  priority: 3
+  notes: >
+    Ameriscan Documents-On-Demand (zeelandchartertwpmi.documents-on-demand.com).
+    zeelandtwp.org links out to this portal for all agendas/minutes.
+    Bodies include Board of Trustees, Planning Commission, ZBA, Fire Committee.
+
+- name: "Allendale Charter Township"
+  org_slug: "allendale-township-mi"
+  place: "Allendale Township"
+  level: township
+  platform: html_board
+  platform_url: "https://allendalemi.gov/board-of-trustees/"
+  priority: 2
+  notes: >
+    WordPress site (allendalemi.gov). PDFs at /wp-content/uploads/YYYY/MM/.
+    Filename pattern: M-D-YYYY-Board-{Agenda|Packet|Approved-Minutes}.pdf.
+    Home of Grand Valley State University; rapid residential growth.
+
+- name: "Grand Haven Charter Township"
+  org_slug: "grand-haven-township-mi"
+  place: "Grand Haven Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.ghtmi.gov/boards/board-of-trustees/"
+  priority: 3
+  notes: >
+    WordPress site (ghtmi.gov — was ghtmi.org). PDFs at /wp-content/uploads/YYYY/MM/.
+    Filename pattern: MMDDYYYY-TB-{type}.pdf. Ottawa County lakeshore township.
+
+- name: "Park Charter Township"
+  org_slug: "park-township-mi"
+  place: "Park Township"
+  level: township
+  platform: html_board
+  platform_url: "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/board_of_trustees.php"
+  priority: 2
+  notes: >
+    Custom site (parktownship.org). PDFs at domain root (MMDDYY-board-*.pdf)
+    and under /Document_Center/Meeting Agenda_Minutes & Packets/... for minutes.
+    Ottawa County Holland-area township.
+
+# -----------------------------------------------------------------------
+# OTTAWA COUNTY — schools
+# -----------------------------------------------------------------------
+
+- name: "West Ottawa Public Schools Board of Education"
+  org_slug: "west-ottawa-public-schools-mi"
+  place: "West Ottawa"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/west/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs. Board code: mi/west. Large Ottawa County district (Holland
+    Township, Park Township). Serves ~8,000 students. Active AI policy,
+    millage, and facilities decisions.
+
+- name: "Holland Public Schools Board of Education"
+  org_slug: "holland-public-schools-mi"
+  place: "Holland"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/hps/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs. Board code: mi/hps. Urban Holland district. Multilingual
+    community (significant Latino population). Active equity, bilingual
+    education, and facilities decisions.
+
+- name: "Zeeland Public Schools Board of Education"
+  org_slug: "zeeland-public-schools-mi"
+  place: "Zeeland"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/zeeland/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs. Board code: mi/zeeland. Ottawa County suburban district.
+    Strong academic reputation; active budget, facilities, and technology
+    policy.
+
+- name: "Hamilton Community Schools Board of Education"
+  org_slug: "hamilton-community-schools-mi"
+  place: "Hamilton"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/hamilton/Board.nsf/Public"
+  priority: 3
+  notes: >
+    BoardDocs. Board code: mi/hamilton. Allegan County rural district in the
+    Holland metro fringe. Agricultural community with growing suburban
+    development pressure.
+
+- name: "Allendale Public Schools Board of Education"
+  org_slug: "allendale-public-schools-mi"
+  place: "Allendale"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/allendale/Board.nsf/Public"
+  priority: 3
+  notes: >
+    BoardDocs. Board code: mi/allendale. Ottawa County district growing
+    rapidly alongside GVSU expansion. Active facilities and enrollment
+    planning.
+
+# -----------------------------------------------------------------------
+# ALLEGAN COUNTY — county government
+# -----------------------------------------------------------------------
+
+- name: "Allegan County Board of Commissioners"
+  org_slug: "allegan-county-mi"
+  place: "Allegan County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.allegancounty.org/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. SW Michigan county between
+    Ottawa and Van Buren counties. Significant agricultural land, Saugatuck
+    tourism corridor, and wind energy development. Active broadband and
+    rural infrastructure discussion.
+
+# -----------------------------------------------------------------------
+# IONIA COUNTY — county government
+# -----------------------------------------------------------------------
+
+- name: "Ionia County Board of Commissioners"
+  org_slug: "ionia-county-mi"
+  place: "Ionia County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.ioniacounty.org/AgendaCenter"
+  priority: 3
+  notes: >
+    CivicEngage server-side AgendaCenter. Central Michigan county east of
+    Kent County. Rural agricultural community with growing data center and
+    energy corridor interest along US-96.
+
+# -----------------------------------------------------------------------
+# NEWAYGO COUNTY — county government
+# -----------------------------------------------------------------------
+
+- name: "Newaygo County Board of Commissioners"
+  org_slug: "newaygo-county-mi"
+  place: "Newaygo County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.newaygocounty.net/AgendaCenter"
+  priority: 3
+  notes: >
+    CivicEngage server-side AgendaCenter. NW Michigan county north of Kent.
+    Rural recreation economy (Muskegon River corridor, Hardy Dam Pond).
+    Wind energy and broadband infrastructure discussions.
+
+# -----------------------------------------------------------------------
+# MUSKEGON COUNTY — additional bodies
+# -----------------------------------------------------------------------
+
+- name: "City of Muskegon City Commission"
+  org_slug: "muskegon-city-mi"
+  place: "Muskegon"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.shorelinecity.com/AgendaCenter"
+  priority: 2
+  notes: >
+    CivicEngage server-side AgendaCenter. Muskegon County seat on Lake
+    Michigan. Major waterfront redevelopment, Lakeshore Muskegon industrial
+    park expansion, and broadband infrastructure. Bodies include City
+    Commission, Planning Commission, DDA.

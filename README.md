@@ -1,232 +1,197 @@
 # OpenCommunity
 
-> **Not a developer?** Start here: [docs/for-newcomers.md](docs/for-newcomers.md)
-> **Want to use the tools?** See: [docs/user-guide.md](docs/user-guide.md)
+> Civic intelligence for West Michigan — scraping, extracting, and publishing local government meeting records so the public actually knows what's happening before the vote.
 
 ---
 
-In March 2026, three companies filed applications to build data centers in Cascade Township, Michigan. The township board voted on a 6-month construction moratorium. The vote happened. The applicants were named in the meeting packet. Nobody covered it.
+## The problem
 
-OpenCommunity found it automatically.
+Your local government makes the decisions that shape your life — where a warehouse gets built, whether your neighborhood gets broadband, how your tax dollars are spent. Those decisions happen in public meetings. The records are legally required to be online. Almost no one reads them.
 
-This project watches every city council, township board, county commission, and school board in West Michigan so you don't have to. When something important happens — a moratorium passes, a tax abatement is proposed, a $215 million development is approved — it surfaces automatically and gets turned into a publishable story brief.
+Not because people don't care. Because tracking 43 different bodies across 43 different websites, each with its own format, URL pattern, and meeting schedule, is a full-time job.
 
-**What it is:** A scraper pipeline that collects, normalizes, and extracts text from government meeting records across 50+ Michigan jurisdictions. Built for [debatable](https://opencommunityproject.org), a local civic news brand.
+In March 2026, three companies filed applications to build data centers in Cascade Township, Michigan. The township board voted on a 6-month construction moratorium. The applicants were named in the meeting packet — a 156-page PDF that received zero media coverage. OpenCommunity found it automatically, extracted the case numbers, applicant names, and vote record, and had a story brief ready within hours.
 
-**What you get:** Meeting agendas, packets, and minutes — with extracted case numbers, applicant names, dollar amounts, vote records, and public comment text — queryable as a single dataset in DuckDB or Parquet, updated twice daily.
+That's the retrospective story. But here's the more important one:
 
-**What you can do with it:** Search across all 50 bodies at once, generate social media posts and email newsletters automatically, get notified when something notable happens, or just download the data and ask your own questions.
+**The system also works before the vote.**
 
-**Website:** [opencommunityproject.org](https://opencommunityproject.org)
-**GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
-**License:** MIT
+When Cascade Township posted the agenda for that meeting, OpenCommunity surfaced it 48 hours early: "Township Board meets Tuesday. Agenda includes data center moratorium discussion." That's the window where a resident can actually show up. Where a journalist can make calls. Where something can change.
 
 ---
 
-### Get started in 3 commands
+## What it does
+
+OpenCommunity scrapes every meeting agenda, packet, and minutes document from 43 Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
+
+**Right now in the live dataset:**
+
+| Stat | Count |
+|---|---|
+| Government bodies actively scraped | 43 |
+| Total meeting records | 2,374 |
+| PDFs fully extracted (cases, votes, comments) | 801 |
+| Upcoming meetings with published agendas | 8 |
+| Counties covered | Kent, Barry, Ottawa, Grand Traverse, Muskegon, and more |
+
+Updated twice daily from a live deployment.
+
+---
+
+## Three things this enables
+
+### 1. Know what's happening before the vote
 
 ```bash
-pip install -r requirements.txt
+# What's on the agenda this week?
+python -m tools.report_calendar --segment-dir output/mi
 
-# Interactive search — no technical knowledge needed
-python3 -m tools.search --interactive --segment-dir output/mi
+# Social posts for upcoming meetings (ready to paste)
+python -m tools.report_calendar --segment-dir output/mi --format social
 
-# Generate this week's news brief
-python3 -m tools.digest --segment-dir output/mi --since 7
+# iCal file — subscribe in Google Calendar or Outlook
+python -m tools.report_calendar --segment-dir output/mi --format ical --output upcoming.ics
 ```
 
-See [docs/for-newcomers.md](docs/for-newcomers.md) for the full introduction, or [docs/user-guide.md](docs/user-guide.md) for all tools.
+Sample output:
+```
+── TOMORROW — Wednesday, April 2 ──
+
+  CASCADE TOWNSHIP  |  Planning Commission
+  Cascade Township Planning Commission Agenda 2026-04-02  [data-center, special-use]
+  🔗 https://www.cascadetwp.com/...
+
+  ADA TOWNSHIP  |  Township Board
+  Ada Township Board Agenda 2026-04-02  [budget, housing]
+  🔗 https://adatwpmi.documents-on-demand.com/...
+```
+
+The most effective civic posts go up 24-48 hours before a meeting — when residents can still attend, and officials can still be reached.
+
+### 2. Search and analyze what happened
+
+```bash
+# Interactive search across all 43 bodies
+python -m tools.search --interactive --segment-dir output/mi
+
+# Weekly story briefing (terminal)
+python -m tools.digest --segment-dir output/mi --since 7
+
+# HTML newsletter ready to send
+python -m tools.digest --segment-dir output/mi --format html --output newsletter.html
+
+# Social posts for this week's notable actions
+python -m tools.digest --segment-dir output/mi --format social --since 7
+```
+
+After PDF extraction, you're searching primary sources — case numbers, applicant names, parcel addresses, vote records with mover and seconder, public comment text by named speaker. A search for "Finko" finds every document across every jurisdiction that names that applicant.
+
+```sql
+-- DuckDB: every body that discussed data centers
+SELECT DISTINCT body_name, meeting_date, title
+FROM dc_activity ORDER BY meeting_date DESC;
+
+-- Bodies that haven't posted minutes in 6 months (transparency gap)
+SELECT org_slug, MAX(meeting_date) last_minutes
+FROM meetings WHERE list_contains(tags, 'minutes')
+GROUP BY 1 HAVING last_minutes < CURRENT_DATE - INTERVAL 6 MONTHS;
+
+-- Tag co-occurrence: what shows up alongside 'data-center'?
+SELECT co_tag, COUNT(*) n
+FROM (SELECT UNNEST(tags) AS co_tag FROM meetings WHERE list_contains(tags, 'data-center'))
+GROUP BY 1 ORDER BY 2 DESC;
+```
+
+### 3. Distribute and monitor automatically
+
+GitHub Actions runs the full pipeline twice daily: scrape → extract PDFs → export. The workflow produces fresh DuckDB and Parquet exports on every run and can post alerts to a webhook.
+
+```bash
+# Alert on new notable items since last run
+python -m tools.alert --segment-dir output/mi --checkpoint output/alert_state.json
+
+# FOIA tracking report
+python -m tools.foia --segment-dir output/mi --format html --output reports/foia.html
+
+# Transparency scorecard (who's posting minutes, who isn't)
+python -m tools.report_transparency --segment-dir output/mi
+```
 
 ---
 
-## What this data can tell you
+## Stories found automatically — March 2026
 
-Local governments make the decisions that shape where people live — zoning approvals, tax abatements, special use permits. The records are legally public. They're posted online. Most of them go unread, because tracking 23 different bodies across 23 different portals is work nobody has time for.
-
-With the full corpus queryable:
-
-- Which townships discussed moratoriums in the same quarter a large operator filed for permits
-- Bodies that haven't posted minutes in six months — a transparency gap only visible when you can see all of them at once
-- How planning commissions vote by body over time, once vote records are extracted from PDFs
-- Every record mentioning a specific applicant name, parcel, or case number across all jurisdictions
-
-After PDF extraction, you're querying the primary source — case numbers, applicant names, vote records with mover and seconder, public comment text by named speaker.
-
-This is the local layer. Paired with [OpenStates](https://openstates.org/) (state legislation — PA 198 tax abatements, zoning preemption bills) and [GDELT](https://www.gdeltproject.org/) (global news patterns from communities that faced the same decisions years earlier), it becomes a full vertical slice through a policy question: what is this community actually deciding, in what context, with what precedent?
-
----
-
-## Current coverage — Michigan
-
-**67 registered bodies | 14,000+ meeting records**
-
-| County | Bodies active | Records |
+| Story | What happened | Source |
 |---|---|---|
-| Kent County | 30 | ~13,000 |
-| Barry County | 6 | ~3,000 |
-| Statewide (CivicEngage, BoardDocs, BoardBook) | 22 | varies |
+| **Cascade Township data center moratorium** | 6-month halt on new construction; 3 applications pending | Board packet, Mar 11, 2026 |
+| **Kent County $20M opioid settlement** | $855K to prevention programs in FY26, through 2038 | Executive Committee minutes |
+| **Ada Township $215M development** | Mosaic Properties / Oxbow Ada LLC PUD approved | Planning Commission, Nov 2025 |
+| **Grand Rapids solar + RNG energy deals** | City Commission approved renewable energy procurement | City Commission packet |
+| **Grattan Township double meetings** | Regular + special planning meetings every month for 7+ months | CivicWeb records |
+| **7 school districts: no minutes posted** | Active bodies publishing agendas but zero minutes | Cross-jurisdiction analysis |
+| **Wyoming $6.5M brownfield** | Plan approved at 3738 52nd Street SE | City Council records |
 
-<details>
-<summary>Full Kent County body list</summary>
-
-**County**
-- Kent County Board of Commissioners (OnBase)
-- Kent County Road Commission (Revize CMS)
-
-**Cities**
-- Grand Rapids City Commission (PrimeGov)
-- East Grand Rapids City Commission (CivicEngage)
-- City of Kentwood (Revize CMS)
-- City of Wyoming — 16 sub-bodies (DNN)
-- City of Grandville (Ameriscan DoD)
-- City of Rockford (Revize CMS)
-- City of Lowell (Revize CMS)
-
-**Townships**
-- Cascade Charter Township — 10 sub-bodies (MuniCMS)
-- Ada Township — 6 sub-bodies (Ameriscan DoD)
-- Alpine Charter Township (Revize CMS)
-- Byron Township — 3 sub-bodies (Ameriscan DoD)
-- Caledonia Charter Township (CivicEngage)
-- Gaines Charter Township (Revize CMS)
-- Grand Rapids Charter Township (Revize CMS)
-- Nelson Township (Static HTML)
-- Algoma Township (CivicWeb)
-- Cannon Township (CivicWeb)
-- Grattan Township (CivicWeb)
-- Lowell Charter Township (CivicWeb)
-- Plainfield Charter Township (CivicClerk)
-
-**Schools**
-- Grand Rapids Public Schools (BoardDocs)
-- Forest Hills Public Schools (BoardBook)
-- Northview Public Schools (BoardDocs)
-- Cedar Springs Public Schools (BoardBook)
-- Byron Center Public Schools (BoardBook)
-- East Grand Rapids Public Schools (Google Drive)
-
-</details>
-
-<details>
-<summary>Barry County body list</summary>
-
-- Barry County Board of Commissioners — 97 sub-bodies (Revize CMS)
-- Barry County Road Commission (WordPress)
-- City of Hastings (WordPress)
-- Hastings Charter Township (Static HTML)
-- Thornapple Kellogg Schools (BoardDocs)
-- Delton Kellogg Schools (BoardDocs)
-- Hastings Area Schools — *pending Thrillshare folder-traversal fix*
-
-</details>
-
-**Platform support** — any body on these platforms can be added with a 6-line YAML entry:
-
-| Platform | Used by |
-|---|---|
-| CivicEngage | Municipalities statewide |
-| CivicClerk (Granicus) | Plainfield Twp and many others |
-| CivicWeb (iCompass) | Algoma, Cannon, Grattan, Lowell Charter townships |
-| PrimeGov | Grand Rapids, larger cities |
-| BoardDocs | School boards, county commissions |
-| BoardBook | School boards |
-| Ameriscan Documents-on-Demand | Townships, smaller cities |
-| Revize CMS | Cities and townships |
-| MuniCMS | Cascade Township and similar |
+None of these were reported elsewhere. All came from PDFs.
 
 ---
 
 ## Quick start
 
-### Python (local)
-
 ```bash
+git clone https://github.com/debatablellc/opencommunity-scrapers
+cd opencommunity-scrapers
 pip install -r requirements.txt
 
-# Run all bodies (last 30 days)
+# See what meetings are coming up this week
+python -m tools.report_calendar --segment-dir output/mi
+
+# Search the current dataset interactively
+python -m tools.search --interactive --segment-dir output/mi
+
+# Generate a news briefing
+python -m tools.digest --segment-dir output/mi --since 7
+```
+
+To run the scrapers and build your own dataset:
+
+```bash
+# All bodies, last 30 days
 python run.py --segment-dir output/mi
 
-# Run a single body
-python run.py --slug ada-township-mi --segment-dir output/mi
+# Single body
+python run.py --slug cascade-township-mi --segment-dir output/mi
 
-# Run a county
-python run.py --place "Kent County" --segment-dir output/mi
-
-# Historical pull
-python run.py --start 2020-01-01 --segment-dir output/mi
+# Then extract PDFs
+python -m extract.pdf_extract --segment-dir output/mi --skip-existing
 ```
 
 ### Docker (zero setup)
 
 ```bash
 docker build -t opencommunity-scrapers:latest .
-
-# Run everything: scrape → extract PDFs → export DuckDB + Parquet
-docker run --rm \
-  -v $(pwd)/output:/output \
-  opencommunity-scrapers:latest
-
-# Scoped run
-docker run --rm \
-  -v $(pwd)/output:/output \
-  -e SCRAPE_PLACE="Barry County" \
-  -e SCRAPE_START=2024-01-01 \
-  opencommunity-scrapers:latest
+docker run --rm -v $(pwd)/output:/output opencommunity-scrapers:latest
 ```
-
-Environment variables: `SCRAPE_SLUG`, `SCRAPE_PLACE`, `SCRAPE_START`, `SCRAPE_END`, `EXTRACT_PDFS`, `EXTRACT_MAX`, `EXPORT_FORMAT`.
-
-### Docker Compose (recommended for local dev)
-
-```bash
-docker compose run --rm scraper
-```
-
-Edit `docker-compose.yml` to set scope, dates, and export format without rebuilding.
 
 ---
 
-## Outputs
+## Platform coverage
 
-### 1. Per-org segmented JSON
+Any government body on these platforms can be added with a 6-line YAML entry — no code required:
 
-```
-output/mi/
-  county/kent-county-mi/meetings.json
-  city/grand-rapids-mi/meetings.json
-  township/ada-township-mi/meetings.json
-  school/forest-hills-public-schools-mi/meetings.json
-```
+| Platform | Used by |
+|---|---|
+| CivicEngage | Cities and municipalities statewide |
+| CivicClerk (Granicus) | Plainfield Township and many others |
+| CivicWeb (iCompass) | Algoma, Cannon, Grattan, Lowell Charter townships |
+| BoardDocs | School boards, county commissions |
+| BoardBook | School boards |
+| PrimeGov | Grand Rapids and larger cities |
+| Ameriscan Documents-on-Demand | Townships, smaller cities |
+| Revize CMS | Cities and townships |
+| Foxbright CMS | Kent County school districts |
+| Granicus RSS | Classic Granicus portals |
 
-### 2. DuckDB database
-
-```
-output/opencommunity.duckdb
-```
-
-Pre-built views:
-
-```sql
--- All planning commission records
-SELECT body_name, meeting_date, title FROM planning_records ORDER BY meeting_date DESC;
-
--- Data center activity
-SELECT body_name, meeting_date, title FROM dc_activity ORDER BY meeting_date DESC;
-
--- Records with extracted PDF content
-SELECT body_name, COUNT(*) FROM extracted_records GROUP BY 1;
-
--- Tag frequency across all records
-SELECT UNNEST(tags) AS tag, COUNT(*) AS n FROM meetings GROUP BY 1 ORDER BY 2 DESC;
-```
-
-### 3. Parquet file
-
-```
-output/opencommunity.parquet
-```
-
-Works with Pandas, Polars, DuckDB, Spark, or any analytics tool.
+Direct scrapers (custom Python) cover another 20+ bodies that use one-off CMS platforms. The normalized `MeetingAsset` schema and PDF extractor are platform-agnostic — only the registry is state-specific.
 
 ---
 
@@ -234,143 +199,72 @@ Works with Pandas, Polars, DuckDB, Spark, or any analytics tool.
 
 ```json
 {
-  "org_slug":     "ada-township-mi",
-  "body_name":    "Ada Township Planning Commission",
-  "place":        "Ada Township",
+  "org_slug":     "cascade-township-mi",
+  "body_name":    "Cascade Township Board of Trustees",
+  "place":        "Cascade Township",
   "state":        "mi",
   "level":        "township",
   "asset_type":   "packet",
-  "meeting_date": "2026-03-17",
-  "title":        "Ada Township Planning Commission Packet — 2026-03-17",
-  "url":          "https://adatwpmi.documents-on-demand.com/Document/abc123/pc-packet-03172026.pdf",
-  "source_url":   "https://adatwpmi.documents-on-demand.com/",
-  "scraped_at":   "2026-03-21T10:00:00Z",
-  "tags":         ["packet", "planning-commission", "zoning"]
+  "meeting_date": "2026-03-11",
+  "title":        "Cascade Township Board of Trustees Packet 2026-03-11",
+  "url":          "https://www.cascadetwp.com/...",
+  "scraped_at":   "2026-03-11T10:00:00Z",
+  "tags":         ["data-center", "moratorium", "township-board", "packet"]
 }
 ```
 
-`asset_type`: `agenda` | `minutes` | `packet` | `notice` | `document`
-
-After PDF extraction, records gain an `extracted` field:
+After PDF extraction, records gain an `extracted` field with structured content:
 
 ```json
 {
   "extracted": {
-    "page_count": 22,
+    "page_count": 156,
     "cases": [
       {
-        "case_number": "26-0042",
-        "applicant":   "Example Computing LLC",
-        "address":     "7200 Cascade Rd SE",
-        "parcel":      "41-18-28-200-001",
-        "requested_action": "Special Use Permit — data center computing campus",
-        "topics":      ["data-center", "special-use"]
+        "case_number": "25-2087",
+        "applicant":   "Finko LLC",
+        "address":     "...",
+        "requested_action": "Special Use Permit — data center computing campus"
       }
     ],
     "vote_records": [
-      { "mover": "Smith", "seconder": "Jones", "yeas": 4, "nays": 2, "result": "MOTION CARRIED" }
+      { "mover": "Trustee Shipley", "result": "MOTION CARRIED UNANIMOUSLY" }
+    ],
+    "dollar_amounts": [
+      { "amount": "$61,818.75", "context": "Local Roads Program contract..." }
     ],
     "public_comments": [
-      { "name": "Jane Resident", "address": "123 Main St", "topic": "expressed concerns about noise and water use" }
+      { "name": "Jane Resident", "topic": "expressed concerns about noise and water use" }
     ]
   }
 }
 ```
 
-See `normalize/tagger.py` for the full tag vocabulary.
-
 ---
 
-## PDF extraction
+## Docs
 
-For accessible PDFs (served from direct URLs without authentication), a second pass extracts structured content:
-
-```bash
-python -m extract.pdf_extract --segment-dir output/mi
-
-# Single org
-python -m extract.pdf_extract --input output/mi/township/ada-township-mi/meetings.json
-
-# Test a single URL
-python -m extract.pdf_extract --url https://example.com/minutes.pdf --asset-type minutes
-```
-
-| Platform | PDF accessible | Notes |
+| Document | Audience | Contents |
 |---|---|---|
-| Ameriscan DoD (Ada, Byron, Grandville) | Yes | Direct PDF URLs |
-| Revize CMS (Kentwood, Alpine, Gaines, Rockford, Lowell, GR Township) | Yes | CDN-hosted PDFs |
-| MuniCMS (Cascade Township) | Yes | .aspx URLs serve PDFs |
-| CivicWeb (Algoma, Cannon, Grattan, Lowell Charter) | Yes | Direct PDF links |
-| CivicClerk (Plainfield Township) | Yes | Granicus CDN direct download |
-| Static HTML / WordPress (Hastings bodies, Nelson Twp) | Yes | Direct links |
-| Google Drive (East Grand Rapids PS) | Yes | export=download URL |
-| PrimeGov (Grand Rapids) | Yes | `/Public/CompiledDocument?meetingTemplateId=ID` — no auth required |
-| OnBase (Kent County) | Yes | `/DownloadFileBytes/` endpoint — direct PDF, no session required |
-| DNN (Wyoming) | Yes | `AttachmentDownload` URLs return PDFs directly |
-| BoardDocs (school boards) | No | Requires auth |
+| [`docs/for-newcomers.md`](docs/for-newcomers.md) | Everyone | What OpenCommunity is, real story examples, why it matters |
+| [`docs/user-guide.md`](docs/user-guide.md) | All users | Complete guide to every tool: calendar, search, digest, alerts, reports, DuckDB |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contributors | How to add a new body (6-line YAML) or write a new scraper |
+| [`ROADMAP.md`](ROADMAP.md) | Contributors | Open issues, good first PRs, near-term priorities |
 
----
+Example outputs from the March 2026 dataset:
 
-## Data center tracking
-
-Tags applied at scrape time from document titles: `data-center`, `moratorium`, `tax-abatement`, `energy`, `ai`, `broadband`.
-
-After extraction: planning case numbers, applicant names, parcel addresses, vote records, public comment text.
-
-All major West Michigan bodies now support full PDF extraction — Grand Rapids (PrimeGov), Kent County (OnBase), and Wyoming (DNN) were fixed in March 2026 by identifying direct PDF endpoints that bypass the JS-rendered portal layer.
-
-```bash
-# All DC activity
-python -m tools.datacenter_report --segment-dir output/mi
-
-# Since a date
-python -m tools.datacenter_report --segment-dir output/mi --since 2024-01-01
-
-# Moratoriums only
-python -m tools.datacenter_report --segment-dir output/mi --tag moratorium
-
-# Machine-readable JSON
-python -m tools.datacenter_report --segment-dir output/mi --format json
-```
-
----
-
-## Analysis examples
-
-```sql
--- Bodies with data center agenda items, most recent first
-SELECT DISTINCT body_name, meeting_date, title
-FROM dc_activity ORDER BY meeting_date DESC;
-
--- Planning commission votes by body and result
-SELECT body_name, result, COUNT(*) n
-FROM (
-  SELECT body_name, json_extract_string(v, '$.result') AS result
-  FROM (
-    SELECT body_name, UNNEST(json_extract(vote_records, '$[*]')) AS v
-    FROM extracted_records WHERE vote_records IS NOT NULL
-  )
-)
-GROUP BY 1, 2 ORDER BY 1, 3 DESC;
-
--- What co-occurs with 'data-center' in tags?
-SELECT co_tag, COUNT(*) n
-FROM (SELECT UNNEST(tags) AS co_tag FROM meetings WHERE list_contains(tags, 'data-center'))
-GROUP BY 1 ORDER BY 2 DESC;
-
--- Bodies that haven't posted minutes in 6+ months
-SELECT org_slug, MAX(meeting_date) last_minutes
-FROM meetings WHERE list_contains(tags, 'minutes')
-GROUP BY 1
-HAVING last_minutes < CURRENT_DATE - INTERVAL 6 MONTHS
-ORDER BY last_minutes;
-```
+| File | What it is |
+|---|---|
+| [`examples/digest_newsletter.html`](examples/digest_newsletter.html) | HTML email newsletter with debatable branding |
+| [`examples/digest_social.txt`](examples/digest_social.txt) | Social media posts, ready to paste |
+| [`examples/digest_brief.txt`](examples/digest_brief.txt) | Internal news briefing (terminal format) |
+| [`examples/newsletter.pdf`](examples/newsletter.pdf) | Story-forward PDF newsletter |
 
 ---
 
 ## Adding a body
 
-**Supported platform** — add to `registry/michigan.yaml`:
+For any supported platform, it's a YAML entry:
 
 ```yaml
 - name: "Vergennes Charter Township Board"
@@ -382,64 +276,35 @@ ORDER BY last_minutes;
   priority: 2
 ```
 
-**Custom site** — write a scraper in `scrapers/direct/` and register it in `DIRECT_SCRAPERS` in `run.py`. See `scrapers/direct/hastings_township.py` for the simplest example (static HTML) or `scrapers/direct/east_grand_rapids_public_schools.py` for parsing an embedded document list.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide.
+For a custom site, write a scraper in `scrapers/direct/` — the simplest example is `scrapers/direct/hastings_township.py` (static HTML, ~50 lines). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-## Scheduled runs
+## Who uses this data
 
-```bash
-# Weekly cron: scrape → extract → export
-0 6 * * 1 cd /opt/opencommunity-scrapers && \
-  python run.py --start $(date -d '14 days ago' +%Y-%m-%d) --segment-dir output/mi && \
-  python -m extract.pdf_extract --segment-dir output/mi && \
-  python -m tools.export --segment-dir output/mi --output output/opencommunity --format both
-```
+- **Local journalists** — story leads, source documents, cross-jurisdiction search, auto-generated briefs
+- **Civic technologists** — DuckDB/Parquet export, open MIT license, platform scrapers reusable in any state
+- **AI and data teams** — hyper-local civic data not available through any other structured feed; covers the layer below OpenStates (state legislation) and above individual government portals
+- **Community members** — find out what your township or school board is voting on before it happens
 
 ---
 
-## Docs
+## Roadmap highlights
 
-| Document | Audience | Contents |
-|---|---|---|
-| [`docs/for-newcomers.md`](docs/for-newcomers.md) | Everyone | What OpenCommunity is, real story examples, how to get started |
-| [`docs/user-guide.md`](docs/user-guide.md) | All users | Complete guide to every tool: search, digest, alert, feed, reports, DuckDB queries |
-| [`docs/project-overview.pdf`](docs/project-overview.pdf) | Everyone | Project overview, coverage, and roadmap (PDF) |
-| [`docs/technical-reference.pdf`](docs/technical-reference.pdf) | Developers | Output schema, tag vocabulary, PDF extraction, platform internals, CLI reference (PDF) |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contributors | How to add a new body (YAML) or write a new scraper |
-| [`ROADMAP.md`](ROADMAP.md) | Contributors | Open issues, good first PRs, near-term priorities |
+The platform scrapers already work for any U.S. state. Expansion beyond Michigan requires only a new state registry YAML. Near-term priorities:
 
-## Examples
+- **Upcoming meetings + virtual attendance links** — extract Zoom/Teams URLs from agenda documents for direct-to-calendar publishing
+- **Vote attribution** — connect extracted vote records to named officials across time
+- **Statewide Michigan expansion** — Ottawa County, Washtenaw, Oakland; platform scrapers are ready, adding bodies is YAML only
+- **Multi-state expansion** — Ohio, Indiana, Illinois registries using the same scraper stack
 
-Pre-generated examples from the March 2026 dataset:
-
-| File | What it is |
-|---|---|
-| [`examples/newsletter.pdf`](examples/newsletter.pdf) | Story-forward PDF newsletter (LaTeX compiled) |
-| [`examples/digest_newsletter.html`](examples/digest_newsletter.html) | HTML email newsletter with debatable branding |
-| [`examples/digest_social.txt`](examples/digest_social.txt) | Social media posts, ready to paste |
-| [`examples/digest_brief.txt`](examples/digest_brief.txt) | Internal news briefing (terminal format) |
-
----
-
-## Contributing
-
-OpenCommunity grows by contribution. The platform scrapers (CivicEngage, CivicClerk, CivicWeb, BoardDocs, PrimeGov) are already built — adding a new community is a YAML entry.
-
-Areas where help is most needed:
-- **Michigan townships** not yet covered — Vergennes, Solon, Oakfield, Sparta Township, and others in Kent County
-- **Thrillshare folder traversal** — the scraper connects but needs to walk the folder API to find board meeting files (affects Hastings Area Schools)
-- **Walker city** — CivicEngage JS-rendered SPA; standard scraper incompatible
-- **BoardDocs PL school districts** — 7 Kent County districts publish meeting docs on their own websites rather than BoardDocs; each needs a direct scraper
-- **State expansion** — the platform scrapers work anywhere; only the registry is state-specific
-- **Vote attribution** — connecting extracted vote records to named officials across time
-
-Issues and PRs welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Full detail: [ROADMAP.md](ROADMAP.md)
 
 ---
 
 ## License
 
 MIT. Data produced by the scrapers is sourced from public government records.
+
+**GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
+**Website:** [opencommunityproject.org](https://opencommunityproject.org)

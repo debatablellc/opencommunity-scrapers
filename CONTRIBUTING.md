@@ -1,356 +1,431 @@
-# Contributing to OpenCommunity
+# Contributing to OpenCommunity Scrapers
 
-**Website:** [opencommunityproject.org](https://opencommunityproject.org)
-**GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
+OpenCommunity tracks 70+ Michigan government bodies — county commissions, city councils, townships, school boards — and makes their meeting records searchable for civic accountability journalism. Every new entry makes the dataset more complete and helps voters stay informed heading into the 2026 midterm elections.
 
-The fastest way to grow this dataset is to add a government body that uses a platform we already support. That requires only a 6-line YAML entry — no code. Writing a new scraper is only needed for one-off custom sites.
+You don't need to be an experienced developer to contribute. The most common contribution is a 6-line YAML entry that takes about 10 minutes.
+
+**Two ways to contribute, ordered by difficulty:**
+
+1. **Easy — Add a locality to the registry.** If the government body uses a supported platform (CivicEngage, BoardDocs, BoardBook, CivicWeb, CivicClerk, PrimeGov), no code is required.
+2. **Advanced — Write or fix a scraper.** If the community uses a custom CMS or a platform we don't yet support, you'll write a new Python scraper module.
 
 ---
 
-## Setup
+## Table of Contents
+
+1. [Quick start](#1-quick-start)
+2. [Adding a locality (easy path)](#2-adding-a-locality-easy-path)
+   - [Find the platform](#2a-find-the-platform)
+   - [Write the YAML entry](#2b-write-the-yaml-entry)
+   - [Test it](#2c-test-it)
+   - [Submit a pull request](#2d-submit-a-pull-request)
+3. [Registry fields reference](#3-registry-fields-reference)
+4. [Naming conventions](#4-naming-conventions)
+5. [High-priority localities still needed](#5-high-priority-localities-still-needed)
+6. [Writing a new platform scraper (advanced)](#6-writing-a-new-platform-scraper-advanced)
+7. [Code style and quality](#7-code-style-and-quality)
+8. [PR checklist](#8-pr-checklist)
+9. [Getting help](#9-getting-help)
+
+---
+
+## 1. Quick start
 
 ```bash
 git clone https://github.com/debatablellc/opencommunity-scrapers
 cd opencommunity-scrapers
-pip install -r requirements.txt
+pip install httpx beautifulsoup4 pyyaml
 
-# Smoke test: run one org and see what comes back
-python run.py --slug ada-township-mi
+# Run all scrapers (last 30 days)
+python3 run.py --segment-dir output/mi --start $(date -d '30 days ago' +%Y-%m-%d)
+
+# Run a single body by slug
+python3 run.py --slug kent-county-mi --segment-dir output/mi
 ```
 
 ---
 
-## Path A — Add a body on a supported platform (YAML only)
+## 2. Adding a locality (easy path)
 
-This covers most Michigan municipalities. You need three things: the government's meeting records URL, its name and county, and two minutes.
+### 2a. Find the platform
 
-### Step 1 — Find the meeting records page
+Go to the government body's website and find their meeting agendas or minutes page. Look at the URL and match it against the table below:
 
-Look for "Agendas & Minutes", "Meeting Records", or "Board Documents" on the government's website. You want the page that lists PDFs, not the meeting calendar.
-
-### Step 2 — Identify the platform
-
-| What you see in the URL or page source | Platform | Registry value |
+| URL pattern | Platform | Status |
 |---|---|---|
-| `/AgendaCenter` in URL | CivicEngage | `civicengage` |
-| `*.portal.civicclerk.com` | CivicClerk (Granicus) | `civicclerk` |
-| `*.civicweb.net/Portal/` | CivicWeb (iCompass) | `civicweb` |
-| `primegov.com` in URL | PrimeGov | `primegov` |
-| `go.boarddocs.com` in URL | BoardDocs | `boarddocs` |
-| `meetings.boardbook.org` in URL | BoardBook | `boardbook` |
-| `documents-on-demand.com` in URL | Ameriscan DoD | *(direct scraper — see Path B)* |
-| `cms[N].revize.com` or `/document_center/` | Revize CMS | *(direct scraper — see Path B)* |
+| `yourtown.gov/AgendaCenter` | CivicEngage | Supported |
+| `go.boarddocs.com/mi/XXXX/Board.nsf/Public` | BoardDocs | Supported |
+| `meetings.boardbook.org/Public/Organization/NNNN` | BoardBook | Supported |
+| `TENANT.portal.civicclerk.com` | CivicClerk / Granicus | Supported |
+| `yourtown.civicweb.net/Portal/` | CivicWeb / iCompass | Supported |
+| `yourdistrict.primegov.com` | PrimeGov | Supported |
+| Custom CMS with PDF links | Direct scraper | Needs custom code (see section 6) |
+| JavaScript single-page app | SPA | Not yet supported |
 
-> **BoardDocs warning:** BoardDocs has two products. **BoardDocs PL** (Policy Library) publishes policy documents only — it returns no meeting agendas or minutes and will show 0 records. You can tell which one a site uses by checking if the URL path includes `/Board.nsf/` — both use this path, but PL sites return an empty list from the API. Run a test (Step 3) before committing to the entry.
+If you're not sure which platform a site uses, open a GitHub issue (see [Getting help](#9-getting-help)) and someone can help identify it.
 
-### Step 3 — Quick verification
+### 2b. Write the YAML entry
 
-Run a one-liner to confirm the platform serves data before writing the registry entry:
+Open `registry/michigan.yaml` and add your entry in the appropriate section (entries are grouped by county). Here are complete examples for each supported platform.
 
-**CivicEngage:**
-```bash
-python3 -c "
-import httpx
-from bs4 import BeautifulSoup
-r = httpx.get('https://REPLACE.gov/AgendaCenter', follow_redirects=True)
-soup = BeautifulSoup(r.text, 'html.parser')
-links = soup.find_all('a', href=lambda h: h and 'ViewFile' in (h or ''))
-print(f'{len(links)} document links found')
-"
-```
-
-**CivicClerk:**
-```bash
-python3 -c "
-import httpx
-# Replace TENANT with the subdomain from the portal URL
-r = httpx.get('https://TENANT.api.civicclerk.com/v1/Events',
-              headers={'Accept': 'application/json'})
-data = r.json()
-print(f'{len(data[\"value\"])} events, nextLink={\"@odata.nextLink\" in data}')
-"
-```
-
-**BoardDocs:**
-```bash
-python3 -c "
-import httpx
-# Replace BOARD_CODE with the path segment from the URL, e.g. 'mi/grand'
-r = httpx.post('https://go.boarddocs.com/BOARD_CODE/Board.nsf/BD-GETMeetingsListForSEO')
-import json; meetings = json.loads(r.text)
-print(f'{len(meetings)} meetings')
-# If 0, this is a PL site — no meeting data available
-"
-```
-
-**BoardBook:**
-```bash
-python3 -c "
-import httpx
-from bs4 import BeautifulSoup
-# Replace ORG_ID with the number from the URL
-r = httpx.get('https://meetings.boardbook.org/Public/Organization/ORG_ID')
-soup = BeautifulSoup(r.text, 'html.parser')
-rows = soup.select('table tr')
-print(f'{len(rows)} table rows (meetings)')
-"
-```
-
-### Step 4 — Write the registry entry
-
-Add to `registry/michigan.yaml` under the appropriate county section:
+**CivicEngage** (most common for cities and counties):
 
 ```yaml
-- name: "Vergennes Charter Township Board of Trustees"
-  org_slug: "vergennes-township-mi"        # kebab-case, unique, ends in state code
-  place: "Vergennes Township"              # display name, no "Charter" unless official
-  level: township                          # county | city | township | school
-  platform: civicengage                   # from the table above
-  platform_url: "https://www.vergennestownship.org/AgendaCenter"
-  priority: 2                              # 1=high traffic, 2=medium, 3=rural/low volume
+- name: "City of Yourtown City Council"
+  org_slug: "yourtown-mi"
+  place: "Yourtown"
+  level: city                        # county | city | township | school
+  platform: civicengage
+  platform_url: "https://www.yourtown.gov/AgendaCenter"
+  priority: 2                        # 1=high traffic, 2=medium, 3=rural/low volume
   notes: >
-    CivicEngage AgendaCenter. Bodies: Township Board of Trustees, Planning Commission.
-    Kent County, eastern corridor.
+    Brief description of the body and what's notable about it.
 ```
 
-**Platform-specific `platform_url` format:**
+**BoardDocs** (common for school districts): find the board code in the URL — it's the `mi/XXXX` segment in `go.boarddocs.com/mi/XXXX/Board.nsf/...`:
 
-| Platform | What goes in `platform_url` |
-|---|---|
-| `civicengage` | Full URL to the `/AgendaCenter` page |
-| `civicclerk` | Full URL to the `*.portal.civicclerk.com/` portal |
-| `civicweb` | Full URL to the `*.civicweb.net/Portal/` portal |
-| `primegov` | Not needed — use `platform_id: SUBDOMAIN` instead |
-| `boarddocs` | Full URL to `go.boarddocs.com/STATE/CODE/Board.nsf/Public` |
-| `boardbook` | Full URL to `meetings.boardbook.org/Public/Organization/ID` |
+```yaml
+- name: "Yourtown School District Board of Education"
+  org_slug: "yourtown-schools-mi"
+  place: "Yourtown"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/yourtown/Board.nsf/Public"
+  priority: 2
+  notes: >
+    BoardDocs. Board code: mi/yourtown.
+```
 
-### Step 5 — Test
+**BoardBook** (school districts and some municipalities): the org ID is the number at the end of the URL — `meetings.boardbook.org/Public/Organization/NNNN`:
+
+```yaml
+- name: "Yourtown Community Schools Board of Education"
+  org_slug: "yourtown-community-schools-mi"
+  place: "Yourtown"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/1234"
+  priority: 2
+  notes: >
+    BoardBook Premier. Organization ID: 1234.
+```
+
+**CivicWeb / iCompass** (townships and some cities): the `platform_url` is the portal base:
+
+```yaml
+- name: "Yourtown Township"
+  org_slug: "yourtown-township-mi"
+  place: "Yourtown Township"
+  level: township
+  platform: civicweb
+  platform_url: "https://yourtown.civicweb.net/Portal/"
+  priority: 2
+  notes: >
+    CivicWeb portal. Bodies: Township Board, Planning Commission, ZBA.
+```
+
+### 2c. Test it
+
+Run the scraper against your new entry and inspect the output:
 
 ```bash
-python run.py --slug vergennes-township-mi
+python3 run.py --slug yourtown-mi --segment-dir output/test
+cat output/test/{level}/yourtown-mi/meetings.json | python3 -m json.tool | head -40
 ```
 
-Expected output: a JSON array of assets. Spot-check that dates look right and URLs resolve to actual PDFs. If you get 0 assets, re-run with more debug output:
+Replace `{level}` with the actual level value (`city`, `township`, `county`, or `school`).
 
-```bash
-LOG_LEVEL=DEBUG python run.py --slug vergennes-township-mi 2>&1 | head -40
-```
+Before submitting, confirm:
 
-### Step 6 — Open a PR
+- More than 0 records are returned.
+- Dates look reasonable (not all `null`, not clustered in the distant past).
+- At least one `url` value resolves to a real document when you open it in a browser.
 
-Title: `registry: add Vergennes Charter Township`
+### 2d. Submit a pull request
 
-Use the PR template — fill in the asset count and the command you used to test.
+1. Fork the repository on GitHub.
+2. Add your entry to `registry/michigan.yaml`.
+3. Run the test command above and confirm it works.
+4. Open a pull request with a descriptive title:
+   - `Add Yourtown City (CivicEngage)`
+   - `Add [County] County (BoardDocs)`
+   - `Add Yourtown Township (CivicWeb)`
 
 ---
 
-## Path B — Write a direct scraper
+## 3. Registry fields reference
 
-Use this when the government site has a custom CMS not covered by any platform scraper. This requires Python.
+| Field | Type | Required | Description |
+|---|---|---|---|
+| `name` | string | Yes | Full display name of the governing body, e.g. `"City of East Grand Rapids City Commission"` |
+| `org_slug` | string | Yes | Unique kebab-case identifier used as the directory name and database key, e.g. `east-grand-rapids-mi` |
+| `place` | string | Yes | City or county name as it appears in Michigan government records, e.g. `"East Grand Rapids"` |
+| `level` | string | Yes | One of: `county`, `city`, `township`, `school` |
+| `platform` | string | Yes | One of: `civicengage`, `boarddocs`, `boardbook`, `civicweb`, `civicclerk`, `primegov`, `direct` |
+| `scraper` | string | Direct only | Module name under `scrapers/direct/`, e.g. `kent_county`. Required when `platform: direct`. |
+| `platform_id` | string | PrimeGov only | Subdomain for PrimeGov, e.g. `grandrapidscity` for `grandrapidscity.primegov.com` |
+| `platform_url` | string | Most platforms | Full URL to the agenda center or portal. Required for CivicEngage, BoardDocs, BoardBook, CivicWeb, and CivicClerk. |
+| `priority` | integer | Yes | `1` = high-traffic or politically significant, `2` = medium, `3` = rural or low-volume |
+| `notes` | string | No | Free-text context for future contributors: platform quirks, boards covered, what makes this community newsworthy |
 
-### When you need Path B
+---
 
-- The URL doesn't match any platform in the table above
-- The platform scraper returns 0 for a known reason (e.g., Revize, static HTML, WordPress, Google Drive embeds)
+## 4. Naming conventions
 
-### The interface
+**`org_slug`**
+- Lowercase kebab-case only — no underscores, no uppercase letters.
+- Always end with `-mi`, e.g. `cascade-township-mi`, `kent-county-mi`.
+- Must be unique across the entire registry — check existing entries before choosing one.
+- For school districts: `rockford-public-schools-mi`.
+- For road commissions: `kent-county-road-commission-mi`.
 
-Every scraper must return `list[MeetingAsset]` from a `.scrape()` method. `MeetingAsset` is defined in `normalize/schema.py`:
+**`place`**
+- Use the community name as it appears in official Michigan government records and census data.
+- For townships, include "Township": `"Cascade Township"`, not `"Cascade"`.
+- For counties, include "County": `"Kent County"`.
+
+**`level`**
+- `county` — county boards of commissioners and county-level agencies.
+- `city` — incorporated cities and charter cities.
+- `township` — charter and general law townships. Michigan has both cities and townships, and many communities are townships rather than cities. Getting this right matters.
+- `school` — K–12 school districts and regional educational service agencies (RESAs).
+
+The `level` value controls the output directory path (`output/mi/township/...` vs `output/mi/city/...`) and is used as a filter by journalists searching the data.
+
+---
+
+## 5. High-priority localities still needed
+
+The following communities should be in the registry but aren't yet. If you can verify the platform URL and confirm the scraper returns records, a PR would be very welcome.
+
+| Community | County | Suspected platform | Notes |
+|---|---|---|---|
+| City of Walker | Kent | CivicEngage (SPA variant) | Borders Plainfield Township industrial corridor; may need custom scraper |
+| City of Hudsonville | Ottawa | CivicEngage or BoardBook | Check `hudsonville.org` |
+| Holland Charter Township | Ottawa | CivicEngage | Check `hollandtwp.org` |
+| City of Holland | Ottawa | Unknown | High-value lakeshore city |
+| City of Coopersville | Ottawa | Unknown | Check `cityofcoopersville.com` |
+| City of Zeeland | Ottawa | Unknown | Growing Ottawa County suburb |
+| City of Grand Haven | Ottawa | Unknown | Active waterfront and energy development |
+| Saugatuck Township | Allegan | Unknown | Coastal zoning; short-term rental and development disputes |
+| City of Allegan | Allegan | Unknown | Check `cityofallegan.net` |
+| City of Muskegon | Muskegon | Unknown | Regional hub; major waterfront redevelopment activity |
+| Lakeshore School District | Ottawa / Muskegon | BoardDocs | Multiple districts; verify board code |
+| Plainfield Township school districts | Kent | Various | Each district uses its own site; verify individually |
+| City of Midland | Midland | Unknown | Dow Chemical adjacent; active environmental permitting |
+| Traverse City Commission | Grand Traverse | Unknown | Northern Michigan hub; heavy housing and tourism pressure |
+| Marquette City Commission | Marquette | Unknown | Upper Peninsula's largest city; broadband infrastructure |
+| East Lansing City Council | Ingham | Unknown | University adjacent; housing and development policy |
+| Lansing City Council | Ingham | Unknown | State capital; check `lansingmi.gov` |
+
+---
+
+## 6. Writing a new platform scraper (advanced)
+
+This section is for contributors who want to add support for a government website that doesn't match any existing platform.
+
+### 6a. File location
+
+- **Reusable platform scrapers** (a CMS used by multiple communities across the state): `scrapers/platforms/yourplatform.py`
+- **One-off scrapers** (a single community with a unique or uncommon site): `scrapers/direct/your_community.py`
+
+When in doubt, start with `scrapers/direct/`. If you later find other communities use the same CMS, the logic can be promoted to `scrapers/platforms/`.
+
+### 6b. The scraper interface
+
+Every scraper must implement this interface:
 
 ```python
-@dataclass
-class MeetingAsset:
-    org_slug: str          # matches registry entry
-    body_name: str         # e.g. "Ada Township Planning Commission"
-    place: str             # e.g. "Ada Township"
-    state: str             # "mi"
-    asset_type: str        # "agenda" | "minutes" | "packet" | "notice" | "document"
-    meeting_date: Optional[date]
-    title: str             # human-readable, e.g. "Ada Twp Planning Commission Agenda — 2026-03-17"
-    url: str               # direct link to the document (PDF or page)
-    source_url: str        # page the document was found on
-    tags: List[str]        # leave empty — tagger.py fills this in
-```
-
-### Minimal scraper template
-
-```python
-# scrapers/direct/my_town.py
+from __future__ import annotations
 import logging
-import httpx
-from bs4 import BeautifulSoup
-from datetime import date
-from typing import Optional
 from normalize.schema import MeetingAsset
 
 log = logging.getLogger(__name__)
 
-SOURCE_URL = "https://www.example.gov/meetings"
 
-class MyTownScraper:
+class YourCommunityScraper:
+    """
+    Scraper for Yourtown's custom CMS.
 
-    ORG_SLUG  = "my-town-mi"
-    BODY_NAME = "My Town Board of Trustees"
-    PLACE     = "My Town"
-    STATE     = "mi"
+    URL pattern: https://yourtown.gov/meetings/
+    Quirks: PDFs are served from a separate CDN at cdn.yourtown.gov.
+    """
 
     def scrape(
         self,
-        start_date: Optional[str] = None,
-        end_date: Optional[str] = None,
+        start_date: str | None = None,
+        end_date: str | None = None,
     ) -> list[MeetingAsset]:
-        resp = httpx.get(SOURCE_URL, timeout=20, follow_redirects=True)
-        soup = BeautifulSoup(resp.text, "html.parser")
-        assets = []
+        """Return all discoverable meeting assets within the optional date range."""
+        ...
 
-        for a in soup.find_all("a", href=True):
-            href = a["href"]
-            if not href.endswith(".pdf"):
-                continue
-
-            title    = a.get_text(strip=True)
-            url      = href if href.startswith("http") else f"https://www.example.gov{href}"
-            # Parse date from title or surrounding context
-            meeting_date = None  # implement _parse_date(title)
-
-            assets.append(MeetingAsset(
-                org_slug=self.ORG_SLUG,
-                body_name=self.BODY_NAME,
-                place=self.PLACE,
-                state=self.STATE,
-                asset_type="minutes" if "minute" in title.lower() else "agenda",
-                meeting_date=meeting_date,
-                title=title or f"{self.BODY_NAME} Document",
-                url=url,
-                source_url=SOURCE_URL,
-            ))
-
-        log.info("%s: %d assets", self.ORG_SLUG, len(assets))
-        return assets
+    def close(self) -> None:
+        """Clean up any open HTTP sessions or resources."""
+        ...
 ```
 
-### Register it
+The `start_date` and `end_date` parameters are ISO-format strings (`"2026-01-01"`). Both are optional — scrapers should return all available records when neither is provided, and filter by date when they are.
 
-In `run.py`, add to `DIRECT_SCRAPERS`:
+### 6c. MeetingAsset schema
+
+Every document you discover should be returned as a `MeetingAsset`. Import it from:
 
 ```python
-"my_town": ("scrapers.direct.my_town", "MyTownScraper"),
+from normalize.schema import MeetingAsset
 ```
 
-And in `registry/michigan.yaml`:
-
-```yaml
-- name: "My Town Board of Trustees"
-  org_slug: "my-town-mi"
-  place: "My Town"
-  level: township
-  platform: direct
-  scraper: my_town
-  platform_url: "https://www.example.gov/meetings"
-  priority: 2
-  notes: >
-    Custom CMS. Single listing page with direct PDF links.
-```
-
-### Reference implementations by complexity
-
-| Scraper | Pattern | Use as template when... |
+| Field | Type | Description |
 |---|---|---|
-| `scrapers/direct/hastings_township.py` | Static HTML, direct PDF links | Simple site, PDFs listed on one page |
-| `scrapers/direct/east_grand_rapids_public_schools.py` | Date strings + embedded Drive links | Documents linked from a formatted text list |
-| `scrapers/direct/nelson_township.py` | Weebly static, year-grouped links | Simple archive page with year sections |
-| `scrapers/direct/alpine_township.py` | Revize CMS, multi-page | Revize `/document_center/` sites |
-| `scrapers/direct/ada_township.py` | Ameriscan DoD POST API | Any `documents-on-demand.com` site — copy and update subdomain + body map |
-| `scrapers/direct/wyoming.py` | DNN AJAX, multi-category | Multi-body sites with a JS-driven category selector |
+| `org_slug` | `str` | The registry `org_slug` for this community, e.g. `"cascade-township-mi"` |
+| `body_name` | `str` | The name of the specific board or committee, e.g. `"Planning Commission"` |
+| `place` | `str` | Community name, e.g. `"Cascade Township"` |
+| `state` | `str` | Defaults to `"mi"` |
+| `asset_type` | `str` | One of: `"agenda"`, `"minutes"`, `"notice"`, `"packet"`, `"unknown"` |
+| `meeting_date` | `date \| None` | Date of the meeting as a `datetime.date` object |
+| `title` | `str` | Human-readable title, e.g. `"Planning Commission Agenda 2026-02-10"` |
+| `url` | `str` | Direct URL to the document (PDF or other file) |
+| `source_url` | `str` | URL of the page the document was found on |
+| `tags` | `list[str]` | Leave as `[]` — the tagger in `normalize/tagger.py` fills this in automatically |
 
-### Tips
+A minimal example:
 
-- **Date parsing:** Government sites use inconsistent date formats. Write a small `_parse_date` helper that tries multiple formats. See any existing scraper for examples.
-- **Multiple bodies:** If the page covers multiple boards (Planning Commission, ZBA, etc.), emit one `MeetingAsset` per document with the correct `body_name` for each. Infer body from filename prefix, heading, or section label.
-- **Deduplication:** Use a `seen: set[str]` on URLs to avoid emitting the same document twice.
-- **Pagination:** If the site has multiple pages or year tabs, loop until you've fetched all. Use `start_date`/`end_date` to skip records outside the requested range early.
-- **Respect rate limits:** Add a small sleep between requests if fetching many individual document pages. The existing scrapers mostly avoid this by scraping listing pages rather than individual document pages.
+```python
+from datetime import date
+from normalize.schema import MeetingAsset
 
----
+asset = MeetingAsset(
+    org_slug="yourtown-mi",
+    body_name="City Council",
+    place="Yourtown",
+    asset_type="agenda",
+    meeting_date=date(2026, 2, 10),
+    title="City Council Agenda 2026-02-10",
+    url="https://yourtown.gov/docs/agenda-2026-02-10.pdf",
+    source_url="https://yourtown.gov/meetings/",
+)
+```
 
-## Platform-specific notes
+### 6d. Register in run.py
 
-### CivicEngage
+After writing your scraper, add it to the appropriate dictionary near the top of `run.py`.
 
-The standard `civicengage` scraper handles server-side rendered AgendaCenter pages. Some municipalities use a JS-rendered SPA variant — if `python run.py` returns 0 for a known-active site, the site may be the SPA version (currently unsupported; see Walker city in the registry).
+For a **direct (one-off) scraper**, add to `DIRECT_SCRAPERS`:
 
-### CivicClerk (Granicus)
+```python
+DIRECT_SCRAPERS = {
+    # ... existing entries ...
+    "your_community": ("scrapers.direct.your_community", "YourCommunityScraper"),
+}
+```
 
-Tenant is extracted from the portal URL subdomain automatically. The API uses OData cursor pagination via `@odata.nextLink` — no configuration needed beyond the `platform_url`.
+For a **reusable platform scraper**, add to `PLATFORM_SCRAPERS`:
 
-### CivicWeb (iCompass)
+```python
+PLATFORM_SCRAPERS = {
+    # ... existing entries ...
+    "yourplatform": ("scrapers.platforms.yourplatform", "YourPlatformScraper"),
+}
+```
 
-The scraper uses a walk-ID strategy starting from the most recent meeting and walking backwards. Works for all four current Kent County CivicWeb portals. Body name is inferred from PDF filenames.
+Then add the corresponding entry in `registry/michigan.yaml`. For direct scrapers, set `platform: direct` and include a `scraper:` field whose value matches the key you added to `DIRECT_SCRAPERS`.
 
-### BoardDocs
-
-Two products share the same domain:
-- **BoardDocs Pro/LT** — returns meeting list from `BD-GETMeetingsListForSEO`; scraper works
-- **BoardDocs PL** (Policy Library) — returns `[]` from `BD-GETMeetingsListForSEO`; no meeting data available via API
-
-Run the verification query (Step 3) to determine which one a site uses before adding it.
-
-### Ameriscan Documents-on-Demand
-
-Sites use a POST search API with a body map keyed on filename prefixes (e.g. `tb-` = Township Board, `pc-` = Planning Commission). Copy `scrapers/direct/ada_township.py`, update the subdomain, and update the body map to match the target site's filename conventions.
-
----
-
-## Testing checklist
-
-Before opening a PR, confirm:
-
-- [ ] `python run.py --slug your-org-slug` returns > 0 assets
-- [ ] Assets have `meeting_date` set (not `null`) for at least 90% of records
-- [ ] URLs in the output resolve to actual documents (spot-check 2–3)
-- [ ] `body_name` values reflect the actual board names (not just the org name)
-- [ ] No duplicate URLs in the output
+### 6e. Test it
 
 ```bash
-# Check date coverage and sample output
-python run.py --slug your-org-slug | python3 -c "
-import json, sys
-data = json.load(sys.stdin)
-dated = [r for r in data if r.get('meeting_date')]
-urls  = [r['url'] for r in data]
-print(f'Total: {len(data)}, dated: {len(dated)} ({100*len(dated)//max(len(data),1)}%)')
-print(f'Unique URLs: {len(set(urls))} / {len(urls)}')
-print('Sample dates:', sorted(set(r[\"meeting_date\"] for r in dated))[-5:])
-"
+# Run your new scraper
+python3 run.py --slug yourtown-mi --segment-dir output/test
+
+# Inspect the output
+cat output/test/city/yourtown-mi/meetings.json | python3 -m json.tool | head -40
+```
+
+Good output looks like this:
+
+```json
+[
+  {
+    "org_slug": "yourtown-mi",
+    "body_name": "City Council",
+    "place": "Yourtown",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-10",
+    "title": "City Council Agenda 2026-02-10",
+    "url": "https://yourtown.gov/docs/agenda-2026-02-10.pdf",
+    "scraped_at": "2026-03-15T12:00:00",
+    "source_url": "https://yourtown.gov/meetings/",
+    "tags": []
+  }
+]
+```
+
+Check that `meeting_date` is not `null` for recent records, that `url` values open in a browser, and that `asset_type` is classified correctly.
+
+---
+
+## 7. Code style and quality
+
+- **Python version:** 3.9+. Every file must start with `from __future__ import annotations`.
+- **Type annotations:** Annotate all function signatures. The return type of `scrape()` is always `list[MeetingAsset]`.
+- **HTTP:** Use `httpx` for all HTTP requests. Do not use `requests`, `urllib`, or browser automation tools.
+- **HTML parsing:** Use `BeautifulSoup` (`bs4`). No scraper frameworks — no Scrapy, Selenium, or Playwright.
+- **Logging:** Use `log = logging.getLogger(__name__)` at the top of each module. Use `log.info`, `log.warning`, and `log.debug`. Do not use `print()`.
+- **Error handling:** Catch HTTP errors with a `log.warning(...)` call, then return `[]`. A network failure in one scraper should never crash the full run.
+- **File docstring:** Every scraper file must start with a module-level docstring explaining the platform, the URL patterns it handles, and any notable quirks:
+
+```python
+"""
+scrapers/direct/your_community.py
+----------------------------------
+Scraper for Yourtown's Revize CMS document center.
+
+URL pattern: https://yourtown.gov/document_center/
+Quirks: All PDFs are served from a CDN subdomain. The listing page is
+paginated in groups of 50. Date format in the HTML is M/D/YYYY.
+"""
+from __future__ import annotations
+...
 ```
 
 ---
 
-## Code conventions
+## 8. PR checklist
 
-- Scrapers return `list[MeetingAsset]` from a `.scrape(start_date=None, end_date=None)` method
-- All dates are `datetime.date` objects internally, ISO strings in JSON output
-- Do not set `tags` in scrapers — `tagger.py` handles this automatically after `.scrape()` returns
-- Log at `INFO` level with asset count: `log.info("%s: %d assets", self.ORG_SLUG, len(assets))`
-- Use `httpx` for HTTP (not `requests`); use `follow_redirects=True` by default
-- Use `BeautifulSoup` with `"html.parser"` for HTML, `"xml"` for RSS/XML
-- `org_slug` must be globally unique and end with the state code: `vergennes-township-mi`
+Copy and paste this into your pull request description:
+
+```
+## Checklist
+
+### Registry entry
+- [ ] `platform_url` loads in a browser and shows meeting documents
+- [ ] URL pattern matches a supported platform (or I've written a custom scraper)
+- [ ] `org_slug` is unique — checked against existing entries in michigan.yaml
+- [ ] `level` is correct (`county`, `city`, `township`, or `school`)
+- [ ] `place` matches how the community appears in Michigan government records
+- [ ] `priority` is set (1 / 2 / 3)
+- [ ] `notes` field includes anything useful for future contributors
+
+### Testing
+- [ ] Ran `python3 run.py --slug <org_slug> --segment-dir output/test`
+- [ ] Output contains > 0 records
+- [ ] `meeting_date` values look reasonable (not all null, not all ancient)
+- [ ] At least one `url` resolves to a real document in a browser
+
+### New scrapers only
+- [ ] File placed in `scrapers/platforms/` (reusable) or `scrapers/direct/` (one-off)
+- [ ] File begins with `from __future__ import annotations`
+- [ ] File has a module docstring describing the platform and URL patterns
+- [ ] Scraper registered in `run.py` under `PLATFORM_SCRAPERS` or `DIRECT_SCRAPERS`
+- [ ] `scrape()` returns `list[MeetingAsset]`
+- [ ] HTTP errors are caught, logged with `log.warning`, and return `[]`
+- [ ] No `print()` statements — uses `logging` throughout
+- [ ] Uses `httpx` for HTTP and `BeautifulSoup` for HTML parsing
+```
 
 ---
 
-## What's currently broken / needs help
+## 9. Getting help
 
-See [ROADMAP.md](ROADMAP.md) for the full list of known gaps and next priorities.
+If you've found a community that should be covered but aren't sure how to add it, open a GitHub issue with the label **`locality request`**. Include the community name, county, and a link to their meetings or agendas page. Someone on the project will help identify the platform and figure out whether a new scraper is needed.
 
-Short version of things where a PR would be immediately merged:
-- **Thrillshare folder traversal** (`scrapers/platforms/thrillshare.py`) — root cause is documented, fix is a known API change
-- **Any of the 7 BoardDocs PL school districts** — each one publishes minutes on its own district website in an unstandardized format; each needs a direct scraper
-- **Registry entries for unregistered Kent County townships** — Vergennes, Solon, Oakfield, Algoma Twp (already on CivicWeb), Paris, Courtland (CivicPlus/CivicEngage)
-
----
-
-## Data license
-
-All data produced by these scrapers is sourced from public government records. The scraper code is MIT licensed. The data itself is public government information and carries no additional license restriction.
-
-When using this data, please credit the originating government body and link to the `source_url` included in each record.
+For questions about the codebase or how something works, open an issue with the label **`question`**.

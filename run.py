@@ -59,6 +59,8 @@ PLATFORM_SCRAPERS = {
     "civicweb":    ("scrapers.platforms.civicweb",    "CivicWebScraper"),
     "granicus":    ("scrapers.platforms.granicus",    "GranicusScraper"),
     "primegov":    ("scrapers.platforms.primegov",    "PrimeGovScraper"),
+    "foxbright":   ("scrapers.platforms.foxbright",   "FoxbrightScraper"),
+    "html_board":  ("scrapers.platforms.html_board",  "HtmlBoardScraper"),
     "thrillshare": ("scrapers.platforms.thrillshare", "ThrillshareScraper"),
 }
 
@@ -72,6 +74,11 @@ DIRECT_SCRAPERS = {
     "cascade_township":    ("scrapers.direct.cascade_township",    "CascadeTownshipScraper"),
     "gaines_township":     ("scrapers.direct.gaines_township",     "GainesTownshipScraper"),
     "east_grand_rapids_public_schools": ("scrapers.direct.east_grand_rapids_public_schools", "EastGrandRapidsPublicSchoolsScraper"),
+    "godwin_heights_public_schools":    ("scrapers.direct.godwin_heights_public_schools",    "GodwinHeightsPublicSchoolsScraper"),
+    "godfrey_lee_public_schools":       ("scrapers.direct.godfrey_lee_public_schools",       "GodfreyLeePublicSchoolsScraper"),
+    "grandville_public_schools":        ("scrapers.direct.grandville_public_schools",        "GrandvillePublicSchoolsScraper"),
+    "zeeland_township":                 ("scrapers.direct.zeeland_township",                 "ZeelandTownshipScraper"),
+    "kenowa_hills_public_schools":      ("scrapers.direct.kenowa_hills_public_schools",      "KenowaHillsPublicSchoolsScraper"),
     "grand_rapids_township": ("scrapers.direct.grand_rapids_township", "GrandRapidsTownshipScraper"),
     "grandville":          ("scrapers.direct.grandville",          "GrandvilleScraper"),
     "nelson_township":     ("scrapers.direct.nelson_township",     "NelsonTownshipScraper"),
@@ -83,6 +90,7 @@ DIRECT_SCRAPERS = {
     "rockford":            ("scrapers.direct.rockford",            "RockfordScraper"),
     "wyoming":             ("scrapers.direct.wyoming",             "WyomingScraper"),
     "kent_county_road_commission": ("scrapers.direct.kent_county_road_commission", "KentCountyRoadCommissionScraper"),
+    "ottawa_county":               ("scrapers.direct.ottawa_county",               "OttawaCountyScraper"),
 }
 
 
@@ -122,6 +130,24 @@ def build_scraper(entry: dict):
                 body_name=entry["name"],
                 place=entry.get("place", ""),
                 platform_id=entry["platform_id"],
+                state=entry.get("state", "mi"),
+            )
+        # HtmlBoard: generic page-with-PDF-links scraper
+        if platform == "html_board":
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                platform_url=entry["platform_url"],
+                state=entry.get("state", "mi"),
+            )
+        # Foxbright: board page URL scraper — same constructor shape as CivicEngage
+        if platform == "foxbright":
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                platform_url=entry["platform_url"],
                 state=entry.get("state", "mi"),
             )
         # CivicEngage needs org context + platform_url

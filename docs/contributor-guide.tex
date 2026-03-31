@@ -335,29 +335,36 @@ For PDF-level keywords, update \texttt{extract/pdf\_extract.py}:
 \end{itemize}
 
 % ──────────────────────────────────────────────────────────────────────────────
-\section{Building the Thrillshare Scraper}
+\section{Fixing the Thrillshare Folder Traversal}
 
-Hastings Area Schools (\texttt{hastings-area-schools-mi}) uses Apptegy/Thrillshare for document management. The API endpoint is:
+\textbf{Status:} \texttt{scrapers/platforms/thrillshare.py} exists and connects
+successfully (HTTP 200). However, it returns 0 documents for Hastings Area Schools
+(\texttt{hastings-area-schools-mi}, \texttt{site\_id=465756}).
 
-\begin{lstlisting}
-GET https://thrillshare-cmsv2.services.thrillshare.com/api/v2/s/465756/documents
-\end{lstlisting}
-
-Build \texttt{scrapers/platforms/thrillshare.py} following the same pattern as \texttt{scrapers/platforms/boardbook.py} --- a generic class parameterized by \texttt{site\_id} so other Thrillshare schools can reuse it:
+\textbf{Root cause:} The API endpoint
 
 \begin{lstlisting}
-class ThrillshareScraper:
-    def __init__(self, org_slug, body_name, place, state, site_id, ...):
-        self.site_id = site_id
-        ...
-
-    def scrape(self, start_date=None, end_date=None):
-        url = f"https://thrillshare-cmsv2.services.thrillshare.com/api/v2/s/{self.site_id}/documents"
-        resp = httpx.get(url, ...)
-        # parse response, return list[MeetingAsset]
+GET /api/v2/s/{site_id}/documents
 \end{lstlisting}
 
-Then add \texttt{registry/michigan.yaml} entry with \texttt{platform: thrillshare, platform\_id: 465756}.
+returns \texttt{\{"documents": [], "items": [...]\}} where \texttt{items} is a list
+of \emph{folder} objects, not document objects. The board meeting files live inside
+one of these folders and require a second API call:
+
+\begin{lstlisting}
+GET /api/v2/s/{site_id}/documents?parent_id={folder_id}
+\end{lstlisting}
+
+\textbf{Fix needed in} \texttt{scrapers/platforms/thrillshare.py}:
+\begin{enumerate}[leftmargin=2em, itemsep=4pt]
+  \item In \texttt{\_fetch\_page}, iterate \texttt{items[]} to collect folder IDs
+  \item For each folder, call \texttt{/documents?parent\_id=\{folder\_id\}}
+  \item Emit \texttt{MeetingAsset} from documents found inside folders
+  \item Filter by folder name to identify board meeting folders (vs.\ sports calendars, etc.)
+\end{enumerate}
+
+\textbf{Affects:} Hastings Area Schools (1 registered body, currently 0 assets). Any
+other Thrillshare schools added to the registry will also benefit.
 
 % ──────────────────────────────────────────────────────────────────────────────
 \section{Expanding to a New State}

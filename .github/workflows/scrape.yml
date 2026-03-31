@@ -41,13 +41,15 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Download previous output (if exists)
+      - name: Restore cached output (alert state + extract checkpoint)
         uses: actions/cache@v4
         with:
-          path: output/
-          key: opencommunity-output-${{ github.run_id }}
+          path: |
+            output/alert_state.json
+            output/extract_checkpoint.json
+          key: opencommunity-state-${{ github.run_id }}
           restore-keys: |
-            opencommunity-output-
+            opencommunity-state-
 
       - name: Compute date range
         id: dates
@@ -78,8 +80,12 @@ jobs:
         run: |
           python -m extract.pdf_extract \
             --segment-dir output/mi \
-            --max-pdfs 200 \
-            --asset-types minutes agenda packet
+            --since-days 30 \
+            --skip-existing \
+            --delay 1.0 \
+            --max-pages 40 \
+            --global-max 200 \
+            --checkpoint output/extract_checkpoint.json
         continue-on-error: true
 
       - name: Export to DuckDB + Parquet
@@ -156,6 +162,88 @@ jobs:
           echo '```' >> $GITHUB_STEP_SUMMARY
         continue-on-error: true
 
+      - name: Generate accountability reports
+        run: |
+          mkdir -p reports
+
+          # Transparency scorecard — who's publishing minutes on time
+          python -m tools.report_transparency \
+            --segment-dir output/mi \
+            --format html \
+            --output reports/transparency.html
+          python -m tools.report_transparency \
+            --segment-dir output/mi \
+            --format text \
+            --output output/transparency_brief.txt
+
+          # Upcoming meetings calendar (next 7 days) — for pre-meeting social posts
+          python -m tools.report_calendar \
+            --segment-dir output/mi \
+            --days 7 \
+            --format html \
+            --output reports/calendar.html
+          python -m tools.report_calendar \
+            --segment-dir output/mi \
+            --days 7 \
+            --format social \
+            --output output/calendar_social.txt
+          python -m tools.report_calendar \
+            --segment-dir output/mi \
+            --days 7 \
+            --format ical \
+            --output output/upcoming.ics
+
+          # Roll call tracker — split votes and dissent
+          python -m tools.report_votes \
+            --segment-dir output/mi \
+            --since $(date -d "14 days ago" +%Y-%m-%d) \
+            --format html \
+            --output reports/votes.html
+
+          # Dollar tracker — public money approved this month
+          python -m tools.report_money \
+            --segment-dir output/mi \
+            --since $(date -d "30 days ago" +%Y-%m-%d) \
+            --format html \
+            --output reports/money.html
+
+          # Beat sheet — reporter's notebook for each topic
+          python -m tools.report_beat \
+            --segment-dir output/mi \
+            --beat all \
+            --format html \
+            --output reports/beats.html
+
+          # Anomaly detection — double meetings, silence, special clusters, topic spikes
+          python -m tools.report_anomaly \
+            --segment-dir output/mi \
+            --format html \
+            --output reports/anomaly.html
+          python -m tools.report_anomaly \
+            --segment-dir output/mi \
+            --format json \
+            --output output/anomalies.json
+
+          # FOIA letters for Grade-F bodies (min 3 open meetings)
+          python -m tools.foia \
+            --segment-dir output/mi \
+            --min-open-meetings 3 \
+            --requestor-org "debatable" \
+            --format html \
+            --output reports/foia.html
+
+          # Editorial dashboard — single-page overview for collaborators
+          python -m tools.dashboard \
+            --segment-dir output/mi \
+            --output reports/dashboard.html
+
+          # Add transparency summary to step summary
+          echo "### Transparency Scorecard" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          head -30 output/transparency_brief.txt >> $GITHUB_STEP_SUMMARY || true
+          echo '```' >> $GITHUB_STEP_SUMMARY
+        continue-on-error: true
+
       - name: Generate activity feed (data-center + AI focus)
         run: |
           python -m tools.feed \
@@ -218,16 +306,35 @@ jobs:
             output/digest_brief.txt
             output/digest_social.txt
             output/newsletter.html
+            output/transparency_brief.txt
+            output/calendar_social.txt
+            output/upcoming.ics
             output/dc_ai_feed.json
             output/dc_ai_feed.rss
             output/all_activity.rss
+            output/anomalies.json
+            reports/transparency.html
+            reports/calendar.html
+            reports/votes.html
+            reports/money.html
+            reports/beats.html
+            reports/anomaly.html
+            reports/foia.html
+            reports/dashboard.html
           retention-days: 30
 
       - name: Notify if notable items found
-        if: ${{ steps.alert.outputs.new_item_count > 0 }}
+        if: ${{ steps.alert.outputs.new_item_count > 0 && secrets.DEBATABLE_WEBHOOK_URL != '' }}
+        env:
+          DEBATABLE_WEBHOOK_URL: ${{ secrets.DEBATABLE_WEBHOOK_URL }}
         run: |
-          echo "Found ${{ steps.alert.outputs.new_item_count }} new items — check alert_new_items.json artifact"
-          # TODO: Add webhook call to debatable-pl when notable items are found
-          # curl -X POST ${{ secrets.DEBATABLE_WEBHOOK_URL }} \
-          #   -H "Content-Type: application/json" \
-          #   -d @output/alert_new_items.json
+          echo "Found ${{ steps.alert.outputs.new_item_count }} new items — pushing to debatable-pl"
+          curl -X POST "$DEBATABLE_WEBHOOK_URL" \
+            -H "Content-Type: application/json" \
+            --max-time 15 \
+            --retry 2 \
+            --retry-delay 3 \
+            --fail-with-body \
+            -d @output/alert_combined.json \
+          && echo "Webhook delivered OK" \
+          || echo "Webhook delivery failed (non-fatal)"
