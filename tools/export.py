@@ -27,6 +27,7 @@ Schema
   scraped_at      TIMESTAMP
   tags            VARCHAR[] list of normalized tags
   page_count      INTEGER   NULL if not extracted
+  virtual_url     VARCHAR   Zoom/Teams/WebEx join URL extracted from PDF text (NULL if none found)
   cases           JSON      list of planning/zoning case objects (NULL if not extracted)
   vote_records    JSON      list of vote objects (NULL if not extracted)
   public_comments JSON      list of public comment objects (NULL if not extracted)
@@ -128,6 +129,7 @@ def _to_rows(records: list[dict]) -> list[dict]:
             "scraped_at":      scraped_at,
             "tags":            r.get("tags", []),
             "page_count":      extracted.get("page_count"),
+            "virtual_url":     extracted.get("virtual_url"),
             "cases":           json.dumps(extracted.get("cases")) if extracted.get("cases") else None,
             "vote_records":    json.dumps(extracted.get("vote_records")) if extracted.get("vote_records") else None,
             "public_comments": json.dumps(extracted.get("public_comments")) if extracted.get("public_comments") else None,
@@ -166,6 +168,7 @@ def export_duckdb(rows: list[dict], output_path: Path) -> None:
                 scraped_at      TIMESTAMP,
                 tags            VARCHAR[],
                 page_count      INTEGER,
+                virtual_url     VARCHAR,
                 cases           JSON,
                 vote_records    JSON,
                 public_comments JSON,
@@ -180,14 +183,14 @@ def export_duckdb(rows: list[dict], output_path: Path) -> None:
             batch = rows[i:i + batch_size]
             con.executemany(
                 """INSERT INTO meetings VALUES (
-                    ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
+                    ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
                 )""",
                 [
                     [
                         row["org_slug"], row["body_name"], row["place"], row["state"],
                         row["level"], row["asset_type"], row["meeting_date"], row["title"],
                         row["url"], row["source_url"], row["scraped_at"], row["tags"],
-                        row["page_count"], row["cases"], row["vote_records"],
+                        row["page_count"], row["virtual_url"], row["cases"], row["vote_records"],
                         row["public_comments"], row["attendees"], row["agenda_items"],
                     ]
                     for row in batch
@@ -216,7 +219,15 @@ def export_duckdb(rows: list[dict], output_path: Path) -> None:
             CREATE VIEW extracted_records AS
             SELECT * FROM meetings WHERE page_count IS NOT NULL
         """)
-        log.info("DuckDB: views created (planning_records, dc_activity, extracted_records)")
+        con.execute("""
+            CREATE VIEW virtual_meetings AS
+            SELECT org_slug, body_name, place, level, meeting_date, title,
+                   virtual_url, url, tags
+            FROM meetings
+            WHERE virtual_url IS NOT NULL
+            ORDER BY meeting_date DESC
+        """)
+        log.info("DuckDB: views created (planning_records, dc_activity, extracted_records, virtual_meetings)")
     finally:
         con.close()
 
@@ -247,6 +258,7 @@ def export_parquet(rows: list[dict], output_path: Path) -> None:
         pa.field("scraped_at",      pa.timestamp("us", tz="UTC")),
         pa.field("tags",            pa.list_(pa.string())),
         pa.field("page_count",      pa.int32()),
+        pa.field("virtual_url",     pa.string()),
         pa.field("cases",           pa.string()),
         pa.field("vote_records",    pa.string()),
         pa.field("public_comments", pa.string()),

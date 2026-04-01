@@ -941,11 +941,11 @@
   place: "Zeeland"
   level: city
   platform: civicengage
-  platform_url: "https://ci.zeeland.mi.us/AgendaCenter"
+  platform_url: "https://www.cityofzeeland.com/AgendaCenter"
   priority: 3
   notes: >
-    CivicEngage server-side AgendaCenter (ci.zeeland.mi.us — NOT cityofzeeland.com).
-    Small Ottawa County manufacturing city (Herman Miller corporate HQ).
+    CivicEngage server-side AgendaCenter (cityofzeeland.com — old ci.zeeland.mi.us domain had
+    SSL cert expiry). Small Ottawa County manufacturing city (Herman Miller corporate HQ).
 
 - name: "Zeeland Charter Township"
   org_slug: "zeeland-township-mi"
@@ -994,6 +994,54 @@
     Custom site (parktownship.org). PDFs at domain root (MMDDYY-board-*.pdf)
     and under /Document_Center/Meeting Agenda_Minutes & Packets/... for minutes.
     Ottawa County Holland-area township.
+
+- name: "Spring Lake Township"
+  org_slug: "spring-lake-township-mi"
+  place: "Spring Lake Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.springlaketownship.org/AgendaCenter" # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage AgendaCenter URL unverified — check springlaketownship.org.
+    Ottawa County township on Lake Michigan shoreline. Active waterfront zoning,
+    short-term rental policy, and lakeshore development. ~14,000 residents.
+
+- name: "Jamestown Charter Township"
+  org_slug: "jamestown-township-mi"
+  place: "Jamestown Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.jamestowntwp.org/AgendaCenter" # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage AgendaCenter URL unverified — check jamestowntwp.org.
+    Ottawa County township between Hudsonville and Zeeland. Fast-growing
+    suburban corridor. Active residential development and infrastructure.
+
+- name: "City of Hudsonville City Council"
+  org_slug: "hudsonville-mi"
+  place: "Hudsonville"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.hudsonville.org/AgendaCenter" # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage AgendaCenter URL unverified — check hudsonville.org.
+    Ottawa County city, fast-growing suburban hub. Active development,
+    housing, and infrastructure decisions.
+
+- name: "Holland Charter Township"
+  org_slug: "holland-charter-township-mi"
+  place: "Holland Charter Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.hollandtwp.org/AgendaCenter" # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage AgendaCenter URL unverified — check hollandtwp.org.
+    Large Ottawa County township surrounding City of Holland. ~40,000 residents,
+    major commercial corridors, active zoning and development.
 
 # -----------------------------------------------------------------------
 # OTTAWA COUNTY — schools
@@ -1067,14 +1115,13 @@
   org_slug: "allegan-county-mi"
   place: "Allegan County"
   level: county
-  platform: civicengage
-  platform_url: "https://www.allegancounty.org/AgendaCenter"
+  platform: html_board
+  platform_url: "https://www.allegancounty.org/connect/calendar/board-calendar"
   priority: 2
   notes: >
-    CivicEngage server-side AgendaCenter. SW Michigan county between
-    Ottawa and Van Buren counties. Significant agricultural land, Saugatuck
-    tourism corridor, and wind energy development. Active broadband and
-    rural infrastructure discussion.
+    Custom CivicPlus CMS (NOT CivicEngage — /AgendaCenter returns 403). Board calendar at
+    /connect/calendar/board-calendar. SW Michigan county between Ottawa and Van Buren counties.
+    Significant agricultural land, Saugatuck tourism corridor, and wind energy development.
 
 # -----------------------------------------------------------------------
 # IONIA COUNTY — county government
@@ -1084,13 +1131,13 @@
   org_slug: "ionia-county-mi"
   place: "Ionia County"
   level: county
-  platform: civicengage
-  platform_url: "https://www.ioniacounty.org/AgendaCenter"
+  platform: html_board
+  platform_url: "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/"
   priority: 3
   notes: >
-    CivicEngage server-side AgendaCenter. Central Michigan county east of
-    Kent County. Rural agricultural community with growing data center and
-    energy corridor interest along US-96.
+    WordPress site with direct PDF uploads (NOT CivicEngage — /AgendaCenter returns 404).
+    Correct domain is ioniacounty.org (no www). Central Michigan county east of Kent County.
+    Rural agricultural community with growing data center and energy corridor interest along US-96.
 
 # -----------------------------------------------------------------------
 # NEWAYGO COUNTY — county government
@@ -1100,13 +1147,13 @@
   org_slug: "newaygo-county-mi"
   place: "Newaygo County"
   level: county
-  platform: civicengage
-  platform_url: "https://www.newaygocounty.net/AgendaCenter"
+  platform: html_board
+  platform_url: "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/"
   priority: 3
   notes: >
-    CivicEngage server-side AgendaCenter. NW Michigan county north of Kent.
+    WordPress site with direct PDF uploads (NOT CivicEngage — newaygocounty.net DNS dead).
+    New domain is newaygocountymi.gov. NW Michigan county north of Kent.
     Rural recreation economy (Muskegon River corridor, Hardy Dam Pond).
-    Wind energy and broadband infrastructure discussions.
 
 # -----------------------------------------------------------------------
 # MUSKEGON COUNTY — additional bodies
@@ -1116,11 +1163,11 @@
   org_slug: "muskegon-city-mi"
   place: "Muskegon"
   level: city
-  platform: civicengage
-  platform_url: "https://www.shorelinecity.com/AgendaCenter"
+  platform: html_board
+  platform_url: "https://muskegon-mi.gov/city-services/elected-officials/agenda-minutes/"
   priority: 2
   notes: >
-    CivicEngage server-side AgendaCenter. Muskegon County seat on Lake
-    Michigan. Major waterfront redevelopment, Lakeshore Muskegon industrial
-    park expansion, and broadband infrastructure. Bodies include City
-    Commission, Planning Commission, DDA.
+    Custom CMS document library (NOT CivicEngage — shorelinecity.com is dead/old branding).
+    New domain is muskegon-mi.gov. Agenda listing at /city-services/elected-officials/agenda-minutes/;
+    individual docs at /documents/view/{category}/{id}/. Major waterfront redevelopment, Lakeshore
+    industrial park. Bodies include City Commission, Planning Commission, DDA. # TODO write direct scraper

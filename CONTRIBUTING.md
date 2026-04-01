@@ -2,7 +2,7 @@
 
 OpenCommunity tracks 70+ Michigan government bodies — county commissions, city councils, townships, school boards — and makes their meeting records searchable for civic accountability journalism. Every new entry makes the dataset more complete and helps voters stay informed heading into the 2026 midterm elections.
 
-You don't need to be an experienced developer to contribute. The most common contribution is a 6-line YAML entry that takes about 10 minutes.
+You don't need to be an experienced developer to contribute. The most common contribution is a short YAML entry that takes about 10 minutes.
 
 **Two ways to contribute, ordered by difficulty:**
 
@@ -59,7 +59,9 @@ Go to the government body's website and find their meeting agendas or minutes pa
 | `TENANT.portal.civicclerk.com` | CivicClerk / Granicus | Supported |
 | `yourtown.civicweb.net/Portal/` | CivicWeb / iCompass | Supported |
 | `yourdistrict.primegov.com` | PrimeGov | Supported |
-| Custom CMS with PDF links | Direct scraper | Needs custom code (see section 6) |
+| `fxbrt.com` CDN links / Foxbright CMS district site | Foxbright | Supported |
+| `subdomain.granicus.com/ViewPublisher.php?view_id=N` | Granicus (classic) | Supported |
+| Custom CMS with static PDF links | Direct scraper | Needs custom code (see section 6) |
 | JavaScript single-page app | SPA | Not yet supported |
 
 If you're not sure which platform a site uses, open a GitHub issue (see [Getting help](#9-getting-help)) and someone can help identify it.
@@ -122,6 +124,34 @@ Open `registry/michigan.yaml` and add your entry in the appropriate section (ent
   priority: 2
   notes: >
     CivicWeb portal. Bodies: Township Board, Planning Commission, ZBA.
+```
+
+**Foxbright** (Kent County school districts and some municipalities): used by several West Michigan school districts that host documents on the Foxbright CDN (`fxbrt.com`). The `platform_url` is the board or minutes page on the district's own site:
+
+```yaml
+- name: "Yourtown Public Schools Board of Education"
+  org_slug: "yourtown-public-schools-mi"
+  place: "Yourtown"
+  level: school
+  platform: foxbright
+  platform_url: "https://www.yourtownps.org/board/minutes"
+  priority: 2
+  notes: >
+    Foxbright CMS. Board minutes and agendas linked from district site; PDFs hosted on fxbrt.com CDN.
+```
+
+**Granicus (classic)** (counties and cities using the older Granicus RSS/MetaViewer portal):
+
+```yaml
+- name: "Yourtown City Commission"
+  org_slug: "yourtown-city-mi"
+  place: "Yourtown"
+  level: city
+  platform: granicus
+  platform_url: "https://yourtown.granicus.com/ViewPublisher.php?view_id=2"
+  priority: 2
+  notes: >
+    Classic Granicus RSS feed. view_id=2.
 ```
 
 ### 2c. Test it
@@ -200,18 +230,19 @@ The following communities should be in the registry but aren't yet. If you can v
 
 | Community | County | Suspected platform | Notes |
 |---|---|---|---|
-| City of Walker | Kent | CivicEngage (SPA variant) | Borders Plainfield Township industrial corridor; may need custom scraper |
 | City of Hudsonville | Ottawa | CivicEngage or BoardBook | Check `hudsonville.org` |
 | Holland Charter Township | Ottawa | CivicEngage | Check `hollandtwp.org` |
 | City of Holland | Ottawa | Unknown | High-value lakeshore city |
 | City of Coopersville | Ottawa | Unknown | Check `cityofcoopersville.com` |
 | City of Zeeland | Ottawa | Unknown | Growing Ottawa County suburb |
 | City of Grand Haven | Ottawa | Unknown | Active waterfront and energy development |
+| Spring Lake Township | Ottawa | CivicEngage or html_board | Next Ottawa County expansion priority |
+| Georgetown Township | Ottawa | CivicEngage | ~35K population, high-growth corridor |
+| Jamestown Township | Ottawa | CivicEngage | Ottawa County |
 | Saugatuck Township | Allegan | Unknown | Coastal zoning; short-term rental and development disputes |
 | City of Allegan | Allegan | Unknown | Check `cityofallegan.net` |
 | City of Muskegon | Muskegon | Unknown | Regional hub; major waterfront redevelopment activity |
 | Lakeshore School District | Ottawa / Muskegon | BoardDocs | Multiple districts; verify board code |
-| Plainfield Township school districts | Kent | Various | Each district uses its own site; verify individually |
 | City of Midland | Midland | Unknown | Dow Chemical adjacent; active environmental permitting |
 | Traverse City Commission | Grand Traverse | Unknown | Northern Michigan hub; heavy housing and tourism pressure |
 | Marquette City Commission | Marquette | Unknown | Upper Peninsula's largest city; broadband infrastructure |

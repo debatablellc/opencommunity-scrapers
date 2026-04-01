@@ -261,6 +261,9 @@ def format_text(records: list[dict], days: int = 7) -> str:
             lines.append(f"  {r.get('title', '')[:70]}{tag_str}")
             if r.get("url"):
                 lines.append(f"  🔗 {r['url'][:70]}")
+            virtual_url = (r.get("extracted") or {}).get("virtual_url")
+            if virtual_url:
+                lines.append(f"  💻 Virtual: {virtual_url[:70]}")
             highlights = _extract_agenda_highlights(r)
             if highlights:
                 lines.append("  Agenda items:")
@@ -306,6 +309,10 @@ def format_social(records: list[dict], days: int = 7) -> str:
         if highlights:
             agenda_section = "\n\nOn the agenda:\n" + "\n".join(f"• {h}" for h in highlights)
 
+        # Virtual join link
+        virtual_url = (r.get("extracted") or {}).get("virtual_url")
+        virtual_section = f"\n\n💻 Join online: {virtual_url}" if virtual_url else ""
+
         # Build hashtags
         place_hash = "#" + re.sub(r"[^A-Za-z0-9]", "", place)
         level = r.get("level", "")
@@ -323,7 +330,8 @@ def format_social(records: list[dict], days: int = 7) -> str:
             f"📋 MEETING ALERT — {urgency}\n\n"
             f"{body} meets {date_display}{time_str}.\n"
             f"{place}, {r.get('state', 'MI').upper()}"
-            f"{agenda_section}\n\n"
+            f"{agenda_section}"
+            f"{virtual_section}\n\n"
             f"Agenda: {url}"
             f"{hashtag_line}"
         )
@@ -394,6 +402,12 @@ def format_html(records: list[dict], days: int = 7, title: str = None) -> str:
                 link_html = (f'<a href="{url}" style="color:{c["accent"]};font-size:11px;'
                              f'text-decoration:none">View Agenda →</a>'
                              if url else "")
+                virtual_url = (r.get("extracted") or {}).get("virtual_url")
+                virtual_html = (
+                    f'&nbsp;&nbsp;<a href="{virtual_url}" style="color:#2a7a40;font-size:11px;'
+                    f'text-decoration:none">💻 Join Online →</a>'
+                    if virtual_url else ""
+                )
 
                 meeting_cards += f"""
 <div style="background:#ffffff;border:1px solid {c['border']};border-radius:6px;
@@ -404,7 +418,7 @@ def format_html(records: list[dict], days: int = 7, title: str = None) -> str:
   </div>
   <div style="margin-top:6px">{tag_pills}</div>
   {agenda_html}
-  <div style="margin-top:8px">{link_html}</div>
+  <div style="margin-top:8px">{link_html}{virtual_html}</div>
 </div>"""
 
             by_date_html += f"""
@@ -509,6 +523,10 @@ def format_ical(records: list[dict]) -> str:
         if url:
             description += f"\\nAgenda: {url}"
 
+        virtual_url = (r.get("extracted") or {}).get("virtual_url")
+        if virtual_url:
+            description += f"\\nJoin online: {virtual_url}"
+
         tags = r.get("tags") or []
         notable = sorted(set(tags) & _NOTABLE_TAGS)
         if notable:
@@ -517,7 +535,10 @@ def format_ical(records: list[dict]) -> str:
         uid = str(uuid.uuid4())
         dtstamp = today.strftime("%Y%m%dT%H%M%SZ")
 
-        lines += [
+        # Use virtual URL as the calendar event URL if available, otherwise agenda link
+        event_url = virtual_url or url
+
+        vevent = [
             "BEGIN:VEVENT",
             f"UID:{uid}",
             f"DTSTAMP:{dtstamp}",
@@ -525,8 +546,11 @@ def format_ical(records: list[dict]) -> str:
             f"DTEND;VALUE=DATE:{dtend}",
             f"SUMMARY:{_ical_escape(summary)}",
             f"DESCRIPTION:{_ical_escape(description)}",
-            "END:VEVENT",
         ]
+        if event_url:
+            vevent.append(f"URL:{event_url}")
+        vevent.append("END:VEVENT")
+        lines += vevent
 
     lines.append("END:VCALENDAR")
     return "\r\n".join(lines)

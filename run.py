@@ -276,7 +276,9 @@ def run_registry(
                 kwargs["end_date"] = end_date
             assets = scraper.scrape(**kwargs)
             tagger.tag_assets(assets)
+            level = entry.get("level", "unknown")
             for asset in assets:
+                asset.level = level
                 results.append(asset.to_dict())
             log.info("  → %d assets", len(assets))
         except Exception as exc:

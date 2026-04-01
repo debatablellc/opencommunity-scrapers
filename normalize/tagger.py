@@ -23,7 +23,7 @@ Topic tags (from title + body_name):
   zoning, budget, roads, parks, public-safety, environment,
   housing, development, ordinance, personnel, water, schools,
   public-hearing, election, data-center, ai, broadband,
-  moratorium, tax-abatement, energy, tax
+  moratorium, tax-abatement, energy, tax, virtual-meeting
 
 Document-type tag (from asset_type — always added):
   agenda, minutes, packet, notice, document
@@ -136,6 +136,11 @@ _TOPIC_TAGS: list[tuple[str, list[str]]] = [
                          r"\bConsumers Energy\b", r"\bITC\b.*\btransmission\b"]),
     ("tax",             [r"\btax\b", r"\bassessment\b", r"\bproperty value\b",
                          r"\bboard of review\b", r"\bdbor\b"]),
+    ("virtual-meeting", [r"\bvirtual\b.*\bmeeting\b", r"\bonline\b.*\bmeeting\b",
+                         r"\bhybrid\b.*\bmeeting\b", r"\bremote\b.*\bmeeting\b",
+                         r"\bvirtual\b.*\bsession\b", r"\bjoin\b.*\bonline\b",
+                         r"\bjoin\b.*\bvirtually\b", r"\bzoom\b.*\bmeeting\b",
+                         r"\bteams\b.*\bmeeting\b", r"\bwebex\b.*\bmeeting\b"]),
 ]
 
 # Pre-compile all patterns for speed

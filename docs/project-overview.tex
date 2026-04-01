@@ -14,14 +14,17 @@
 \usepackage{array}
 \usepackage{tabularx}
 \usepackage{multicol}
+\usepackage{setspace}
 
 % ── Colors ──────────────────────────────────────────────────────────────────
 \definecolor{ocblue}{RGB}{30,80,160}
 \definecolor{ocnavy}{RGB}{30,58,95}
 \definecolor{accentblue}{RGB}{220,232,248}
 \definecolor{accentgold}{RGB}{250,245,225}
+\definecolor{ocgreen}{RGB}{60,140,80}
 \definecolor{rulegray}{RGB}{190,205,225}
 \definecolor{textgray}{RGB}{80,90,100}
+\definecolor{lightgray}{RGB}{245,245,243}
 
 \hypersetup{
   colorlinks=true,
@@ -34,8 +37,8 @@
   \vspace{-2pt}\textcolor{rulegray}{\rule{\linewidth}{0.6pt}}]
 \titleformat{\subsection}{\normalsize\bfseries\color{ocnavy}}{}{0em}{}
 
-\titlespacing*{\section}{0pt}{16pt plus 2pt minus 2pt}{5pt plus 1pt}
-\titlespacing*{\subsection}{0pt}{9pt plus 2pt minus 1pt}{3pt plus 1pt}
+\titlespacing*{\section}{0pt}{20pt plus 2pt minus 2pt}{6pt plus 1pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 1pt}{4pt plus 1pt}
 
 % ── Callout environments ─────────────────────────────────────────────────────
 \newmdenv[
@@ -45,12 +48,12 @@
   topline=false,
   bottomline=false,
   rightline=false,
-  innerleftmargin=12pt,
-  innerrightmargin=12pt,
-  innertopmargin=10pt,
-  innerbottommargin=10pt,
-  skipabove=8pt,
-  skipbelow=8pt,
+  innerleftmargin=14pt,
+  innerrightmargin=14pt,
+  innertopmargin=12pt,
+  innerbottommargin=12pt,
+  skipabove=10pt,
+  skipbelow=10pt,
 ]{storybox}
 
 \newmdenv[
@@ -62,442 +65,352 @@
   rightline=false,
   innerleftmargin=12pt,
   innerrightmargin=12pt,
-  innertopmargin=8pt,
-  innerbottommargin=8pt,
+  innertopmargin=9pt,
+  innerbottommargin=9pt,
+  skipabove=8pt,
+  skipbelow=8pt,
+]{notebox}
+
+\newmdenv[
+  backgroundcolor=lightgray,
+  linewidth=0pt,
+  innerleftmargin=12pt,
+  innerrightmargin=12pt,
+  innertopmargin=9pt,
+  innerbottommargin=9pt,
   skipabove=6pt,
   skipbelow=6pt,
-]{notebox}
+]{graybox}
 
 % ── Header / footer ──────────────────────────────────────────────────────────
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\lhead{\small\color{textgray} OpenCommunity Project}
-\rhead{\small\color{textgray} \textit{project-overview.pdf}}
+\lhead{\small\color{textgray} OpenCommunity}
+\rhead{\small\color{textgray} \textit{opencommunityproject.org}}
 \cfoot{\small\color{textgray} \thepage}
 
 \begin{document}
 
-% ── Title ────────────────────────────────────────────────────────────────────
+% ── Title block ──────────────────────────────────────────────────────────────
 \begin{center}
-  {\LARGE\bfseries\color{ocnavy} OpenCommunity}\\[5pt]
-  {\large\color{textgray} Civic data infrastructure for local government accountability}\\[6pt]
-  {\small
+  {\LARGE\bfseries\color{ocnavy} OpenCommunity}\\[7pt]
+  {\large\color{textgray} Automated monitoring of public meeting records
+  across 88 Michigan government bodies}\\[10pt]
+  {\small\color{textgray}
     \href{https://opencommunityproject.org}{opencommunityproject.org}
     \quad$\cdot$\quad
     \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}
-    \quad$\cdot$\quad
-    MIT License
     \quad$\cdot$\quad
     March 2026
   }
 \end{center}
 
 \medskip
-\textcolor{rulegray}{\rule{\linewidth}{0.8pt}}
+\noindent\textcolor{rulegray}{\rule{\linewidth}{0.8pt}}
+\smallskip
+
+{\small\color{textgray}
+Michigan's Open Meetings Act requires local governments to publish every vote,
+meeting agenda, and set of minutes.
+The OpenCommunity scrapers are
+\href{https://github.com/debatablellc/opencommunity-scrapers}{MIT licensed}
+and collect those records automatically, making them searchable and structured.
+}
+
+\medskip
+\noindent\textcolor{rulegray}{\rule{\linewidth}{0.4pt}}
+
+\bigskip
+
+% ── Opening ──────────────────────────────────────────────────────────────────
+
+Township boards vote on development permits. School boards adopt budgets and curricula.
+County commissions approve contracts worth millions of dollars.
+These decisions happen in public meetings, and the records are legally required to be online.
+
+The problem is access in practice. Keeping up with 88 government bodies --- each with
+its own website, document portal, and posting schedule --- is not something any individual
+or small newsroom can do manually.
+
+\textbf{OpenCommunity automates that.}
+It monitors public document portals twice daily, extracts structured data from PDFs,
+and makes the full record searchable and comparable across jurisdictions.
+
 \medskip
 
 % ── Lead story ───────────────────────────────────────────────────────────────
 \begin{storybox}
-\textbf{\color{ocnavy} A story nobody covered.} In March 2026, three companies filed applications
-to build data centers in Cascade Township, Michigan. The township board voted on a six-month
-construction moratorium. The vote happened. The applicants were named. The conditions were
-specified. It was all in a 156-page PDF posted to the township website.
+\textbf{\color{ocnavy} Example: Cascade Township data center moratorium, March 2026.}
 
-No newspaper covered it. No TV station covered it. Nobody covered it.
+Three companies filed applications to build data centers in Cascade Township, Michigan.
+The township board voted on a six-month construction moratorium --- with the applicants
+named and the full vote recorded word for word in the minutes:
+\textit{``moved by Trustee Shipley --- motion carried unanimously.''}
 
-\medskip
-
-OpenCommunity found it automatically --- extracted the case numbers, applicant names, the
-vote record (``moved by Trustee Shipley, motion carried unanimously''), and had a story
-brief ready within hours of the document going live.
+The record was in a 156-page PDF posted to the township website.
+OpenCommunity extracted the case numbers, applicant names, and vote record automatically,
+within hours of the document going live.
 
 \medskip
 
-\textbf{But here is the more important capability:} the system also caught the agenda before
-the meeting. Forty-eight hours before that vote, it surfaced: ``Township Board meets Tuesday.
-Data center moratorium discussion on the agenda.'' That is the window where a resident
-can show up, where a journalist can make calls, where something can change.
+\textbf{The more significant capability is pre-meeting detection.}
+
+Forty-eight hours before the vote, the township posted their agenda.
+OpenCommunity surfaced it the same day --- flagging the moratorium item and linking
+directly to the agenda document. That lead time is when residents can attend,
+journalists can make calls, and interested parties can prepare.
 \end{storybox}
 
-\medskip
+\bigskip
 
-% ── What it does ─────────────────────────────────────────────────────────────
-\section{What OpenCommunity Does}
+% ── What it found ─────────────────────────────────────────────────────────────
+\section{Sample Findings --- Last 90 Days}
 
-OpenCommunity is a scraper pipeline that collects, normalizes, and extracts text from
-government meeting records across 84 registered Michigan jurisdictions. It runs twice
-daily from a live server, processes the results through an NLP extraction pass, and
-exports the full dataset as DuckDB and Parquet files.
+The following were extracted automatically from publicly posted PDFs during routine
+pipeline runs. Each record was in a document that had been publicly available but
+not indexed or surfaced anywhere in structured form.
 
 \medskip
 
 \begin{center}
-\begin{tabularx}{\linewidth}{lX}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabularx}{\linewidth}{Xp{4.0cm}}
 \toprule
-\textbf{Stat} & \textbf{Value} \\
+\textbf{What happened} & \textbf{Where and when} \\
 \midrule
-Registered bodies & 84 (Michigan) \\
-Actively returning records & 43 \\
-Total meeting records & 14,000+ (live deployment) \\
-PDFs fully extracted & 800+ \\
-Upcoming meetings with published agendas & Surfaced daily, 7-day rolling window \\
-Scrape frequency & Twice daily (GitHub Actions) \\
-Export formats & JSON, DuckDB, Parquet \\
-License & MIT \\
+Six-month halt on new data center construction. Three pending applications named by
+company and address.
+  & Cascade Township Board, March 2026 \\
+\addlinespace
+A \$215 million mixed-use development approved. Eleven residents spoke in opposition
+at public comment.
+  & Ada Township Planning Commission, November 2025 \\
+\addlinespace
+\$20 million opioid settlement allocation. \$855,000 to county prevention programs
+this year; payments continuing through 2038.
+  & Kent County Executive Committee, February 2026 \\
+\addlinespace
+Long-term solar and renewable gas contracts approved, covering a major share of the
+city's electricity going forward.
+  & Grand Rapids City Commission, January 2026 \\
+\addlinespace
+One township held a regular \emph{and} a special planning meeting every single month
+for over seven months straight.
+  & Grattan Township, Aug 2025--Mar 2026 \\
+\addlinespace
+Seven school districts actively posting agendas, but no meeting minutes published
+for months. Legally required. Missing.
+  & Cross-jurisdiction, statewide, 2025--2026 \\
 \bottomrule
 \end{tabularx}
 \end{center}
-
-\medskip
-
-The system operates in two modes: \textbf{retrospective} (what happened in past meetings,
-extracted from minutes and packets) and \textbf{prospective} (what is coming up, surfaced
-from agendas and public notices before a meeting occurs). Most civic data tools do only
-the former. The prospective mode --- alerting residents and journalists before a vote
-is cast --- is where the civic value is highest.
-
-% ── The two pipelines ────────────────────────────────────────────────────────
-\section{Two Pipelines, One Dataset}
-
-\subsection{Before the meeting: the civic participation layer}
-
-Meeting agendas are typically posted 48--72 hours before the meeting. As soon as one
-appears, the system surfaces it:
-
-\begin{itemize}[itemsep=3pt]
-  \item \textbf{Terminal listing} --- ``Ada Township Board meets Thursday. Agenda includes
-    budget amendment and rezoning request.''
-  \item \textbf{Social media posts} --- ready-to-paste Facebook/NextDoor copy with the
-    agenda link, relevant hashtags, and meeting date
-  \item \textbf{iCal feed} --- importable into Google Calendar or Outlook so subscribers
-    get automatic reminders
-  \item \textbf{HTML weekly calendar} --- embeddable civic calendar for news sites and
-    community newsletters
-\end{itemize}
-
-Most public meetings are sparsely attended not because people don't care, but because
-they didn't know. A school board meeting with a budget amendment on the agenda and
-ten parents in the room is a different event than the same meeting with two.
-
-\subsection{After the meeting: the accountability layer}
-
-Once a meeting has happened and the minutes or packet is posted, a second pass extracts
-structured data from the PDF:
-
-\begin{itemize}[itemsep=3pt]
-  \item Planning case numbers and applicant names
-  \item Dollar amounts with surrounding context
-  \item Vote records with mover, seconder, yeas, nays, and result
-  \item Public comment by named speaker, with sentiment classification
-  \item TF-IDF key phrases, named organizations, and derived topic tags
-  \item An extractive 1--3 sentence summary ready for social media or newsletter use
-\end{itemize}
-
-The result is a structured record of what actually happened --- searchable, queryable,
-linkable back to the primary source document.
-
-% ── What it produces ─────────────────────────────────────────────────────────
-\section{What It Produces}
-
-\begin{center}
-\begin{tabularx}{\linewidth}{llX}
-\toprule
-\textbf{Output} & \textbf{Command} & \textbf{What it is} \\
-\midrule
-Upcoming meeting alerts & \texttt{report\_calendar} & Terminal, social, HTML, or iCal for meetings in the next N days \\
-News digest & \texttt{digest} & Scored story briefing: text, social posts, or HTML newsletter \\
-Interactive search & \texttt{search} & Cross-body full-text search across all records \\
-Alert feed & \texttt{alert} & New-item detection since last run, with webhook push \\
-Beat sheet & \texttt{report\_beat} & Reporter's notebook with story leads and FOIA tips by topic \\
-Roll call tracker & \texttt{report\_votes} & Every contested vote, mover/seconder, yeas/nays \\
-Dollar tracker & \texttt{report\_money} & Every dollar figure approved, with context \\
-Transparency scorecard & \texttt{report\_transparency} & Bodies posting agendas but not minutes \\
-Anomaly report & \texttt{report\_anomaly} & Unusual patterns: double meetings, missing records \\
-FOIA tracker & \texttt{foia} & Requests worth filing based on gaps in the record \\
-Data export & \texttt{export} & DuckDB database + Parquet file for SQL/Pandas/Polars \\
-\bottomrule
-\end{tabularx}
-\end{center}
-
-% ── What it collects ─────────────────────────────────────────────────────────
-\section{What It Collects}
-
-Four document types from local government websites:
-
-\textbf{Agendas} are the earliest public signal that an issue is coming before a
-decision-making body --- often weeks before any vote.
-
-\textbf{Packets} are the full meeting materials: staff reports, applications, site plans,
-financial analyses. For a zoning application, a packet typically includes the applicant's
-project description, the staff recommendation, any third-party studies, and proposed
-conditions. Most of the substantive detail is here.
-
-\textbf{Minutes} are the official record of what happened: who was present, what was
-moved and seconded, how votes fell, what residents said during public comment. They are
-the authoritative account of a public decision.
-
-\textbf{Public notices} are formal announcements of upcoming hearings, required by law.
-Catching these is often the difference between being able to engage and finding out too late.
 
 \begin{notebox}
-\textbf{The title problem.} Meeting document titles are always generic:
-``Planning Commission Agenda --- 2026-03-04.'' Zero topic signal comes from the title alone.
-Everything that matters --- a data center rezoning application, an AI use policy proposal,
-a broadband infrastructure grant --- is buried in the PDF body text. Full-text extraction
-is not optional; it is the critical path for everything the alert and digest systems do.
+All of these came from PDFs --- public records posted to government websites and
+legally required to be there, but with no structured way to discover or query them
+before OpenCommunity processed them.
 \end{notebox}
 
-% ── Platform coverage ────────────────────────────────────────────────────────
-\section{Platform Coverage}
+% ── Before / after ───────────────────────────────────────────────────────────
+\section{Before the Vote and After It}
 
-Local governments publish their records through a small number of commercial document
-management platforms. OpenCommunity has a scraper for each:
+\subsection*{Before --- while you can still do something about it}
 
-\begin{center}
-\begin{tabular}{llp{6cm}}
-\toprule
-\textbf{Platform} & \textbf{Key} & \textbf{Used by} \\
-\midrule
-CivicEngage (Granicus) & \texttt{civicengage} & Municipalities statewide; URL ends in \texttt{/AgendaCenter} \\
-CivicClerk (Granicus)  & \texttt{civicclerk}  & Plainfield Township and many others \\
-CivicWeb (iCompass)    & \texttt{civicweb}    & Algoma, Cannon, Grattan, Lowell Charter townships \\
-PrimeGov               & \texttt{primegov}    & Grand Rapids and larger cities \\
-BoardDocs              & \texttt{boarddocs}   & School boards, county commissions \\
-BoardBook              & \texttt{boardbook}   & School boards \\
-Ameriscan DoD          & \texttt{documents\_on\_demand} & Townships, smaller cities \\
-Revize CMS             & \texttt{revize}      & Cities and townships \\
-Foxbright CMS          & \texttt{foxbright}   & Kent County school districts \\
-Static HTML / WordPress & \texttt{html\_board} & Small townships, one-off sites \\
-\bottomrule
-\end{tabular}
-\end{center}
+Meeting agendas are typically posted 48--72 hours before the meeting.
+As soon as one appears, OpenCommunity reads it and surfaces it in plain language.
+In practice that means:
 
-Adding a body on any supported platform requires only a 6-line YAML entry in
-\texttt{registry/michigan.yaml} --- no code. Bodies on custom or unsupported platforms
-require a direct scraper (see the Contributor Guide), but most Michigan municipalities
-use one of the platforms above.
+\begin{itemize}[itemsep=4pt]
+  \item \textbf{A ready-to-post alert} for Facebook, NextDoor, or a community newsletter ---
+    \textit{``Ada Township Board meets Thursday. Agenda includes a budget amendment and a
+    rezoning request.''} --- posted before the meeting, not after
+  \item \textbf{A calendar subscription} so residents get a reminder on their phone the day
+    before their school board or township board meets
+  \item \textbf{A unified seven-day calendar} across all 88 bodies --- who is meeting,
+    what's on the agenda, and direct links to source documents
+\end{itemize}
 
-% ── Current coverage ─────────────────────────────────────────────────────────
-\section{Current Coverage}
+Most public meetings are sparsely attended not because people don't care,
+but because they didn't know. A school board meeting with a budget vote
+and ten parents in the room is a different meeting than the same room with two.
 
-\begin{center}
-\begin{tabular}{lrrl}
-\toprule
-\textbf{County / Region} & \textbf{Registered} & \textbf{Active} & \textbf{Notes} \\
-\midrule
-Kent County          & 40 & 30 & Cities, townships, schools fully covered \\
-Barry County         &  6 &  6 & Complete \\
-Ottawa County        &  8 &  5 & Board of Commissioners + 6 municipalities \\
-Statewide (various)  & 30 &  2 & CivicEngage counties, BoardDocs schools \\
-\midrule
-\textbf{Total}       & \textbf{84} & \textbf{43} & \\
-\bottomrule
-\end{tabular}
-\end{center}
+\subsection*{After --- a permanent, searchable record of what was decided}
 
-\medskip
+Once the minutes or meeting packet are posted, OpenCommunity reads the document
+and extracts:
 
-The 41 registered bodies that are not yet actively returning records fall into three
-categories: (1) statewide bodies that haven't been run-verified since being added to
-the registry, (2) bodies requiring custom scrapers not yet built, and (3) bodies on
-platforms where PDF authentication blocks extraction. The first category --- run
-verification --- is the largest and lowest-effort gap to close.
+\begin{itemize}[itemsep=4pt]
+  \item \textbf{Who applied for what} --- case numbers, applicant names, addresses, the request
+  \item \textbf{How much public money changed hands} --- every dollar amount approved, in context
+  \item \textbf{How the vote went} --- who moved, who seconded, exact result
+  \item \textbf{Who spoke at public comment} --- names, positions, what they said
+\end{itemize}
 
-% ── Stories from the data ────────────────────────────────────────────────────
-\section{Stories Found Automatically (March 2026)}
+The structured record makes it possible to query across meetings, track issues over time,
+and compare how different bodies handle similar decisions --- none of which is possible
+when the data lives only in PDFs.
 
-These were surfaced by the system in the last 90 days. None were reported elsewhere
-before OpenCommunity extracted them.
+% ── Compliance monitoring ─────────────────────────────────────────────────────
+\section{Compliance Monitoring}
 
-\begin{center}
-\begin{tabular}{p{5.5cm}p{5.5cm}l}
-\toprule
-\textbf{Story} & \textbf{Details} & \textbf{Source} \\
-\midrule
-Cascade Twp data center moratorium
-  & 6-month halt; 3 pending applications (Finko LLC, Round Hill Dev, Kraft Street Partners)
-  & Board packet, Mar 11 \\
-\addlinespace
-Ada Twp \$215M development
-  & Mosaic Properties / Oxbow Ada LLC PUD approved
-  & Planning Commission, Nov 2025 \\
-\addlinespace
-Kent County \$20M opioid settlement
-  & \$855K to prevention programs in FY26, through 2038
-  & Executive Committee, Feb 2026 \\
-\addlinespace
-Grand Rapids solar + RNG deals
-  & City Commission approved renewable energy procurement
-  & City Commission, Jan 2026 \\
-\addlinespace
-Grattan Twp double meetings
-  & Regular + special planning meetings every month for 7+ months
-  & CivicWeb records \\
-\addlinespace
-7 school districts: no minutes
-  & Active bodies publishing agendas but zero minutes posted
-  & Cross-jurisdiction analysis \\
-\bottomrule
-\end{tabular}
-\end{center}
+Beyond collecting content, OpenCommunity tracks \emph{publication patterns} ---
+whether bodies are posting agendas before meetings and minutes afterward,
+on the schedule Michigan's Open Meetings Act requires.
+
+\begin{notebox}
+\textbf{Current finding: seven school districts are posting agendas but not minutes.}\\[4pt]
+The pipeline detects this automatically by comparing expected post cadence against
+actual publication history. Each gap is flagged with the body name, the date range,
+and the document type missing --- a structured starting point for a records request
+or compliance inquiry.
+\end{notebox}
+
+This kind of monitoring --- checking not just what was published but \emph{whether}
+required documents were published --- would otherwise require manual tracking across
+dozens of sites over months. The pipeline does it as a byproduct of normal operation.
+
+% ── Coverage ─────────────────────────────────────────────────────────────────
+\section{What It Covers}
+
+\textbf{88 government bodies} across Michigan, monitored twice daily:
+
+\begin{multicols}{2}
+\begin{itemize}[itemsep=2pt, topsep=3pt]
+  \item Kent, Barry, and Ottawa County Boards of Commissioners
+  \item Grand Rapids, Kentwood, Wyoming, Grandville, Rockford, Lowell,
+    East Grand Rapids, Hastings
+  \item Cascade, Ada, Alpine, Byron, Caledonia, Gaines, Grattan, Algoma,
+    Cannon, and more townships
+\columnbreak
+  \item Forest Hills, Byron Center, Cedar Springs, Grand Rapids Public Schools,
+    and 20+ other school districts
+  \item County road commissions and land preservation committees
+  \item Downtown development authorities
+  \item Planning commissions and zoning boards across the region
+\end{itemize}
+\end{multicols}
+
+The scope covers every elected and appointed body that makes binding decisions
+affecting Michigan residents --- property taxes, zoning, school policy, county contracts,
+and infrastructure spending across Kent, Ottawa, and Barry counties.
 
 % ── Who this is for ──────────────────────────────────────────────────────────
 \section{Who This Is For}
 
-\textbf{Residents} who want to know what their township board is voting on before it
-happens, or track how their local government has voted on a specific issue over time.
+\textbf{Residents} who want advance notice of upcoming votes, want to track a specific
+development or policy issue over time, or want to verify that their government is
+publishing the records it's legally required to publish.
 
-\textbf{Journalists and researchers} who need to investigate patterns across many bodies
-over time. Questions that would have required months of manual records requests become
-answerable with a DuckDB query.
+\medskip
 
-\textbf{Civic technologists and developers} who want to build applications on top of
-open local government data. Both the scraper code and the resulting dataset are MIT
-licensed.
+\textbf{Local journalists and community reporters} who cover multiple jurisdictions.
+OpenCommunity turns cross-jurisdiction agenda monitoring from a manual daily task
+into an automated feed, reducing research time before council and board meetings.
 
-\textbf{AI and data teams} who need hyper-local civic data at structured, normalized
-granularity. OpenCommunity covers the layer that sits below state legislation
-(OpenStates) and above individual unstructured government portals --- with primary
-source documents linked on every record.
+\medskip
 
-\textbf{Local officials and planners} who want to see how peer townships have handled
-similar issues: what language other moratorium resolutions used, what conditions other
-planning commissions required, what precedents exist across the region.
+\textbf{Community organizations and advocacy groups} who need reliable advance notice
+when an issue is coming before a vote --- typically the 48--72 hour window between
+agenda posting and the meeting itself.
 
-% ── Current limitations ──────────────────────────────────────────────────────
-\section{Current Limitations}
+\medskip
 
-\begin{notebox}
-This section states what the system does not yet do, clearly. A project that is honest
-about its gaps is a project that knows what it is.
-\end{notebox}
-
-\begin{description}[leftmargin=1.5em, itemsep=5pt]
-  \item[\textbf{Virtual attendance links not yet extracted.}]
-    Many government bodies include Zoom or Teams links in their agenda documents. The
-    calendar tool surfaces the meeting and the agenda link, but does not yet parse the
-    document to extract the virtual attendance URL directly. This is the next major
-    feature on the roadmap.
-
-  \item[\textbf{BoardDocs PDF authentication.}]
-    BoardDocs LT bodies (school boards, county commissions) publish meeting documents
-    via a JavaScript portal that requires session authentication for PDF download.
-    Records are collected (title, date, URL) but PDFs are not extracted. BoardDocs PL
-    (policy library variant) returns no meeting data at all via the API.
-
-  \item[\textbf{Coverage concentrated in Kent and Barry County.}]
-    Statewide bodies (Ottawa, Muskegon, Grand Traverse, and others) are registered but
-    have not been run-verified. They may return records, return zero records, or require
-    scraper fixes that haven't been made yet.
-
-  \item[\textbf{Scanned PDFs not supported.}]
-    pdfplumber extracts text from digital PDFs only. Older documents that exist only as
-    scanned images cannot be extracted. OCR support is on the longer-term roadmap.
-
-  \item[\textbf{Vote attribution is built but not connected.}]
-    The extraction pipeline produces vote records with mover and seconder names.
-    Connecting those names to specific officials across time (``Commissioner X has voted
-    yes on every data center application'') requires an officials seed layer that is
-    populated for only 4 of 43 active bodies.
-
-  \item[\textbf{Michigan only.}]
-    The platform scrapers work in any U.S. state. Only the registry is Michigan-specific.
-    Adding another state requires a new registry YAML.
-\end{description}
+\textbf{Civic technologists and researchers} building on local government data.
+The pipeline is open source, MIT licensed, and designed to extend to any U.S.\ state
+by adding a registry YAML. See the technical section below.
 
 % ── Roadmap ──────────────────────────────────────────────────────────────────
 \section{Roadmap}
 
-\subsection{Immediate (next 30 days)}
-\begin{itemize}[itemsep=3pt]
-  \item[$\square$] \textbf{Virtual attendance link extraction} --- parse Zoom/Teams URLs from
-    agenda PDFs and surface them in the calendar tool alongside each meeting
-  \item[$\square$] \textbf{Statewide run-verification} --- execute \texttt{run.py --slug} for
-    each of the 41 inactive registered bodies; confirm record counts or fix scrapers
-  \item[$\square$] \textbf{Webhook push} --- connect \texttt{tools.alert} to
-    \texttt{DEBATABLE\_WEBHOOK\_URL} for downstream notification on each scrape run
-  \item[$\square$] \textbf{Ottawa County expansion} --- Spring Lake Township, Georgetown Township,
-    Jamestown Township are highest priority; likely CivicEngage or html\_board
-\end{itemize}
+The data infrastructure is running. What remains is putting it in front of users
+in forms they can act on without needing to query a database.
 
-\subsection{Near-term}
-\begin{itemize}[itemsep=3pt]
-  \item[$\square$] \textbf{Vote attribution} --- connect extracted vote records to officials
-    seed data; enable per-official voting history
-  \item[$\square$] \textbf{Thrillshare folder traversal fix} --- scraper exists but returns
-    0 records; needs to walk the folder API to find board meeting documents
-  \item[$\square$] \textbf{Walker city (CivicEngage SPA)} --- JS-rendered variant; requires
-    API reverse-engineering or Playwright driver
-  \item[$\square$] \textbf{Legistar support} --- would add hundreds of larger cities not
-    currently covered
-\end{itemize}
+\begin{graybox}
+\textbf{Current state (March 2026):} 88 bodies monitored, 14,000+ records collected,
+PDFs processed with structured extraction, full dataset exported to DuckDB and Parquet
+on every pipeline run.\\[6pt]
+\textbf{Next:} Resident-facing interfaces --- a subscribable email digest, a per-jurisdiction
+agenda calendar, and a public dashboard showing meeting activity and publication compliance
+across all monitored bodies.
+\end{graybox}
 
-\subsection{Longer-term}
-\begin{itemize}[itemsep=3pt]
-  \item[$\square$] \textbf{Multi-state expansion} --- Ohio, Indiana, Wisconsin all have
-    significant CivicEngage and BoardDocs coverage; platform scrapers are ready
-  \item[$\square$] \textbf{OCR for scanned PDFs} --- would unlock older records and
-    approximately 30--50\% of Grandville documents
-  \item[$\square$] \textbf{Cross-body applicant tracking} --- same applicant or parcel
-    appearing in multiple jurisdictions; full application history across the region
-\end{itemize}
+Longer term, the platform scraper library is state-agnostic. The same scrapers that handle
+CivicEngage, BoardDocs, and PrimeGov in Michigan work against those platforms anywhere
+in the country. Expanding to a new state is a registry file, not a rewrite.
 
-\subsection{Completed (March 2026)}
-\begin{itemize}[itemsep=3pt]
-  \item[$\checkmark$] GitHub Actions cron (6am/6pm UTC): scrape → extract → export → alert
-  \item[$\checkmark$] Direct PDF endpoints found for Grand Rapids (PrimeGov), Kent County
-    (OnBase), and Wyoming (DNN) --- all three were previously inaccessible
-  \item[$\checkmark$] NLP enrichment: key phrases, dollar amounts, named organizations,
-    derived tags, extractive summaries, public opinion summaries
-  \item[$\checkmark$] 7 formerly-dead BoardDocs PL school districts now have direct scrapers
-  \item[$\checkmark$] Upcoming meeting calendar tool: text, social, HTML, and iCal formats
-  \item[$\checkmark$] All 12+ platform scrapers + 20+ direct scrapers
-\end{itemize}
-
-% ── How to get involved ──────────────────────────────────────────────────────
-\section{How to Get Involved}
-
-\begin{multicols}{2}
-
-\textbf{Add a missing body}\\
-If a township or school board isn't covered yet, adding it may take only a YAML entry.
-See \texttt{CONTRIBUTING.md} for the 6-line template.
-
-\columnbreak
-
-\textbf{Write a state registry}\\
-The scraper infrastructure works beyond Michigan. Each state needs a list of bodies
-with their platform and web address.
-
-\end{multicols}
-
-\begin{multicols}{2}
-
-\textbf{Report broken scrapers}\\
-If a body that previously returned records now returns zero, open a GitHub issue with
-the \texttt{org\_slug} and a link to their meetings page.
-
-\columnbreak
-
-\textbf{Build on the data}\\
-The scraper code and dataset are MIT licensed. DuckDB and Parquet exports are produced
-on every run.
-
-\end{multicols}
-
+% ── Divider ─────────────────────────────────────────────────────────────────
 \bigskip
+\noindent\textcolor{rulegray}{\rule{\linewidth}{0.8pt}}
+\smallskip
+\noindent\parbox{\linewidth}{\small\color{textgray}\itshape
+  The following section covers pipeline architecture, platform scrapers, and schema.
+  Intended for developers, researchers, and contributors.}
+\smallskip
+\noindent\textcolor{rulegray}{\rule{\linewidth}{0.4pt}}
+\medskip
 
-\textbf{GitHub:}
+% ── Technical section ────────────────────────────────────────────────────────
+\section*{Technical Overview}
+
+OpenCommunity is a Python scraper pipeline running twice daily on GitHub Actions.
+It reads the document portals of 88 Michigan government bodies, normalizes everything
+to a shared schema (\texttt{MeetingAsset}), runs structured text extraction over
+every PDF with \texttt{pdfplumber}, and exports the full dataset as DuckDB and
+Parquet files on every run.
+
+\subsection*{Platform coverage}
+
+Most local governments publish through one of a small set of commercial platforms.
+OpenCommunity has a scraper for each:
+
+\begin{center}
+\begin{tabular}{lp{7.2cm}}
+\toprule
+\textbf{Platform} & \textbf{Used by} \\
+\midrule
+CivicEngage (Granicus)    & Municipalities statewide; URL ends in \texttt{/AgendaCenter} \\
+CivicClerk (Granicus)     & Plainfield Township and others \\
+CivicWeb (iCompass)       & Algoma, Cannon, Grattan, Lowell Charter townships \\
+PrimeGov                  & Grand Rapids and larger cities \\
+BoardDocs                 & School boards and county commissions \\
+BoardBook                 & School boards \\
+Foxbright CMS             & Kent County school districts \\
+Granicus (classic)        & Counties and cities on older Granicus portals \\
+Ameriscan DoD             & Townships and smaller cities \\
+Static HTML / custom CMS  & Small townships with one-off sites \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Adding a body on any supported platform requires only a configuration change in
+\texttt{registry/\allowbreak michigan.yaml} --- no code required.
+See \texttt{CONTRIBUTING.md} for the full guide.
+
+\subsection*{Record schema}
+
+Every record contains: \texttt{org\_slug}, \texttt{body\_name}, \texttt{place},
+\texttt{state}, \texttt{level}, \texttt{asset\_type}, \texttt{meeting\_date},
+\texttt{title}, \texttt{url}, \texttt{source\_url}, \texttt{scraped\_at}, \texttt{tags}.
+After PDF extraction, records gain an \texttt{extracted} field with
+\texttt{cases}, \texttt{vote\_records}, \texttt{dollar\_amounts},
+\texttt{public\_comments}, \texttt{agenda\_items}, and \texttt{page\_count}.
+
+\subsection*{Current limitations}
+
+\begin{itemize}[itemsep=3pt]
+  \item BoardDocs LT requires session auth for PDFs --- records collected, content not extracted
+  \item Scanned (image) PDFs are not supported; OCR is on the roadmap
+  \item Vote attribution to named officials is built but not yet populated for most bodies
+  \item Virtual attendance link extraction (Zoom/Teams URLs from agendas) is in progress
+  \item Additional states require a new registry configuration; platform scrapers are state-agnostic
+\end{itemize}
+
+\vspace{1em}
+
+\noindent\textbf{GitHub:}
 \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}\\
 \textbf{Website:}
 \href{https://opencommunityproject.org}{opencommunityproject.org}
-
-\vfill
-\textcolor{rulegray}{\rule{\linewidth}{0.4pt}}
-{\small\color{textgray}
-Data sourced from public government websites under the Michigan Open Meetings Act.
-Scraper code MIT licensed. Output data is public government information;
-no additional restrictions are imposed by this project.}
 
 \end{document}

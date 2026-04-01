@@ -8,7 +8,7 @@
 
 Your local government makes the decisions that shape your life — where a warehouse gets built, whether your neighborhood gets broadband, how your tax dollars are spent. Those decisions happen in public meetings. The records are legally required to be online. Almost no one reads them.
 
-Not because people don't care. Because tracking 43 different bodies across 43 different websites, each with its own format, URL pattern, and meeting schedule, is a full-time job.
+Not because people don't care. Because tracking 84+ different bodies across 84+ different websites, each with its own format, URL pattern, and meeting schedule, is a full-time job.
 
 In March 2026, three companies filed applications to build data centers in Cascade Township, Michigan. The township board voted on a 6-month construction moratorium. The applicants were named in the meeting packet — a 156-page PDF that received zero media coverage. OpenCommunity found it automatically, extracted the case numbers, applicant names, and vote record, and had a story brief ready within hours.
 
@@ -22,15 +22,15 @@ When Cascade Township posted the agenda for that meeting, OpenCommunity surfaced
 
 ## What it does
 
-OpenCommunity scrapes every meeting agenda, packet, and minutes document from 43 Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
+OpenCommunity scrapes every meeting agenda, packet, and minutes document from 84+ Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
 
 **Right now in the live dataset:**
 
 | Stat | Count |
 |---|---|
-| Government bodies actively scraped | 43 |
-| Total meeting records | 2,374 |
-| PDFs fully extracted (cases, votes, comments) | 801 |
+| Government bodies actively scraped | 84 |
+| Total meeting records | 2,374 (from live dataset) |
+| PDFs fully extracted (cases, votes, comments) | 801 (from live dataset) |
 | Upcoming meetings with published agendas | 8 |
 | Counties covered | Kent, Barry, Ottawa, Grand Traverse, Muskegon, and more |
 
@@ -71,7 +71,7 @@ The most effective civic posts go up 24-48 hours before a meeting — when resid
 ### 2. Search and analyze what happened
 
 ```bash
-# Interactive search across all 43 bodies
+# Interactive search across all 84+ bodies
 python -m tools.search --interactive --segment-dir output/mi
 
 # Weekly story briefing (terminal)
@@ -176,7 +176,7 @@ docker run --rm -v $(pwd)/output:/output opencommunity-scrapers:latest
 
 ## Platform coverage
 
-Any government body on these platforms can be added with a 6-line YAML entry — no code required:
+Any government body on these platforms can be added with a short YAML entry — no code required:
 
 | Platform | Used by |
 |---|---|
@@ -248,7 +248,7 @@ After PDF extraction, records gain an `extracted` field with structured content:
 |---|---|---|
 | [`docs/for-newcomers.md`](docs/for-newcomers.md) | Everyone | What OpenCommunity is, real story examples, why it matters |
 | [`docs/user-guide.md`](docs/user-guide.md) | All users | Complete guide to every tool: calendar, search, digest, alerts, reports, DuckDB |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contributors | How to add a new body (6-line YAML) or write a new scraper |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contributors | How to add a new body (YAML entry) or write a new scraper |
 | [`ROADMAP.md`](ROADMAP.md) | Contributors | Open issues, good first PRs, near-term priorities |
 
 Example outputs from the March 2026 dataset:
@@ -295,7 +295,7 @@ The platform scrapers already work for any U.S. state. Expansion beyond Michigan
 
 - **Upcoming meetings + virtual attendance links** — extract Zoom/Teams URLs from agenda documents for direct-to-calendar publishing
 - **Vote attribution** — connect extracted vote records to named officials across time
-- **Statewide Michigan expansion** — Ottawa County, Washtenaw, Oakland; platform scrapers are ready, adding bodies is YAML only
+- **Statewide Michigan expansion** — Ottawa County is already in registry (Board of Commissioners, 6 cities/townships, 5 school districts); next priorities are Washtenaw and Oakland counties
 - **Multi-state expansion** — Ohio, Indiana, Illinois registries using the same scraper stack
 
 Full detail: [ROADMAP.md](ROADMAP.md)

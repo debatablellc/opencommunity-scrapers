@@ -3,7 +3,13 @@
 **Website:** [opencommunityproject.org](https://opencommunityproject.org)
 **GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
 
-Current coverage: **67 registered bodies**, **~14,000 documents**, Kent County + Barry County (Michigan).
+Current coverage: **88 registered bodies**, **~14,000 documents**, Kent County + Barry County + Ottawa County (Michigan).
+
+**Scraper status as of 2026-03-31:**
+- ~80 bodies producing records (run-confirmed)
+- 4 bodies in registry with correct platform/URL but needing scraper implementation: `allegan-county-mi`, `ionia-county-mi`, `newaygo-county-mi`, `muskegon-city-mi` (all switched from dead CivicEngage URLs to their actual CMS platforms)
+- 4 bodies in registry with unverified URLs: `spring-lake-township-mi`, `jamestown-township-mi`, `hudsonville-mi`, `holland-charter-township-mi`
+- 4 statewide bodies never run: `detroit-public-schools-mi`, `ann-arbor-public-schools-mi`, `byron-area-schools-mi`, `saginaw-public-schools-mi`
 
 ---
 
@@ -11,18 +17,31 @@ Current coverage: **67 registered bodies**, **~14,000 documents**, Kent County +
 
 These are well-defined tasks with clear acceptance criteria. A PR would be merged immediately.
 
-### Fix Thrillshare folder traversal
+### Fix 4 bodies that need real scrapers (switched from dead CivicEngage URLs)
 
-**File:** `scrapers/platforms/thrillshare.py`
-**Status:** Scraper exists, returns 0 assets
-**Root cause:** The API `/api/v2/sites/{site_id}/folders` returns `items[]` — these are *folder* objects, not documents. Documents are fetched separately with `parent_id=<folder_id>`. The current scraper treats `items[]` as documents.
+These bodies were incorrectly registered as CivicEngage. Their registy entries are now corrected to `html_board` with the right URLs, but `html_board` needs link/PDF patterns to actually return records.
 
-**Fix needed:**
-1. In `_fetch_page`, iterate the `items[]` array to collect folder IDs
-2. For each folder, make a second request: `GET /api/v2/sites/{site_id}/documents?parent_id={folder_id}`
-3. Emit `MeetingAsset` from the documents response
+| Body | Slug | Correct URL | Platform |
+|---|---|---|---|
+| Allegan County | `allegan-county-mi` | `allegancounty.org/connect/calendar/board-calendar` | Custom CivicPlus CMS |
+| Ionia County | `ionia-county-mi` | `ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/` | WordPress |
+| Newaygo County | `newaygo-county-mi` | `newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/` | WordPress |
+| City of Muskegon | `muskegon-city-mi` | `muskegon-mi.gov/city-services/elected-officials/agenda-minutes/` | Custom doc library |
 
-**Affects:** Thornapple Kellogg School District (1 registered body, currently 0 assets)
+Each needs either an `html_board` config or a direct scraper. WordPress bodies (Ionia, Newaygo) follow the same pattern as other `html_board` scrapers in the codebase.
+
+---
+
+### Verify 4 new Ottawa County townships
+
+These bodies were added with `# TODO verify` on `platform_url`. Run `python3 run.py --slug <slug>` and confirm record counts.
+
+| Body | Slug | URL to verify |
+|---|---|---|
+| Spring Lake Township | `spring-lake-township-mi` | `springlaketownship.org/AgendaCenter` |
+| Jamestown Township | `jamestown-township-mi` | `jamestowntwp.org/AgendaCenter` |
+| Hudsonville | `hudsonville-mi` | `hudsonville.org/AgendaCenter` |
+| Holland Charter Township | `holland-charter-township-mi` | `hollandtwp.org/AgendaCenter` |
 
 ---
 
@@ -43,47 +62,13 @@ These townships are on CivicWeb (already supported) or CivicEngage and need only
 
 ---
 
-### Add BoardDocs PL school district scrapers
-
-Seven Kent County school districts use **BoardDocs PL** (Policy Library), which returns no meeting data via the API. Each publishes minutes on its own district website — each needs a custom direct scraper.
-
-| Body | org_slug | District website |
-|---|---|---|
-| Rockford Public Schools | `rockford-public-schools-mi` | `rockfordschools.org` |
-| Kenowa Hills Public Schools | `kenowa-hills-public-schools-mi` | `kenowahills.org` |
-| Caledonia Community Schools | `caledonia-community-schools-mi` | `calschools.org` |
-| Godwin Heights Public Schools | `godwin-heights-public-schools-mi` | `godwinschools.org` |
-| Godfrey-Lee Public Schools | `godfrey-lee-public-schools-mi` | `godfreylee.org` |
-| Lowell Area Schools | `lowell-area-schools-mi` | `lowellschools.com` |
-| Sparta Area Schools | `sparta-area-schools-mi` | `spartaschools.org` |
-
-Each district publishes agendas and minutes on its own website in an unstandardized format. Write a direct scraper targeting that site and register it per [CONTRIBUTING.md](CONTRIBUTING.md) Path B.
-
-See `scrapers/direct/east_grand_rapids_public_schools.py` as a template for school district scrapers.
-
----
-
-### Walker city (CivicEngage SPA)
-
-**org_slug:** `walker-city-mi`
-**Status:** `platform: unsupported`
-**Reason:** Walker uses the JavaScript-rendered SPA variant of CivicEngage, not the server-rendered `/AgendaCenter` that the existing scraper handles.
-
-**Fix options:**
-1. Drive the SPA with Playwright/Selenium and extract document links
-2. Find a non-JS API endpoint the SPA calls and hit it directly (inspect XHR traffic)
-
-This is a medium-difficulty task. Option 2 is preferred — check the Network tab for API calls when the page loads.
-
----
-
 ### Grandville Public Schools (Edlio CMS)
 
 **org_slug:** `grandville-public-schools-mi`
 **Status:** `platform: unsupported`
 **Platform:** Edlio CMS (`grandvilleps.net`)
 
-No Edlio scraper exists. If the minutes page uses static links, a simple direct scraper works. If it requires JS rendering, same approach as Walker above.
+No Edlio scraper exists. If the minutes page uses static links, a simple direct scraper works. If it requires JS rendering, same approach as inspecting XHR traffic for a non-JS API endpoint.
 
 ---
 
@@ -91,10 +76,9 @@ No Edlio scraper exists. If the minutes page uses static links, a simple direct 
 
 ### Statewide Michigan expansion
 
-Current coverage is two counties (Kent + Barry). The platform scrapers already work for any Michigan municipality — adding bodies is YAML only for supported platforms.
+Ottawa County is already in the registry: Board of Commissioners (direct scraper), 6 cities/townships (html_board/civicweb/civicengage), and 5 school districts (BoardDocs LT). Next priorities:
 
-Priority order for next counties:
-1. **Ottawa County** — Grand Haven, Holland, Zeeland — many use CivicEngage or CivicClerk
+1. **Ottawa County expansion** — ~30 more municipalities remain. Highest priority: Spring Lake Township, Georgetown Township, Jamestown Township (likely CivicEngage or html_board)
 2. **Washtenaw County** — Ann Arbor region, active civic infrastructure
 3. **Oakland County** — suburban Detroit, high volume
 
@@ -105,9 +89,9 @@ Use `CONTRIBUTING.md` Path A. The limiting factor is identifying which platform 
 ### GitHub Actions: connect webhook push
 
 **File:** `.github/workflows/scrape.yml`
-**Status:** Workflow runs but webhook push is commented out
+**Status:** Workflow runs but webhook push step needs `DEBATABLE_WEBHOOK_URL` secret configured
 
-The final step (`curl -X POST $DEBATABLE_WEBHOOK_URL`) is disabled pending secret configuration. Once `DEBATABLE_WEBHOOK_URL` is set in the repository secrets, uncomment the step to enable downstream notification on each scrape run.
+The final notify step is live in the workflow. Once `DEBATABLE_WEBHOOK_URL` is set in the repository secrets, the downstream webhook fires automatically on each scrape run.
 
 ---
 
@@ -118,6 +102,12 @@ The final step (`curl -X POST $DEBATABLE_WEBHOOK_URL`) is disabled pending secre
 When a scraper that previously returned >0 assets starts returning 0, it should alert. This catches government sites that move their documents without notice.
 
 Wire `tools/alert.py` into the GitHub Actions workflow or into `run.py` as a post-run check.
+
+---
+
+### Zeeland Charter Township body map
+
+Documents-on-Demand subdomain confirmed working, but filename prefixes for Planning Commission and ZBA are unknown. Run `python3 run.py --slug zeeland-charter-township-mi` and check `body_name` output to confirm coverage.
 
 ---
 
@@ -140,17 +130,26 @@ The platform scrapers (CivicEngage, CivicClerk, CivicWeb, BoardDocs, BoardBook, 
 
 The normalized `MeetingAsset` schema and tagger are already state-agnostic.
 
+### Grand Rapids city (PrimeGov with auth)
+
+Grand Rapids is in the registry but returns 0 records. PrimeGov's API version used by grandrapidscity.gov requires investigation — check the PrimeGov API endpoint and whether auth/JS is truly required or if a direct document endpoint exists (see the Grand Rapids entry in Fixed below for the compiled document pattern).
+
 ---
 
 ## Fixed (March 2026)
 
-These were previously listed as inaccessible but direct PDF endpoints were found:
-
-| Body | Fix |
+| Item | Resolution |
 |---|---|
-| Grand Rapids (PrimeGov) | `/Public/CompiledDocument?meetingTemplateId=ID&compileOutputType=1` — no auth, redirects to Azure blob storage |
-| Kent County (OnBase) | `/DownloadFileBytes/` endpoint — the portal JS redirects from `/DownloadFile/` to this; skip the redirect and hit it directly |
-| Wyoming (DNN) | `AttachmentDownload` URLs return real PDFs; the extractor URL filter just needed to accept them |
+| **Thrillshare folder traversal** | Fixed in `scrapers/platforms/thrillshare.py` — scraper now fetches folder IDs from `/api/v2/sites/{site_id}/folders` then retrieves documents per folder with `parent_id=<folder_id>`. Affects Thornapple Kellogg and other Thrillshare bodies. |
+| **BoardDocs PL school district scrapers** | All 7 formerly-dead Kent County BoardDocs PL schools (Rockford, Kenowa Hills, Caledonia, Godwin Heights, Godfrey-Lee, Lowell Area, Sparta Area) now have direct or Foxbright scrapers. |
+| **Walker city (CivicEngage SPA)** | Walker city is active on CivicWeb — registered under `walker-city-mi` with `platform: civicweb`. |
+| **Grand Rapids (PrimeGov)** | `/Public/CompiledDocument?meetingTemplateId=ID&compileOutputType=1` — no auth, redirects to Azure blob storage |
+| **Kent County (OnBase)** | `/DownloadFileBytes/` endpoint — the portal JS redirects from `/DownloadFile/` to this; skip the redirect and hit it directly |
+| **Wyoming (DNN)** | `AttachmentDownload` URLs return real PDFs; the extractor URL filter just needed to accept them |
+| **5 dead/wrong registry URLs** | `zeeland-mi` domain updated to `cityofzeeland.com`; `allegan-county-mi`, `ionia-county-mi`, `newaygo-county-mi`, `muskegon-city-mi` switched from incorrect CivicEngage URLs to correct platforms (`html_board`) and new domains. |
+| **`level` field in MeetingAsset** | Added `level` to `normalize/schema.py` and `run.py` — records are now self-describing; no longer rely solely on directory path for level inference. |
+| **Virtual meeting URL extraction** | `extract/pdf_extract.py` now extracts Zoom/Teams/WebEx/Meet join URLs from PDF text into `virtual_url` field. Propagated through DuckDB/Parquet export and all four `report_calendar.py` output formats (text, social, HTML, iCal). |
+| **Officials data** | `officials/mi/` now has 8 verified bodies: kent-county, barry-county, hastings-city, hastings-township, cascade-township, ada-township, wyoming, kentwood. |
 
 ---
 
@@ -158,6 +157,5 @@ These were previously listed as inaccessible but direct PDF endpoints were found
 
 | Body | Reason |
 |---|---|
-| Walker city | CivicEngage JS SPA — standard scraper won't work |
-| Any BoardDocs PL site | Returns `[]` from meeting list API — no data available via the shared API |
+| Any BoardDocs PL site without a companion website | Returns `[]` from meeting list API — no data available via the shared API; requires a direct scraper targeting the district's own website |
 | Sites behind login walls | Out of scope — public records only |

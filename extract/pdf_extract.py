@@ -13,6 +13,7 @@ From ALL document types:
   - dollar_amounts    : Financial figures with surrounding context
   - named_orgs        : Company/organization names via pattern matching
   - derived_tags      : Topic tags detected in full text (ai, broadband, data-center…)
+  - virtual_url       : Zoom/Teams/WebEx/Meet join URL if found in document text
   - summary           : 1–3 sentence structured meeting summary for debatable-pl
 
 From MINUTES documents (asset_type = "minutes"):
@@ -125,6 +126,20 @@ def _fetch_pdf_bytes(url: str, timeout: int = 30) -> Optional[bytes]:
 # Content extraction patterns
 # ---------------------------------------------------------------------------
 
+# Virtual meeting URL patterns — Zoom, Teams, WebEx, Google Meet, YouTube Live
+_VIRTUAL_URL_PATTERN = re.compile(
+    r"https?://"
+    r"(?:"
+    r"[\w-]+\.zoom\.us/[jw]/\d[\w?=&%-]*"           # Zoom meeting/webinar
+    r"|teams\.microsoft\.com/l/meetup-join/[^\s]+"   # MS Teams
+    r"|[\w-]+\.webex\.com/[^\s]+"                    # Cisco WebEx
+    r"|meet\.google\.com/[a-z]{3}-[a-z]{4}-[a-z]{3}"# Google Meet
+    r"|youtube\.com/live/[^\s]+"                     # YouTube Live
+    r"|youtu\.be/[^\s]+"                             # YouTube short link
+    r")",
+    re.IGNORECASE,
+)
+
 # Street suffix pattern used in public-comment extraction
 _STREET_SUFFIX = r"(?:St|Ave|Rd|Blvd|Dr|Ln|Ct|Way|Pl|Cir|Trail|Ter|Loop)"
 
@@ -166,6 +181,17 @@ _CASE_PATTERN = re.compile(
 # ---------------------------------------------------------------------------
 # Core extraction functions
 # ---------------------------------------------------------------------------
+
+def extract_virtual_url(text: str) -> Optional[str]:
+    """Extract the first virtual meeting join URL found in document text.
+
+    Searches for Zoom, Microsoft Teams, WebEx, Google Meet, and YouTube Live
+    URLs. Returns the first match, or None if no virtual meeting link is found.
+    This is the URL a resident would click to attend the meeting remotely.
+    """
+    m = _VIRTUAL_URL_PATTERN.search(text)
+    return m.group(0).rstrip(".,;)>\"'") if m else None
+
 
 def extract_public_comments(text: str) -> list[dict]:
     """Extract named public commenters with addresses from minutes text.
@@ -489,6 +515,7 @@ def extract_from_pdf(
     result["key_phrases"]    = extract_key_phrases(full_text)
     result["dollar_amounts"] = extract_dollar_amounts(full_text)
     result["derived_tags"]   = sorted(_tags_from_full_text(full_text))
+    result["virtual_url"]    = extract_virtual_url(full_text)  # Zoom/Teams join link
 
     # Named orgs: raw list + known-actor enrichment
     raw_orgs = extract_named_orgs(full_text)

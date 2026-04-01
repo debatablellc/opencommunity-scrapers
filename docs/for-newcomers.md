@@ -81,7 +81,7 @@ The goal is simple: give people enough notice to actually attend. Most public me
 You want to know what your township board is voting on before it happens. You want to know if your school board is actually posting its meeting minutes. You want to search for anything that mentions your neighborhood, your street, or a company you've heard about.
 
 ### Journalists and local reporters
-You want to cover 43 jurisdictions without 43 tabs open. You want story leads that come to you, already sourced, with the primary document linked. You want to run a search for "tax abatement" across all of Kent County at once and see every result from the last two years.
+You want to cover 84 jurisdictions without 84 tabs open. You want story leads that come to you, already sourced, with the primary document linked. You want to run a search for "tax abatement" across all of Kent County at once and see every result from the last two years.
 
 ### Civic technologists and developers
 The full pipeline is open source (MIT license). The platform scrapers work for any state. The data exports to DuckDB or Parquet. Adding a new community is 6 lines of YAML if they're on a supported platform. See [CONTRIBUTING.md](../CONTRIBUTING.md).
@@ -93,17 +93,17 @@ Local civic data at this granularity — structured, normalized, linked to prima
 
 ## What's in the dataset right now
 
-**43 government bodies** across Michigan, including:
+**84 government bodies** across Michigan, including:
 
 - Kent County Board of Commissioners and its committees
-- 8 cities: Grand Rapids, Kentwood, Wyoming, Grandville, Rockford, Lowell, East Grand Rapids, Hastings
-- 15 townships: Cascade, Ada, Alpine, Byron, Caledonia, Gaines, Grattan, Algoma, Cannon, and more
-- 12 school districts: Forest Hills, Byron Center, Cedar Springs, Grand Rapids Public Schools, and others
-- 12 counties statewide: Barry, Ottawa, Grand Traverse, Muskegon, Monroe, Montcalm, Berrien, and more
+- Cities: Grand Rapids, Kentwood, Wyoming, Grandville, Rockford, Lowell, East Grand Rapids, Hastings, and more
+- Townships: Cascade, Ada, Alpine, Byron, Caledonia, Gaines, Grattan, Algoma, Cannon, and more
+- School districts: Forest Hills, Byron Center, Cedar Springs, Grand Rapids Public Schools, and 20+ others
+- Ottawa County, Barry County, and statewide bodies
 
-**2,374 meeting records** — agendas, packets, and minutes going back several years.
+**14,000+ meeting records** — agendas, packets, and minutes going back several years.
 
-**801 PDFs fully extracted** — case numbers, applicants, dollar amounts, vote records, public comment text.
+**800+ PDFs fully extracted** — case numbers, applicants, dollar amounts, vote records, public comment text.
 
 ---
 
