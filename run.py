@@ -91,6 +91,10 @@ DIRECT_SCRAPERS = {
     "wyoming":             ("scrapers.direct.wyoming",             "WyomingScraper"),
     "kent_county_road_commission": ("scrapers.direct.kent_county_road_commission", "KentCountyRoadCommissionScraper"),
     "ottawa_county":               ("scrapers.direct.ottawa_county",               "OttawaCountyScraper"),
+    "allegan_county":              ("scrapers.direct.allegan_county",              "AlleganCountyScraper"),
+    "ionia_county":                ("scrapers.direct.ionia_county",                "IonaCountyScraper"),
+    "muskegon_city":               ("scrapers.direct.muskegon_city",               "MuskegonCityScraper"),
+    "newaygo_county":              ("scrapers.direct.newaygo_county",              "NewaygoCountyScraper"),
 }
 
 

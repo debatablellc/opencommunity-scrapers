@@ -1,6 +1,8 @@
 # Contributing to OpenCommunity Scrapers
 
-OpenCommunity tracks 70+ Michigan government bodies — county commissions, city councils, townships, school boards — and makes their meeting records searchable for civic accountability journalism. Every new entry makes the dataset more complete and helps voters stay informed heading into the 2026 midterm elections.
+OpenCommunity tracks 88+ Michigan government bodies — county commissions, city councils, townships, school boards — and makes their meeting records searchable for civic accountability journalism. Every new entry makes the dataset more complete and helps voters stay informed heading into the 2026 midterm elections.
+
+**The platform scrapers are state-agnostic.** `registry/ohio.yaml` is already in the repo. Adding Indiana, Illinois, or any other state requires only a new YAML file — all the scraper code reuses verbatim. See [Path C: Adding a new state](#path-c-adding-a-new-state) below.
 
 You don't need to be an experienced developer to contribute. The most common contribution is a short YAML entry that takes about 10 minutes.
 
@@ -25,7 +27,8 @@ You don't need to be an experienced developer to contribute. The most common con
 6. [Writing a new platform scraper (advanced)](#6-writing-a-new-platform-scraper-advanced)
 7. [Code style and quality](#7-code-style-and-quality)
 8. [PR checklist](#8-pr-checklist)
-9. [Getting help](#9-getting-help)
+9. [Path C: Adding a new state](#path-c-adding-a-new-state)
+10. [Getting help](#9-getting-help)
 
 ---
 
@@ -204,7 +207,7 @@ Before submitting, confirm:
 
 **`org_slug`**
 - Lowercase kebab-case only — no underscores, no uppercase letters.
-- Always end with `-mi`, e.g. `cascade-township-mi`, `kent-county-mi`.
+- Always end with the two-letter state abbreviation: `-mi` for Michigan, `-oh` for Ohio, `-in` for Indiana, etc.
 - Must be unique across the entire registry — check existing entries before choosing one.
 - For school districts: `rockford-public-schools-mi`.
 - For road commissions: `kent-county-road-commission-mi`.
@@ -451,6 +454,52 @@ Copy and paste this into your pull request description:
 - [ ] HTTP errors are caught, logged with `log.warning`, and return `[]`
 - [ ] No `print()` statements — uses `logging` throughout
 - [ ] Uses `httpx` for HTTP and `BeautifulSoup` for HTML parsing
+```
+
+---
+
+## Path C: Adding a new state
+
+The platform scrapers are completely state-agnostic. All of the Michigan-specific knowledge
+lives in `registry/michigan.yaml`. Adding Ohio, Indiana, or Illinois requires three steps:
+
+### Step 1 — Create a state registry
+
+Copy the structure from `registry/michigan.yaml` or `registry/ohio.yaml`. Each entry needs a
+`state: oh` (or `in`, `il`, etc.) field so that `MeetingAsset` records are tagged correctly:
+
+```yaml
+- name: "Dublin City Council"
+  org_slug: "dublin-oh"
+  place: "Dublin"
+  state: oh                        # ← required for non-Michigan states
+  level: city
+  platform: civicengage
+  platform_url: "https://dublinohiousa.gov/AgendaCenter"  # TODO verify
+  priority: 1
+```
+
+Slug format: `{city-name}-{state-abbrev}` — e.g. `dublin-oh`, `fort-wayne-in`.
+
+### Step 2 — Run against the new registry
+
+```bash
+python3 run.py --registry registry/ohio.yaml --segment-dir output/oh --start 2025-01-01
+# Or with make:
+make scrape-oh
+```
+
+No changes to `run.py` or any scraper are required.
+
+### Step 3 — Verify and fix URLs
+
+Every entry added without verification should be annotated `# TODO verify`. After running,
+check which entries returned 0 records and investigate:
+
+```bash
+# Run a single body and check record count
+python3 run.py --registry registry/ohio.yaml --slug dublin-oh --segment-dir output/oh
+cat output/oh/city/dublin-oh/meetings.json | python3 -m json.tool | head -20
 ```
 
 ---

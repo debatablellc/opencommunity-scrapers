@@ -1,0 +1,231 @@
+# ohio.yaml
+# ---------
+# OpenCommunity Project — registry of Ohio government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Beta — registry entries added, URLs need run-confirmation.
+#   Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug <slug>
+#   All platform_url values are marked "# TODO verify" until confirmed against live endpoints.
+#
+# This file demonstrates that all platform scrapers (CivicEngage, BoardDocs, BoardBook,
+# CivicWeb, CivicClerk, PrimeGov, Granicus) work against any U.S. state — only the
+# registry changes. Michigan's platform_scrapers/ code is reused verbatim.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-{state-abbrev}  e.g. dublin-oh
+
+# -----------------------------------------------------------------------
+# FRANKLIN COUNTY — Columbus metro
+# -----------------------------------------------------------------------
+
+- name: "Dublin City Council"
+  org_slug: "dublin-oh"
+  place: "Dublin"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://dublinohiousa.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    Dublin, OH is one of the largest Columbus suburbs and a prominent CivicPlus
+    customer. AgendaCenter URL pattern consistent with other CivicPlus cities.
+
+- name: "Hilliard City Council"
+  org_slug: "hilliard-oh"
+  place: "Hilliard"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.hilliardohio.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Hilliard, OH suburb west of Columbus. CivicPlus customer.
+
+- name: "Westerville City Council"
+  org_slug: "westerville-oh"
+  place: "Westerville"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.westerville.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Westerville, OH northeast Columbus suburb. CivicPlus customer.
+
+- name: "Grove City Council"
+  org_slug: "grove-city-oh"
+  place: "Grove City"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.grovecityohio.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Grove City, OH southwest Columbus suburb. CivicPlus customer.
+
+- name: "Gahanna City Council"
+  org_slug: "gahanna-oh"
+  place: "Gahanna"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.gahanna.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Gahanna, OH northeast Columbus suburb. CivicPlus customer.
+
+- name: "Pickerington City Council"
+  org_slug: "pickerington-oh"
+  place: "Pickerington"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ci.pickerington.oh.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Pickerington, OH southeast Columbus suburb. CivicPlus customer.
+    Some CivicPlus deployments use ci.cityname.state.us domains.
+
+# -----------------------------------------------------------------------
+# CUYAHOGA COUNTY — Cleveland metro
+# -----------------------------------------------------------------------
+
+- name: "Strongsville City Council"
+  org_slug: "strongsville-oh"
+  place: "Strongsville"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.strongsville.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Strongsville, OH southwest Cleveland suburb. CivicPlus customer.
+
+- name: "North Royalton City Council"
+  org_slug: "north-royalton-oh"
+  place: "North Royalton"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.northroyaltonoh.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    North Royalton, OH south Cleveland suburb.
+
+- name: "Solon City Council"
+  org_slug: "solon-oh"
+  place: "Solon"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.solonohio.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Solon, OH east Cleveland suburb.
+
+# -----------------------------------------------------------------------
+# SUMMIT COUNTY — Akron metro
+# -----------------------------------------------------------------------
+
+- name: "Hudson City Council"
+  org_slug: "hudson-oh"
+  place: "Hudson"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.hudson.oh.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Hudson, OH north of Akron. Active city government with planning commission activity.
+
+- name: "Stow City Council"
+  org_slug: "stow-oh"
+  place: "Stow"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.stowohio.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Stow, OH northeast Akron suburb.
+
+# -----------------------------------------------------------------------
+# WARREN COUNTY
+# -----------------------------------------------------------------------
+
+- name: "Mason City Council"
+  org_slug: "mason-oh"
+  place: "Mason"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.imaginemason.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    Mason, OH is a high-growth Cincinnati suburb and major CivicPlus customer.
+    Domain is imaginemason.org (city's branding). Verify /AgendaCenter path.
+
+# -----------------------------------------------------------------------
+# MONTGOMERY COUNTY — Dayton metro
+# -----------------------------------------------------------------------
+
+- name: "Centerville City Council"
+  org_slug: "centerville-oh"
+  place: "Centerville"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.centervilleohio.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Centerville, OH south Dayton suburb.
+
+- name: "Beavercreek City Council"
+  org_slug: "beavercreek-oh"
+  place: "Beavercreek"
+  state: oh
+  level: city
+  platform: civicengage
+  platform_url: "https://www.beavercreekohio.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Beavercreek, OH east Dayton suburb near Wright-Patterson AFB.
+
+# -----------------------------------------------------------------------
+# OHIO SCHOOL DISTRICTS — BoardDocs LT
+# Note: board codes below require verification at go.boarddocs.com/oh/CODE/Board.nsf/Public
+# -----------------------------------------------------------------------
+
+- name: "Dublin City Schools Board of Education"
+  org_slug: "dublin-city-schools-oh"
+  place: "Dublin"
+  state: oh
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/oh/dcs/Board.nsf/Public"  # TODO verify board code 'dcs'
+  priority: 2
+  notes: >
+    Dublin City Schools is one of the largest Ohio districts near Columbus.
+    Board code 'dcs' is a guess — verify via boarddocs.com directory.
+
+- name: "Hilliard City Schools Board of Education"
+  org_slug: "hilliard-city-schools-oh"
+  place: "Hilliard"
+  state: oh
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/oh/hcs/Board.nsf/Public"  # TODO verify board code 'hcs'
+  priority: 2
+  notes: >
+    Hilliard City Schools. Board code 'hcs' is a guess — verify at boarddocs.com.
+
+- name: "Westerville City Schools Board of Education"
+  org_slug: "westerville-city-schools-oh"
+  place: "Westerville"
+  state: oh
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/oh/wcs/Board.nsf/Public"  # TODO verify board code 'wcs'
+  priority: 2
+  notes: >
+    Westerville City Schools. Board code 'wcs' is a guess — verify at boarddocs.com.

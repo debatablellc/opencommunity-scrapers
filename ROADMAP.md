@@ -5,10 +5,19 @@
 
 Current coverage: **88 registered bodies**, **~14,000 documents**, Kent County + Barry County + Ottawa County (Michigan).
 
-**Scraper status as of 2026-03-31:**
-- ~80 bodies producing records (run-confirmed)
-- 4 bodies in registry with correct platform/URL but needing scraper implementation: `allegan-county-mi`, `ionia-county-mi`, `newaygo-county-mi`, `muskegon-city-mi` (all switched from dead CivicEngage URLs to their actual CMS platforms)
-- 4 bodies in registry with unverified URLs: `spring-lake-township-mi`, `jamestown-township-mi`, `hudsonville-mi`, `holland-charter-township-mi`
+**Scraper status as of 2026-04-01:**
+- **110 registered bodies** (up from 88) — 22 new bodies added
+- ~80 bodies confirmed producing records (run-confirmed through 2026-03-31)
+- 4 formerly-broken html_board bodies now have direct scrapers: `allegan-county-mi` (CivicPlus calendar), `ionia-county-mi` (WordPress), `newaygo-county-mi` (WordPress), `muskegon-city-mi` (custom doc library) — **need first live run to confirm record counts**
+- `ionia-mi` URL fixed (was lowercase `agendacenter`, now `AgendaCenter`) — **needs re-run**
+- New bodies added (all need first live run/verification):
+  - Kent County: solon-township-mi, courtland-township-mi, vergennes-township-mi, oakfield-township-mi, sparta-township-mi, paris-township-mi, spencer-township-mi
+  - Ottawa County: coopersville-mi, robinson-township-mi, grand-haven-area-public-schools-mi, hudsonville-public-schools-mi, jenison-public-schools-mi, coopersville-area-public-schools-mi, spring-lake-public-schools-mi
+  - Allegan County: allegan-area-schools-mi, otsego-public-schools-mi, wayland-union-schools-mi
+  - Muskegon County: norton-shores-mi, fruitport-township-mi
+  - Barry County: thornapple-township-mi, gun-plain-township-mi
+  - Ionia County: ionia-public-schools-mi
+- 4 Ottawa County bodies with unverified URLs (from previous session): `spring-lake-township-mi`, `jamestown-township-mi`, `hudsonville-mi`, `holland-charter-township-mi`
 - 4 statewide bodies never run: `detroit-public-schools-mi`, `ann-arbor-public-schools-mi`, `byron-area-schools-mi`, `saginaw-public-schools-mi`
 
 ---
@@ -17,22 +26,15 @@ Current coverage: **88 registered bodies**, **~14,000 documents**, Kent County +
 
 These are well-defined tasks with clear acceptance criteria. A PR would be merged immediately.
 
-### Fix 4 bodies that need real scrapers (switched from dead CivicEngage URLs)
+### ✅ Fix 4 bodies that needed real scrapers — DONE (2026-04-01)
 
-These bodies were incorrectly registered as CivicEngage. Their registy entries are now corrected to `html_board` with the right URLs, but `html_board` needs link/PDF patterns to actually return records.
+Direct scrapers written for all 4: `allegan_county.py`, `ionia_county.py`,
+`newaygo_county.py`, `muskegon_city.py`. Registry updated. **Need first live run
+to confirm record counts.** Run `python run.py --slug allegan-county-mi` etc.
 
-| Body | Slug | Correct URL | Platform |
-|---|---|---|---|
-| Allegan County | `allegan-county-mi` | `allegancounty.org/connect/calendar/board-calendar` | Custom CivicPlus CMS |
-| Ionia County | `ionia-county-mi` | `ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/` | WordPress |
-| Newaygo County | `newaygo-county-mi` | `newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/` | WordPress |
-| City of Muskegon | `muskegon-city-mi` | `muskegon-mi.gov/city-services/elected-officials/agenda-minutes/` | Custom doc library |
+### Verify new bodies (22 added 2026-04-01)
 
-Each needs either an `html_board` config or a direct scraper. WordPress bodies (Ionia, Newaygo) follow the same pattern as other `html_board` scrapers in the codebase.
-
----
-
-### Verify 4 new Ottawa County townships
+### Verify 4 new Ottawa County townships (added 2026-03)
 
 These bodies were added with `# TODO verify` on `platform_url`. Run `python3 run.py --slug <slug>` and confirm record counts.
 

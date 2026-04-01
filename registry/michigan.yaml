@@ -836,7 +836,7 @@
   place: "Ionia"
   level: city
   platform: civicengage
-  platform_url: "https://cityofionia.org/agendacenter"
+  platform_url: "https://cityofionia.org/AgendaCenter"
   priority: 3
   notes: >
     CivicEngage server-side AgendaCenter. Ionia County seat. Central
@@ -1115,13 +1115,15 @@
   org_slug: "allegan-county-mi"
   place: "Allegan County"
   level: county
-  platform: html_board
+  platform: direct
+  scraper: allegan_county
   platform_url: "https://www.allegancounty.org/connect/calendar/board-calendar"
   priority: 2
   notes: >
-    Custom CivicPlus CMS (NOT CivicEngage — /AgendaCenter returns 403). Board calendar at
-    /connect/calendar/board-calendar. SW Michigan county between Ottawa and Van Buren counties.
-    Significant agricultural land, Saugatuck tourism corridor, and wind energy development.
+    Custom CivicPlus Community Portal (NOT CivicEngage — /AgendaCenter returns 403).
+    Direct scraper fetches board calendar page, follows CivicPlus event detail links,
+    and collects PDF attachments. SW Michigan county between Ottawa and Van Buren.
+    Significant agricultural land, Saugatuck tourism corridor, wind energy development.
 
 # -----------------------------------------------------------------------
 # IONIA COUNTY — county government
@@ -1131,13 +1133,15 @@
   org_slug: "ionia-county-mi"
   place: "Ionia County"
   level: county
-  platform: html_board
+  platform: direct
+  scraper: ionia_county
   platform_url: "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/"
   priority: 3
   notes: >
     WordPress site with direct PDF uploads (NOT CivicEngage — /AgendaCenter returns 404).
-    Correct domain is ioniacounty.org (no www). Central Michigan county east of Kent County.
-    Rural agricultural community with growing data center and energy corridor interest along US-96.
+    Correct domain is ioniacounty.org (no www). Direct scraper fetches page and follows
+    any sub-pages that have board/minute/agenda keywords. Central Michigan county east of
+    Kent County. Rural agricultural community; growing data center and energy corridor along US-96.
 
 # -----------------------------------------------------------------------
 # NEWAYGO COUNTY — county government
@@ -1147,13 +1151,15 @@
   org_slug: "newaygo-county-mi"
   place: "Newaygo County"
   level: county
-  platform: html_board
+  platform: direct
+  scraper: newaygo_county
   platform_url: "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/"
   priority: 3
   notes: >
     WordPress site with direct PDF uploads (NOT CivicEngage — newaygocounty.net DNS dead).
-    New domain is newaygocountymi.gov. NW Michigan county north of Kent.
-    Rural recreation economy (Muskegon River corridor, Hardy Dam Pond).
+    New domain is newaygocountymi.gov. Note: URL slug "board_of_commissione" (missing final r)
+    is the actual path. Direct scraper handles WordPress PDF listing + sub-page following.
+    NW Michigan county north of Kent. Rural recreation economy (Muskegon River, Hardy Dam).
 
 # -----------------------------------------------------------------------
 # MUSKEGON COUNTY — additional bodies
@@ -1163,11 +1169,288 @@
   org_slug: "muskegon-city-mi"
   place: "Muskegon"
   level: city
-  platform: html_board
+  platform: direct
+  scraper: muskegon_city
   platform_url: "https://muskegon-mi.gov/city-services/elected-officials/agenda-minutes/"
   priority: 2
   notes: >
     Custom CMS document library (NOT CivicEngage — shorelinecity.com is dead/old branding).
     New domain is muskegon-mi.gov. Agenda listing at /city-services/elected-officials/agenda-minutes/;
-    individual docs at /documents/view/{category}/{id}/. Major waterfront redevelopment, Lakeshore
-    industrial park. Bodies include City Commission, Planning Commission, DDA. # TODO write direct scraper
+    individual docs at /documents/view/{category}/{id}/. Direct scraper collects both direct PDF
+    links and follows /documents/view/ pages to find download links. Major waterfront redevelopment, Lakeshore
+    industrial park. Bodies include City Commission, Planning Commission, DDA.
+
+# -----------------------------------------------------------------------
+# KENT COUNTY — additional townships
+# (Missing from initial coverage; added 2026-04-01)
+# -----------------------------------------------------------------------
+
+- name: "Solon Township Board of Trustees"
+  org_slug: "solon-township-mi"
+  place: "Solon Township"
+  level: township
+  platform: civicweb
+  platform_url: "https://solon.civicweb.net/Portal/"  # TODO verify subdomain
+  priority: 3
+  notes: >
+    CivicWeb/iCompass portal — subdomain unverified, may be solon.civicweb.net
+    or solontownship.civicweb.net. Northern Kent County township bordering
+    Newaygo County. Run and check record count to confirm.
+
+- name: "Courtland Charter Township Board of Trustees"
+  org_slug: "courtland-township-mi"
+  place: "Courtland Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://courtlandtownship.org/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage AgendaCenter — URL unverified. East-central Kent County township
+    bordering Montcalm County. Verify at courtlandtownship.org.
+
+- name: "Vergennes Charter Township Board of Trustees"
+  org_slug: "vergennes-township-mi"
+  place: "Vergennes Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.vergennestownship.org/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage AgendaCenter — URL unverified. East Kent County township near
+    Lowell, bordering Ionia County. Verify at vergennestownship.org.
+
+- name: "Oakfield Charter Township Board of Trustees"
+  org_slug: "oakfield-township-mi"
+  place: "Oakfield Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.oakfieldtwp.org/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage AgendaCenter — URL unverified. North Kent County township
+    adjacent to Plainfield and Sparta. Verify at oakfieldtwp.org.
+
+- name: "Sparta Township Board of Trustees"
+  org_slug: "sparta-township-mi"
+  place: "Sparta Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.spartatownshipmi.org/government/meetings"  # TODO verify
+  priority: 3
+  notes: >
+    HTML board — URL unverified. North Kent County agricultural township
+    surrounding the City of Sparta. Verify at spartatownshipmi.org.
+
+- name: "Paris Charter Township Board of Trustees"
+  org_slug: "paris-township-mi"
+  place: "Paris Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.paristownshipmi.gov/meetings"  # TODO verify
+  priority: 3
+  notes: >
+    HTML board — URL unverified. West Kent County township bordering Muskegon
+    County. Verify at paristownshipmi.gov. Active agriculture + industrial zoning.
+
+- name: "Spencer Charter Township Board of Trustees"
+  org_slug: "spencer-township-mi"
+  place: "Spencer Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.spencertownshipmi.org/minutes"  # TODO verify
+  priority: 3
+  notes: >
+    HTML board — URL unverified. Small rural township in southeast Kent County
+    bordering Barry County. Verify at spencertownshipmi.org.
+
+# -----------------------------------------------------------------------
+# OTTAWA COUNTY — additional cities, townships, and school districts
+# -----------------------------------------------------------------------
+
+- name: "City of Coopersville City Council"
+  org_slug: "coopersville-mi"
+  place: "Coopersville"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.coopersville.org/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage AgendaCenter — URL unverified. Small Ottawa County city on the
+    US-96 corridor. Verify at coopersville.org. Active agricultural + light
+    industrial community.
+
+- name: "Robinson Charter Township Board of Trustees"
+  org_slug: "robinson-township-mi"
+  place: "Robinson Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.robinsontwpmi.gov/agendas"  # TODO verify
+  priority: 3
+  notes: >
+    HTML board — URL unverified. Ottawa County township between Grand Haven and
+    Coopersville. Verify at robinsontwpmi.gov.
+
+- name: "Grand Haven Area Public Schools Board of Education"
+  org_slug: "grand-haven-area-public-schools-mi"
+  place: "Grand Haven"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/ghaps/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'ghaps' is a common abbreviation for Grand Haven Area
+    Public Schools. Verify at go.boarddocs.com. Ottawa County lakeshore district
+    (~5,500 students). Active facilities and budget decisions.
+
+- name: "Hudsonville Public Schools Board of Education"
+  org_slug: "hudsonville-public-schools-mi"
+  place: "Hudsonville"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/hud/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'hud' is a guess. Verify at go.boarddocs.com. Fast-growing
+    Ottawa County district (~6,000 students). Active housing development, millage.
+
+- name: "Jenison Public Schools Board of Education"
+  org_slug: "jenison-public-schools-mi"
+  place: "Jenison"
+  level: school
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/1234"  # TODO verify org id
+  priority: 2
+  notes: >
+    BoardBook — org ID 1234 is a placeholder. Verify the correct organization ID at
+    meetings.boardbook.org. Georgetown Township / Jenison area Ottawa County district.
+    ~5,500 students. Active development corridor, rapid population growth.
+
+- name: "Coopersville Area Public Schools Board of Education"
+  org_slug: "coopersville-area-public-schools-mi"
+  place: "Coopersville"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/coop/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'coop' is a guess. Verify at go.boarddocs.com.
+    Small Ottawa County rural district in the Coopersville corridor.
+
+- name: "Spring Lake Public Schools Board of Education"
+  org_slug: "spring-lake-public-schools-mi"
+  place: "Spring Lake"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/sl/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'sl' is a guess. Verify at go.boarddocs.com.
+    Ottawa County lakeshore district. Active waterfront and housing policy.
+
+# -----------------------------------------------------------------------
+# ALLEGAN COUNTY — school districts
+# -----------------------------------------------------------------------
+
+- name: "Allegan Area Schools Board of Education"
+  org_slug: "allegan-area-schools-mi"
+  place: "Allegan"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/allegan/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'allegan' is a guess. Verify at go.boarddocs.com.
+    Allegan County seat district. Active agricultural community zoning.
+
+- name: "Otsego Public Schools Board of Education"
+  org_slug: "otsego-public-schools-mi"
+  place: "Otsego"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/otsego/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'otsego' is a common Michigan pattern. Verify at
+    go.boarddocs.com. Allegan County district, Kalamazoo River corridor.
+
+- name: "Wayland Union Schools Board of Education"
+  org_slug: "wayland-union-schools-mi"
+  place: "Wayland"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/wus/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'wus' is a guess. Verify at go.boarddocs.com. Allegan
+    County district east of Holland. Rural/suburban growth corridor.
+
+# -----------------------------------------------------------------------
+# MUSKEGON COUNTY — additional bodies
+# -----------------------------------------------------------------------
+
+- name: "City of Norton Shores City Council"
+  org_slug: "norton-shores-mi"
+  place: "Norton Shores"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.nortonshores.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage AgendaCenter — URL unverified. Second-largest city in Muskegon
+    County (~23,000 residents). Active waterfront, commercial development, and
+    zoning. Verify at nortonshores.org.
+
+- name: "Fruitport Charter Township Board of Trustees"
+  org_slug: "fruitport-township-mi"
+  place: "Fruitport Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.fruitporttownship.com/government/meetings"  # TODO verify
+  priority: 3
+  notes: >
+    HTML board — URL unverified. Muskegon County township between Norton Shores
+    and Muskegon. Verify at fruitporttownship.com.
+
+# -----------------------------------------------------------------------
+# BARRY COUNTY — additional townships and school districts
+# -----------------------------------------------------------------------
+
+- name: "Thornapple Township Board of Trustees"
+  org_slug: "thornapple-township-mi"
+  place: "Thornapple Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.thornappletwp.net/government/meetings"  # TODO verify
+  priority: 3
+  notes: >
+    HTML board — URL unverified. Barry County township in the Caledonia/Middleville
+    corridor. Not to be confused with Thornapple Kellogg Schools (separate body,
+    already in registry). Verify at thornappletwp.net.
+
+- name: "Gun Plain Charter Township Board of Trustees"
+  org_slug: "gun-plain-township-mi"
+  place: "Gun Plain Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.gunplaintownship.com/agendas-minutes"  # TODO verify
+  priority: 3
+  notes: >
+    HTML board — URL unverified. Southwest Barry County township near Plainwell.
+    Active agricultural land use and solar energy development. Verify at
+    gunplaintownship.com.
+
+# -----------------------------------------------------------------------
+# IONIA COUNTY — school districts
+# -----------------------------------------------------------------------
+
+- name: "Ionia Public Schools Board of Education"
+  org_slug: "ionia-public-schools-mi"
+  place: "Ionia"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/ionia/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'ionia' is a common pattern. Verify at go.boarddocs.com.
+    Ionia County seat district. Pairs with the City of Ionia (ionia-mi) for full
+    county coverage.

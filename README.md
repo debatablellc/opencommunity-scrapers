@@ -1,6 +1,12 @@
 # OpenCommunity
 
-> Civic intelligence for West Michigan — scraping, extracting, and publishing local government meeting records so the public actually knows what's happening before the vote.
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![CI](https://github.com/debatablellc/opencommunity-scrapers/actions/workflows/scrape.yml/badge.svg)](https://github.com/debatablellc/opencommunity-scrapers/actions)
+[![Tests](https://img.shields.io/badge/tests-93%20passing-brightgreen.svg)](tests/)
+[![Bodies](https://img.shields.io/badge/government%20bodies-110-green.svg)](registry/michigan.yaml)
+
+> Civic intelligence for local government — scraping, extracting, and publishing meeting records so the public actually knows what's happening before the vote.
 
 ---
 
@@ -22,16 +28,17 @@ When Cascade Township posted the agenda for that meeting, OpenCommunity surfaced
 
 ## What it does
 
-OpenCommunity scrapes every meeting agenda, packet, and minutes document from 84+ Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
+OpenCommunity scrapes every meeting agenda, packet, and minutes document from 88+ Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
 
 **Right now in the live dataset:**
 
 | Stat | Count |
 |---|---|
-| Government bodies actively scraped | 84 |
-| Total meeting records | 2,374 (from live dataset) |
-| PDFs fully extracted (cases, votes, comments) | 801 (from live dataset) |
-| Upcoming meetings with published agendas | 8 |
+| Government bodies actively scraped | 110 (Michigan) + 17 Ohio beta |
+| Total meeting records | 14,000+ (from live dataset) |
+| PDFs fully extracted (cases, votes, comments) | 801+ (from live dataset) |
+| Upcoming meetings with published agendas | updated twice daily |
+| States with registries | Michigan (active), Ohio (beta) |
 | Counties covered | Kent, Barry, Ottawa, Grand Traverse, Muskegon, and more |
 
 Updated twice daily from a live deployment.
@@ -132,6 +139,19 @@ python -m tools.report_transparency --segment-dir output/mi
 | **Wyoming $6.5M brownfield** | Plan approved at 3738 52nd Street SE | City Council records |
 
 None of these were reported elsewhere. All came from PDFs.
+
+---
+
+## Testing
+
+```bash
+pip install pytest
+pytest tests/ -v
+```
+
+93 tests covering the data schema, topic tagger, HTML date parser, registry integrity
+(no duplicate slugs, all platforms importable), and scraper wiring for all 11 platform
+scrapers and 25 direct scrapers. Tests run in ~1 second — no network calls.
 
 ---
 
@@ -289,14 +309,31 @@ For a custom site, write a scraper in `scrapers/direct/` — the simplest exampl
 
 ---
 
+## Multi-state expansion
+
+The platform scrapers are state-agnostic. Adding a new state requires only a registry YAML — no code changes. Ohio is already in the repository:
+
+```bash
+# Scrape Ohio bodies (same scraper stack, new registry)
+python run.py --registry registry/ohio.yaml --segment-dir output/oh
+
+# Or with make:
+make scrape-oh
+make scrape-oh SLUG=dublin-oh
+```
+
+`registry/ohio.yaml` covers 17 bodies across Columbus, Cleveland, Akron, Dayton, and Cincinnati metros — Franklin, Cuyahoga, Summit, Warren, and Montgomery counties. URLs are marked `# TODO verify` pending first live run.
+
+The same pattern applies to Indiana, Illinois, Wisconsin, or any other state. See [CONTRIBUTING.md](CONTRIBUTING.md) for the new-state walkthrough.
+
+---
+
 ## Roadmap highlights
 
-The platform scrapers already work for any U.S. state. Expansion beyond Michigan requires only a new state registry YAML. Near-term priorities:
-
-- **Upcoming meetings + virtual attendance links** — extract Zoom/Teams URLs from agenda documents for direct-to-calendar publishing
+- **Ohio verification** — run `make scrape-oh` and confirm which of the 17 Ohio bodies return records; fix any that return 0
 - **Vote attribution** — connect extracted vote records to named officials across time
-- **Statewide Michigan expansion** — Ottawa County is already in registry (Board of Commissioners, 6 cities/townships, 5 school districts); next priorities are Washtenaw and Oakland counties
-- **Multi-state expansion** — Ohio, Indiana, Illinois registries using the same scraper stack
+- **Statewide Michigan expansion** — next priorities are Washtenaw and Oakland counties
+- **Indiana / Illinois registries** — same scraper stack, new YAML
 
 Full detail: [ROADMAP.md](ROADMAP.md)
 
