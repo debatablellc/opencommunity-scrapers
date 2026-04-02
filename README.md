@@ -10,8 +10,6 @@
 
 ---
 
-## The problem
-
 Your local government makes the decisions that shape your life — where a warehouse gets built, whether your neighborhood gets broadband, how your tax dollars are spent. Those decisions happen in public meetings. The records are legally required to be online. Almost no one reads them.
 
 Not because people don't care. Because tracking hundreds of different bodies across hundreds of different websites, each with its own format, URL pattern, and meeting schedule, is a full-time job.
@@ -26,8 +24,6 @@ When Cascade Township posted the agenda for that meeting, OpenCommunity surfaced
 
 ---
 
-## What it does
-
 OpenCommunity scrapes every meeting agenda, packet, and minutes document from Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
 
 **Right now in the live dataset:**
@@ -41,6 +37,32 @@ OpenCommunity scrapes every meeting agenda, packet, and minutes document from Mi
 | Pipeline runs | twice daily via GitHub Actions |
 
 Updated twice daily from a live deployment.
+
+---
+
+## Who uses this data
+
+- **Local journalists** — story leads, source documents, cross-jurisdiction search, auto-generated briefs
+- **Civic technologists** — DuckDB/Parquet export, open MIT license, platform scrapers reusable in any state
+- **AI and data teams** — hyper-local civic data not available through any other structured feed; covers the layer below OpenStates (state legislation) and above individual government portals
+- **Community members** — find out what your township or school board is voting on before it happens
+
+---
+
+
+## Stories found automatically — March 2026
+
+| Story | What happened | Source |
+|---|---|---|
+| **Cascade Township data center moratorium** | 6-month halt on new construction; 3 applications pending | Board packet, Mar 11, 2026 |
+| **Kent County $20M opioid settlement** | $855K to prevention programs in FY26, through 2038 | Executive Committee minutes |
+| **Ada Township $215M development** | Mosaic Properties / Oxbow Ada LLC PUD approved | Planning Commission, Nov 2025 |
+| **Grand Rapids solar + RNG energy deals** | City Commission approved renewable energy procurement | City Commission packet |
+| **Grattan Township double meetings** | Regular + special planning meetings every month for 7+ months | CivicWeb records |
+| **7 school districts: no minutes posted** | Active bodies publishing agendas but zero minutes | Cross-jurisdiction analysis |
+| **Wyoming $6.5M brownfield** | Plan approved at 3738 52nd Street SE | City Council records |
+
+None of these were reported elsewhere. All came from PDFs.
 
 ---
 
@@ -124,23 +146,6 @@ python -m tools.report_transparency --segment-dir output/mi
 ```
 
 ---
-
-## Stories found automatically — March 2026
-
-| Story | What happened | Source |
-|---|---|---|
-| **Cascade Township data center moratorium** | 6-month halt on new construction; 3 applications pending | Board packet, Mar 11, 2026 |
-| **Kent County $20M opioid settlement** | $855K to prevention programs in FY26, through 2038 | Executive Committee minutes |
-| **Ada Township $215M development** | Mosaic Properties / Oxbow Ada LLC PUD approved | Planning Commission, Nov 2025 |
-| **Grand Rapids solar + RNG energy deals** | City Commission approved renewable energy procurement | City Commission packet |
-| **Grattan Township double meetings** | Regular + special planning meetings every month for 7+ months | CivicWeb records |
-| **7 school districts: no minutes posted** | Active bodies publishing agendas but zero minutes | Cross-jurisdiction analysis |
-| **Wyoming $6.5M brownfield** | Plan approved at 3738 52nd Street SE | City Council records |
-
-None of these were reported elsewhere. All came from PDFs.
-
----
-
 ## Testing
 
 ```bash
@@ -299,16 +304,6 @@ For any supported platform, it's a YAML entry:
 For a custom site, write a scraper in `scrapers/direct/` — the simplest example is `scrapers/direct/hastings_township.py` (static HTML, ~50 lines). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
-
-## Who uses this data
-
-- **Local journalists** — story leads, source documents, cross-jurisdiction search, auto-generated briefs
-- **Civic technologists** — DuckDB/Parquet export, open MIT license, platform scrapers reusable in any state
-- **AI and data teams** — hyper-local civic data not available through any other structured feed; covers the layer below OpenStates (state legislation) and above individual government portals
-- **Community members** — find out what your township or school board is voting on before it happens
-
----
-
 ## Multi-state expansion
 
 The platform scrapers are state-agnostic. Adding a new state requires only a registry YAML — no code changes. Ohio and Indiana are already in the repository:
