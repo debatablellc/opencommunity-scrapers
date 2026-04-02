@@ -37,11 +37,11 @@
   state: oh
   level: city
   platform: html_board
-  platform_url: "https://dublinohiousa.gov/council/meeting-schedule/"  # TODO verify — custom site
+  platform_url: "https://dublinohiousa.gov/council/meeting-schedule/"  # verified 2026-04-02 (157 assets)
   priority: 1
   notes: >
-    Dublin, OH does not use CivicEngage. Custom site at dublinohiousa.gov.
-    Meeting schedule page — verify PDF links are accessible without JS.
+    Dublin, OH does not use CivicEngage. Custom WordPress site at dublinohiousa.gov.
+    PDFs hosted under /alpha/wp-content/uploads/. html_board scraper working: 157 assets.
 
 - name: "Hilliard City Council"
   org_slug: "hilliard-oh"
@@ -49,11 +49,10 @@
   state: oh
   level: city
   platform: civicweb
-  platform_url: "https://hilliardohio.civicweb.net/Portal/"
+  platform_url: "https://hilliardohio.civicweb.net/Portal/"  # verified 2026-04-02 (364 assets)
   priority: 2
   notes: >
-    Hilliard, OH suburb west of Columbus. Uses CivicWeb (iCompass/Diligent).
-    Portal confirmed at hilliardohio.civicweb.net.
+    Hilliard, OH suburb west of Columbus. CivicWeb confirmed working: 364 assets.
 
 - name: "Westerville City Council"
   org_slug: "westerville-oh"
@@ -61,11 +60,12 @@
   state: oh
   level: city
   platform: civicengage
-  platform_url: "https://www.westerville.org/AgendaCenter"  # TODO verify URL
+  platform_url: "https://www.westerville.org/AgendaCenter"  # 404; site returns 403 for all paths
   priority: 2
   notes: >
     Westerville, OH northeast Columbus suburb. CivicPlus customer.
-    westerville.org/AgendaCenter returns 404 — need correct path.
+    westerville.org/AgendaCenter returns 404. All other paths return 403 (bot block).
+    May require session cookie or alternative URL discovery.
 
 - name: "Grove City Council"
   org_slug: "grove-city-oh"
@@ -85,11 +85,10 @@
   state: oh
   level: city
   platform: legistar
-  platform_url: "https://gahanna.legistar.com/Calendar.aspx"
+  platform_url: "https://gahanna.legistar.com/Calendar.aspx"  # verified 2026-04-02 (500 assets)
   priority: 2
   notes: >
-    Gahanna, OH northeast Columbus suburb. Uses Granicus Legistar.
-    API confirmed working with client slug 'gahanna'.
+    Gahanna, OH northeast Columbus suburb. Legistar confirmed working: 500 assets.
 
 - name: "Pickerington City Council"
   org_slug: "pickerington-oh"
@@ -113,11 +112,11 @@
   state: oh
   level: city
   platform: html_board
-  platform_url: "https://www.strongsville.org/government/city-council/minutes-agendas"  # TODO verify
+  platform_url: "https://www.strongsville.org/government/city-council/minutes-agendas"  # verified 2026-04-02 (15 assets)
   priority: 2
   notes: >
     Strongsville, OH southwest Cleveland suburb. Custom website — not CivicEngage.
-    strongsville.org/AgendaCenter returns 404.
+    html_board scraper working: 15 assets.
 
 - name: "North Royalton City Council"
   org_slug: "north-royalton-oh"
@@ -125,11 +124,11 @@
   state: oh
   level: city
   platform: html_board
-  platform_url: "https://northroyalton.gov/government/council_office/agendas_minutes.php"  # TODO verify
+  platform_url: "https://northroyalton.gov/government/council_office/agendas_minutes.php"  # verified 2026-04-02 (17 assets, some 404 sub-pages)
   priority: 2
   notes: >
-    North Royalton, OH south Cleveland suburb. Custom site — northroyaltonoh.gov DNS fails.
-    Try northroyalton.gov (without 'oh' suffix).
+    North Royalton, OH south Cleveland suburb. northroyalton.gov (not northroyaltonoh.gov).
+    html_board scraper working: 17 assets. Some internal sub-page links 404 (harmless).
 
 - name: "Solon City Council"
   org_slug: "solon-oh"
@@ -166,10 +165,10 @@
   state: oh
   level: city
   platform: civicengage
-  platform_url: "https://www.stowohio.org/AgendaCenter"  # TODO verify
+  platform_url: "https://www.stowohio.org/AgendaCenter"  # verified 2026-04-02 (redirects → stowohio.gov, 212 assets)
   priority: 2
   notes: >
-    Stow, OH northeast Akron suburb.
+    Stow, OH northeast Akron suburb. URL redirects to stowohio.gov — follow_redirects handles it.
 
 # -----------------------------------------------------------------------
 # WARREN COUNTY
@@ -180,12 +179,14 @@
   place: "Mason"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.imaginemason.org/city-government/city-council/agendas-and-minutes/"  # TODO verify
+  platform: html_board
+  platform_url: "https://www.imaginemason.org/city-government/city-council/agendas-and-minutes/"
   priority: 1
   notes: >
-    Mason, OH high-growth Cincinnati suburb. imaginemason.org/AgendaCenter returns 404.
-    Custom website — not CivicEngage. URL unverified — check for direct PDF links.
+    Mason, OH high-growth Cincinnati suburb. Not CivicEngage — WordPress site with WP File Base
+    plugin. Documents at imaginemason.org/documents/Legislation and Minutes/{year}/ but loaded
+    via JS fragment anchors (#wpfb-cat-NNN). html_board fetches 0 assets (JS-rendered docs).
+    Lower priority until JS-capable scraper is added.
 
 # -----------------------------------------------------------------------
 # MONTGOMERY COUNTY — Dayton metro
@@ -197,7 +198,7 @@
   state: oh
   level: city
   platform: civicengage
-  platform_url: "https://www.centervilleohio.gov/AgendaCenter"  # TODO verify
+  platform_url: "https://www.centervilleohio.gov/AgendaCenter"  # verified 2026-04-02 (42 assets)
   priority: 2
   notes: >
     Centerville, OH south Dayton suburb.
@@ -208,7 +209,7 @@
   state: oh
   level: city
   platform: civicengage
-  platform_url: "https://www.beavercreekohio.gov/AgendaCenter"  # TODO verify
+  platform_url: "https://www.beavercreekohio.gov/AgendaCenter"  # verified 2026-04-02 (37 assets)
   priority: 2
   notes: >
     Beavercreek, OH east Dayton suburb near Wright-Patterson AFB.

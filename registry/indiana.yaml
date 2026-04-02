@@ -74,11 +74,11 @@
   state: in
   level: county
   platform: civicengage
-  platform_url: "https://www.indy.gov/AgendaCenter"  # TODO verify
+  platform_url: "https://www.indy.gov/AgendaCenter"  # 404 — wrong URL
   priority: 1
   notes: >
-    CivicEngage — URL unverified. Marion County is the Indianapolis consolidated
-    city-county government. Verify at indy.gov.
+    CivicEngage at indy.gov/AgendaCenter returns 404. Marion County is the Indianapolis
+    consolidated city-county government. Need to find correct AgendaCenter path at indy.gov.
 
 - name: "Carmel City Council"
   org_slug: "carmel-in"
@@ -86,12 +86,12 @@
   state: in
   level: city
   platform: civicengage
-  platform_url: "https://www.carmel.in.gov/AgendaCenter"  # TODO verify
+  platform_url: "https://www.carmel.in.gov/AgendaCenter"  # URL live but JS-rendered (0 assets)
   priority: 2
   notes: >
-    CivicEngage — URL unverified. Hamilton County city north of Indianapolis.
-    Fast-growing suburb; significant roundabout infrastructure and mixed-use
-    development. Verify at carmel.in.gov.
+    CivicEngage confirmed at carmel.in.gov (title: "Agenda Center • Carmel, IN • CivicEngage")
+    but JS-rendered SPA — no ViewFile links in HTML. Requires JS-capable scraper.
+    Hamilton County city north of Indianapolis; significant roundabout and mixed-use development.
 
 - name: "Fishers City Council"
   org_slug: "fishers-in"
@@ -99,12 +99,13 @@
   state: in
   level: city
   platform: civicengage
-  platform_url: "https://www.fishers.in.us/AgendaCenter"  # TODO verify
+  platform_url: "https://fishersin.gov/agenda-center/"  # redirects confirmed, 0 assets (not CivicEngage)
+  platform: html_board
   priority: 2
   notes: >
-    CivicEngage — URL unverified. Hamilton County city; one of fastest-growing
-    cities in the Midwest. Active tech corridor development.
-    Verify at fishers.in.us.
+    fishers.in.us redirects → fishersin.gov/agenda-center/. Not CivicEngage.
+    WordPress site with "Agenda Center - City of Fishers" title but no direct document links
+    on the landing page. html_board returns 0 assets — may need sub-page discovery.
 
 - name: "Noblesville City Council"
   org_slug: "noblesville-in"
@@ -112,11 +113,10 @@
   state: in
   level: city
   platform: civicengage
-  platform_url: "https://www.noblesville.in.gov/AgendaCenter"  # TODO verify
+  platform_url: "https://www.noblesville.in.gov/AgendaCenter"  # verified 2026-04-02 (54 assets)
   priority: 2
   notes: >
-    CivicEngage — URL unverified. Hamilton County seat.
-    Verify at noblesville.in.gov.
+    CivicEngage confirmed working. Hamilton County seat. 54 assets on first run.
 
 # -----------------------------------------------------------------------
 # LAKE COUNTY — Chicago metro / Northwest Indiana
@@ -128,12 +128,12 @@
   state: in
   level: county
   platform: civicengage
-  platform_url: "https://www.lakecountyin.org/AgendaCenter"  # TODO verify
+  platform_url: "https://www.lakecountyin.org/AgendaCenter"  # 404 (lakecountyin.gov also 404)
   priority: 2
   notes: >
-    CivicEngage — URL unverified. Northwest Indiana county in the Chicago metro
-    area. Active industrial and infrastructure development, steel and logistics.
-    Verify at lakecountyin.org.
+    CivicEngage — URL unverified. lakecountyin.org redirects to lakecountyin.gov
+    which also 404s on /AgendaCenter. Need correct CivicEngage path.
+    Northwest Indiana county in Chicago metro.
 
 - name: "Hammond City Council"
   org_slug: "hammond-in"
@@ -141,11 +141,11 @@
   state: in
   level: city
   platform: civicengage
-  platform_url: "https://www.gohammond.com/AgendaCenter"  # TODO verify
+  platform_url: "https://www.gohammond.com/AgendaCenter"  # 404
   priority: 2
   notes: >
-    CivicEngage — URL unverified. Lake County city on the Illinois border.
-    Verify at gohammond.com.
+    CivicEngage — gohammond.com/AgendaCenter returns 404. Need correct path.
+    Lake County city on the Illinois border.
 
 - name: "Gary City Council"
   org_slug: "gary-in"
@@ -153,11 +153,11 @@
   state: in
   level: city
   platform: civicengage
-  platform_url: "https://www.gary.in.gov/AgendaCenter"  # TODO verify
+  platform_url: "https://www.gary.in.gov/AgendaCenter"  # DNS failure — domain may be different
   priority: 2
   notes: >
-    CivicEngage — URL unverified. Lake County city; significant redevelopment
-    and infrastructure recovery story. Verify at gary.in.gov.
+    gary.in.gov DNS fails (NXDOMAIN). City of Gary may use a different domain.
+    Lake County city; significant redevelopment story. Need correct domain.
 
 # -----------------------------------------------------------------------
 # ST. JOSEPH COUNTY — South Bend metro
@@ -169,10 +169,11 @@
   state: in
   level: county
   platform: civicengage
-  platform_url: "https://www.sjcindiana.com/AgendaCenter"  # TODO verify
+  platform_url: "https://www.sjcindiana.com/AgendaCenter"  # 403 (sjcindiana.com → sjcindiana.gov)
   priority: 2
   notes: >
-    CivicEngage — URL unverified. South Bend metro county. Verify at sjcindiana.com.
+    sjcindiana.com redirects to sjcindiana.gov which returns 403 on /AgendaCenter.
+    May need authentication or different path. South Bend metro county.
 
 # -----------------------------------------------------------------------
 # ALLEN COUNTY — Fort Wayne metro
