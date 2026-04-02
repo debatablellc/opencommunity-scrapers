@@ -63,6 +63,12 @@ _CATEGORY_RE = re.compile(
     re.IGNORECASE,
 )
 
+# h3 date headings like "Oct7, 2024" or "Mar16, 2026— Posted" — not body names
+_DATE_HEADING_RE = re.compile(
+    r"^(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\w*\s*\d{1,2}",
+    re.IGNORECASE,
+)
+
 HEADERS = {"User-Agent": "debatable-data/0.1 (civic data project)"}
 
 
@@ -140,7 +146,11 @@ class CivicEngageScraper:
             if elem.name in ("h2", "h3"):
                 text = elem.get_text(strip=True)
                 if text and len(text) > 3 and "agenda center" not in text.lower():
-                    current_body = text
+                    # h3 date headings ("Oct7, 2024", "Mar16, 2026—") are not body names
+                    if elem.name == "h3" and _DATE_HEADING_RE.match(text):
+                        pass
+                    else:
+                        current_body = text
                 continue
 
             href = elem.get("href", "")

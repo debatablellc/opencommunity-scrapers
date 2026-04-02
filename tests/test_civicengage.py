@@ -206,6 +206,34 @@ class TestCivicEngageParse:
         assets = s._parse(self._soup(html))
         assert assets[0].body_name == "Zoning Board of Appeals"
 
+    def test_h3_date_heading_not_used_as_body_name(self):
+        """h3 date headings like 'Oct7, 2024' must not overwrite the body name."""
+        html = """
+        <div id="AgendaCenterContent">
+          <h2>City Council</h2>
+          <h3>Oct7, 2024</h3>
+          <a href="/AgendaCenter/ViewFile/Agenda/_10072024-237">Agenda</a>
+          <h3>Jul8, 2024</h3>
+          <a href="/AgendaCenter/ViewFile/Minutes/_07082024-225">Minutes</a>
+        </div>
+        """
+        s = self._make_scraper()
+        assets = s._parse(self._soup(html))
+        assert len(assets) == 2
+        assert all(a.body_name == "City Council" for a in assets)
+
+    def test_h3_non_date_still_used_as_body_name(self):
+        """h3 non-date text (e.g. 'Zoning Board of Appeals') is still a body name."""
+        html = """
+        <div id="AgendaCenterContent">
+          <h3>Zoning Board of Appeals</h3>
+          <a href="/AgendaCenter/ViewFile/Minutes/_03112026-99">Minutes</a>
+        </div>
+        """
+        s = self._make_scraper()
+        assets = s._parse(self._soup(html))
+        assert assets[0].body_name == "Zoning Board of Appeals"
+
     def test_deduplicates_same_href(self):
         html = """
         <div id="AgendaCenterContent">

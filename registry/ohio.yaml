@@ -24,10 +24,10 @@
   state: oh
   level: city
   platform: legistar
-  platform_url: "https://columbus.legistar.com/Calendar.aspx"  # TODO verify
+  platform_url: "https://columbus.legistar.com/Calendar.aspx"
   priority: 1
   notes: >
-    Columbus uses Granicus Legistar. Client slug: columbus.
+    Columbus uses Granicus Legistar. Client slug: columbus. API confirmed working.
     Largest city in Ohio, fast-growing metro with active planning and development agenda.
     Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug columbus-oh
 
@@ -36,23 +36,24 @@
   place: "Dublin"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://dublinohiousa.gov/AgendaCenter"  # TODO verify
+  platform: html_board
+  platform_url: "https://dublinohiousa.gov/council/meeting-schedule/"  # TODO verify — custom site
   priority: 1
   notes: >
-    Dublin, OH is one of the largest Columbus suburbs and a prominent CivicPlus
-    customer. AgendaCenter URL pattern consistent with other CivicPlus cities.
+    Dublin, OH does not use CivicEngage. Custom site at dublinohiousa.gov.
+    Meeting schedule page — verify PDF links are accessible without JS.
 
 - name: "Hilliard City Council"
   org_slug: "hilliard-oh"
   place: "Hilliard"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.hilliardohio.gov/AgendaCenter"  # TODO verify
+  platform: civicweb
+  platform_url: "https://hilliardohio.civicweb.net/Portal/"
   priority: 2
   notes: >
-    Hilliard, OH suburb west of Columbus. CivicPlus customer.
+    Hilliard, OH suburb west of Columbus. Uses CivicWeb (iCompass/Diligent).
+    Portal confirmed at hilliardohio.civicweb.net.
 
 - name: "Westerville City Council"
   org_slug: "westerville-oh"
@@ -60,44 +61,47 @@
   state: oh
   level: city
   platform: civicengage
-  platform_url: "https://www.westerville.org/AgendaCenter"  # TODO verify
+  platform_url: "https://www.westerville.org/AgendaCenter"  # TODO verify URL
   priority: 2
   notes: >
     Westerville, OH northeast Columbus suburb. CivicPlus customer.
+    westerville.org/AgendaCenter returns 404 — need correct path.
 
 - name: "Grove City Council"
   org_slug: "grove-city-oh"
   place: "Grove City"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.grovecityohio.gov/AgendaCenter"  # TODO verify
+  platform: civicclerk
+  platform_url: "https://grovecityoh.portal.civicclerk.com/"
   priority: 2
   notes: >
-    Grove City, OH southwest Columbus suburb. CivicPlus customer.
+    Grove City, OH southwest Columbus suburb. Uses Granicus CivicClerk.
+    Portal confirmed at grovecityoh.portal.civicclerk.com.
 
 - name: "Gahanna City Council"
   org_slug: "gahanna-oh"
   place: "Gahanna"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.gahanna.gov/AgendaCenter"  # TODO verify
+  platform: legistar
+  platform_url: "https://gahanna.legistar.com/Calendar.aspx"
   priority: 2
   notes: >
-    Gahanna, OH northeast Columbus suburb. CivicPlus customer.
+    Gahanna, OH northeast Columbus suburb. Uses Granicus Legistar.
+    API confirmed working with client slug 'gahanna'.
 
 - name: "Pickerington City Council"
   org_slug: "pickerington-oh"
   place: "Pickerington"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.ci.pickerington.oh.us/AgendaCenter"  # TODO verify
+  platform: html_board
+  platform_url: "https://www.ci.pickerington.oh.us/government/city-council/meeting-minutes-agendas-legal-notices-new/"  # TODO verify
   priority: 2
   notes: >
-    Pickerington, OH southeast Columbus suburb. CivicPlus customer.
-    Some CivicPlus deployments use ci.cityname.state.us domains.
+    Pickerington, OH southeast Columbus suburb. Custom website — no CivicEngage.
+    URL unverified — check ci.pickerington.oh.us for meetings page.
 
 # -----------------------------------------------------------------------
 # CUYAHOGA COUNTY — Cleveland metro
@@ -108,22 +112,24 @@
   place: "Strongsville"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.strongsville.org/AgendaCenter"  # TODO verify
+  platform: html_board
+  platform_url: "https://www.strongsville.org/government/city-council/minutes-agendas"  # TODO verify
   priority: 2
   notes: >
-    Strongsville, OH southwest Cleveland suburb. CivicPlus customer.
+    Strongsville, OH southwest Cleveland suburb. Custom website — not CivicEngage.
+    strongsville.org/AgendaCenter returns 404.
 
 - name: "North Royalton City Council"
   org_slug: "north-royalton-oh"
   place: "North Royalton"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.northroyaltonoh.gov/AgendaCenter"  # TODO verify
+  platform: html_board
+  platform_url: "https://northroyalton.gov/government/council_office/agendas_minutes.php"  # TODO verify
   priority: 2
   notes: >
-    North Royalton, OH south Cleveland suburb.
+    North Royalton, OH south Cleveland suburb. Custom site — northroyaltonoh.gov DNS fails.
+    Try northroyalton.gov (without 'oh' suffix).
 
 - name: "Solon City Council"
   org_slug: "solon-oh"
@@ -131,10 +137,12 @@
   state: oh
   level: city
   platform: civicengage
-  platform_url: "https://www.solonohio.org/AgendaCenter"  # TODO verify
+  platform_url: "https://www.solonohio.gov/AgendaCenter"  # JS-rendered — 0 assets
   priority: 2
   notes: >
-    Solon, OH east Cleveland suburb.
+    Solon, OH east Cleveland suburb. CivicEngage confirmed but JS-rendered (SPA).
+    Title: "Agenda Center • Solon, OH • CivicEngage" but ViewFile links not in HTML.
+    Needs JS-capable scraper or API endpoint discovery.
 
 # -----------------------------------------------------------------------
 # SUMMIT COUNTY — Akron metro
@@ -145,11 +153,12 @@
   place: "Hudson"
   state: oh
   level: city
-  platform: civicengage
-  platform_url: "https://www.hudson.oh.us/AgendaCenter"  # TODO verify
+  platform: legistar
+  platform_url: "https://hudson.legistar.com/Calendar.aspx"
   priority: 2
   notes: >
-    Hudson, OH north of Akron. Active city government with planning commission activity.
+    Hudson, OH north of Akron. Uses Granicus Legistar.
+    API confirmed working with client slug 'hudson'.
 
 - name: "Stow City Council"
   org_slug: "stow-oh"
@@ -172,11 +181,11 @@
   state: oh
   level: city
   platform: civicengage
-  platform_url: "https://www.imaginemason.org/AgendaCenter"  # TODO verify
+  platform_url: "https://www.imaginemason.org/city-government/city-council/agendas-and-minutes/"  # TODO verify
   priority: 1
   notes: >
-    Mason, OH is a high-growth Cincinnati suburb and major CivicPlus customer.
-    Domain is imaginemason.org (city's branding). Verify /AgendaCenter path.
+    Mason, OH high-growth Cincinnati suburb. imaginemason.org/AgendaCenter returns 404.
+    Custom website — not CivicEngage. URL unverified — check for direct PDF links.
 
 # -----------------------------------------------------------------------
 # MONTGOMERY COUNTY — Dayton metro
@@ -215,11 +224,10 @@
   state: oh
   level: school
   platform: boarddocs
-  platform_url: "https://go.boarddocs.com/oh/dcs/Board.nsf/Public"  # TODO verify board code 'dcs'
+  platform_url: "https://go.boarddocs.com/oh/dublin/Board.nsf/Public"
   priority: 2
   notes: >
-    Dublin City Schools is one of the largest Ohio districts near Columbus.
-    Board code 'dcs' is a guess — verify via boarddocs.com directory.
+    Dublin City Schools. Board code 'oh/dublin' confirmed (404 for 'dcs').
 
 - name: "Hilliard City Schools Board of Education"
   org_slug: "hilliard-city-schools-oh"
@@ -227,10 +235,10 @@
   state: oh
   level: school
   platform: boarddocs
-  platform_url: "https://go.boarddocs.com/oh/hcs/Board.nsf/Public"  # TODO verify board code 'hcs'
+  platform_url: "https://go.boarddocs.com/oh/hilliard/Board.nsf/Public"
   priority: 2
   notes: >
-    Hilliard City Schools. Board code 'hcs' is a guess — verify at boarddocs.com.
+    BoardDocs PL (policy library only, 0 meetings). Need to find meeting docs elsewhere.
 
 - name: "Westerville City Schools Board of Education"
   org_slug: "westerville-city-schools-oh"
@@ -238,10 +246,10 @@
   state: oh
   level: school
   platform: boarddocs
-  platform_url: "https://go.boarddocs.com/oh/wcs/Board.nsf/Public"  # TODO verify board code 'wcs'
+  platform_url: "https://go.boarddocs.com/oh/wcs/Board.nsf/Public"
   priority: 2
   notes: >
-    Westerville City Schools. Board code 'wcs' is a guess — verify at boarddocs.com.
+    BoardDocs PL (policy library only, 0 meetings). Need to find meeting docs elsewhere.
 
 # -----------------------------------------------------------------------
 # LEGISTAR — major Ohio cities
@@ -253,12 +261,11 @@
   state: oh
   level: city
   platform: legistar
-  platform_url: "https://cleveland.legistar.com/Calendar.aspx"  # TODO verify
+  platform_url: "https://cleveland.legistar.com/Calendar.aspx"  # API disabled (500)
   priority: 1
   notes: >
-    Cleveland uses Granicus Legistar. Client slug assumed 'cleveland'.
-    Ohio's second-largest city; active waterfront redevelopment and housing agenda.
-    Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug cleveland-oh
+    Cleveland uses Granicus Legistar. Portal confirmed at cleveland.legistar.com.
+    Public API returns 500 (LegistarConnectionString not configured) — needs alternative approach.
 
 - name: "Cincinnati City Council"
   org_slug: "cincinnati-oh"
@@ -266,12 +273,11 @@
   state: oh
   level: city
   platform: legistar
-  platform_url: "https://cincinnati.legistar.com/Calendar.aspx"  # TODO verify
+  platform_url: "https://cincinnati.legistar.com/Calendar.aspx"  # API disabled (500)
   priority: 1
   notes: >
-    Cincinnati uses Granicus Legistar. Client slug assumed 'cincinnati'.
-    Major metro with active transit, housing, and development policy.
-    Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug cincinnati-oh
+    Cincinnati uses Granicus Legistar. Portal confirmed at cincinnati.legistar.com.
+    Public API returns 500 — needs alternative approach.
 
 - name: "Akron City Council"
   org_slug: "akron-oh"
@@ -279,9 +285,8 @@
   state: oh
   level: city
   platform: legistar
-  platform_url: "https://akron.legistar.com/Calendar.aspx"  # TODO verify
+  platform_url: "https://akron.legistar.com/Calendar.aspx"  # API disabled (500)
   priority: 2
   notes: >
-    Akron uses Granicus Legistar. Client slug assumed 'akron'.
-    Summit County seat; active brownfield redevelopment.
-    Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug akron-oh
+    Akron uses Granicus Legistar. Portal confirmed at akron.legistar.com.
+    Public API returns 500 — needs alternative approach.
