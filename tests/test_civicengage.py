@@ -222,6 +222,21 @@ class TestCivicEngageParse:
         assert len(assets) == 2
         assert all(a.body_name == "City Council" for a in assets)
 
+    def test_h2_date_heading_falls_back_to_default_body(self):
+        """Sites like ionia-mi use h2 for date headings — must fall back to default_body."""
+        html = """
+        <div id="AgendaCenterContent">
+          <h2>Oct7, 2024</h2>
+          <a href="/AgendaCenter/ViewFile/Agenda/_10072024-237">Agenda</a>
+          <h2>Jul8, 2024</h2>
+          <a href="/AgendaCenter/ViewFile/Minutes/_07082024-225">Minutes</a>
+        </div>
+        """
+        s = self._make_scraper()
+        assets = s._parse(self._soup(html))
+        assert len(assets) == 2
+        assert all(a.body_name == "Test Body" for a in assets)
+
     def test_h3_non_date_still_used_as_body_name(self):
         """h3 non-date text (e.g. 'Zoning Board of Appeals') is still a body name."""
         html = """

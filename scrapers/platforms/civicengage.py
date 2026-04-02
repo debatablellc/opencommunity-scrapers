@@ -146,8 +146,9 @@ class CivicEngageScraper:
             if elem.name in ("h2", "h3"):
                 text = elem.get_text(strip=True)
                 if text and len(text) > 3 and "agenda center" not in text.lower():
-                    # h3 date headings ("Oct7, 2024", "Mar16, 2026—") are not body names
-                    if elem.name == "h3" and _DATE_HEADING_RE.match(text):
+                    # Some sites use h2 or h3 as date headings ("Oct7, 2024", "Mar16, 2026—")
+                    # rather than body names — detect and skip so we keep self.default_body.
+                    if _DATE_HEADING_RE.match(text):
                         pass
                     else:
                         current_body = text
