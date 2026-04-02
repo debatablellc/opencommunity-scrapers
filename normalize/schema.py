@@ -17,6 +17,7 @@ class MeetingAsset:
     place: str
     state: str = "mi"
     level: str = ""             # "county" | "city" | "township" | "school" — set by run.py from registry
+    county: str = ""            # county name, e.g. "kent" — set by run.py from registry
     asset_type: str = "unknown"     # "agenda" | "minutes" | "notice" | "packet"
     meeting_date: Optional[date] = None
     title: str = ""
@@ -32,6 +33,7 @@ class MeetingAsset:
             "place": self.place,
             "state": self.state,
             "level": self.level,
+            "county": self.county,
             "asset_type": self.asset_type,
             "meeting_date": self.meeting_date.isoformat() if self.meeting_date else None,
             "title": self.title,

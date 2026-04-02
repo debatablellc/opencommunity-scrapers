@@ -26,6 +26,29 @@ class TestLoadRegistry:
         assert isinstance(entries, list)
         assert len(entries) > 0
 
+    def test_indiana_loads(self, in_registry_path):
+        entries = load_registry(in_registry_path)
+        assert isinstance(entries, list)
+        assert len(entries) > 0
+
+    def test_indiana_entries_have_state_in(self, in_registry_path):
+        entries = load_registry(in_registry_path)
+        for entry in entries:
+            assert entry.get("state") == "in", (
+                f"Indiana registry entry missing state:in — {entry.get('org_slug')}"
+            )
+
+    def test_indiana_slugs_end_in_in(self, in_registry_path):
+        entries = load_registry(in_registry_path)
+        for entry in entries:
+            slug = entry.get("org_slug", "")
+            assert slug.endswith("-in"), f"IN slug does not end in -in: {slug}"
+
+    def test_no_duplicate_slugs_indiana(self, in_registry_path):
+        entries = load_registry(in_registry_path)
+        slugs = [e["org_slug"] for e in entries if "org_slug" in e]
+        assert len(slugs) == len(set(slugs)), "Duplicate org_slug values found in indiana.yaml"
+
     def test_michigan_has_required_fields(self, mi_registry_path):
         entries = load_registry(mi_registry_path)
         for entry in entries:
@@ -77,6 +100,35 @@ class TestLoadRegistry:
         for entry in entries:
             assert entry.get("platform") != "unsupported", (
                 f"Unsupported platform entry should be removed: {entry.get('org_slug')}"
+            )
+
+    def test_direct_scrapers_have_registered_key(self, mi_registry_path):
+        """Every platform:direct entry must have a scraper: key in DIRECT_SCRAPERS."""
+        entries = load_registry(mi_registry_path)
+        for entry in entries:
+            if entry.get("platform") != "direct":
+                continue
+            scraper_key = entry.get("scraper", "")
+            assert scraper_key, (
+                f"platform:direct entry missing 'scraper' field: {entry.get('org_slug')}"
+            )
+            assert scraper_key in DIRECT_SCRAPERS, (
+                f"scraper '{scraper_key}' not registered in DIRECT_SCRAPERS "
+                f"(org_slug: {entry.get('org_slug')})"
+            )
+
+    def test_legistar_entries_have_parseable_client(self, mi_registry_path):
+        """Every platform:legistar entry must have a parseable client slug."""
+        from scrapers.platforms.legistar import client_from_url
+        entries = load_registry(mi_registry_path)
+        for entry in entries:
+            if entry.get("platform") != "legistar":
+                continue
+            url = entry.get("platform_url", "")
+            client = client_from_url(url)
+            assert client, (
+                f"Legistar entry has unparseable client slug from '{url}' "
+                f"(org_slug: {entry.get('org_slug')})"
             )
 
 
@@ -187,6 +239,51 @@ class TestBuildScraper:
         }
         scraper = build_scraper(entry)
         assert scraper is None
+
+    def test_legistar_returns_scraper(self):
+        entry = {
+            "name": "Detroit City Council",
+            "org_slug": "detroit-mi",
+            "place": "Detroit",
+            "state": "mi",
+            "level": "city",
+            "platform": "legistar",
+            "platform_url": "https://detroitmi.legistar.com/Calendar.aspx",
+        }
+        scraper = build_scraper(entry)
+        assert scraper is not None
+        assert hasattr(scraper, "scrape")
+        assert scraper.client == "detroitmi"
+        assert scraper.org_slug == "detroit-mi"
+
+    def test_legistar_extracts_client_from_url(self):
+        entry = {
+            "name": "Ann Arbor City Council",
+            "org_slug": "ann-arbor-mi",
+            "place": "Ann Arbor",
+            "state": "mi",
+            "level": "city",
+            "platform": "legistar",
+            "platform_url": "https://a2gov.legistar.com/Calendar.aspx",
+        }
+        scraper = build_scraper(entry)
+        assert scraper is not None
+        assert scraper.client == "a2gov"
+
+    def test_legistar_ohio_uses_oh_state(self):
+        entry = {
+            "name": "Columbus City Council",
+            "org_slug": "columbus-oh",
+            "place": "Columbus",
+            "state": "oh",
+            "level": "city",
+            "platform": "legistar",
+            "platform_url": "https://columbus.legistar.com/Calendar.aspx",
+        }
+        scraper = build_scraper(entry)
+        assert scraper is not None
+        assert scraper.state == "oh"
+        assert scraper.client == "columbus"
 
     def test_ohio_civicengage_uses_oh_state(self):
         entry = {

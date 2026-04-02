@@ -127,6 +127,62 @@ class TestTopicTags:
         tags = tagger.tag_asset(_asset(title="Road resurfacing contract award — 36th St"))
         assert "roads" in tags
 
+    def test_solar_farm(self):
+        tags = tagger.tag_asset(_asset(title="Solar farm special use permit — 40-acre ground-mounted array"))
+        assert "solar" in tags
+
+    def test_solar_ordinance(self):
+        tags = tagger.tag_asset(_asset(title="Proposed solar energy ordinance amendment"))
+        assert "solar" in tags
+
+    def test_wind_turbine(self):
+        tags = tagger.tag_asset(_asset(title="Wind turbine setback variance request"))
+        assert "wind-energy" in tags
+
+    def test_wind_farm(self):
+        tags = tagger.tag_asset(_asset(title="Wind farm special use permit application"))
+        assert "wind-energy" in tags
+
+    def test_short_term_rental(self):
+        tags = tagger.tag_asset(_asset(title="Short-term rental ordinance — public hearing"))
+        assert "short-term-rental" in tags
+
+    def test_str_airbnb(self):
+        tags = tagger.tag_asset(_asset(title="Airbnb and VRBO vacation rental regulation discussion"))
+        assert "short-term-rental" in tags
+
+    def test_cannabis_dispensary(self):
+        tags = tagger.tag_asset(_asset(title="Cannabis dispensary special use permit — 4th St"))
+        assert "cannabis" in tags
+
+    def test_cannabis_ordinance(self):
+        tags = tagger.tag_asset(_asset(title="Medical marijuana cultivation facility zoning ordinance"))
+        assert "cannabis" in tags
+
+    def test_harbor(self):
+        tags = tagger.tag_asset(_asset(title="Marina expansion permit — South Harbor"))
+        assert "harbor" in tags
+
+    def test_harbor_seawall(self):
+        tags = tagger.tag_asset(_asset(title="Seawall repair contract award"))
+        assert "harbor" in tags
+
+    def test_tribal(self):
+        tags = tagger.tag_asset(_asset(title="Tribal consultation — Saginaw Chippewa land use agreement"))
+        assert "tribal" in tags
+
+    def test_tribal_gun_lake(self):
+        tags = tagger.tag_asset(_asset(title="Gun Lake Tribe gaming revenue sharing discussion"))
+        assert "tribal" in tags
+
+    def test_utility_board(self):
+        tags = tagger.tag_asset(_asset(body_name="Traverse City Light and Power Utility Board"))
+        assert "utility-board" in tags
+
+    def test_harbor_commission(self):
+        tags = tagger.tag_asset(_asset(body_name="Grand Haven Harbor Commission"))
+        assert "harbor-commission" in tags
+
     def test_no_false_positives_on_empty(self):
         tags = tagger.tag_asset(_asset(body_name="", title="", asset_type="agenda"))
         # Only the document-type tag should be present

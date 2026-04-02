@@ -160,6 +160,7 @@ def export_duckdb(rows: list[dict], output_path: Path) -> None:
                 place           VARCHAR,
                 state           VARCHAR,
                 level           VARCHAR,
+                county          VARCHAR,
                 asset_type      VARCHAR,
                 meeting_date    DATE,
                 title           VARCHAR,
@@ -183,12 +184,13 @@ def export_duckdb(rows: list[dict], output_path: Path) -> None:
             batch = rows[i:i + batch_size]
             con.executemany(
                 """INSERT INTO meetings VALUES (
-                    ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
+                    ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?
                 )""",
                 [
                     [
                         row["org_slug"], row["body_name"], row["place"], row["state"],
-                        row["level"], row["asset_type"], row["meeting_date"], row["title"],
+                        row["level"], row.get("county", ""), row["asset_type"],
+                        row["meeting_date"], row["title"],
                         row["url"], row["source_url"], row["scraped_at"], row["tags"],
                         row["page_count"], row["virtual_url"], row["cases"], row["vote_records"],
                         row["public_comments"], row["attendees"], row["agenda_items"],
@@ -250,6 +252,7 @@ def export_parquet(rows: list[dict], output_path: Path) -> None:
         pa.field("place",           pa.string()),
         pa.field("state",           pa.string()),
         pa.field("level",           pa.string()),
+        pa.field("county",          pa.string()),
         pa.field("asset_type",      pa.string()),
         pa.field("meeting_date",    pa.date32()),
         pa.field("title",           pa.string()),

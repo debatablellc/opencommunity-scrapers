@@ -24,6 +24,7 @@
 
 - name: "Kent County Board of Commissioners"
   org_slug: "kent-county-mi"
+  county: "kent"
   place: "Kent County"
   level: county
   platform: direct
@@ -40,6 +41,7 @@
 
 - name: "Ottawa County Board of Commissioners"
   org_slug: "ottawa-county-mi"
+  county: "ottawa"
   place: "Ottawa County"
   level: county
   platform: direct
@@ -57,6 +59,7 @@
 
 - name: "City of Grand Rapids City Commission"
   org_slug: "grand-rapids-mi"
+  county: "kent"
   place: "Grand Rapids"
   level: city
   platform: primegov
@@ -70,6 +73,7 @@
 
 - name: "City of East Grand Rapids City Commission"
   org_slug: "east-grand-rapids-mi"
+  county: "kent"
   place: "East Grand Rapids"
   level: city
   platform: civicengage
@@ -82,6 +86,7 @@
 
 - name: "City of Kentwood"
   org_slug: "kentwood-mi"
+  county: "kent"
   place: "Kentwood"
   level: city
   platform: direct
@@ -95,6 +100,7 @@
 
 - name: "City of Wyoming"
   org_slug: "wyoming-mi"
+  county: "kent"
   place: "Wyoming"
   level: city
   platform: direct
@@ -110,6 +116,7 @@
 
 - name: "City of Grandville"
   org_slug: "grandville-mi"
+  county: "kent"
   place: "Grandville"
   level: city
   platform: direct
@@ -123,6 +130,7 @@
 
 - name: "City of Rockford"
   org_slug: "rockford-mi"
+  county: "kent"
   place: "Rockford"
   level: city
   platform: direct
@@ -137,6 +145,7 @@
 
 - name: "City of Lowell"
   org_slug: "lowell-mi"
+  county: "kent"
   place: "Lowell"
   level: city
   platform: direct
@@ -154,6 +163,7 @@
 
 - name: "Cascade Charter Township"
   org_slug: "cascade-township-mi"
+  county: "kent"
   place: "Cascade Township"
   level: township
   platform: direct
@@ -167,6 +177,7 @@
 
 - name: "Ada Township"
   org_slug: "ada-township-mi"
+  county: "kent"
   place: "Ada Township"
   level: township
   platform: direct
@@ -181,6 +192,7 @@
 
 - name: "Alpine Charter Township"
   org_slug: "alpine-township-mi"
+  county: "kent"
   place: "Alpine Township"
   level: township
   platform: direct
@@ -195,6 +207,7 @@
 
 - name: "Byron Township"
   org_slug: "byron-township-mi"
+  county: "kent"
   place: "Byron Township"
   level: township
   platform: direct
@@ -207,6 +220,7 @@
 
 - name: "Georgetown Charter Township"
   org_slug: "georgetown-township-mi"
+  county: "ottawa"
   place: "Georgetown Township"
   level: township
   platform: civicengage
@@ -219,6 +233,7 @@
 
 - name: "Caledonia Charter Township"
   org_slug: "caledonia-township-mi"
+  county: "kent"
   place: "Caledonia Township"
   level: township
   platform: civicengage
@@ -230,6 +245,7 @@
 
 - name: "Gaines Charter Township"
   org_slug: "gaines-township-mi"
+  county: "kent"
   place: "Gaines Township"
   level: township
   platform: direct
@@ -248,6 +264,7 @@
 
 - name: "Grand Rapids Charter Township"
   org_slug: "grand-rapids-township-mi"
+  county: "kent"
   place: "Grand Rapids Charter Township"
   level: township
   platform: direct
@@ -264,6 +281,7 @@
 
 - name: "Nelson Township"
   org_slug: "nelson-township-mi"
+  county: "kent"
   place: "Nelson Township"
   level: township
   platform: direct
@@ -277,6 +295,7 @@
 
 - name: "Algoma Township"
   org_slug: "algoma-township-mi"
+  county: "kent"
   place: "Algoma Township"
   level: township
   platform: civicweb
@@ -289,6 +308,7 @@
 
 - name: "Cannon Township"
   org_slug: "cannon-township-mi"
+  county: "kent"
   place: "Cannon Township"
   level: township
   platform: civicweb
@@ -301,6 +321,7 @@
 
 - name: "Grattan Township"
   org_slug: "grattan-township-mi"
+  county: "kent"
   place: "Grattan Township"
   level: township
   platform: civicweb
@@ -313,6 +334,7 @@
 
 - name: "Lowell Charter Township"
   org_slug: "lowell-charter-township-mi"
+  county: "kent"
   place: "Lowell Charter Township"
   level: township
   platform: civicweb
@@ -325,6 +347,7 @@
 
 - name: "Plainfield Charter Township"
   org_slug: "plainfield-township-mi"
+  county: "kent"
   place: "Plainfield Township"
   level: township
   platform: civicclerk
@@ -340,6 +363,7 @@
 
 - name: "City of Walker"
   org_slug: "walker-mi"
+  county: "kent"
   place: "Walker"
   level: city
   platform: civicweb
@@ -354,6 +378,7 @@
 
 - name: "Kent County Road Commission"
   org_slug: "kent-county-road-commission-mi"
+  county: "kent"
   place: "Kent County"
   level: county
   platform: direct
@@ -372,6 +397,7 @@
 
 - name: "Grand Rapids Public Schools Board of Education"
   org_slug: "grand-rapids-public-schools-mi"
+  county: "kent"
   place: "Grand Rapids"
   level: school
   platform: boarddocs
@@ -385,6 +411,7 @@
 
 - name: "Forest Hills Public Schools Board of Education"
   org_slug: "forest-hills-public-schools-mi"
+  county: "kent"
   place: "Forest Hills"
   level: school
   platform: boardbook
@@ -397,6 +424,7 @@
 
 - name: "Rockford Public Schools Board of Education"
   org_slug: "rockford-public-schools-mi"
+  county: "kent"
   place: "Rockford"
   level: school
   platform: foxbright
@@ -408,6 +436,7 @@
 
 - name: "Northview Public Schools Board of Education"
   org_slug: "northview-public-schools-mi"
+  county: "kent"
   place: "Northview"
   level: school
   platform: boarddocs
@@ -419,6 +448,7 @@
 
 - name: "Kenowa Hills Public Schools Board of Education"
   org_slug: "kenowa-hills-public-schools-mi"
+  county: "kent"
   place: "Kenowa Hills"
   level: school
   platform: direct
@@ -432,6 +462,7 @@
 
 - name: "Caledonia Community Schools Board of Education"
   org_slug: "caledonia-community-schools-mi"
+  county: "kent"
   place: "Caledonia"
   level: school
   platform: foxbright
@@ -443,6 +474,7 @@
 
 - name: "Cedar Springs Public Schools Board of Education"
   org_slug: "cedar-springs-public-schools-mi"
+  county: "kent"
   place: "Cedar Springs"
   level: school
   platform: boardbook
@@ -454,6 +486,7 @@
 
 - name: "Godwin Heights Public Schools Board of Education"
   org_slug: "godwin-heights-public-schools-mi"
+  county: "kent"
   place: "Godwin Heights"
   level: school
   platform: direct
@@ -467,6 +500,7 @@
 
 - name: "Godfrey-Lee Public Schools Board of Education"
   org_slug: "godfrey-lee-public-schools-mi"
+  county: "kent"
   place: "Wyoming"
   level: school
   platform: direct
@@ -481,6 +515,7 @@
 
 - name: "Lowell Area Schools Board of Education"
   org_slug: "lowell-area-schools-mi"
+  county: "kent"
   place: "Lowell"
   level: school
   platform: foxbright
@@ -493,6 +528,7 @@
 
 - name: "Sparta Area Schools Board of Education"
   org_slug: "sparta-area-schools-mi"
+  county: "kent"
   place: "Sparta"
   level: school
   platform: foxbright
@@ -506,6 +542,7 @@
 
 - name: "Grandville Public Schools Board of Education"
   org_slug: "grandville-public-schools-mi"
+  county: "kent"
   place: "Grandville"
   level: school
   platform: direct
@@ -519,6 +556,7 @@
 
 - name: "East Grand Rapids Public Schools Board of Education"
   org_slug: "east-grand-rapids-public-schools-mi"
+  county: "kent"
   place: "East Grand Rapids"
   level: school
   platform: direct
@@ -538,6 +576,7 @@
 
 - name: "Barry County Board of Commissioners"
   org_slug: "barry-county-mi"
+  county: "barry"
   place: "Barry County"
   level: county
   platform: direct
@@ -551,6 +590,7 @@
 
 - name: "Barry County Road Commission"
   org_slug: "barry-county-road-commission-mi"
+  county: "barry"
   place: "Barry County"
   level: county
   platform: direct
@@ -569,6 +609,7 @@
 
 - name: "City of Hastings City Council"
   org_slug: "hastings-city-mi"
+  county: "barry"
   place: "Hastings"
   level: city
   platform: direct
@@ -587,6 +628,7 @@
 
 - name: "Hastings Charter Township Board"
   org_slug: "hastings-township-mi"
+  county: "barry"
   place: "Hastings Township"
   level: township
   platform: direct
@@ -603,6 +645,7 @@
 
 - name: "Thornapple Kellogg Schools Board of Education"
   org_slug: "thornapple-kellogg-schools-mi"
+  county: "barry"
   place: "Thornapple Kellogg"
   level: school
   platform: boarddocs
@@ -616,6 +659,7 @@
 
 - name: "Hastings Area Schools Board of Education"
   org_slug: "hastings-area-schools-mi"
+  county: "barry"
   place: "Hastings"
   level: school
   platform: thrillshare
@@ -628,6 +672,7 @@
 
 - name: "Delton Kellogg Schools Board of Education"
   org_slug: "delton-kellogg-schools-mi"
+  county: "barry"
   place: "Delton"
   level: school
   platform: boarddocs
@@ -647,6 +692,7 @@
 
 - name: "Grand Traverse County Board of Commissioners"
   org_slug: "grand-traverse-county-mi"
+  county: "grand_traverse"
   place: "Grand Traverse County"
   level: county
   platform: civicengage
@@ -658,6 +704,7 @@
 
 - name: "Muskegon County Board of Commissioners"
   org_slug: "muskegon-county-mi"
+  county: "muskegon"
   place: "Muskegon County"
   level: county
   platform: civicengage
@@ -669,6 +716,7 @@
 
 - name: "Kalamazoo County Board of Commissioners"
   org_slug: "kalamazoo-county-mi"
+  county: "kalamazoo"
   place: "Kalamazoo County"
   level: county
   platform: civicengage
@@ -682,6 +730,7 @@
 
 - name: "City of Holland City Council"
   org_slug: "holland-mi"
+  county: "ottawa"
   place: "Holland"
   level: city
   platform: civicengage
@@ -695,6 +744,7 @@
 
 - name: "Detroit Public Schools Community District Board of Education"
   org_slug: "detroit-public-schools-mi"
+  county: "wayne"
   place: "Detroit"
   level: school
   platform: boarddocs
@@ -706,6 +756,7 @@
 
 - name: "Ann Arbor Public Schools Board of Education"
   org_slug: "ann-arbor-public-schools-mi"
+  county: "washtenaw"
   place: "Ann Arbor"
   level: school
   platform: boarddocs
@@ -719,6 +770,7 @@
 
 - name: "Byron Center Public Schools Board of Education"
   org_slug: "byron-center-public-schools-mi"
+  county: "kent"
   place: "Byron Center"
   level: school
   platform: boardbook
@@ -731,6 +783,7 @@
 
 - name: "Byron Area Schools Board of Education"
   org_slug: "byron-area-schools-mi"
+  county: "kent"
   place: "Byron"
   level: school
   platform: boardbook
@@ -741,6 +794,7 @@
 
 - name: "Saginaw Public Schools Board of Education"
   org_slug: "saginaw-public-schools-mi"
+  county: "saginaw"
   place: "Saginaw"
   level: school
   platform: boardbook
@@ -754,6 +808,7 @@
 
 - name: "Berrien County Board of Commissioners"
   org_slug: "berrien-county-mi"
+  county: "berrien"
   place: "Berrien County"
   level: county
   platform: civicengage
@@ -765,6 +820,7 @@
 
 - name: "Eaton County Board of Commissioners"
   org_slug: "eaton-county-mi"
+  county: "eaton"
   place: "Eaton County"
   level: county
   platform: civicengage
@@ -776,6 +832,7 @@
 
 - name: "Monroe County Board of Commissioners"
   org_slug: "monroe-county-mi"
+  county: "monroe"
   place: "Monroe County"
   level: county
   platform: civicengage
@@ -787,6 +844,7 @@
 
 - name: "Montcalm County Board of Commissioners"
   org_slug: "montcalm-county-mi"
+  county: "montcalm"
   place: "Montcalm County"
   level: county
   platform: civicengage
@@ -798,6 +856,7 @@
 
 - name: "Cass County Board of Commissioners"
   org_slug: "cass-county-mi"
+  county: "cass"
   place: "Cass County"
   level: county
   platform: civicengage
@@ -810,6 +869,7 @@
 
 - name: "Grand Traverse County Road Commission"
   org_slug: "grand-traverse-road-commission-mi"
+  county: "grand_traverse"
   place: "Grand Traverse County"
   level: county
   platform: civicengage
@@ -821,6 +881,7 @@
 
 - name: "Monroe County Road Commission"
   org_slug: "monroe-county-road-commission-mi"
+  county: "monroe"
   place: "Monroe County"
   level: county
   platform: civicengage
@@ -833,6 +894,7 @@
 
 - name: "City of Ionia City Council"
   org_slug: "ionia-mi"
+  county: "ionia"
   place: "Ionia"
   level: city
   platform: civicengage
@@ -846,6 +908,7 @@
 
 - name: "Troy School District Board of Education"
   org_slug: "troy-school-district-mi"
+  county: "oakland"
   place: "Troy"
   level: school
   platform: boarddocs
@@ -858,6 +921,7 @@
 
 - name: "Berkley School District Board of Education"
   org_slug: "berkley-school-district-mi"
+  county: "oakland"
   place: "Berkley"
   level: school
   platform: boarddocs
@@ -868,6 +932,7 @@
 
 - name: "West Bloomfield School District Board of Education"
   org_slug: "west-bloomfield-school-district-mi"
+  county: "oakland"
   place: "West Bloomfield"
   level: school
   platform: boarddocs
@@ -880,6 +945,7 @@
 
 - name: "Saginaw Township Community Schools Board of Education"
   org_slug: "saginaw-township-community-schools-mi"
+  county: "saginaw"
   place: "Saginaw Township"
   level: school
   platform: boardbook
@@ -890,6 +956,7 @@
 
 - name: "Pontiac School District Board of Education"
   org_slug: "pontiac-school-district-mi"
+  county: "oakland"
   place: "Pontiac"
   level: school
   platform: boardbook
@@ -900,6 +967,7 @@
 
 - name: "Marquette Area Public Schools Board of Education"
   org_slug: "marquette-area-public-schools-mi"
+  county: "marquette"
   place: "Marquette"
   level: school
   platform: boardbook
@@ -911,6 +979,7 @@
 
 - name: "Eaton County RESA Board of Education"
   org_slug: "eaton-resa-mi"
+  county: "eaton"
   place: "Charlotte"
   level: school
   platform: boardbook
@@ -926,6 +995,7 @@
 
 - name: "City of Grand Haven City Council"
   org_slug: "grand-haven-mi"
+  county: "ottawa"
   place: "Grand Haven"
   level: city
   platform: html_board
@@ -938,6 +1008,7 @@
 
 - name: "City of Zeeland City Council"
   org_slug: "zeeland-mi"
+  county: "ottawa"
   place: "Zeeland"
   level: city
   platform: civicengage
@@ -949,6 +1020,7 @@
 
 - name: "Zeeland Charter Township"
   org_slug: "zeeland-township-mi"
+  county: "ottawa"
   place: "Zeeland Township"
   level: township
   platform: direct
@@ -962,6 +1034,7 @@
 
 - name: "Allendale Charter Township"
   org_slug: "allendale-township-mi"
+  county: "ottawa"
   place: "Allendale Township"
   level: township
   platform: html_board
@@ -974,6 +1047,7 @@
 
 - name: "Grand Haven Charter Township"
   org_slug: "grand-haven-township-mi"
+  county: "ottawa"
   place: "Grand Haven Township"
   level: township
   platform: html_board
@@ -985,6 +1059,7 @@
 
 - name: "Park Charter Township"
   org_slug: "park-township-mi"
+  county: "ottawa"
   place: "Park Township"
   level: township
   platform: html_board
@@ -997,51 +1072,57 @@
 
 - name: "Spring Lake Township"
   org_slug: "spring-lake-township-mi"
+  county: "ottawa"
   place: "Spring Lake Township"
   level: township
-  platform: civicengage
-  platform_url: "https://www.springlaketownship.org/AgendaCenter" # TODO verify
+  platform: html_board
+  platform_url: "https://springlaketownship.com/meetings-minutes/"
   priority: 2
   notes: >
-    CivicEngage AgendaCenter URL unverified — check springlaketownship.org.
+    WordPress site with BSK PDF Manager plugin. PDF filenames: MM.DD.YYYY.pdf
+    (e.g. 04.09.2026.pdf). Link text has month names (agendas) or "Minutes" keyword.
     Ottawa County township on Lake Michigan shoreline. Active waterfront zoning,
     short-term rental policy, and lakeshore development. ~14,000 residents.
 
 - name: "Jamestown Charter Township"
   org_slug: "jamestown-township-mi"
+  county: "ottawa"
   place: "Jamestown Township"
   level: township
-  platform: civicengage
-  platform_url: "https://www.jamestowntwp.org/AgendaCenter" # TODO verify
+  platform: html_board
+  platform_url: "https://twp.jamestown.mi.us/government/boards-and-minutes/"
   priority: 2
   notes: >
-    CivicEngage AgendaCenter URL unverified — check jamestowntwp.org.
-    Ottawa County township between Hudsonville and Zeeland. Fast-growing
-    suburban corridor. Active residential development and infrastructure.
+    WordPress site. Link text includes ISO dates (e.g. "Township Board Minutes 2026-03-16").
+    Multiple board sub-pages linked from main page (fire board, planning, township board, etc).
+    Ottawa County township between Hudsonville and Zeeland. Active residential development.
 
 - name: "City of Hudsonville City Council"
   org_slug: "hudsonville-mi"
+  county: "ottawa"
   place: "Hudsonville"
   level: city
-  platform: civicengage
-  platform_url: "https://www.hudsonville.org/AgendaCenter" # TODO verify
+  platform: html_board
+  platform_url: "https://www.hudsonville.org/directory/agendas_minutes/city_commission.php"
   priority: 2
   notes: >
-    CivicEngage AgendaCenter URL unverified — check hudsonville.org.
-    Ottawa County city, fast-growing suburban hub. Active development,
-    housing, and infrastructure decisions.
+    Revize CMS. Agendas/minutes per board at /directory/agendas_minutes/BOARD.php.
+    platform_url points to City Commission page only — other bodies (Planning Commission,
+    ZBA, DDA) are at parallel paths. Ottawa County city, fast-growing suburban hub.
 
 - name: "Holland Charter Township"
   org_slug: "holland-charter-township-mi"
+  county: "ottawa"
   place: "Holland Charter Township"
   level: township
-  platform: civicengage
-  platform_url: "https://www.hollandtwp.org/AgendaCenter" # TODO verify
+  platform: html_board
+  platform_url: "https://hct.holland.mi.us/agendas-minutes"
   priority: 2
   notes: >
-    CivicEngage AgendaCenter URL unverified — check hollandtwp.org.
-    Large Ottawa County township surrounding City of Holland. ~40,000 residents,
-    major commercial corridors, active zoning and development.
+    Joomla CMS at hct.holland.mi.us (NOT hollandtwp.org which is dead).
+    PDF links at /agendas-minutes/{body}/{type}/{id}-slug/file pattern.
+    Main page is navigation only — html_board may need sub-page traversal.
+    Large Ottawa County township surrounding City of Holland. ~40,000 residents.
 
 # -----------------------------------------------------------------------
 # OTTAWA COUNTY — schools
@@ -1049,6 +1130,7 @@
 
 - name: "West Ottawa Public Schools Board of Education"
   org_slug: "west-ottawa-public-schools-mi"
+  county: "ottawa"
   place: "West Ottawa"
   level: school
   platform: boarddocs
@@ -1061,6 +1143,7 @@
 
 - name: "Holland Public Schools Board of Education"
   org_slug: "holland-public-schools-mi"
+  county: "ottawa"
   place: "Holland"
   level: school
   platform: boarddocs
@@ -1073,6 +1156,7 @@
 
 - name: "Zeeland Public Schools Board of Education"
   org_slug: "zeeland-public-schools-mi"
+  county: "ottawa"
   place: "Zeeland"
   level: school
   platform: boarddocs
@@ -1085,6 +1169,7 @@
 
 - name: "Hamilton Community Schools Board of Education"
   org_slug: "hamilton-community-schools-mi"
+  county: "ottawa"
   place: "Hamilton"
   level: school
   platform: boarddocs
@@ -1097,6 +1182,7 @@
 
 - name: "Allendale Public Schools Board of Education"
   org_slug: "allendale-public-schools-mi"
+  county: "ottawa"
   place: "Allendale"
   level: school
   platform: boarddocs
@@ -1113,6 +1199,7 @@
 
 - name: "Allegan County Board of Commissioners"
   org_slug: "allegan-county-mi"
+  county: "allegan"
   place: "Allegan County"
   level: county
   platform: direct
@@ -1131,6 +1218,7 @@
 
 - name: "Ionia County Board of Commissioners"
   org_slug: "ionia-county-mi"
+  county: "ionia"
   place: "Ionia County"
   level: county
   platform: direct
@@ -1149,6 +1237,7 @@
 
 - name: "Newaygo County Board of Commissioners"
   org_slug: "newaygo-county-mi"
+  county: "newaygo"
   place: "Newaygo County"
   level: county
   platform: direct
@@ -1167,6 +1256,7 @@
 
 - name: "City of Muskegon City Commission"
   org_slug: "muskegon-city-mi"
+  county: "muskegon"
   place: "Muskegon"
   level: city
   platform: direct
@@ -1187,6 +1277,7 @@
 
 - name: "Solon Township Board of Trustees"
   org_slug: "solon-township-mi"
+  county: "kent"
   place: "Solon Township"
   level: township
   platform: civicweb
@@ -1199,6 +1290,7 @@
 
 - name: "Courtland Charter Township Board of Trustees"
   org_slug: "courtland-township-mi"
+  county: "kent"
   place: "Courtland Township"
   level: township
   platform: civicengage
@@ -1210,6 +1302,7 @@
 
 - name: "Vergennes Charter Township Board of Trustees"
   org_slug: "vergennes-township-mi"
+  county: "kent"
   place: "Vergennes Township"
   level: township
   platform: civicengage
@@ -1221,6 +1314,7 @@
 
 - name: "Oakfield Charter Township Board of Trustees"
   org_slug: "oakfield-township-mi"
+  county: "kent"
   place: "Oakfield Township"
   level: township
   platform: civicengage
@@ -1232,6 +1326,7 @@
 
 - name: "Sparta Township Board of Trustees"
   org_slug: "sparta-township-mi"
+  county: "kent"
   place: "Sparta Township"
   level: township
   platform: html_board
@@ -1243,6 +1338,7 @@
 
 - name: "Paris Charter Township Board of Trustees"
   org_slug: "paris-township-mi"
+  county: "mecosta"
   place: "Paris Township"
   level: township
   platform: html_board
@@ -1254,6 +1350,7 @@
 
 - name: "Spencer Charter Township Board of Trustees"
   org_slug: "spencer-township-mi"
+  county: "kent"
   place: "Spencer Township"
   level: township
   platform: html_board
@@ -1269,6 +1366,7 @@
 
 - name: "City of Coopersville City Council"
   org_slug: "coopersville-mi"
+  county: "ottawa"
   place: "Coopersville"
   level: city
   platform: civicengage
@@ -1281,6 +1379,7 @@
 
 - name: "Robinson Charter Township Board of Trustees"
   org_slug: "robinson-township-mi"
+  county: "ottawa"
   place: "Robinson Township"
   level: township
   platform: html_board
@@ -1292,6 +1391,7 @@
 
 - name: "Grand Haven Area Public Schools Board of Education"
   org_slug: "grand-haven-area-public-schools-mi"
+  county: "ottawa"
   place: "Grand Haven"
   level: school
   platform: boarddocs
@@ -1304,6 +1404,7 @@
 
 - name: "Hudsonville Public Schools Board of Education"
   org_slug: "hudsonville-public-schools-mi"
+  county: "ottawa"
   place: "Hudsonville"
   level: school
   platform: boarddocs
@@ -1315,6 +1416,7 @@
 
 - name: "Jenison Public Schools Board of Education"
   org_slug: "jenison-public-schools-mi"
+  county: "ottawa"
   place: "Jenison"
   level: school
   platform: boardbook
@@ -1327,6 +1429,7 @@
 
 - name: "Coopersville Area Public Schools Board of Education"
   org_slug: "coopersville-area-public-schools-mi"
+  county: "ottawa"
   place: "Coopersville"
   level: school
   platform: boarddocs
@@ -1338,6 +1441,7 @@
 
 - name: "Spring Lake Public Schools Board of Education"
   org_slug: "spring-lake-public-schools-mi"
+  county: "ottawa"
   place: "Spring Lake"
   level: school
   platform: boarddocs
@@ -1353,6 +1457,7 @@
 
 - name: "Allegan Area Schools Board of Education"
   org_slug: "allegan-area-schools-mi"
+  county: "allegan"
   place: "Allegan"
   level: school
   platform: boarddocs
@@ -1364,6 +1469,7 @@
 
 - name: "Otsego Public Schools Board of Education"
   org_slug: "otsego-public-schools-mi"
+  county: "allegan"
   place: "Otsego"
   level: school
   platform: boarddocs
@@ -1375,6 +1481,7 @@
 
 - name: "Wayland Union Schools Board of Education"
   org_slug: "wayland-union-schools-mi"
+  county: "allegan"
   place: "Wayland"
   level: school
   platform: boarddocs
@@ -1390,6 +1497,7 @@
 
 - name: "City of Norton Shores City Council"
   org_slug: "norton-shores-mi"
+  county: "muskegon"
   place: "Norton Shores"
   level: city
   platform: civicengage
@@ -1402,6 +1510,7 @@
 
 - name: "Fruitport Charter Township Board of Trustees"
   org_slug: "fruitport-township-mi"
+  county: "muskegon"
   place: "Fruitport Township"
   level: township
   platform: html_board
@@ -1417,6 +1526,7 @@
 
 - name: "Thornapple Township Board of Trustees"
   org_slug: "thornapple-township-mi"
+  county: "barry"
   place: "Thornapple Township"
   level: township
   platform: html_board
@@ -1429,6 +1539,7 @@
 
 - name: "Gun Plain Charter Township Board of Trustees"
   org_slug: "gun-plain-township-mi"
+  county: "barry"
   place: "Gun Plain Township"
   level: township
   platform: html_board
@@ -1445,6 +1556,7 @@
 
 - name: "Ionia Public Schools Board of Education"
   org_slug: "ionia-public-schools-mi"
+  county: "ionia"
   place: "Ionia"
   level: school
   platform: boarddocs
@@ -1454,3 +1566,1248 @@
     BoardDocs — board code 'ionia' is a common pattern. Verify at go.boarddocs.com.
     Ionia County seat district. Pairs with the City of Ionia (ionia-mi) for full
     county coverage.
+
+# -----------------------------------------------------------------------
+# LEGISTAR — major Michigan cities using Granicus Legistar platform
+# Client slug is the subdomain of {client}.legistar.com
+# -----------------------------------------------------------------------
+
+- name: "Detroit City Council"
+  org_slug: "detroit-mi"
+  county: "wayne"
+  place: "Detroit"
+  level: city
+  platform: legistar
+  platform_url: "https://detroitmi.legistar.com/Calendar.aspx"
+  legistar_client: "detroit"
+  scrape_start: "2013-01-01"
+  priority: 1
+  notes: >
+    Detroit uses Granicus Legistar. Portal: detroitmi.legistar.com, API client: detroit.
+    API contains archived data 2013-2017 only (city migrated away from Legistar ~2018).
+    scrape_start set to 2013-01-01 to capture full archive. 457 events → 466 assets.
+    Run: python run.py --slug detroit-mi
+
+- name: "Ann Arbor City Council"
+  org_slug: "ann-arbor-mi"
+  county: "washtenaw"
+  place: "Ann Arbor"
+  level: city
+  platform: legistar
+  platform_url: "https://a2gov.legistar.com/Calendar.aspx"
+  priority: 1
+  notes: >
+    Ann Arbor uses Granicus Legistar. Client slug: a2gov.
+    University town with active planning, housing, transit, and sustainability agenda.
+    Run: python run.py --slug ann-arbor-mi
+
+- name: "Lansing City Council"
+  org_slug: "lansing-mi"
+  county: "ingham"
+  place: "Lansing"
+  level: city
+  platform: legistar
+  platform_url: "https://lansing.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 1
+  notes: >
+    Michigan state capital. Portal confirmed live at lansing.legistar.com.
+    Legistar public API returns 500 (LegistarConnectionString not configured for 'lansing').
+    Needs alternative scraping approach or Legistar API key.
+
+- name: "Flint City Council"
+  org_slug: "flint-mi"
+  county: "genesee"
+  place: "Flint"
+  level: city
+  platform: legistar
+  platform_url: "https://flint.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 1
+  notes: >
+    Flint — ongoing infrastructure and water recovery story.
+    Portal confirmed live at flint.legistar.com.
+    Legistar public API returns 500 (LegistarConnectionString not configured for 'flint').
+    Needs alternative scraping approach or Legistar API key.
+
+# -----------------------------------------------------------------------
+# LEGISTAR — additional Michigan cities
+# -----------------------------------------------------------------------
+
+- name: "Kalamazoo City Commission"
+  org_slug: "kalamazoo-mi"
+  county: "kalamazoo"
+  place: "Kalamazoo"
+  level: city
+  platform: legistar
+  platform_url: "https://kalamazoo.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 1
+  notes: >
+    Kalamazoo — active housing, transit, and economic development agenda.
+    Portal confirmed live at kalamazoo.legistar.com.
+    Legistar public API returns 500 (LegistarConnectionString not configured for 'kalamazoo').
+    Needs alternative scraping approach or Legistar API key.
+
+- name: "Saginaw City Council"
+  org_slug: "saginaw-mi"
+  county: "saginaw"
+  place: "Saginaw"
+  level: city
+  platform: legistar
+  platform_url: "https://saginaw.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 2
+  notes: >
+    Saginaw County seat, mid-Michigan industrial city.
+    Portal confirmed live at saginaw.legistar.com.
+    Legistar public API returns 500 — needs alternative approach.
+
+- name: "Bay City Commission"
+  org_slug: "bay-city-mi"
+  county: "bay"
+  place: "Bay City"
+  level: city
+  platform: legistar
+  platform_url: "https://baycitymi.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 2
+  notes: >
+    Bay County seat, Great Lakes port city with active waterfront development.
+    Portal confirmed live at baycitymi.legistar.com.
+    Legistar public API returns 500 — needs alternative approach.
+
+# -----------------------------------------------------------------------
+# WASHTENAW COUNTY — Ann Arbor metro
+# -----------------------------------------------------------------------
+
+- name: "Washtenaw County Board of Commissioners"
+  org_slug: "washtenaw-county-mi"
+  county: "washtenaw"
+  place: "Washtenaw County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.washtenaw.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    Ann Arbor metro county. Active housing, transit, and environmental policy.
+    Large county with significant university-adjacent development.
+    Verify at washtenaw.org.
+
+- name: "City of Ypsilanti City Council"
+  org_slug: "ypsilanti-mi"
+  county: "washtenaw"
+  place: "Ypsilanti"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ypsilantimi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Ann Arbor adjacent city with active housing
+    and development policy. Verify at ypsilantimi.gov.
+
+- name: "Pittsfield Charter Township Board of Trustees"
+  org_slug: "pittsfield-township-mi"
+  county: "washtenaw"
+  place: "Pittsfield Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.pittsfield-mi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Fast-growing Washtenaw County township between
+    Ann Arbor and Ypsilanti. Active commercial and residential development.
+    Verify at pittsfield-mi.gov.
+
+- name: "Superior Charter Township Board of Trustees"
+  org_slug: "superior-township-mi"
+  county: "washtenaw"
+  place: "Superior Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.superiortownship.org/government/board"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Washtenaw County township east of Ann Arbor.
+    Verify at superiortownship.org.
+
+- name: "City of Saline City Council"
+  org_slug: "saline-mi"
+  county: "washtenaw"
+  place: "Saline"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofsaline.org/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Washtenaw County small city southeast of Ann Arbor.
+    Verify at cityofsaline.org.
+
+# -----------------------------------------------------------------------
+# OAKLAND COUNTY — Detroit northern suburbs
+# -----------------------------------------------------------------------
+
+- name: "Oakland County Board of Commissioners"
+  org_slug: "oakland-county-mi"
+  county: "oakland"
+  place: "Oakland County"
+  level: county
+  platform: legistar
+  platform_url: "https://oakgov.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 1
+  notes: >
+    Michigan's second-most populous county. Portal at oakgov.legistar.com.
+    Legistar public API returns 500 — needs alternative approach.
+
+- name: "City of Pontiac City Council"
+  org_slug: "pontiac-mi"
+  county: "oakland"
+  place: "Pontiac"
+  level: city
+  platform: legistar
+  platform_url: "https://pontiac.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 2
+  notes: >
+    Oakland County seat. Active redevelopment agenda.
+    Legistar public API returns 500 — needs alternative approach.
+
+- name: "City of Royal Oak City Commission"
+  org_slug: "royal-oak-mi"
+  county: "oakland"
+  place: "Royal Oak"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.romi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Affluent Oakland County city adjacent to
+    Detroit; active housing density and development policy.
+    Verify at romi.gov (City of Royal Oak domain).
+
+- name: "City of Troy City Council"
+  org_slug: "troy-mi"
+  county: "oakland"
+  place: "Troy"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.troymi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Large Oakland County suburb; significant
+    commercial corridor and office development. Not to be confused with
+    Troy School District (separate body, already in registry).
+    Verify at troymi.gov.
+
+- name: "City of Farmington Hills City Council"
+  org_slug: "farmington-hills-mi"
+  county: "oakland"
+  place: "Farmington Hills"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.fhgov.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Large Oakland County suburb.
+    Verify at fhgov.com.
+
+- name: "City of Auburn Hills City Council"
+  org_slug: "auburn-hills-mi"
+  county: "oakland"
+  place: "Auburn Hills"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.auburnhills.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Oakland County city; home to Stellantis
+    North American headquarters. Active industrial and commercial development.
+    Verify at auburnhills.org.
+
+- name: "City of Southfield City Council"
+  org_slug: "southfield-mi"
+  county: "oakland"
+  place: "Southfield"
+  level: city
+  platform: legistar
+  platform_url: "https://southfield.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 2
+  notes: >
+    Major Oakland County city adjacent to Detroit; significant office and
+    commercial corridor. Client slug assumed 'southfield' — verify at legistar.com.
+    Run: python run.py --slug southfield-mi
+
+- name: "City of Novi City Council"
+  org_slug: "novi-mi"
+  county: "oakland"
+  place: "Novi"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofnovi.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Fast-growing Oakland County city; major
+    automotive tech and commercial development. Verify at cityofnovi.org.
+
+# -----------------------------------------------------------------------
+# OTTAWA COUNTY — remaining municipalities and school districts
+# Georgetown Township is the largest gap: 52,000+ residents, fastest-growing
+# township in Michigan, active commercial/residential development corridor.
+# -----------------------------------------------------------------------
+
+# Georgetown Charter Township is already in the registry at org_slug georgetown-township-mi
+# with a confirmed URL (georgetown-mi.gov/AgendaCenter). No entry needed here.
+
+- name: "Olive Township Board of Trustees"
+  org_slug: "olive-township-mi"
+  county: "ottawa"
+  place: "Olive Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.olivetownship.org/government"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Ottawa County township between Holland and
+    Zeeland. Agricultural community with active residential development.
+    Verify at olivetownship.org.
+
+- name: "Tallmadge Charter Township Board of Trustees"
+  org_slug: "tallmadge-township-mi"
+  county: "ottawa"
+  place: "Tallmadge Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.tallmadgetwp.org/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Ottawa County township bordering Kent County
+    northwest of Grand Rapids. Verify at tallmadgetwp.org.
+
+- name: "Blendon Township Board of Trustees"
+  org_slug: "blendon-township-mi"
+  county: "ottawa"
+  place: "Blendon Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.blendontownship.org/government"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Ottawa County township north of Zeeland.
+    Verify at blendontownship.org.
+
+- name: "Port Sheldon Township Board of Trustees"
+  org_slug: "port-sheldon-township-mi"
+  county: "ottawa"
+  place: "Port Sheldon Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.portsheldon.org/government"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Ottawa County lakeshore township north of
+    Holland. Active short-term rental and coastal zoning disputes.
+    Verify at portsheldon.org.
+
+- name: "Ottawa Area Intermediate School District"
+  org_slug: "ottawa-area-isd-mi"
+  county: "ottawa"
+  place: "Ottawa County"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/oaisd/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'oaisd' assumed (standard abbreviation). Regional
+    ISD serving all Ottawa County K-12 districts. Special education, vocational,
+    and adult education funding decisions. Verify at go.boarddocs.com.
+
+- name: "Ottawa Hills Public Schools Board of Education"
+  org_slug: "ottawa-hills-public-schools-mi"
+  county: "kent"
+  place: "Ottawa Hills"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/ohps/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'ohps' assumed. Small Kent County district (Ottawa
+    Hills neighborhood of Grand Rapids). Verify at go.boarddocs.com.
+
+# -----------------------------------------------------------------------
+# MUSKEGON COUNTY — cities, townships, and school districts
+# Major gap in coverage: county seat is covered (direct scraper) but
+# surrounding municipalities and school districts are absent.
+# -----------------------------------------------------------------------
+
+- name: "City of Muskegon Heights City Commission"
+  org_slug: "muskegon-heights-mi"
+  county: "muskegon"
+  place: "Muskegon Heights"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.muskegonheights.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Dense urban Muskegon County city with active
+    redevelopment and infrastructure agenda. Verify at muskegonheights.us.
+
+- name: "City of Whitehall City Council"
+  org_slug: "whitehall-mi"
+  county: "muskegon"
+  place: "Whitehall"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofwhitehall.com/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Muskegon County lakeside city at the mouth of
+    White Lake. Tourism and industrial corridor. Verify at cityofwhitehall.com.
+
+- name: "City of Montague City Council"
+  org_slug: "montague-mi"
+  county: "muskegon"
+  place: "Montague"
+  level: city
+  platform: html_board
+  platform_url: "https://www.cityofmontague.org/government/agendas-minutes"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Muskegon County city adjacent to Whitehall.
+    Verify at cityofmontague.org.
+
+- name: "Muskegon Township Board of Trustees"
+  org_slug: "muskegon-township-mi"
+  county: "muskegon"
+  place: "Muskegon Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.muskegontownship.com/government/agendas"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Muskegon County township surrounding the city.
+    Verify at muskegontownship.com.
+
+- name: "Egelston Charter Township Board of Trustees"
+  org_slug: "egelston-township-mi"
+  county: "muskegon"
+  place: "Egelston Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.egelstontwp.com/government"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Muskegon County township east of Muskegon city.
+    Verify at egelstontwp.com.
+
+- name: "Muskegon Public Schools Board of Education"
+  org_slug: "muskegon-public-schools-mi"
+  county: "muskegon"
+  place: "Muskegon"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/muskegon/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'muskegon' assumed. Urban district; active facilities,
+    budget, and equity policy. Verify at go.boarddocs.com.
+
+- name: "Reeths-Puffer Schools Board of Education"
+  org_slug: "reeths-puffer-schools-mi"
+  county: "muskegon"
+  place: "Muskegon"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/rps/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'rps' assumed (Reeths-Puffer Schools). Suburban
+    Muskegon County district north of city. Verify at go.boarddocs.com.
+
+- name: "Fruitport Community Schools Board of Education"
+  org_slug: "fruitport-community-schools-mi"
+  county: "muskegon"
+  place: "Fruitport"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/fcs/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'fcs' assumed. Muskegon County district; pairs
+    with fruitport-township-mi for township-level coverage.
+    Verify at go.boarddocs.com.
+
+- name: "Whitehall District Schools Board of Education"
+  org_slug: "whitehall-district-schools-mi"
+  county: "muskegon"
+  place: "Whitehall"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/wds/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'wds' assumed. White Lake area district covering
+    Whitehall and Montague. Verify at go.boarddocs.com.
+
+- name: "Orchard View Schools Board of Education"
+  org_slug: "orchard-view-schools-mi"
+  county: "muskegon"
+  place: "Muskegon"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/ovs/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'ovs' assumed. Muskegon County suburban district.
+    Verify at go.boarddocs.com.
+
+# -----------------------------------------------------------------------
+# ALLEGAN COUNTY — cities, townships, and school districts
+# Only county government is currently covered. High-priority gap:
+# Saugatuck area (active STR/zoning), Wayland, Otsego, Plainwell.
+# -----------------------------------------------------------------------
+
+- name: "City of Allegan City Council"
+  org_slug: "allegan-city-mi"
+  county: "allegan"
+  place: "Allegan"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofallegan.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Allegan County seat. Active waterfront
+    redevelopment along the Kalamazoo River. Verify at cityofallegan.org.
+
+- name: "City of Wayland City Commission"
+  org_slug: "wayland-mi"
+  county: "allegan"
+  place: "Wayland"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.wayland.org/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Allegan County city, US-131 corridor.
+    Verify at wayland.org.
+
+- name: "City of Otsego City Council"
+  org_slug: "otsego-mi"
+  county: "allegan"
+  place: "Otsego"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.otsegomi.gov/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Allegan County city on the Kalamazoo River.
+    Verify at otsegomi.gov.
+
+- name: "City of Plainwell City Commission"
+  org_slug: "plainwell-mi"
+  county: "allegan"
+  place: "Plainwell"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.plainwellmi.gov/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Allegan County city on the Kalamazoo River.
+    Paper mill history, active riverfront redevelopment.
+    Verify at plainwellmi.gov.
+
+- name: "Saugatuck Township Board of Trustees"
+  org_slug: "saugatuck-township-mi"
+  county: "allegan"
+  place: "Saugatuck Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.saugatucktownship.org/agendas-minutes"  # TODO verify
+  priority: 2
+  notes: >
+    html_board — URL unverified. High-priority Allegan County township: active
+    short-term rental regulation, coastal zoning, and resort development disputes.
+    One of the most contentious local government bodies in West Michigan.
+    Verify at saugatucktownship.org.
+
+- name: "Fennville Public Schools Board of Education"
+  org_slug: "fennville-public-schools-mi"
+  county: "allegan"
+  place: "Fennville"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/fps/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'fps' assumed. Small Allegan County district serving
+    the Lake Michigan shoreline community. Verify at go.boarddocs.com.
+
+- name: "Plainwell Community Schools Board of Education"
+  org_slug: "plainwell-community-schools-mi"
+  county: "allegan"
+  place: "Plainwell"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/pcs/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'pcs' assumed. Allegan County district.
+    Verify at go.boarddocs.com.
+
+# -----------------------------------------------------------------------
+# GRAND TRAVERSE COUNTY — Traverse City metro
+# Largest unrepresented West Michigan city. Active tourism, housing,
+# short-term rental, and broadband policy.
+# -----------------------------------------------------------------------
+
+- name: "City of Traverse City Commission"
+  org_slug: "traverse-city-mi"
+  county: "grand_traverse"
+  place: "Traverse City"
+  level: city
+  platform: civicclerk
+  platform_url: "https://traversecity.portal.civicclerk.com"  # TODO verify
+  priority: 1
+  notes: >
+    CivicClerk (Granicus) — URL unverified. Northern Michigan hub; significant
+    housing density, tourism pressure, short-term rental regulation, and downtown
+    development agenda. Verify at traversecity.portal.civicclerk.com.
+    Alternate: check traversecitymi.gov for AgendaCenter or CivicClerk link.
+
+- name: "Garfield Charter Township Board of Trustees"
+  org_slug: "garfield-township-mi"
+  county: "grand_traverse"
+  place: "Garfield Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.garfieldtwp.com/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Grand Traverse County's largest township,
+    surrounding Traverse City. Rapid commercial and residential development;
+    big-box retail corridor, active zoning and roads decisions.
+    Verify at garfieldtwp.com.
+
+- name: "Peninsula Township Board of Trustees"
+  org_slug: "peninsula-township-mi"
+  county: "grand_traverse"
+  place: "Peninsula Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.peninsulatownship.com/government/agendas-minutes"  # TODO verify
+  priority: 2
+  notes: >
+    html_board — URL unverified. Grand Traverse County township on Old Mission
+    Peninsula. Active short-term rental regulation, winery licensing, and
+    agricultural land preservation. High-profile local governance disputes.
+    Verify at peninsulatownship.com.
+
+- name: "Blair Township Board of Trustees"
+  org_slug: "blair-township-mi"
+  county: "grand_traverse"
+  place: "Blair Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.blairtownship.org/government"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Grand Traverse County township SW of Traverse
+    City. Active residential growth and rural/suburban transition.
+    Verify at blairtownship.org.
+
+- name: "Traverse City Area Public Schools Board of Education"
+  org_slug: "traverse-city-area-public-schools-mi"
+  county: "grand_traverse"
+  place: "Traverse City"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/tcaps/Board.nsf/Public"  # TODO verify board code
+  priority: 1
+  notes: >
+    BoardDocs — board code 'tcaps' is the standard TCAPS abbreviation.
+    Largest district in northern Lower Michigan. Active facilities, equity,
+    and technology policy. Verify at go.boarddocs.com.
+
+# Grand Traverse County Road Commission is already in registry (grand-traverse-road-commission-mi)
+# with confirmed URL gtcrc.org/AgendaCenter. No entry needed here.
+
+# -----------------------------------------------------------------------
+# NORTHERN LAKE MICHIGAN CORRIDOR
+# Mason, Oceana, Wexford, Mecosta, Isabella — entirely unrepresented.
+# These counties form the arc from Ludington north to Cadillac.
+# -----------------------------------------------------------------------
+
+- name: "Mason County Board of Commissioners"
+  org_slug: "mason-county-mi"
+  county: "mason"
+  place: "Mason County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.masoncounty.net/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Lake Michigan shoreline county. Active
+    harbor, tourism, and energy development. Verify at masoncounty.net.
+
+- name: "City of Ludington City Council"
+  org_slug: "ludington-mi"
+  county: "mason"
+  place: "Ludington"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ludingtonmi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Mason County seat. Lake Michigan ferry
+    port (S.S. Badger); active harbor and downtown development.
+    Verify at ludingtonmi.gov.
+
+- name: "Oceana County Board of Commissioners"
+  org_slug: "oceana-county-mi"
+  county: "oceana"
+  place: "Oceana County"
+  level: county
+  platform: html_board
+  platform_url: "https://www.oceana.org/government/board-of-commissioners"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Lake Michigan lakeshore county; fruit
+    production corridor, wind energy development. Verify at oceana.org.
+
+- name: "Wexford County Board of Commissioners"
+  org_slug: "wexford-county-mi"
+  county: "wexford"
+  place: "Wexford County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.wexfordcounty.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Cadillac metro county. Active timber,
+    recreation, and energy development. Verify at wexfordcounty.org.
+
+- name: "City of Cadillac City Commission"
+  org_slug: "cadillac-mi"
+  county: "wexford"
+  place: "Cadillac"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cadillacmi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Wexford County seat and northern Michigan
+    regional hub. Active downtown development and lake access.
+    Verify at cadillacmi.gov.
+
+- name: "Mecosta County Board of Commissioners"
+  org_slug: "mecosta-county-mi"
+  county: "mecosta"
+  place: "Mecosta County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.mecostacounty.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Big Rapids metro county; home to Ferris
+    State University. Active higher-education and industrial development.
+    Verify at mecostacounty.com.
+
+- name: "City of Big Rapids City Commission"
+  org_slug: "big-rapids-mi"
+  county: "mecosta"
+  place: "Big Rapids"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.bigrapidscity.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Mecosta County seat; Ferris State University
+    city. Active student housing, downtown development, and broadband policy.
+    Verify at bigrapidscity.com.
+
+- name: "Isabella County Board of Commissioners"
+  org_slug: "isabella-county-mi"
+  county: "isabella"
+  place: "Isabella County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.isabellacounty.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Central Michigan metro county; home to
+    Central Michigan University and the Saginaw Chippewa Indian Tribe.
+    Active tribal-adjacent development and higher-ed policy.
+    Verify at isabellacounty.org.
+
+- name: "City of Mount Pleasant City Commission"
+  org_slug: "mount-pleasant-mi"
+  county: "isabella"
+  place: "Mount Pleasant"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.mt-pleasant.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Isabella County seat; Central Michigan
+    University city. Active student housing, downtown development, and
+    tribal-adjacent governance. Verify at mt-pleasant.org.
+
+- name: "Osceola County Board of Commissioners"
+  org_slug: "osceola-county-mi"
+  county: "osceola"
+  place: "Osceola County"
+  level: county
+  platform: html_board
+  platform_url: "https://www.osceola-county.org/government/board-of-commissioners"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Rural north-central Michigan county between
+    Mecosta and Missaukee. Verify at osceola-county.org.
+
+# -----------------------------------------------------------------------
+# IONIA + NEWAYGO COUNTIES — city-level bodies
+# County-level bodies are covered; city-level gaps remain.
+# -----------------------------------------------------------------------
+
+- name: "City of Belding City Council"
+  org_slug: "belding-mi"
+  county: "ionia"
+  place: "Belding"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofbelding.com/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Ionia County city on the Flat River.
+    Verify at cityofbelding.com.
+
+- name: "City of Portland City Commission"
+  org_slug: "portland-mi"
+  county: "ionia"
+  place: "Portland"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.portlandmi.gov/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Ionia County city at the confluence of
+    the Grand and Looking Glass Rivers. Verify at portlandmi.gov.
+
+- name: "City of Fremont City Commission"
+  org_slug: "fremont-mi"
+  county: "newaygo"
+  place: "Fremont"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.fremontmi.gov/AgendaCenter"  # TODO verify
+  priority: 3
+  notes: >
+    CivicEngage — URL unverified. Newaygo County seat. Home to Gerber
+    Products (Nestlé); active industrial development. Verify at fremontmi.gov.
+
+- name: "Fremont Public Schools Board of Education"
+  org_slug: "fremont-public-schools-mi"
+  county: "newaygo"
+  place: "Fremont"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/fremont/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'fremont' assumed. Newaygo County district.
+    Verify at go.boarddocs.com.
+
+- name: "Belding Area Schools Board of Education"
+  org_slug: "belding-area-schools-mi"
+  county: "ionia"
+  place: "Belding"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/bas/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'bas' assumed. Ionia County district.
+    Verify at go.boarddocs.com.
+
+# -----------------------------------------------------------------------
+# MACOMB COUNTY — Detroit northeastern suburbs
+# Michigan's 3rd most populous county (~900k residents).
+# Sterling Heights and Warren are Michigan's 3rd and 4th largest cities.
+# -----------------------------------------------------------------------
+
+- name: "Macomb County Board of Commissioners"
+  org_slug: "macomb-county-mi"
+  county: "macomb"
+  place: "Macomb County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.macombgov.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Michigan's 3rd most populous county.
+    Active infrastructure, transit, and development policy.
+    Verify at macombgov.org.
+
+- name: "Sterling Heights City Council"
+  org_slug: "sterling-heights-mi"
+  county: "macomb"
+  place: "Sterling Heights"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.sterling-heights.net/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Michigan's 3rd largest city (~134k).
+    Active industrial/commercial corridor; significant automotive supply
+    chain and tech manufacturing. Verify at sterling-heights.net.
+
+- name: "City of Warren City Council"
+  org_slug: "warren-mi"
+  county: "macomb"
+  place: "Warren"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofwarren.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Michigan's 4th largest city (~135k).
+    Home to GM Technical Center; active industrial redevelopment.
+    Verify at cityofwarren.org.
+
+- name: "Clinton Charter Township Board of Trustees"
+  org_slug: "clinton-township-mi"
+  county: "macomb"
+  place: "Clinton Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.clintontownship.com/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Macomb County's largest township (~100k).
+    Major retail and commercial corridor. Verify at clintontownship.com.
+
+- name: "Shelby Charter Township Board of Trustees"
+  org_slug: "shelby-township-mi"
+  county: "macomb"
+  place: "Shelby Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.shelbytwp.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Macomb County township (~75k).
+    Active residential and commercial development. Verify at shelbytwp.org.
+
+- name: "Chesterfield Township Board of Trustees"
+  org_slug: "chesterfield-township-mi"
+  county: "macomb"
+  place: "Chesterfield Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.chesterfieldtwp.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Fast-growing Macomb County township on
+    Lake St. Clair. Active waterfront and residential development.
+    Verify at chesterfieldtwp.org.
+
+- name: "City of Roseville City Council"
+  org_slug: "roseville-mi"
+  county: "macomb"
+  place: "Roseville"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.roseville-mi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Macomb County city.
+    Verify at roseville-mi.gov.
+
+- name: "Utica Community Schools Board of Education"
+  org_slug: "utica-community-schools-mi"
+  county: "macomb"
+  place: "Utica"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/ucs/Board.nsf/Public"  # TODO verify board code
+  priority: 1
+  notes: >
+    BoardDocs — board code 'ucs' assumed. One of Michigan's largest school
+    districts (~27k students). Macomb County. Verify at go.boarddocs.com.
+
+- name: "Chippewa Valley Schools Board of Education"
+  org_slug: "chippewa-valley-schools-mi"
+  county: "macomb"
+  place: "Clinton Township"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/cvs/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'cvs' assumed. Large Macomb County district.
+    Verify at go.boarddocs.com.
+
+# -----------------------------------------------------------------------
+# WAYNE COUNTY — Detroit suburbs (Detroit itself is covered via Legistar)
+# Livonia, Dearborn, and Canton are among Michigan's 10 largest cities.
+# -----------------------------------------------------------------------
+
+- name: "City of Livonia City Council"
+  org_slug: "livonia-mi"
+  county: "wayne"
+  place: "Livonia"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.livoniami.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Wayne County city, Michigan's 6th largest
+    (~94k). Active commercial redevelopment and housing. Verify at livoniami.gov.
+
+- name: "City of Dearborn City Council"
+  org_slug: "dearborn-mi"
+  county: "wayne"
+  place: "Dearborn"
+  level: city
+  platform: legistar
+  platform_url: "https://dearborn.legistar.com/Calendar.aspx"  # API disabled (500)
+  priority: 1
+  notes: >
+    Legistar — client slug assumed 'dearborn'. Wayne County city (~110k);
+    Ford Motor Company HQ and museum; significant Arab American community with
+    active civic engagement. Verify at legistar.com.
+    Run: python run.py --slug dearborn-mi
+
+- name: "Canton Charter Township Board of Trustees"
+  org_slug: "canton-township-mi"
+  county: "wayne"
+  place: "Canton Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.canton-mi.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Wayne County's largest township (~100k);
+    among Michigan's fastest-growing communities. Active residential and
+    commercial development. Verify at canton-mi.org.
+
+- name: "City of Westland City Council"
+  org_slug: "westland-mi"
+  county: "wayne"
+  place: "Westland"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofwestland.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Wayne County city (~82k).
+    Verify at cityofwestland.com.
+
+- name: "Plymouth Charter Township Board of Trustees"
+  org_slug: "plymouth-township-mi"
+  county: "wayne"
+  place: "Plymouth Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.plymouthtownship.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Wayne County township adjacent to Northville.
+    Active residential development. Verify at plymouthtownship.org.
+
+- name: "City of Dearborn Heights City Council"
+  org_slug: "dearborn-heights-mi"
+  county: "wayne"
+  place: "Dearborn Heights"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ci.dearborn-heights.mi.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Wayne County city.
+    Verify at ci.dearborn-heights.mi.us.
+
+# -----------------------------------------------------------------------
+# LIVINGSTON COUNTY — southeast Michigan exurbs
+# Fastest-growing county in Michigan by percentage; Brighton and Howell
+# are significant exurban growth centers between Detroit and Lansing.
+# -----------------------------------------------------------------------
+
+- name: "Livingston County Board of Commissioners"
+  org_slug: "livingston-county-mi"
+  county: "livingston"
+  place: "Livingston County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.livingstoncounty.us/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Fastest-growing Michigan county.
+    Active residential development, road infrastructure, and water/sewer
+    extension policy. Verify at livingstoncounty.us.
+
+- name: "City of Brighton City Council"
+  org_slug: "brighton-mi"
+  county: "livingston"
+  place: "Brighton"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.brightoncity.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Livingston County city. Active downtown
+    development and housing. Verify at brightoncity.org.
+
+- name: "City of Howell City Council"
+  org_slug: "howell-mi"
+  county: "livingston"
+  place: "Howell"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityofhowell.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Livingston County seat. Active downtown
+    development. Verify at cityofhowell.org.
+
+- name: "Hamburg Township Board of Trustees"
+  org_slug: "hamburg-township-mi"
+  county: "livingston"
+  place: "Hamburg Township"
+  level: township
+  platform: html_board
+  platform_url: "https://www.hamburg.mi.us/government/agendas-minutes"  # TODO verify
+  priority: 2
+  notes: >
+    html_board — URL unverified. Large Livingston County lake township.
+    Active short-term rental regulation on inland lakes.
+    Verify at hamburg.mi.us.
+
+- name: "Green Oak Charter Township Board of Trustees"
+  org_slug: "green-oak-township-mi"
+  county: "livingston"
+  place: "Green Oak Township"
+  level: township
+  platform: civicengage
+  platform_url: "https://www.greenoaktwp.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Livingston County township; rapid
+    residential growth corridor between Brighton and Ann Arbor.
+    Verify at greenoaktwp.org.
+
+# -----------------------------------------------------------------------
+# UP NORTH — Northern Lower Michigan lake counties
+# Leelanau, Benzie, Manistee, Charlevoix, Emmet, Antrim.
+# These counties drive significant short-term rental, tourism, and
+# waterfront policy debates. Traverse City is already covered.
+# -----------------------------------------------------------------------
+
+- name: "Leelanau County Board of Commissioners"
+  org_slug: "leelanau-county-mi"
+  county: "leelanau"
+  place: "Leelanau County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.leelanaucounty.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Wine country and Sleeping Bear Dunes corridor.
+    Active short-term rental regulation, rural character preservation, and
+    agricultural land use. Verify at leelanaucounty.com.
+
+- name: "Benzie County Board of Commissioners"
+  org_slug: "benzie-county-mi"
+  county: "benzie"
+  place: "Benzie County"
+  level: county
+  platform: html_board
+  platform_url: "https://www.benziecounty.net/government/board-of-commissioners"  # TODO verify
+  priority: 2
+  notes: >
+    html_board — URL unverified. Crystal Lake and Betsie River corridor.
+    Active short-term rental, waterfront, and resort development.
+    Verify at benziecounty.net.
+
+- name: "Manistee County Board of Commissioners"
+  org_slug: "manistee-county-mi"
+  county: "manistee"
+  place: "Manistee County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.manisteecounty.net/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Lake Michigan shoreline county; active
+    renewable energy (wind/solar), harbor, and resort development.
+    Verify at manisteecounty.net.
+
+- name: "City of Manistee City Council"
+  org_slug: "manistee-mi"
+  county: "manistee"
+  place: "Manistee"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.manisteemi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Manistee County seat; active harbor and
+    downtown development. Verify at manisteemi.gov.
+
+- name: "Charlevoix County Board of Commissioners"
+  org_slug: "charlevoix-county-mi"
+  county: "charlevoix"
+  place: "Charlevoix County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.charlevoixcounty.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Lake Charlevoix and Lake Michigan shoreline.
+    Active short-term rental, resort, and waterfront policy.
+    Verify at charlevoixcounty.org.
+
+- name: "Emmet County Board of Commissioners"
+  org_slug: "emmet-county-mi"
+  county: "emmet"
+  place: "Emmet County"
+  level: county
+  platform: civicengage
+  platform_url: "https://www.emmetcounty.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Petoskey and Harbor Springs area; Little
+    Traverse Bay. Active resort, short-term rental, and marina development.
+    Verify at emmetcounty.org.
+
+- name: "City of Petoskey City Commission"
+  org_slug: "petoskey-mi"
+  county: "emmet"
+  place: "Petoskey"
+  level: city
+  platform: civicengage
+  platform_url: "https://www.petoskey.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Emmet County seat; major northern Michigan
+    retail and tourism hub. Verify at petoskey.us.
+
+- name: "Antrim County Board of Commissioners"
+  org_slug: "antrim-county-mi"
+  county: "antrim"
+  place: "Antrim County"
+  level: county
+  platform: html_board
+  platform_url: "https://www.antrimcounty.org/commissioners.asp"  # TODO verify
+  priority: 3
+  notes: >
+    html_board — URL unverified. Lake Michigan and inland lakes corridor.
+    Elk Rapids area; active tourism and rural residential development.
+    Verify at antrimcounty.org.
+
+- name: "Elk Rapids Area Schools Board of Education"
+  org_slug: "elk-rapids-area-schools-mi"
+  county: "antrim"
+  place: "Elk Rapids"
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mi/eras/Board.nsf/Public"  # TODO verify board code
+  priority: 3
+  notes: >
+    BoardDocs — board code 'eras' assumed. Antrim County district.
+    Verify at go.boarddocs.com.
+
+# traverse-city-area-public-schools-mi already defined in the Grand Traverse section above

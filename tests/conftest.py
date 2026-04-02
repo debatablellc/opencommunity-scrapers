@@ -54,3 +54,8 @@ def mi_registry_path() -> Path:
 @pytest.fixture
 def oh_registry_path() -> Path:
     return REPO_ROOT / "registry" / "ohio.yaml"
+
+
+@pytest.fixture
+def in_registry_path() -> Path:
+    return REPO_ROOT / "registry" / "indiana.yaml"

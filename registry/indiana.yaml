@@ -1,0 +1,231 @@
+# indiana.yaml
+# ------------
+# OpenCommunity Project — registry of Indiana government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Beta — registry entries added, URLs need run-confirmation.
+#   Run: python run.py --registry registry/indiana.yaml --segment-dir output/in --slug <slug>
+#   All platform_url values are marked "# TODO verify" until confirmed against live endpoints.
+#
+# Indiana demonstrates that OpenCommunity is fully state-agnostic: the same scraper stack
+# (CivicEngage, BoardDocs, BoardBook, Legistar, CivicWeb, CivicClerk) runs against any
+# U.S. state — only the registry YAML changes.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-{state-abbrev}  e.g. fort-wayne-in
+#
+# To run:
+#   make scrape-in              # all bodies
+#   make scrape-in SLUG=indianapolis-in   # single body
+
+# -----------------------------------------------------------------------
+# LEGISTAR — major Indiana cities using Granicus Legistar
+# Indianapolis, South Bend, Fort Wayne are confirmed Legistar deployments.
+# -----------------------------------------------------------------------
+
+- name: "Indianapolis City-County Council"
+  org_slug: "indianapolis-in"
+  place: "Indianapolis"
+  state: in
+  level: city
+  platform: legistar
+  platform_url: "https://indianapolis.legistar.com/Calendar.aspx"  # TODO verify client slug
+  priority: 1
+  notes: >
+    Indianapolis uses Granicus Legistar. Client slug assumed 'indianapolis'.
+    Indiana's largest city and state capital (consolidated city-county government).
+    Active infrastructure, housing, transit, and public safety agenda.
+    Run: python run.py --registry registry/indiana.yaml --segment-dir output/in --slug indianapolis-in
+
+- name: "South Bend Common Council"
+  org_slug: "south-bend-in"
+  place: "South Bend"
+  state: in
+  level: city
+  platform: legistar
+  platform_url: "https://southbend.legistar.com/Calendar.aspx"  # TODO verify client slug
+  priority: 1
+  notes: >
+    South Bend uses Granicus Legistar. Client slug assumed 'southbend'.
+    St. Joseph County seat; active redevelopment agenda along the river corridor.
+    Run: python run.py --registry registry/indiana.yaml --segment-dir output/in --slug south-bend-in
+
+- name: "Fort Wayne City Council"
+  org_slug: "fort-wayne-in"
+  place: "Fort Wayne"
+  state: in
+  level: city
+  platform: legistar
+  platform_url: "https://fortwayne.legistar.com/Calendar.aspx"  # TODO verify client slug
+  priority: 1
+  notes: >
+    Fort Wayne uses Granicus Legistar. Client slug assumed 'fortwayne'.
+    Allen County seat; Indiana's second-largest city. Active development and
+    infrastructure agenda.
+    Run: python run.py --registry registry/indiana.yaml --segment-dir output/in --slug fort-wayne-in
+
+# -----------------------------------------------------------------------
+# MARION COUNTY — Indianapolis metro
+# -----------------------------------------------------------------------
+
+- name: "Marion County Board of Commissioners"
+  org_slug: "marion-county-in"
+  place: "Marion County"
+  state: in
+  level: county
+  platform: civicengage
+  platform_url: "https://www.indy.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    CivicEngage — URL unverified. Marion County is the Indianapolis consolidated
+    city-county government. Verify at indy.gov.
+
+- name: "Carmel City Council"
+  org_slug: "carmel-in"
+  place: "Carmel"
+  state: in
+  level: city
+  platform: civicengage
+  platform_url: "https://www.carmel.in.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Hamilton County city north of Indianapolis.
+    Fast-growing suburb; significant roundabout infrastructure and mixed-use
+    development. Verify at carmel.in.gov.
+
+- name: "Fishers City Council"
+  org_slug: "fishers-in"
+  place: "Fishers"
+  state: in
+  level: city
+  platform: civicengage
+  platform_url: "https://www.fishers.in.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Hamilton County city; one of fastest-growing
+    cities in the Midwest. Active tech corridor development.
+    Verify at fishers.in.us.
+
+- name: "Noblesville City Council"
+  org_slug: "noblesville-in"
+  place: "Noblesville"
+  state: in
+  level: city
+  platform: civicengage
+  platform_url: "https://www.noblesville.in.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Hamilton County seat.
+    Verify at noblesville.in.gov.
+
+# -----------------------------------------------------------------------
+# LAKE COUNTY — Chicago metro / Northwest Indiana
+# -----------------------------------------------------------------------
+
+- name: "Lake County Council"
+  org_slug: "lake-county-in"
+  place: "Lake County"
+  state: in
+  level: county
+  platform: civicengage
+  platform_url: "https://www.lakecountyin.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Northwest Indiana county in the Chicago metro
+    area. Active industrial and infrastructure development, steel and logistics.
+    Verify at lakecountyin.org.
+
+- name: "Hammond City Council"
+  org_slug: "hammond-in"
+  place: "Hammond"
+  state: in
+  level: city
+  platform: civicengage
+  platform_url: "https://www.gohammond.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Lake County city on the Illinois border.
+    Verify at gohammond.com.
+
+- name: "Gary City Council"
+  org_slug: "gary-in"
+  place: "Gary"
+  state: in
+  level: city
+  platform: civicengage
+  platform_url: "https://www.gary.in.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Lake County city; significant redevelopment
+    and infrastructure recovery story. Verify at gary.in.gov.
+
+# -----------------------------------------------------------------------
+# ST. JOSEPH COUNTY — South Bend metro
+# -----------------------------------------------------------------------
+
+- name: "St. Joseph County Council"
+  org_slug: "st-joseph-county-in"
+  place: "St. Joseph County"
+  state: in
+  level: county
+  platform: civicengage
+  platform_url: "https://www.sjcindiana.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. South Bend metro county. Verify at sjcindiana.com.
+
+# -----------------------------------------------------------------------
+# ALLEN COUNTY — Fort Wayne metro
+# -----------------------------------------------------------------------
+
+- name: "Allen County Board of Commissioners"
+  org_slug: "allen-county-in"
+  place: "Allen County"
+  state: in
+  level: county
+  platform: civicengage
+  platform_url: "https://www.allencountyindiana.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    CivicEngage — URL unverified. Fort Wayne metro county. Verify at
+    allencountyindiana.gov.
+
+# -----------------------------------------------------------------------
+# SCHOOL DISTRICTS — BoardDocs
+# -----------------------------------------------------------------------
+
+- name: "Indianapolis Public Schools Board of School Commissioners"
+  org_slug: "indianapolis-public-schools-in"
+  place: "Indianapolis"
+  state: in
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/in/ips/Board.nsf/Public"  # TODO verify board code
+  priority: 1
+  notes: >
+    BoardDocs — board code 'ips' is the standard IPS abbreviation.
+    Indiana's largest urban school district. Verify at go.boarddocs.com.
+
+- name: "Carmel Clay Schools Board of Trustees"
+  org_slug: "carmel-clay-schools-in"
+  place: "Carmel"
+  state: in
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/in/ccs/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'ccs' is a common pattern for Carmel Clay Schools.
+    High-performing Hamilton County district. Verify at go.boarddocs.com.
+
+- name: "Fort Wayne Community Schools Board of Education"
+  org_slug: "fort-wayne-community-schools-in"
+  place: "Fort Wayne"
+  state: in
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/in/fwcs/Board.nsf/Public"  # TODO verify board code
+  priority: 2
+  notes: >
+    BoardDocs — board code 'fwcs' assumed. Allen County's largest district.
+    Verify at go.boarddocs.com.

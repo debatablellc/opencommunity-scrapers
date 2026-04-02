@@ -94,7 +94,9 @@ class HtmlBoardScraper:
         pages_to_fetch = [self.platform_url]
         visited: set[str] = set()
 
-        for page_url in pages_to_fetch[:12]:
+        for page_url in pages_to_fetch:  # list grows as sub-pages are appended; capped below
+            if len(visited) >= 12:
+                break
             if page_url in visited:
                 continue
             visited.add(page_url)

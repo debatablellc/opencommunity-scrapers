@@ -16,7 +16,7 @@ class TestMeetingAsset:
     def test_to_dict_has_all_fields(self, sample_asset):
         d = sample_asset.to_dict()
         expected_keys = {
-            "org_slug", "body_name", "place", "state", "level",
+            "org_slug", "body_name", "place", "state", "level", "county",
             "asset_type", "meeting_date", "title", "url",
             "scraped_at", "source_url", "tags",
         }

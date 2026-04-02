@@ -17,13 +17,16 @@ Body-type tags (from body_name):
   city-council, township-board, county-board, school-board,
   planning-commission, zba, dda, bra, parks-commission,
   road-commission, library-board, airport-authority,
-  election-commission, fire-commission, police-commission
+  election-commission, fire-commission, police-commission,
+  utility-board, harbor-commission
 
 Topic tags (from title + body_name):
   zoning, budget, roads, parks, public-safety, environment,
   housing, development, ordinance, personnel, water, schools,
   public-hearing, election, data-center, ai, broadband,
-  moratorium, tax-abatement, energy, tax, virtual-meeting
+  moratorium, tax-abatement, energy, solar, wind-energy,
+  short-term-rental, cannabis, harbor, tribal,
+  tax, virtual-meeting
 
 Document-type tag (from asset_type — always added):
   agenda, minutes, packet, notice, document
@@ -58,6 +61,10 @@ _BODY_TAGS: list[tuple[str, list[str]]] = [
     ("election-commission", ["election commission"]),
     ("fire-commission",     ["fire commission", "fire board"]),
     ("police-commission",   ["police commission", "public safety commission"]),
+    ("utility-board",       ["utility board", "electric.*board", "water.*board",
+                             "utilities.*commission", "public.*utility"]),
+    ("harbor-commission",   ["harbor commission", "harbor.*board", "port authority",
+                             "marina.*board", "waterfront.*authority"]),
 ]
 
 # ---------------------------------------------------------------------------
@@ -133,7 +140,42 @@ _TOPIC_TAGS: list[tuple[str, list[str]]] = [
     ("energy",          [r"\bmegawatt\b", r"\bMW\b", r"\bsubstation\b",
                          r"\belectrical capacity\b", r"\bpower demand\b",
                          r"\butility upgrade\b", r"\bgrid\b.*\bupgrade\b",
-                         r"\bConsumers Energy\b", r"\bITC\b.*\btransmission\b"]),
+                         r"\bConsumers Energy\b", r"\bITC\b.*\btransmission\b",
+                         r"\brenewable energy\b", r"\bclean energy\b",
+                         r"\bpower purchase agreement\b", r"\bPPA\b"]),
+    ("solar",           [r"\bsolar\b", r"\bphotovoltaic\b", r"\bPV\b.*\bpanel\b",
+                         r"\bsolar farm\b", r"\bsolar array\b",
+                         r"\bsolar.*special use\b", r"\bsolar.*permit\b",
+                         r"\bground.mounted solar\b", r"\bsolar.*ordinance\b",
+                         r"\bsolar.*zoning\b", r"\bsolar.*lease\b"]),
+    ("wind-energy",     [r"\bwind turbine\b", r"\bwind farm\b", r"\bwind energy\b",
+                         r"\bwind.*special use\b", r"\bwind.*ordinance\b",
+                         r"\bwind.*permit\b", r"\baerial wind\b",
+                         r"\boffshore wind\b", r"\bwind.*setback\b"]),
+    ("short-term-rental", [r"\bshort.term rental\b", r"\bSTR\b",
+                            r"\bAirbnb\b", r"\bVRBO\b", r"\bvacation rental\b",
+                            r"\bshort.term.*ordinance\b",
+                            r"\brental.*registration\b", r"\brental.*license\b",
+                            r"\bhome.*sharing\b", r"\bnightly rental\b",
+                            r"\bvacation.*home\b.*\bregulat"]),
+    ("cannabis",        [r"\bcannabis\b", r"\bmarijuana\b",
+                         r"\bdispensary\b", r"\bcultivat.*facility\b",
+                         r"\bgrowing facility\b", r"\bprocessing.*marijuana\b",
+                         r"\bmedical.*marijuana\b", r"\brecreational.*marijuana\b",
+                         r"\bsocial.*equity.*cannabis\b", r"\bcannabis.*permit\b",
+                         r"\bcannabis.*ordinance\b", r"\bcannabis.*zoning\b",
+                         r"\bmicrobusiness\b"]),
+    ("harbor",          [r"\bharbor\b", r"\bmarina\b", r"\bboat.*launch\b",
+                         r"\bboat ramp\b", r"\bseawall\b", r"\bpier\b",
+                         r"\bdock\b.*\bpermit\b", r"\bwaterfront\b.*\bdevelopment\b",
+                         r"\bferry\b", r"\bport\b.*\bfacil"]),
+    ("tribal",          [r"\btribal\b", r"\btribe\b", r"\bband of.*Indians?\b",
+                         r"\bNative American\b", r"\bindigenous\b",
+                         r"\bsovereign\b.*\bnation\b",
+                         r"\bsaginaw chippewa\b", r"\bgun lake\b",
+                         r"\blittle river band\b", r"\bpotawatomi\b",
+                         r"\bmatch-e-be-nash\b", r"\bOdawa\b",
+                         r"\bnishnabek\b", r"\bAnishinaabe\b"]),
     ("tax",             [r"\btax\b", r"\bassessment\b", r"\bproperty value\b",
                          r"\bboard of review\b", r"\bdbor\b"]),
     ("virtual-meeting", [r"\bvirtual\b.*\bmeeting\b", r"\bonline\b.*\bmeeting\b",

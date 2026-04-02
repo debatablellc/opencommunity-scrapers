@@ -18,6 +18,19 @@
 # FRANKLIN COUNTY — Columbus metro
 # -----------------------------------------------------------------------
 
+- name: "Columbus City Council"
+  org_slug: "columbus-oh"
+  place: "Columbus"
+  state: oh
+  level: city
+  platform: legistar
+  platform_url: "https://columbus.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Columbus uses Granicus Legistar. Client slug: columbus.
+    Largest city in Ohio, fast-growing metro with active planning and development agenda.
+    Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug columbus-oh
+
 - name: "Dublin City Council"
   org_slug: "dublin-oh"
   place: "Dublin"
@@ -229,3 +242,46 @@
   priority: 2
   notes: >
     Westerville City Schools. Board code 'wcs' is a guess — verify at boarddocs.com.
+
+# -----------------------------------------------------------------------
+# LEGISTAR — major Ohio cities
+# -----------------------------------------------------------------------
+
+- name: "Cleveland City Council"
+  org_slug: "cleveland-oh"
+  place: "Cleveland"
+  state: oh
+  level: city
+  platform: legistar
+  platform_url: "https://cleveland.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Cleveland uses Granicus Legistar. Client slug assumed 'cleveland'.
+    Ohio's second-largest city; active waterfront redevelopment and housing agenda.
+    Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug cleveland-oh
+
+- name: "Cincinnati City Council"
+  org_slug: "cincinnati-oh"
+  place: "Cincinnati"
+  state: oh
+  level: city
+  platform: legistar
+  platform_url: "https://cincinnati.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Cincinnati uses Granicus Legistar. Client slug assumed 'cincinnati'.
+    Major metro with active transit, housing, and development policy.
+    Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug cincinnati-oh
+
+- name: "Akron City Council"
+  org_slug: "akron-oh"
+  place: "Akron"
+  state: oh
+  level: city
+  platform: legistar
+  platform_url: "https://akron.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Akron uses Granicus Legistar. Client slug assumed 'akron'.
+    Summit County seat; active brownfield redevelopment.
+    Run: python run.py --registry registry/ohio.yaml --segment-dir output/oh --slug akron-oh
