@@ -75,13 +75,17 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 
 ---
 
-## Current coverage (2026-04-02 end of session)
+## Current coverage (2026-04-02, updated session)
 
 - **202 registered MI bodies, 0 unsupported** — all have active scrapers
-- **22 OH bodies** (registry/ohio.yaml) — first run complete: 436 assets (Columbus 284, Stow 81, Centerville 42, Beavercreek 29)
-- **15 IN bodies** (registry/indiana.yaml) — first run complete: 54 assets (Noblesville 54)
-- **36 Michigan counties** represented; all entries have `county:` field for DuckDB filtering
-- **173 tests**, all passing in ~2s. No network calls.
+- **22 OH bodies** (registry/ohio.yaml) — run complete: verified stow (212), centerville (42),
+  beavercreek (37), dublin (157), hilliard (364), gahanna (500), strongsville (15), north-royalton (17)
+- **15 IN bodies** (registry/indiana.yaml) — run complete: verified noblesville (54)
+- **176 tests**, all passing in ~2s. No network calls.
+- **OH TODO verify count: 2** (westerville bot-blocked; mason JS/WP File Base)
+- **IN TODO verify count: ~12** (most CivicEngage 404s need correct paths; carmel JS-rendered)
+- ionia-mi body_name bug **fixed** — h2 date headings now fall back to default_body (was returning "Oct7, 2024" as body name)
+- docs/project-overview.tex updated: 239 bodies, OH+IN coverage, April 2026, county field added
 - `MeetingAsset.county` field added — propagated from registry through run.py → to_dict() → DuckDB/Parquet export
 - Kent County: fully covered (40+ bodies including Walker city CivicWeb, all 7 BoardDocs PL schools)
 - Ottawa County: 16 confirmed. spring-lake- (47), jamestown- (1,271), hudsonville- (4), holland-charter-township-mi (21) — all verified and working
@@ -90,10 +94,9 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 - SE Michigan: Macomb, Wayne suburbs, Oakland, Washtenaw, Livingston counties added
 - Up North: Leelanau, Benzie, Manistee, Charlevoix, Emmet, Antrim counties added
 - Officials data: 8 bodies have `officials/mi/*.yaml`
-- ionia-mi: now returning 94 assets (was 0) — CivicEngage _follow_categories fix confirmed
 
 ### Legistar status
-- **Confirmed working**: ann-arbor-mi (a2gov, 945 assets), detroit-mi (detroit, 466 historical 2013-2017), columbus-oh (columbus, 284 assets)
+- **Confirmed working**: ann-arbor-mi (a2gov, 945 assets), detroit-mi (detroit, 466 historical 2013-2017), columbus-oh (columbus, 284 assets), gahanna-oh (gahanna, 500 assets)
 - **API disabled** (portal live, LegistarConnectionString not configured): lansing, flint, kalamazoo, saginaw, bay-city, dearborn, pontiac, southfield, oakland-county, cleveland-oh, cincinnati-oh, akron-oh, indianapolis-in, south-bend-in, fort-wayne-in
 - Legistar API returns 500 "LegistarConnectionString not set up" for disabled clients — not a slug issue
 
@@ -125,17 +128,17 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 
 ## Open TODOs (priority order)
 
-1. **Fix OH/IN body URLs** — Most OH/IN CivicEngage bodies returned 404 on first run; many
-   have wrong AgendaCenter URLs. Legistar API disabled for cleveland, cincinnati, akron,
-   indianapolis, south-bend, fort-wayne. Fix URLs by probing the actual city websites.
-   Priority: Dublin OH, Hilliard OH, Mason OH (large CivicEngage bodies likely active).
+1. **Fix remaining IN body URLs** — Most IN CivicEngage bodies have wrong AgendaCenter paths.
+   Known failures: marion-county-in (indy.gov 404), lake-county-in (lakecountyin.gov 404),
+   hammond-in (gohammond.com 404), gary-in (DNS fail), st-joseph-county-in (403),
+   fishers-in (custom WP site, html_board returning 0). Also: carmel-in is JS-rendered.
+   BoardDocs codes for IN schools (ips, ccs, fwcs) all 404 — need correct codes.
 
-2. **ionia-mi body_name cleanup** — Now returning 94 assets but body_name is date strings
-   ("Oct7, 2024") instead of body names. The CivicEngage page uses dates as h2/h3 groupings
-   rather than body names. Fix in CivicEngage scraper: detect date-pattern headings and
-   use `self.default_body` instead.
+2. **~~ionia-mi body_name cleanup~~** DONE — Fixed in CivicEngage scraper (2026-04-02).
+   h2 date-heading guard now covers both h2 and h3 elements.
 
-3. **Fix remaining 116 TODO verify entries in michigan.yaml** — Most are SE Michigan, Up North,
+3. **Fix remaining ~93 TODO verify entries in michigan.yaml** (was 116; 10 OH/IN verified) —
+   Most are SE Michigan, Up North,
    and statewide CivicEngage/BoardDocs bodies that haven't been live-tested yet.
 
 5. **Webhook secret** — `secrets.DEBATABLE_WEBHOOK_URL` must be set in GitHub repo settings
