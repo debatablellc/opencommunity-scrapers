@@ -58,6 +58,7 @@ PLATFORM_SCRAPERS = {
     "civicengage": ("scrapers.platforms.civicengage", "CivicEngageScraper"),
     "civicweb":    ("scrapers.platforms.civicweb",    "CivicWebScraper"),
     "granicus":    ("scrapers.platforms.granicus",    "GranicusScraper"),
+    "legistar":    ("scrapers.platforms.legistar",    "LegistarScraper"),
     "primegov":    ("scrapers.platforms.primegov",    "PrimeGovScraper"),
     "foxbright":   ("scrapers.platforms.foxbright",   "FoxbrightScraper"),
     "html_board":  ("scrapers.platforms.html_board",  "HtmlBoardScraper"),
@@ -214,6 +215,18 @@ def build_scraper(entry: dict):
                 subdomain=subdomain,
                 state=entry.get("state", "mi"),
             )
+        # Legistar needs client slug extracted from portal URL subdomain
+        if platform == "legistar":
+            from scrapers.platforms.legistar import client_from_url
+            url = entry.get("platform_url", "")
+            client = entry.get("legistar_client", "") or client_from_url(url)
+            return cls(
+                org_slug=entry["org_slug"],
+                body_name=entry["name"],
+                place=entry.get("place", ""),
+                client=client,
+                state=entry.get("state", "mi"),
+            )
         # CivicClerk needs tenant name extracted from portal URL subdomain
         if platform == "civicclerk":
             import re
@@ -274,15 +287,19 @@ def run_registry(
 
         try:
             kwargs = {}
-            if start_date:
-                kwargs["start_date"] = start_date
+            # Per-entry scrape_start overrides global start_date when CLI arg absent
+            effective_start = start_date or entry.get("scrape_start", "")
+            if effective_start:
+                kwargs["start_date"] = effective_start
             if end_date:
                 kwargs["end_date"] = end_date
             assets = scraper.scrape(**kwargs)
             tagger.tag_assets(assets)
             level = entry.get("level", "unknown")
+            county = entry.get("county", "")
             for asset in assets:
                 asset.level = level
+                asset.county = county
                 results.append(asset.to_dict())
             log.info("  → %d assets", len(assets))
         except Exception as exc:
