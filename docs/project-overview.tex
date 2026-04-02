@@ -95,14 +95,14 @@
 % ── Title block ──────────────────────────────────────────────────────────────
 \begin{center}
   {\LARGE\bfseries\color{ocnavy} OpenCommunity}\\[7pt]
-  {\large\color{textgray} Automated monitoring of public meeting records
-  across 239 government bodies in Michigan, Ohio, and Indiana}\\[10pt]
+  {\large\color{textgray} Automated monitoring of Michigan local government
+  meeting records --- agendas, minutes, and votes}\\[10pt]
   {\small\color{textgray}
     \href{https://opencommunityproject.org}{opencommunityproject.org}
     \quad$\cdot$\quad
     \href{https://github.com/debatablellc/opencommunity-scrapers}{github.com/debatablellc/opencommunity-scrapers}
     \quad$\cdot$\quad
-    April 2026
+    Spring 2026
   }
 \end{center}
 
@@ -273,29 +273,33 @@ dozens of sites over months. The pipeline does it as a byproduct of normal opera
 % ── Coverage ─────────────────────────────────────────────────────────────────
 \section{What It Covers}
 
-\textbf{239 government bodies} across Michigan, Ohio, and Indiana, monitored twice daily:
+Michigan local government, monitored twice daily --- every elected and appointed body
+that makes binding decisions affecting residents:
 
 \begin{multicols}{2}
 \begin{itemize}[itemsep=2pt, topsep=3pt]
-  \item \textbf{Michigan (202):} Kent, Barry, Ottawa, Macomb, Wayne, Oakland,
-    Washtenaw, Livingston, Muskegon, Allegan, Grand Traverse, and 25+ other counties
-  \item Grand Rapids, Kentwood, Wyoming, Grandville, Rockford, Lowell,
-    East Grand Rapids, Hastings, Ann Arbor, Detroit, and more cities
-  \item Cascade, Ada, Alpine, Byron, Caledonia, Gaines, Grattan, and 40+ townships
+  \item County boards of commissioners (Kent, Ottawa, Barry, Macomb, Oakland,
+    Washtenaw, Wayne, and others across the Lower Peninsula)
+  \item Cities and villages --- from Grand Rapids, Ann Arbor, and Detroit
+    down to smaller municipalities throughout the state
+  \item Charter and general law townships --- the level of government that
+    controls most zoning, development, and local services in Michigan
 \columnbreak
-  \item Forest Hills, Byron Center, Cedar Springs, Grand Rapids Public Schools,
-    and 30+ other school districts
-  \item \textbf{Ohio (22):} Columbus, Stow, Centerville, Beavercreek,
-    Hudson, Gahanna, and surrounding suburbs
-  \item \textbf{Indiana (15):} Noblesville and Indianapolis metro bodies
-  \item County road commissions, planning commissions, zoning boards,
-    and downtown development authorities across all three states
+  \item School districts and intermediate school districts
+  \item County road commissions and drain commissions
+  \item Planning commissions, zoning boards of appeals, and
+    downtown development authorities
+  \item Special authorities and appointed bodies with spending or
+    regulatory authority
 \end{itemize}
 \end{multicols}
 
-The scope covers every elected and appointed body that makes binding decisions
-affecting residents --- property taxes, zoning, school policy, county contracts,
-and infrastructure spending across 36 Michigan counties and growing coverage in Ohio and Indiana.
+The scope covers property taxes, zoning decisions, school policy, county contracts,
+and infrastructure spending --- wherever binding public decisions are made and records
+are legally required to be published.
+
+The platform scrapers are state-agnostic. Michigan is the initial proof of concept;
+expanding to a new state requires only a registry configuration, not new scraper code.
 
 % ── Who this is for ──────────────────────────────────────────────────────────
 \section{Who This Is For}
@@ -329,13 +333,12 @@ The data infrastructure is running. What remains is putting it in front of users
 in forms they can act on without needing to query a database.
 
 \begin{graybox}
-\textbf{Current state (April 2026):} 239 bodies monitored across Michigan, Ohio, and Indiana.
-202 Michigan bodies with zero unsupported entries --- every body has a working scraper.
-PDFs processed with structured extraction, full dataset exported to DuckDB and Parquet
-on every pipeline run.\\[6pt]
+\textbf{Current state:} All major Michigan government platforms are covered --- every body
+in the registry has a working scraper and zero unsupported entries.
+PDFs are processed with structured extraction; the full dataset exports to DuckDB and
+Parquet on every pipeline run.\\[6pt]
 \textbf{Next:} Resident-facing interfaces --- a subscribable email digest, a per-jurisdiction
-agenda calendar, and a public dashboard showing meeting activity and publication compliance
-across all monitored bodies.
+agenda calendar, and a public dashboard showing meeting activity and publication compliance.
 \end{graybox}
 
 Longer term, the platform scraper library is state-agnostic. The same scrapers that handle
@@ -357,7 +360,7 @@ in the country. Expanding to a new state is a registry file, not a rewrite.
 \section*{Technical Overview}
 
 OpenCommunity is a Python scraper pipeline running twice daily on GitHub Actions.
-It reads the document portals of 88 Michigan government bodies, normalizes everything
+It reads the document portals of Michigan government bodies, normalizes everything
 to a shared schema (\texttt{MeetingAsset}), runs structured text extraction over
 every PDF with \texttt{pdfplumber}, and exports the full dataset as DuckDB and
 Parquet files on every run.
@@ -370,38 +373,40 @@ OpenCommunity has a scraper for each:
 \begin{center}
 \begin{tabular}{lp{7.2cm}}
 \toprule
-\textbf{Platform} & \textbf{Used by} \\
+\textbf{Platform} & \textbf{Notes} \\
 \midrule
-CivicEngage (Granicus)    & Municipalities statewide; URL ends in \texttt{/AgendaCenter} \\
-CivicClerk (Granicus)     & Plainfield Township and others \\
-CivicWeb (iCompass)       & Algoma, Cannon, Grattan, Lowell Charter townships; Hilliard OH \\
-Legistar (Granicus)       & Ann Arbor, Detroit, Columbus OH, Gahanna OH; API-enabled clients \\
-PrimeGov                  & Grand Rapids and larger cities \\
+CivicEngage (Granicus)    & Most common; municipalities statewide; \texttt{/AgendaCenter} path \\
+CivicClerk (Granicus)     & OData API; townships and municipalities \\
+CivicWeb (iCompass)       & Portal-based; townships and smaller cities \\
+Legistar (Granicus)       & Calendar API; larger cities with API access enabled \\
+PrimeGov                  & Larger cities; some instances require auth \\
 BoardDocs                 & School boards and county commissions \\
 BoardBook                 & School boards \\
-Thrillshare (Apptegy)     & School districts using Apptegy/Thrillshare CMS \\
-Foxbright CMS             & Kent County school districts \\
-Revize CMS                & Municipalities using Revize platform \\
-Granicus (classic)        & Counties and cities on older Granicus portals \\
-Ameriscan DoD             & Townships and smaller cities \\
-Static HTML / custom CMS  & Small townships with one-off sites \\
+Thrillshare (Apptegy)     & School districts on Apptegy CMS \\
+Foxbright CMS             & School districts on Foxbright CMS \\
+Revize CMS                & Municipalities on Revize platform \\
+Granicus (classic)        & Older Granicus RSS/MetaViewer installations \\
+Ameriscan DoD             & Documents on Demand; townships and small cities \\
+Static HTML / custom CMS  & One-off government sites; generic HTML scraper \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Adding a body on any supported platform requires only a configuration change in
-\texttt{registry/\allowbreak michigan.yaml} --- no code required.
-See \texttt{CONTRIBUTING.md} for the full guide.
+Adding a body on any supported platform requires only a registry configuration entry ---
+no code changes. See \texttt{CONTRIBUTING.md} for the full guide.
 
 \subsection*{Record schema}
 
-Every record contains: \texttt{org\_slug}, \texttt{body\_name}, \texttt{place},
-\texttt{state}, \texttt{county}, \texttt{level}, \texttt{asset\_type}, \texttt{meeting\_date},
+{\sloppy
+Every record contains:
+\texttt{org\_slug}, \texttt{body\_name}, \texttt{place}, \texttt{state},
+\texttt{county}, \texttt{level}, \texttt{asset\_type}, \texttt{meeting\_date},
 \texttt{title}, \texttt{url}, \texttt{source\_url}, \texttt{scraped\_at}, \texttt{tags}.
-The \texttt{county} field is propagated from the registry and enables DuckDB filtering by county.
-After PDF extraction, records gain an \texttt{extracted} field with
+The \texttt{county} field propagates from the registry and enables filtering by county.
+After PDF extraction, records gain an \texttt{extracted} field containing
 \texttt{cases}, \texttt{vote\_records}, \texttt{dollar\_amounts},
 \texttt{public\_comments}, \texttt{agenda\_items}, and \texttt{page\_count}.
+\par}
 
 \subsection*{Current limitations}
 
