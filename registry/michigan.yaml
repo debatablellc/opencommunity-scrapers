@@ -1394,12 +1394,11 @@
   county: "ottawa"
   place: "Grand Haven"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/ghaps/Board.nsf/Public"  # TODO verify board code
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/3227"
   priority: 2
   notes: >
-    BoardDocs — board code 'ghaps' is a common abbreviation for Grand Haven Area
-    Public Schools. Verify at go.boarddocs.com. Ottawa County lakeshore district
+    BoardBook Premier — org ID 3227 confirmed. Ottawa County lakeshore district
     (~5,500 students). Active facilities and budget decisions.
 
 - name: "Hudsonville Public Schools Board of Education"
@@ -1407,12 +1406,12 @@
   county: "ottawa"
   place: "Hudsonville"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/hud/Board.nsf/Public"  # TODO verify board code
+  platform: html_board
+  platform_url: "https://www.hudsonvillepublicschools.org/boe/board-meeting-minutes"
   priority: 2
   notes: >
-    BoardDocs — board code 'hud' is a guess. Verify at go.boarddocs.com. Fast-growing
-    Ottawa County district (~6,000 students). Active housing development, millage.
+    html_board — district website. Fast-growing Ottawa County district (~6,000
+    students). Active housing development, millage. No BoardDocs/BoardBook found.
 
 - name: "Jenison Public Schools Board of Education"
   org_slug: "jenison-public-schools-mi"
@@ -1433,11 +1432,12 @@
   place: "Coopersville"
   level: school
   platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/coop/Board.nsf/Public"  # TODO verify board code
+  platform_url: "https://go.boarddocs.com/mi/coop/Board.nsf/Public"
   priority: 3
   notes: >
-    BoardDocs — board code 'coop' is a guess. Verify at go.boarddocs.com.
-    Small Ottawa County rural district in the Coopersville corridor.
+    BoardDocs PL (policy library only, 0 meetings) — code 'coop' confirmed 200 but
+    0 meeting records. Small Ottawa County rural district in the Coopersville corridor.
+    Need to find meeting docs elsewhere (district website or alternative platform).
 
 - name: "Spring Lake Public Schools Board of Education"
   org_slug: "spring-lake-public-schools-mi"
@@ -1445,11 +1445,12 @@
   place: "Spring Lake"
   level: school
   platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/sl/Board.nsf/Public"  # TODO verify board code
+  platform_url: "https://go.boarddocs.com/mi/slps/Board.nsf/Public"
   priority: 3
   notes: >
-    BoardDocs — board code 'sl' is a guess. Verify at go.boarddocs.com.
-    Ottawa County lakeshore district. Active waterfront and housing policy.
+    BoardDocs PL (policy library only, 0 meetings) — code 'slps' confirmed 200 but
+    0 meeting records. Ottawa County lakeshore district. Active waterfront and housing
+    policy. Need to find meeting docs elsewhere (district website).
 
 # -----------------------------------------------------------------------
 # ALLEGAN COUNTY — school districts
@@ -1460,24 +1461,25 @@
   county: "allegan"
   place: "Allegan"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/allegan/Board.nsf/Public"  # TODO verify board code
+  platform: html_board
+  platform_url: "https://alleganps.org/boe/"
   priority: 3
   notes: >
-    BoardDocs — board code 'allegan' is a guess. Verify at go.boarddocs.com.
-    Allegan County seat district. Active agricultural community zoning.
+    html_board — district website. BoardDocs code 'allegan' returns 404; no BoardDocs
+    or BoardBook found. Allegan County seat district. Active agricultural community
+    zoning. Note: Ottawa Area ESA (separate body) is at go.boarddocs.com/mi/aaesa.
 
 - name: "Otsego Public Schools Board of Education"
   org_slug: "otsego-public-schools-mi"
   county: "allegan"
   place: "Otsego"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/otsego/Board.nsf/Public"  # TODO verify board code
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/1652"
   priority: 3
   notes: >
-    BoardDocs — board code 'otsego' is a common Michigan pattern. Verify at
-    go.boarddocs.com. Allegan County district, Kalamazoo River corridor.
+    BoardBook Premier — org ID 1652 confirmed. Allegan County district, Kalamazoo
+    River corridor.
 
 - name: "Wayland Union Schools Board of Education"
   org_slug: "wayland-union-schools-mi"
@@ -1485,10 +1487,10 @@
   place: "Wayland"
   level: school
   platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/wus/Board.nsf/Public"  # TODO verify board code
+  platform_url: "https://go.boarddocs.com/mi/wayland/Board.nsf/Public"
   priority: 3
   notes: >
-    BoardDocs — board code 'wus' is a guess. Verify at go.boarddocs.com. Allegan
+    BoardDocs — code 'wayland' confirmed working (306 meetings). Allegan
     County district east of Holland. Rural/suburban growth corridor.
 
 # -----------------------------------------------------------------------
@@ -1559,13 +1561,12 @@
   county: "ionia"
   place: "Ionia"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/ionia/Board.nsf/Public"  # TODO verify board code
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/1626"
   priority: 3
   notes: >
-    BoardDocs — board code 'ionia' is a common pattern. Verify at go.boarddocs.com.
-    Ionia County seat district. Pairs with the City of Ionia (ionia-mi) for full
-    county coverage.
+    BoardBook Premier — org ID 1626 confirmed. BoardDocs mi/ionia is 404; mi/ioni
+    is PL only (0 meetings). Ionia County seat district. Pairs with ionia-mi.
 
 # -----------------------------------------------------------------------
 # LEGISTAR — major Michigan cities using Granicus Legistar platform
@@ -1907,13 +1908,13 @@
   county: "ottawa"
   place: "Ottawa County"
   level: school
-  platform: boarddocs
-  platform_url: "https://go.boarddocs.com/mi/oaisd/Board.nsf/Public"  # TODO verify board code
+  platform: boardbook
+  platform_url: "https://meetings.boardbook.org/Public/Organization/969"
   priority: 2
   notes: >
-    BoardDocs — board code 'oaisd' assumed (standard abbreviation). Regional
-    ISD serving all Ottawa County K-12 districts. Special education, vocational,
-    and adult education funding decisions. Verify at go.boarddocs.com.
+    BoardBook Premier — org ID 969 confirmed. Regional ISD serving all Ottawa
+    County K-12 districts. Special education, vocational, and adult education
+    funding decisions.
 
 - name: "Ottawa Hills Public Schools Board of Education"
   org_slug: "ottawa-hills-public-schools-mi"
@@ -2434,7 +2435,7 @@
   place: "Macomb County"
   level: county
   platform: civicengage
-  platform_url: "https://www.macombgov.org/AgendaCenter"  # TODO verify
+  platform_url: "https://www.macomb-mi.gov/agendacenter"
   priority: 1
   notes: >
     CivicEngage — URL unverified. Michigan's 3rd most populous county.
