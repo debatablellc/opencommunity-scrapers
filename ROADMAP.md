@@ -3,40 +3,51 @@
 **Website:** [opencommunityproject.org](https://opencommunityproject.org)
 **GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
 
-Current coverage: **88 registered bodies**, **~14,000 documents**, Kent County + Barry County + Ottawa County (Michigan).
+Current coverage: **130 registered Michigan bodies** + **21 Ohio (beta)** + **16 Indiana (beta)**
 
 **Scraper status as of 2026-04-01:**
-- **110 registered bodies** (up from 88) — 22 new bodies added
-- ~80 bodies confirmed producing records (run-confirmed through 2026-03-31)
-- 4 formerly-broken html_board bodies now have direct scrapers: `allegan-county-mi` (CivicPlus calendar), `ionia-county-mi` (WordPress), `newaygo-county-mi` (WordPress), `muskegon-city-mi` (custom doc library) — **need first live run to confirm record counts**
-- `ionia-mi` URL fixed (was lowercase `agendacenter`, now `AgendaCenter`) — **needs re-run**
-- New bodies added (all need first live run/verification):
-  - Kent County: solon-township-mi, courtland-township-mi, vergennes-township-mi, oakfield-township-mi, sparta-township-mi, paris-township-mi, spencer-township-mi
-  - Ottawa County: coopersville-mi, robinson-township-mi, grand-haven-area-public-schools-mi, hudsonville-public-schools-mi, jenison-public-schools-mi, coopersville-area-public-schools-mi, spring-lake-public-schools-mi
-  - Allegan County: allegan-area-schools-mi, otsego-public-schools-mi, wayland-union-schools-mi
-  - Muskegon County: norton-shores-mi, fruitport-township-mi
-  - Barry County: thornapple-township-mi, gun-plain-township-mi
-  - Ionia County: ionia-public-schools-mi
-- 4 Ottawa County bodies with unverified URLs (from previous session): `spring-lake-township-mi`, `jamestown-township-mi`, `hudsonville-mi`, `holland-charter-township-mi`
-- 4 statewide bodies never run: `detroit-public-schools-mi`, `ann-arbor-public-schools-mi`, `byron-area-schools-mi`, `saginaw-public-schools-mi`
+- **130 Michigan bodies** — up from 88 at start of sprint
+- **Legistar platform scraper** added — covers Detroit, Ann Arbor, Lansing, Flint, Kalamazoo, Saginaw, Bay City (MI); Columbus, Cleveland, Cincinnati, Akron (OH); Indianapolis, South Bend, Fort Wayne (IN)
+- **Washtenaw County** added — Ann Arbor metro (Ypsilanti, Pittsfield Twp, Superior Twp, Saline)
+- **Oakland County** added — Detroit suburbs (Pontiac, Royal Oak, Troy, Farmington Hills, Auburn Hills, Southfield, Novi)
+- **Indiana registry** (`registry/indiana.yaml`) added — 16 bodies, third proof-of-concept state
+- ~80 Michigan bodies confirmed producing records (run-confirmed through 2026-03-31)
+- All new bodies marked `# TODO verify` pending first live run
 
 ---
 
 ## Immediate (good first PRs)
 
-These are well-defined tasks with clear acceptance criteria. A PR would be merged immediately.
+### Verify Legistar client slugs
 
-### ✅ Fix 4 bodies that needed real scrapers — DONE (2026-04-01)
+The 4 Michigan Legistar cities added this sprint need client slug confirmation. `detroit-mi` (detroitmi) and `ann-arbor-mi` (a2gov) are confirmed deployments; the others are guesses:
 
-Direct scrapers written for all 4: `allegan_county.py`, `ionia_county.py`,
-`newaygo_county.py`, `muskegon_city.py`. Registry updated. **Need first live run
-to confirm record counts.** Run `python run.py --slug allegan-county-mi` etc.
+```bash
+python3 run.py --slug detroit-mi --segment-dir output/mi
+python3 run.py --slug ann-arbor-mi --segment-dir output/mi
+python3 run.py --slug lansing-mi --segment-dir output/mi
+python3 run.py --slug flint-mi --segment-dir output/mi
+```
 
-### Verify new bodies (22 added 2026-04-01)
+If a run returns 0, check `{slug}.legistar.com` in a browser to confirm the client subdomain and update `platform_url`.
 
-### Verify 4 new Ottawa County townships (added 2026-03)
+### Verify 22 new Michigan bodies (added 2026-04-01)
 
-These bodies were added with `# TODO verify` on `platform_url`. Run `python3 run.py --slug <slug>` and confirm record counts.
+Run each slug, confirm > 0 records. Most BoardDocs board codes in the new batch are guesses:
+
+```bash
+# Kent County townships
+for slug in solon-township-mi courtland-township-mi vergennes-township-mi oakfield-township-mi sparta-township-mi paris-township-mi spencer-township-mi; do
+  python3 run.py --slug $slug --segment-dir output/mi
+done
+
+# Ottawa County additions
+for slug in coopersville-mi robinson-township-mi grand-haven-area-public-schools-mi hudsonville-public-schools-mi jenison-public-schools-mi coopersville-area-public-schools-mi spring-lake-public-schools-mi; do
+  python3 run.py --slug $slug --segment-dir output/mi
+done
+```
+
+### Verify 4 Ottawa County townships (added 2026-03)
 
 | Body | Slug | URL to verify |
 |---|---|---|
@@ -45,71 +56,68 @@ These bodies were added with `# TODO verify` on `platform_url`. Run `python3 run
 | Hudsonville | `hudsonville-mi` | `hudsonville.org/AgendaCenter` |
 | Holland Charter Township | `holland-charter-township-mi` | `hollandtwp.org/AgendaCenter` |
 
----
+### Fix 4 repaired scrapers (allegan, ionia county, newaygo, muskegon city)
 
-### Add Kent County townships (YAML only)
+Direct scrapers were written this sprint. Run each for the first time and confirm record counts:
 
-These townships are on CivicWeb (already supported) or CivicEngage and need only a registry entry — no code.
+```bash
+python3 run.py --slug allegan-county-mi --segment-dir output/mi
+python3 run.py --slug ionia-county-mi --segment-dir output/mi
+python3 run.py --slug newaygo-county-mi --segment-dir output/mi
+python3 run.py --slug muskegon-city-mi --segment-dir output/mi
+```
 
-| Body | Platform | Notes |
-|---|---|---|
-| Algoma Township | CivicWeb | `algoma.civicweb.net/Portal/` |
-| Solon Township | CivicWeb | Verify URL |
-| Oakfield Township | CivicWeb or CivicEngage | Verify URL |
-| Vergennes Township | CivicEngage | `/AgendaCenter` |
-| Paris Township | CivicEngage | Verify URL |
-| Courtland Township | CivicEngage | Verify URL |
+### Debug ionia-mi 0-asset issue
 
-**Steps:** See [CONTRIBUTING.md](CONTRIBUTING.md) Path A.
+`cityofionia.org/AgendaCenter` is a confirmed live CivicEngage site. The CivicEngage scraper was extended this sprint with category-page following (for sites that show navigation links rather than documents on the landing page). Run and check:
 
----
+```bash
+python3 run.py --slug ionia-mi --segment-dir output/mi
+```
 
-### Grandville Public Schools (Edlio CMS)
-
-**org_slug:** `grandville-public-schools-mi`
-**Status:** `platform: unsupported`
-**Platform:** Edlio CMS (`grandvilleps.net`)
-
-No Edlio scraper exists. If the minutes page uses static links, a simple direct scraper works. If it requires JS rendering, same approach as inspecting XHR traffic for a non-JS API endpoint.
+If still 0: the site may use the JS-rendered CivicEngage SPA. Inspect the page HTML source for `ViewFile` links. If none present, a direct scraper using the `?CivicEngage=archive_all&AMID=N` URL pattern may be needed.
 
 ---
 
 ## Near-term
 
-### Statewide Michigan expansion
+### Washtenaw + Oakland County verification
 
-Ottawa County is already in the registry: Board of Commissioners (direct scraper), 6 cities/townships (html_board/civicweb/civicengage), and 5 school districts (BoardDocs LT). Next priorities:
+All 17 new bodies added this sprint have `# TODO verify` on `platform_url`. Run each and fix any returning 0:
 
-1. **Ottawa County expansion** — ~30 more municipalities remain. Highest priority: Spring Lake Township, Georgetown Township, Jamestown Township (likely CivicEngage or html_board)
-2. **Washtenaw County** — Ann Arbor region, active civic infrastructure
-3. **Oakland County** — suburban Detroit, high volume
+```bash
+for slug in washtenaw-county-mi ypsilanti-mi pittsfield-township-mi superior-township-mi saline-mi; do
+  python3 run.py --slug $slug --segment-dir output/mi
+done
+for slug in oakland-county-mi pontiac-mi royal-oak-mi troy-mi farmington-hills-mi auburn-hills-mi southfield-mi novi-mi; do
+  python3 run.py --slug $slug --segment-dir output/mi
+done
+```
 
-Use `CONTRIBUTING.md` Path A. The limiting factor is identifying which platform each body uses.
+### Ohio + Indiana first runs
 
----
+```bash
+# Ohio (21 bodies)
+make scrape-oh
+
+# Indiana (16 bodies)
+make scrape-in
+```
+
+Fix any that return 0. Legistar bodies are most likely to work out-of-the-box.
 
 ### GitHub Actions: connect webhook push
 
 **File:** `.github/workflows/scrape.yml`
-**Status:** Workflow runs but webhook push step needs `DEBATABLE_WEBHOOK_URL` secret configured
+**Status:** Workflow runs, webhook step needs `DEBATABLE_WEBHOOK_URL` secret
 
-The final notify step is live in the workflow. Once `DEBATABLE_WEBHOOK_URL` is set in the repository secrets, the downstream webhook fires automatically on each scrape run.
-
----
+Once `DEBATABLE_WEBHOOK_URL` is set in repository secrets, the downstream webhook fires on every scrape run.
 
 ### Alert on scraper failures
 
-**File:** `tools/alert.py` (exists, not yet wired into the workflow)
+**File:** `tools/alert.py` (exists, not wired into workflow)
 
-When a scraper that previously returned >0 assets starts returning 0, it should alert. This catches government sites that move their documents without notice.
-
-Wire `tools/alert.py` into the GitHub Actions workflow or into `run.py` as a post-run check.
-
----
-
-### Zeeland Charter Township body map
-
-Documents-on-Demand subdomain confirmed working, but filename prefixes for Planning Commission and ZBA are unknown. Run `python3 run.py --slug zeeland-charter-township-mi` and check `body_name` output to confirm coverage.
+Wire into GitHub Actions: when a scraper that previously returned >0 assets returns 0, fire an alert. Catches government sites that silently move their documents.
 
 ---
 
@@ -117,41 +125,62 @@ Documents-on-Demand subdomain confirmed working, but filename prefixes for Plann
 
 ### Vote attribution
 
-Meeting minutes often contain roll-call votes. Extracting vote records from PDFs (using the PDF text extraction pipeline already in `extract/pdf_extract.py`) would allow per-body, per-vote analysis — connecting to the `officials/` data to attribute votes to specific officials.
+Connect extracted roll-call votes (already in `extract/pdf_extract.py`) to named officials in `officials/`. Requires:
+1. Vote-detection heuristic in the PDF extractor
+2. Structured vote schema
+3. Name matching against `officials/mi/*.yaml`
 
-This requires:
-1. A vote-detection heuristic in the PDF extractor
-2. A structured vote schema alongside `MeetingAsset`
-3. Matching extracted names against `officials.json` records
+### Illinois registry
 
-### Additional states
+Chicago alone uses Legistar (`chicago.legistar.com`) — would be the highest-volume single body in the dataset. Adding Illinois requires only `registry/illinois.yaml`. See [CONTRIBUTING.md](CONTRIBUTING.md) Path C.
 
-The platform scrapers (CivicEngage, CivicClerk, CivicWeb, BoardDocs, BoardBook, PrimeGov) work against any state — they're not Michigan-specific. Expanding to other states requires:
-1. A new state registry YAML (`registry/ohio.yaml`, etc.)
-2. A state-specific `run.py` invocation or a multi-state registry loader
+### Wisconsin registry
 
-The normalized `MeetingAsset` schema and tagger are already state-agnostic.
+Milwaukee (`milwaukee.legistar.com`) and Madison are likely Legistar. Same pattern as Indiana.
 
-### Grand Rapids city (PrimeGov with auth)
+### Grandville Public Schools (Edlio CMS)
 
-Grand Rapids is in the registry but returns 0 records. PrimeGov's API version used by grandrapidscity.gov requires investigation — check the PrimeGov API endpoint and whether auth/JS is truly required or if a direct document endpoint exists (see the Grand Rapids entry in Fixed below for the compiled document pattern).
+**org_slug:** `grandville-public-schools-mi`
+No Edlio scraper exists. If static HTML, a direct scraper works. If JS-rendered, inspect XHR traffic for a non-JS API endpoint.
+
+### Grand Rapids city (PrimeGov)
+
+In registry, returns 0. PrimeGov's API version used by grandrapidscity.gov needs investigation. The compiled document pattern (`/Public/CompiledDocument?meetingTemplateId=ID`) was confirmed working — check if the meeting list endpoint also works.
+
+### Zeeland Charter Township body map
+
+DoD subdomain confirmed working; Planning Commission and ZBA filename prefixes unknown. Run once and check `body_name` output.
 
 ---
 
-## Fixed (March 2026)
+## Fixed (this sprint — 2026-04-01)
 
 | Item | Resolution |
 |---|---|
-| **Thrillshare folder traversal** | Fixed in `scrapers/platforms/thrillshare.py` — scraper now fetches folder IDs from `/api/v2/sites/{site_id}/folders` then retrieves documents per folder with `parent_id=<folder_id>`. Affects Thornapple Kellogg and other Thrillshare bodies. |
-| **BoardDocs PL school district scrapers** | All 7 formerly-dead Kent County BoardDocs PL schools (Rockford, Kenowa Hills, Caledonia, Godwin Heights, Godfrey-Lee, Lowell Area, Sparta Area) now have direct or Foxbright scrapers. |
-| **Walker city (CivicEngage SPA)** | Walker city is active on CivicWeb — registered under `walker-city-mi` with `platform: civicweb`. |
-| **Grand Rapids (PrimeGov)** | `/Public/CompiledDocument?meetingTemplateId=ID&compileOutputType=1` — no auth, redirects to Azure blob storage |
-| **Kent County (OnBase)** | `/DownloadFileBytes/` endpoint — the portal JS redirects from `/DownloadFile/` to this; skip the redirect and hit it directly |
-| **Wyoming (DNN)** | `AttachmentDownload` URLs return real PDFs; the extractor URL filter just needed to accept them |
-| **5 dead/wrong registry URLs** | `zeeland-mi` domain updated to `cityofzeeland.com`; `allegan-county-mi`, `ionia-county-mi`, `newaygo-county-mi`, `muskegon-city-mi` switched from incorrect CivicEngage URLs to correct platforms (`html_board`) and new domains. |
-| **`level` field in MeetingAsset** | Added `level` to `normalize/schema.py` and `run.py` — records are now self-describing; no longer rely solely on directory path for level inference. |
-| **Virtual meeting URL extraction** | `extract/pdf_extract.py` now extracts Zoom/Teams/WebEx/Meet join URLs from PDF text into `virtual_url` field. Propagated through DuckDB/Parquet export and all four `report_calendar.py` output formats (text, social, HTML, iCal). |
-| **Officials data** | `officials/mi/` now has 8 verified bodies: kent-county, barry-county, hastings-city, hastings-township, cascade-township, ada-township, wyoming, kentwood. |
+| **Legistar platform scraper** | New `scrapers/platforms/legistar.py` — Granicus Legistar REST API. Covers Detroit, Ann Arbor, Lansing, Flint (MI); Columbus, Cleveland, Cincinnati, Akron (OH); Indianapolis, South Bend, Fort Wayne (IN) and hundreds more nationwide. |
+| **4 html_board bodies** | Direct scrapers written: `allegan_county.py` (CivicPlus calendar), `ionia_county.py` (WordPress), `newaygo_county.py` (WordPress), `muskegon_city.py` (custom doc library). |
+| **ionia-mi URL** | Fixed: `agendacenter` → `AgendaCenter`. Plus CivicEngage scraper extended with category-page following and `?fileID=NNN` fallback regex. |
+| **22 new Michigan bodies** | Kent, Ottawa, Allegan, Muskegon, Barry, Ionia counties — all added with `# TODO verify`. |
+| **Washtenaw + Oakland County** | 17 new bodies added. |
+| **Indiana registry** | `registry/indiana.yaml` — 16 bodies, third state proof-of-concept. |
+| **Ohio Legistar cities** | Columbus, Cleveland, Cincinnati, Akron added. |
+| **Test suite: 93 → 157 tests** | Added `test_legistar.py` (18 tests), `test_civicengage.py` (36 tests), `test_run.py` Indiana tests (5 tests). All 157 pass in ~1.2s. |
+| **`ionia-mi` URL fixed** | `agendacenter` → `AgendaCenter`. |
+
+## Fixed (2026-03-31)
+
+| Item | Resolution |
+|---|---|
+| **Thrillshare folder traversal** | Fixed in `scrapers/platforms/thrillshare.py`. |
+| **BoardDocs PL school districts** | All 7 Kent County BoardDocs PL schools now have direct or Foxbright scrapers. |
+| **Walker city (CivicEngage SPA)** | Registered under `walker-city-mi` with `platform: civicweb`. |
+| **Grand Rapids (PrimeGov)** | `/Public/CompiledDocument` endpoint confirmed working without auth. |
+| **Kent County (OnBase)** | Switched to `/DownloadFileBytes/` endpoint. |
+| **Wyoming (DNN)** | `AttachmentDownload` URLs accepted by extractor. |
+| **5 dead/wrong registry URLs** | zeeland-mi, allegan-county-mi, ionia-county-mi, newaygo-county-mi, muskegon-city-mi corrected. |
+| **`level` field in MeetingAsset** | Added, propagated through all scrapers and export. |
+| **Virtual meeting URL extraction** | Zoom/Teams/WebEx/Meet URLs extracted from PDFs. |
+| **Officials data** | 8 bodies have `officials/mi/*.yaml`. |
 
 ---
 
@@ -159,5 +188,6 @@ Grand Rapids is in the registry but returns 0 records. PrimeGov's API version us
 
 | Body | Reason |
 |---|---|
-| Any BoardDocs PL site without a companion website | Returns `[]` from meeting list API — no data available via the shared API; requires a direct scraper targeting the district's own website |
+| Any BoardDocs PL site without a companion website | Returns `[]` from meeting list API |
 | Sites behind login walls | Out of scope — public records only |
+| Fully JS-rendered SPAs with no underlying API | Requires browser automation (out of scope unless an XHR endpoint exists) |

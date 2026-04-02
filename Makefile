@@ -1,11 +1,12 @@
 # OpenCommunity Scrapers — developer shortcuts
 # Usage: make <target>
 
-.PHONY: help install test lint scrape-mi scrape-oh extract export reports clean
+.PHONY: help install test lint scrape-mi scrape-oh scrape-in extract export reports clean
 
 PYTHON    := python3
 SEGMENT   := output/mi
 OH_SEGMENT := output/oh
+IN_SEGMENT := output/in
 START     := $(shell date -d '30 days ago' +%Y-%m-%d 2>/dev/null || date -v-30d +%Y-%m-%d)
 
 help:
@@ -25,6 +26,10 @@ help:
 	@echo "Scraping (Ohio — beta):"
 	@echo "  make scrape-oh      Run all Ohio scrapers (last 30 days)"
 	@echo "  make scrape-oh SLUG=dublin-oh             Run a single body"
+	@echo ""
+	@echo "Scraping (Indiana — beta):"
+	@echo "  make scrape-in      Run all Indiana scrapers (last 30 days)"
+	@echo "  make scrape-in SLUG=indianapolis-in       Run a single body"
 	@echo ""
 	@echo "Pipeline:"
 	@echo "  make extract        Extract text from PDFs (Michigan, incremental)"
@@ -98,6 +103,15 @@ ifdef SLUG
 	$(PYTHON) run.py --registry registry/ohio.yaml --slug $(SLUG) --segment-dir $(OH_SEGMENT) --start $(START)
 else
 	$(PYTHON) run.py --registry registry/ohio.yaml --segment-dir $(OH_SEGMENT) --start $(START)
+endif
+
+# ── Indiana (beta) ───────────────────────────────────────────────────────────
+
+scrape-in:
+ifdef SLUG
+	$(PYTHON) run.py --registry registry/indiana.yaml --slug $(SLUG) --segment-dir $(IN_SEGMENT) --start $(START)
+else
+	$(PYTHON) run.py --registry registry/indiana.yaml --segment-dir $(IN_SEGMENT) --start $(START)
 endif
 
 # ── Housekeeping ──────────────────────────────────────────────────────────────

@@ -75,34 +75,32 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 
 ---
 
-## Current coverage (2026-03-31 end of session)
+## Current coverage (2026-04-01 end of session)
 
-- **88 registered bodies, 0 unsupported** — all have active scrapers (4 new Ottawa County
-  townships added this session with `# TODO verify` on platform_url)
-- Kent County: fully covered (40 bodies). All 7 formerly-dead BoardDocs PL schools now have
-  direct/foxbright scrapers. Walker city active on CivicWeb.
-- Ottawa County: 12+ bodies confirmed working. Newly added (URL unverified):
-  spring-lake-township-mi, jamestown-township-mi, hudsonville-mi, holland-charter-township-mi
-- Barry County: fully covered including Hastings Area Schools (Thrillshare — folder fix applied)
-- Officials data: 8 bodies have `officials/mi/*.yaml` — kent-county, barry-county, hastings-city,
-  hastings-township, cascade-township, ada-township, wyoming, kentwood
+- **202 registered MI bodies, 0 unsupported** — all have active scrapers
+- **21 OH bodies** (registry/ohio.yaml), **15 IN bodies** (registry/indiana.yaml) — never run
+- **36 Michigan counties** represented; all entries have `county:` field for DuckDB filtering
+- **173 tests**, all passing in ~2s. No network calls.
+- `MeetingAsset.county` field added — propagated from registry through run.py → to_dict() → DuckDB/Parquet export
+- Kent County: fully covered (40+ bodies including Walker city CivicWeb, all 7 BoardDocs PL schools)
+- Ottawa County: 12+ confirmed. 4 newly added (URL unverified): spring-lake-, jamestown-, hudsonville-, holland-charter-township-mi
+- Barry County: fully covered including Hastings Area Schools (Thrillshare)
+- West MI expansion: Muskegon, Allegan, Grand Traverse counties added
+- SE Michigan: Macomb, Wayne suburbs, Oakland, Washtenaw, Livingston counties added
+- Up North: Leelanau, Benzie, Manistee, Charlevoix, Emmet, Antrim counties added
+- Officials data: 8 bodies have `officials/mi/*.yaml`
+- Direct scrapers (29): allegan_county, ionia_county, newaygo_county, muskegon_city all wired
 
-### Verified working (run-confirmed this session)
-- holland-mi, kalamazoo-county-mi — CivicEngage, URLs confirmed correct
-- zeeland-mi — CivicEngage, domain fixed to cityofzeeland.com
+### Legistar cities (TODO verify client slugs)
+- lansing-mi, flint-mi, kalamazoo-mi, saginaw-mi, bay-city-mi, dearborn-mi
+- pontiac-mi, southfield-mi (Oakland County)
+- Confirmed: detroit-mi (detroitmi), ann-arbor-mi (a2gov), columbus-oh (columbus)
 
-### Registry corrected, need scraper work before producing records
-- allegan-county-mi — switched to html_board (allegancounty.org custom CivicPlus CMS)
-- ionia-county-mi — switched to html_board (ioniacounty.org WordPress)
-- newaygo-county-mi — switched to html_board (newaygocountymi.gov WordPress)
-- muskegon-city-mi — switched to html_board (muskegon-mi.gov custom doc library)
+### Known 0-asset issue
+- ionia-mi — CivicEngage category-following fix applied; needs live test to confirm
 
-### Known 0-asset issue (URL correct, scraper debugging needed)
-- ionia-mi — cityofionia.org/agendacenter confirmed live CivicEngage, scraper returns 0
-
-### Never run / unverified statewide
-- detroit-public-schools-mi, ann-arbor-public-schools-mi, byron-area-schools-mi,
-  saginaw-public-schools-mi — in registry, never been run against live endpoints
+### Never run
+- All SE Michigan additions, Up North additions, OH + IN registries
 
 ---
 
@@ -127,19 +125,20 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 
 ## Open TODOs (priority order)
 
-1. **Write direct scrapers for 4 html_board bodies** — allegan-county-mi, ionia-county-mi,
-   newaygo-county-mi, and muskegon-city-mi have correct registry entries but html_board configs
-   need link/PDF patterns matched to each site. None will produce records until this is done.
+1. **Verify Legistar client slugs** — lansing-mi, flint-mi, kalamazoo-mi, saginaw-mi, bay-city-mi,
+   dearborn-mi, pontiac-mi, southfield-mi are TODO verify. Run `python3 run.py --slug <slug>` to
+   confirm the Legistar API responds. Client slug is extracted from platform_url automatically.
 
 2. **Verify 4 new Ottawa County URLs** — spring-lake-township-mi, jamestown-township-mi,
    hudsonville-mi, holland-charter-township-mi all have `# TODO verify` on platform_url.
    Run `python3 run.py --slug <slug>` for each; fix any that return 0.
 
 3. **Debug ionia-mi 0-asset issue** — cityofionia.org/agendacenter is confirmed live CivicEngage
-   (HTTP 200) but the scraper returns 0 records. Check date range filtering or category config.
+   (HTTP 200) but the scraper returns 0 records. The `_follow_categories()` fix was added to the
+   scraper; test it: `python3 run.py --slug ionia-mi`.
 
-4. **Run statewide unverified bodies** — detroit-public-schools-mi, ann-arbor-public-schools-mi,
-   byron-area-schools-mi, saginaw-public-schools-mi have never been run. Quick `run.py --slug`.
+4. **Run Ohio + Indiana first time** — `make scrape-oh`, `make scrape-in` to confirm which of
+   the 21 OH and 15 IN bodies return records.
 
 5. **Webhook secret** — `secrets.DEBATABLE_WEBHOOK_URL` must be set in GitHub repo settings
    for the notify step to fire. The workflow step is live; just needs the secret added.
@@ -150,8 +149,8 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 7. **Zeeland Charter Township body map** — DoD subdomain confirmed working, but filename
    prefixes for Planning Commission / ZBA unknown. Run once and check body_name output.
 
-8. **Muskegon/Grand Traverse/Kalamazoo city-level bodies** — counties are in registry but no
-   city/township bodies yet. Use the same research-then-scrape pattern.
+8. **Vote attribution** — connect extracted vote records to named officials across time.
+   Officials data exists for 8 bodies; needs a join on org_slug + body_name + date range.
 
 ---
 

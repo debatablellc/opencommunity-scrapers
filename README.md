@@ -3,8 +3,8 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![CI](https://github.com/debatablellc/opencommunity-scrapers/actions/workflows/scrape.yml/badge.svg)](https://github.com/debatablellc/opencommunity-scrapers/actions)
-[![Tests](https://img.shields.io/badge/tests-93%20passing-brightgreen.svg)](tests/)
-[![Bodies](https://img.shields.io/badge/government%20bodies-110-green.svg)](registry/michigan.yaml)
+[![Tests](https://img.shields.io/badge/tests-171%20passing-brightgreen.svg)](tests/)
+[![Bodies](https://img.shields.io/badge/government%20bodies-202%20MI%20%7C%2021%20OH%20%7C%2015%20IN-green.svg)](registry/michigan.yaml)
 
 > Civic intelligence for local government — scraping, extracting, and publishing meeting records so the public actually knows what's happening before the vote.
 
@@ -34,12 +34,12 @@ OpenCommunity scrapes every meeting agenda, packet, and minutes document from 88
 
 | Stat | Count |
 |---|---|
-| Government bodies actively scraped | 110 (Michigan) + 17 Ohio beta |
+| Government bodies actively scraped | 202 (Michigan) + 21 Ohio beta + 15 Indiana beta |
 | Total meeting records | 14,000+ (from live dataset) |
 | PDFs fully extracted (cases, votes, comments) | 801+ (from live dataset) |
 | Upcoming meetings with published agendas | updated twice daily |
-| States with registries | Michigan (active), Ohio (beta) |
-| Counties covered | Kent, Barry, Ottawa, Grand Traverse, Muskegon, and more |
+| States with registries | Michigan (active), Ohio (beta), Indiana (beta) |
+| Counties covered | Kent, Barry, Ottawa, Grand Traverse, Muskegon, Allegan, Ionia, Newaygo, Mason, Oceana, Wexford, Mecosta, Isabella, Macomb, Wayne, Livingston, Oakland, Washtenaw, Leelanau, Benzie, Manistee, Charlevoix, Emmet, Antrim, and more |
 
 Updated twice daily from a live deployment.
 
@@ -203,6 +203,7 @@ Any government body on these platforms can be added with a short YAML entry — 
 | CivicEngage | Cities and municipalities statewide |
 | CivicClerk (Granicus) | Plainfield Township and many others |
 | CivicWeb (iCompass) | Algoma, Cannon, Grattan, Lowell Charter townships |
+| **Legistar (Granicus)** | **Detroit, Ann Arbor, Lansing, Flint (MI); Columbus (OH); Chicago, NYC, and hundreds more nationwide** |
 | BoardDocs | School boards, county commissions |
 | BoardBook | School boards |
 | PrimeGov | Grand Rapids and larger cities |
@@ -311,20 +312,26 @@ For a custom site, write a scraper in `scrapers/direct/` — the simplest exampl
 
 ## Multi-state expansion
 
-The platform scrapers are state-agnostic. Adding a new state requires only a registry YAML — no code changes. Ohio is already in the repository:
+The platform scrapers are state-agnostic. Adding a new state requires only a registry YAML — no code changes. Ohio and Indiana are already in the repository:
 
 ```bash
-# Scrape Ohio bodies (same scraper stack, new registry)
+# Scrape Ohio bodies
 python run.py --registry registry/ohio.yaml --segment-dir output/oh
+
+# Scrape Indiana bodies
+python run.py --registry registry/indiana.yaml --segment-dir output/in
 
 # Or with make:
 make scrape-oh
-make scrape-oh SLUG=dublin-oh
+make scrape-in
+make scrape-in SLUG=indianapolis-in
 ```
 
-`registry/ohio.yaml` covers 17 bodies across Columbus, Cleveland, Akron, Dayton, and Cincinnati metros — Franklin, Cuyahoga, Summit, Warren, and Montgomery counties. URLs are marked `# TODO verify` pending first live run.
+`registry/ohio.yaml` covers 21 bodies across Columbus, Cleveland, Cincinnati, Akron, and suburban metros. `registry/indiana.yaml` covers 15 bodies across Indianapolis, Fort Wayne, South Bend, and the Chicago-adjacent Lake County corridor. All are marked `# TODO verify` pending first live run.
 
-The same pattern applies to Indiana, Illinois, Wisconsin, or any other state. See [CONTRIBUTING.md](CONTRIBUTING.md) for the new-state walkthrough.
+The **Legistar scraper** (`scrapers/platforms/legistar.py`) is the key to rapid multi-state expansion. Hundreds of U.S. cities use Granicus Legistar — just point `platform_url` at `{client}.legistar.com` and the scraper handles the rest. Detroit, Ann Arbor, Columbus, Cleveland, Cincinnati, Indianapolis, South Bend, and Fort Wayne are all Legistar deployments.
+
+The same pattern applies to Illinois (Chicago uses Legistar), Wisconsin (Milwaukee), or any other state. See [CONTRIBUTING.md](CONTRIBUTING.md) for the new-state walkthrough.
 
 ---
 

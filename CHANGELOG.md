@@ -8,15 +8,69 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
+- **Legistar platform scraper** (`scrapers/platforms/legistar.py`) — Granicus Legistar is the
+  most widely deployed civic meeting management system in the US, used by Detroit, Ann Arbor,
+  Lansing, Flint (Michigan), Columbus (Ohio), Chicago, NYC, and hundreds more. The scraper
+  consumes the public Legistar REST API (`webapi.legistar.com/v1/{client}/events`) and
+  requires only a `platform_url` pointing to `{client}.legistar.com` — the client slug is
+  extracted automatically. Agenda and minutes PDFs are emitted as separate `MeetingAsset`
+  records. Events with no published documents emit a stub record so the meeting itself is
+  indexed.
+- **Michigan Legistar cities** — 4 new priority-1 bodies added to `registry/michigan.yaml`:
+  `detroit-mi` (detroitmi.legistar.com), `ann-arbor-mi` (a2gov.legistar.com),
+  `lansing-mi` (lansing.legistar.com), `flint-mi` (flint.legistar.com). Detroit and
+  Ann Arbor are confirmed Legistar deployments; Lansing and Flint are marked TODO verify.
+- **Ohio Legistar** — `columbus-oh` added to `registry/ohio.yaml` (columbus.legistar.com).
 - `registry/ohio.yaml` — 17 Ohio government bodies across Franklin, Cuyahoga, Summit, Warren,
   and Montgomery counties. Proves that all platform scrapers (CivicEngage, BoardDocs) work
   verbatim against any U.S. state — only the registry changes.
-- `tests/` — first test suite (93 tests, 100% pass). Covers schema serialization, tagger
-  keyword logic, HTML board date parsing, registry validation, and scraper wiring for all 11
-  platform scrapers and 25 direct scrapers.
+- **Indiana registry** (`registry/indiana.yaml`) — 16 bodies across Indianapolis (Legistar),
+  Fort Wayne (Legistar), South Bend (Legistar), Hamilton County suburbs (CivicEngage), Lake
+  County NW Indiana corridor (CivicEngage), and school districts (BoardDocs). Third state
+  proof-of-concept: `make scrape-in`.
+- **Washtenaw County** — Ann Arbor metro: `washtenaw-county-mi`, `ypsilanti-mi`,
+  `pittsfield-township-mi`, `superior-township-mi`, `saline-mi` added.
+- **Oakland County** — Detroit northern suburbs: `oakland-county-mi` (Legistar),
+  `pontiac-mi` (Legistar), `southfield-mi` (Legistar), `royal-oak-mi`, `troy-mi`,
+  `farmington-hills-mi`, `auburn-hills-mi`, `novi-mi` (CivicEngage) added.
+- **CivicEngage scraper improvements** — added `?fileID=NNN` fallback regex for older
+  installations; `h3` heading support for body name detection; `_follow_categories()` for
+  sites that show category navigation on the landing page (root cause of ionia-mi 0 assets);
+  `_date_from_text()` helper for extracting dates from link text.
+- `tests/test_civicengage.py` — 36 unit tests covering ViewFile regex, fileID fallback,
+  category URL detection, date-from-text, and HTML parse logic with synthetic pages.
+- `tests/test_legistar.py` — 18 unit tests covering date parsing, URL classification,
+  client-slug extraction, and scraper constructor. No network calls.
+- **`county` field** added to `MeetingAsset` schema, `to_dict()`, DuckDB `meetings` table,
+  and Parquet schema. All 202 Michigan registry entries populated with correct county.
+  Enables `SELECT * FROM meetings WHERE county = 'kent'` queries. 36 counties covered.
+- Registry integrity tests — `test_direct_scrapers_have_registered_key` verifies every
+  `platform:direct` entry has a valid `scraper:` key; `test_legistar_entries_have_parseable_client`
+  verifies every Legistar entry has a parseable client slug.
+- **West Michigan expansion** — 30+ bodies added across Muskegon County (Muskegon Heights,
+  Whitehall, Montague, Muskegon Township, Egelston Township, 5 school districts), Allegan
+  County (City of Allegan, Wayland, Otsego, Plainwell, Saugatuck Township, 2 school districts),
+  Grand Traverse County (Traverse City via CivicClerk, Garfield Township, Peninsula Township,
+  Blair Township, TCAPS), and additional Ottawa County townships.
+- **Southeast Michigan expansion** — 20 bodies added: Macomb County (macomb-county-mi,
+  sterling-heights-mi, warren-mi, clinton-township-mi, shelby-township-mi,
+  chesterfield-township-mi, roseville-mi, utica-community-schools-mi,
+  chippewa-valley-schools-mi), Wayne County suburbs (livonia-mi, dearborn-mi via Legistar,
+  canton-township-mi, westland-mi, plymouth-township-mi, dearborn-heights-mi), and Livingston
+  County (livingston-county-mi, brighton-mi, howell-mi, hamburg-township-mi,
+  green-oak-township-mi).
+- **Up North Michigan expansion** — 10 bodies added: leelanau-county-mi, benzie-county-mi,
+  manistee-county-mi, manistee-mi, charlevoix-county-mi, emmet-county-mi, petoskey-mi,
+  antrim-county-mi, elk-rapids-area-schools-mi, traverse-city-area-public-schools-mi.
+- **Tagger improvements** — 6 new topic tags: `solar`, `wind-energy`, `short-term-rental`,
+  `cannabis`, `harbor`, `tribal`. 2 new body-type tags: `utility-board`, `harbor-commission`.
+  17 new tagger tests added.
+- `tests/` — 171 tests total, all passing in ~1.6s. Covers schema, tagger, HTML board date
+  parsing, CivicEngage patterns, Legistar patterns, registry validation (MI + OH + IN), and
+  scraper wiring for all 12 platform scrapers and 25 direct scrapers.
 - `pyproject.toml` — formal Python project metadata with pytest configuration.
-- `Makefile` — developer shortcuts for scrape/extract/export/reports/test across both
-  Michigan and Ohio, including single-body and single-state filtering.
+- `Makefile` — developer shortcuts for scrape/extract/export/reports/test across Michigan,
+  Ohio, and Indiana, including single-body and single-state filtering.
 
 ---
 

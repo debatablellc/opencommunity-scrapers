@@ -61,6 +61,7 @@ Go to the government body's website and find their meeting agendas or minutes pa
 | `meetings.boardbook.org/Public/Organization/NNNN` | BoardBook | Supported |
 | `TENANT.portal.civicclerk.com` | CivicClerk / Granicus | Supported |
 | `yourtown.civicweb.net/Portal/` | CivicWeb / iCompass | Supported |
+| `{client}.legistar.com/Calendar.aspx` | Legistar / Granicus | Supported |
 | `yourdistrict.primegov.com` | PrimeGov | Supported |
 | `fxbrt.com` CDN links / Foxbright CMS district site | Foxbright | Supported |
 | `subdomain.granicus.com/ViewPublisher.php?view_id=N` | Granicus (classic) | Supported |
@@ -143,6 +144,23 @@ Open `registry/michigan.yaml` and add your entry in the appropriate section (ent
     Foxbright CMS. Board minutes and agendas linked from district site; PDFs hosted on fxbrt.com CDN.
 ```
 
+**Legistar** (major cities using Granicus Legistar — Detroit, Ann Arbor, Lansing, Flint, Columbus, Chicago, and hundreds more): the client slug is the subdomain of `{client}.legistar.com`. Set `platform_url` to the city's Legistar calendar page:
+
+```yaml
+- name: "Yourtown City Council"
+  org_slug: "yourtown-mi"
+  place: "Yourtown"
+  level: city
+  platform: legistar
+  platform_url: "https://yourtown.legistar.com/Calendar.aspx"
+  priority: 1
+  notes: >
+    Legistar. Client slug: yourtown. Covers City Council, Planning Commission,
+    ZBA, and any other body in the Legistar instance.
+```
+
+To find whether a city uses Legistar, visit `{cityname}.legistar.com` — if it resolves to a calendar page, it's Legistar.
+
 **Granicus (classic)** (counties and cities using the older Granicus RSS/MetaViewer portal):
 
 ```yaml
@@ -194,7 +212,7 @@ Before submitting, confirm:
 | `org_slug` | string | Yes | Unique kebab-case identifier used as the directory name and database key, e.g. `east-grand-rapids-mi` |
 | `place` | string | Yes | City or county name as it appears in Michigan government records, e.g. `"East Grand Rapids"` |
 | `level` | string | Yes | One of: `county`, `city`, `township`, `school` |
-| `platform` | string | Yes | One of: `civicengage`, `boarddocs`, `boardbook`, `civicweb`, `civicclerk`, `primegov`, `direct` |
+| `platform` | string | Yes | One of: `civicengage`, `boarddocs`, `boardbook`, `civicweb`, `civicclerk`, `legistar`, `primegov`, `direct` |
 | `scraper` | string | Direct only | Module name under `scrapers/direct/`, e.g. `kent_county`. Required when `platform: direct`. |
 | `platform_id` | string | PrimeGov only | Subdomain for PrimeGov, e.g. `grandrapidscity` for `grandrapidscity.primegov.com` |
 | `platform_url` | string | Most platforms | Full URL to the agenda center or portal. Required for CivicEngage, BoardDocs, BoardBook, CivicWeb, and CivicClerk. |
@@ -250,7 +268,6 @@ The following communities should be in the registry but aren't yet. If you can v
 | Traverse City Commission | Grand Traverse | Unknown | Northern Michigan hub; heavy housing and tourism pressure |
 | Marquette City Commission | Marquette | Unknown | Upper Peninsula's largest city; broadband infrastructure |
 | East Lansing City Council | Ingham | Unknown | University adjacent; housing and development policy |
-| Lansing City Council | Ingham | Unknown | State capital; check `lansingmi.gov` |
 
 ---
 
