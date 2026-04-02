@@ -3,8 +3,8 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![CI](https://github.com/debatablellc/opencommunity-scrapers/actions/workflows/scrape.yml/badge.svg)](https://github.com/debatablellc/opencommunity-scrapers/actions)
-[![Tests](https://img.shields.io/badge/tests-171%20passing-brightgreen.svg)](tests/)
-[![Bodies](https://img.shields.io/badge/government%20bodies-202%20MI%20%7C%2021%20OH%20%7C%2015%20IN-green.svg)](registry/michigan.yaml)
+[![Tests](https://img.shields.io/badge/tests-176%20passing-brightgreen.svg)](tests/)
+[![Bodies](https://img.shields.io/badge/government%20bodies-Michigan%20%7C%20Ohio%20%7C%20Indiana-green.svg)](registry/)
 
 > Civic intelligence for local government — scraping, extracting, and publishing meeting records so the public actually knows what's happening before the vote.
 
@@ -14,7 +14,7 @@
 
 Your local government makes the decisions that shape your life — where a warehouse gets built, whether your neighborhood gets broadband, how your tax dollars are spent. Those decisions happen in public meetings. The records are legally required to be online. Almost no one reads them.
 
-Not because people don't care. Because tracking 84+ different bodies across 84+ different websites, each with its own format, URL pattern, and meeting schedule, is a full-time job.
+Not because people don't care. Because tracking hundreds of different bodies across hundreds of different websites, each with its own format, URL pattern, and meeting schedule, is a full-time job.
 
 In March 2026, three companies filed applications to build data centers in Cascade Township, Michigan. The township board voted on a 6-month construction moratorium. The applicants were named in the meeting packet — a 156-page PDF that received zero media coverage. OpenCommunity found it automatically, extracted the case numbers, applicant names, and vote record, and had a story brief ready within hours.
 
@@ -28,18 +28,17 @@ When Cascade Township posted the agenda for that meeting, OpenCommunity surfaced
 
 ## What it does
 
-OpenCommunity scrapes every meeting agenda, packet, and minutes document from 88+ Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
+OpenCommunity scrapes every meeting agenda, packet, and minutes document from Michigan local governments — city councils, township boards, county commissions, school boards — twice daily. It extracts structured data from PDFs: case numbers, applicant names, dollar amounts, vote records, who spoke at public comment and what they said. It formats that data into social media posts, HTML newsletters, iCal feeds, and a queryable DuckDB/Parquet dataset.
 
 **Right now in the live dataset:**
 
-| Stat | Count |
+| Stat | Value |
 |---|---|
-| Government bodies actively scraped | 202 (Michigan) + 21 Ohio beta + 15 Indiana beta |
-| Total meeting records | 14,000+ (from live dataset) |
-| PDFs fully extracted (cases, votes, comments) | 801+ (from live dataset) |
-| Upcoming meetings with published agendas | updated twice daily |
-| States with registries | Michigan (active), Ohio (beta), Indiana (beta) |
-| Counties covered | Kent, Barry, Ottawa, Grand Traverse, Muskegon, Allegan, Ionia, Newaygo, Mason, Oceana, Wexford, Mecosta, Isabella, Macomb, Wayne, Livingston, Oakland, Washtenaw, Leelanau, Benzie, Manistee, Charlevoix, Emmet, Antrim, and more |
+| States with registries | Michigan (active), Ohio (active), Indiana (active) |
+| Michigan counties covered | Kent, Barry, Ottawa, Grand Traverse, Muskegon, Allegan, Ionia, Macomb, Wayne, Oakland, Washtenaw, Livingston, Leelanau, Benzie, Manistee, Charlevoix, Emmet, Antrim, and more |
+| Total meeting records | 14,000+ |
+| PDFs fully extracted (cases, votes, comments) | 800+ |
+| Pipeline runs | twice daily via GitHub Actions |
 
 Updated twice daily from a live deployment.
 
@@ -78,7 +77,7 @@ The most effective civic posts go up 24-48 hours before a meeting — when resid
 ### 2. Search and analyze what happened
 
 ```bash
-# Interactive search across all 84+ bodies
+# Interactive search across all bodies
 python -m tools.search --interactive --segment-dir output/mi
 
 # Weekly story briefing (terminal)
@@ -149,9 +148,9 @@ pip install pytest
 pytest tests/ -v
 ```
 
-93 tests covering the data schema, topic tagger, HTML date parser, registry integrity
-(no duplicate slugs, all platforms importable), and scraper wiring for all 11 platform
-scrapers and 25 direct scrapers. Tests run in ~1 second — no network calls.
+176 tests covering the data schema, topic tagger, HTML date parser, registry integrity
+(no duplicate slugs, all platforms importable), and scraper wiring for all platform
+scrapers and direct scrapers. Tests run in ~2 seconds — no network calls.
 
 ---
 
@@ -202,7 +201,7 @@ Any government body on these platforms can be added with a short YAML entry — 
 |---|---|
 | CivicEngage | Cities and municipalities statewide |
 | CivicClerk (Granicus) | Plainfield Township and many others |
-| CivicWeb (iCompass) | Algoma, Cannon, Grattan, Lowell Charter townships |
+| CivicWeb (iCompass) | Townships and smaller cities |
 | **Legistar (Granicus)** | **Detroit, Ann Arbor, Lansing, Flint (MI); Columbus (OH); Chicago, NYC, and hundreds more nationwide** |
 | BoardDocs | School boards, county commissions |
 | BoardBook | School boards |
@@ -327,7 +326,7 @@ make scrape-in
 make scrape-in SLUG=indianapolis-in
 ```
 
-`registry/ohio.yaml` covers 21 bodies across Columbus, Cleveland, Cincinnati, Akron, and suburban metros. `registry/indiana.yaml` covers 15 bodies across Indianapolis, Fort Wayne, South Bend, and the Chicago-adjacent Lake County corridor. All are marked `# TODO verify` pending first live run.
+`registry/ohio.yaml` covers bodies across Columbus, Cleveland, Akron, and Dayton suburban metros — including confirmed working scrapers for Dublin (157 records), Hilliard (364), Gahanna (500), Stow (212), Centerville (42), Beavercreek (37), Strongsville (15), and North Royalton (17). `registry/indiana.yaml` covers Indianapolis, Fort Wayne, South Bend, and the Chicago-adjacent Lake County corridor, with Noblesville confirmed active.
 
 The **Legistar scraper** (`scrapers/platforms/legistar.py`) is the key to rapid multi-state expansion. Hundreds of U.S. cities use Granicus Legistar — just point `platform_url` at `{client}.legistar.com` and the scraper handles the rest. Detroit, Ann Arbor, Columbus, Cleveland, Cincinnati, Indianapolis, South Bend, and Fort Wayne are all Legistar deployments.
 
@@ -337,10 +336,10 @@ The same pattern applies to Illinois (Chicago uses Legistar), Wisconsin (Milwauk
 
 ## Roadmap highlights
 
-- **Ohio verification** — run `make scrape-oh` and confirm which of the 17 Ohio bodies return records; fix any that return 0
 - **Vote attribution** — connect extracted vote records to named officials across time
-- **Statewide Michigan expansion** — next priorities are Washtenaw and Oakland counties
-- **Indiana / Illinois registries** — same scraper stack, new YAML
+- **JS-rendered portals** — several cities use client-side CivicEngage (no ViewFile links in HTML); needs API endpoint discovery or headless scraping
+- **Illinois / Wisconsin registries** — same scraper stack, new YAML
+- **Resident-facing interfaces** — subscribable email digest, per-jurisdiction agenda calendar, public transparency dashboard
 
 Full detail: [ROADMAP.md](ROADMAP.md)
 
