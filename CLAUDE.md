@@ -75,32 +75,32 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 
 ---
 
-## Current coverage (2026-04-01 end of session)
+## Current coverage (2026-04-02 end of session)
 
 - **202 registered MI bodies, 0 unsupported** — all have active scrapers
-- **21 OH bodies** (registry/ohio.yaml), **15 IN bodies** (registry/indiana.yaml) — never run
+- **22 OH bodies** (registry/ohio.yaml) — first run complete: 436 assets (Columbus 284, Stow 81, Centerville 42, Beavercreek 29)
+- **15 IN bodies** (registry/indiana.yaml) — first run complete: 54 assets (Noblesville 54)
 - **36 Michigan counties** represented; all entries have `county:` field for DuckDB filtering
 - **173 tests**, all passing in ~2s. No network calls.
 - `MeetingAsset.county` field added — propagated from registry through run.py → to_dict() → DuckDB/Parquet export
 - Kent County: fully covered (40+ bodies including Walker city CivicWeb, all 7 BoardDocs PL schools)
-- Ottawa County: 12+ confirmed. 4 newly added (URL unverified): spring-lake-, jamestown-, hudsonville-, holland-charter-township-mi
+- Ottawa County: 16 confirmed. spring-lake- (47), jamestown- (1,271), hudsonville- (4), holland-charter-township-mi (21) — all verified and working
 - Barry County: fully covered including Hastings Area Schools (Thrillshare)
 - West MI expansion: Muskegon, Allegan, Grand Traverse counties added
 - SE Michigan: Macomb, Wayne suburbs, Oakland, Washtenaw, Livingston counties added
 - Up North: Leelanau, Benzie, Manistee, Charlevoix, Emmet, Antrim counties added
 - Officials data: 8 bodies have `officials/mi/*.yaml`
-- Direct scrapers (29): allegan_county, ionia_county, newaygo_county, muskegon_city all wired
+- ionia-mi: now returning 94 assets (was 0) — CivicEngage _follow_categories fix confirmed
 
-### Legistar cities (TODO verify client slugs)
-- lansing-mi, flint-mi, kalamazoo-mi, saginaw-mi, bay-city-mi, dearborn-mi
-- pontiac-mi, southfield-mi (Oakland County)
-- Confirmed: detroit-mi (detroitmi), ann-arbor-mi (a2gov), columbus-oh (columbus)
+### Legistar status
+- **Confirmed working**: ann-arbor-mi (a2gov, 945 assets), detroit-mi (detroit, 466 historical 2013-2017), columbus-oh (columbus, 284 assets)
+- **API disabled** (portal live, LegistarConnectionString not configured): lansing, flint, kalamazoo, saginaw, bay-city, dearborn, pontiac, southfield, oakland-county, cleveland-oh, cincinnati-oh, akron-oh, indianapolis-in, south-bend-in, fort-wayne-in
+- Legistar API returns 500 "LegistarConnectionString not set up" for disabled clients — not a slug issue
 
-### Known 0-asset issue
-- ionia-mi — CivicEngage category-following fix applied; needs live test to confirm
-
-### Never run
-- All SE Michigan additions, Up North additions, OH + IN registries
+### run.py enhancements (2026-04-02)
+- `scrape_start` per-registry-entry override: set in YAML to override default "last 2 years" window
+- `legistar_client` per-registry-entry override: takes priority over URL-extracted slug
+- `county` field propagated from registry to all assets
 
 ---
 
@@ -125,20 +125,18 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 
 ## Open TODOs (priority order)
 
-1. **Verify Legistar client slugs** — lansing-mi, flint-mi, kalamazoo-mi, saginaw-mi, bay-city-mi,
-   dearborn-mi, pontiac-mi, southfield-mi are TODO verify. Run `python3 run.py --slug <slug>` to
-   confirm the Legistar API responds. Client slug is extracted from platform_url automatically.
+1. **Fix OH/IN body URLs** — Most OH/IN CivicEngage bodies returned 404 on first run; many
+   have wrong AgendaCenter URLs. Legistar API disabled for cleveland, cincinnati, akron,
+   indianapolis, south-bend, fort-wayne. Fix URLs by probing the actual city websites.
+   Priority: Dublin OH, Hilliard OH, Mason OH (large CivicEngage bodies likely active).
 
-2. **Verify 4 new Ottawa County URLs** — spring-lake-township-mi, jamestown-township-mi,
-   hudsonville-mi, holland-charter-township-mi all have `# TODO verify` on platform_url.
-   Run `python3 run.py --slug <slug>` for each; fix any that return 0.
+2. **ionia-mi body_name cleanup** — Now returning 94 assets but body_name is date strings
+   ("Oct7, 2024") instead of body names. The CivicEngage page uses dates as h2/h3 groupings
+   rather than body names. Fix in CivicEngage scraper: detect date-pattern headings and
+   use `self.default_body` instead.
 
-3. **Debug ionia-mi 0-asset issue** — cityofionia.org/agendacenter is confirmed live CivicEngage
-   (HTTP 200) but the scraper returns 0 records. The `_follow_categories()` fix was added to the
-   scraper; test it: `python3 run.py --slug ionia-mi`.
-
-4. **Run Ohio + Indiana first time** — `make scrape-oh`, `make scrape-in` to confirm which of
-   the 21 OH and 15 IN bodies return records.
+3. **Fix remaining 116 TODO verify entries in michigan.yaml** — Most are SE Michigan, Up North,
+   and statewide CivicEngage/BoardDocs bodies that haven't been live-tested yet.
 
 5. **Webhook secret** — `secrets.DEBATABLE_WEBHOOK_URL` must be set in GitHub repo settings
    for the notify step to fire. The workflow step is live; just needs the secret added.
