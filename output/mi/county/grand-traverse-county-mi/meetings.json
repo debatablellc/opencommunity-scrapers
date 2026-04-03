@@ -1,0 +1,138 @@
+[
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Central Dispatch Policy Board",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-19",
+    "title": "Central Dispatch Policy Board Agenda 2026-03-19",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Agenda/_03192026-2120",
+    "scraped_at": "2026-03-24T09:48:01.306510",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Commission on Aging Board",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-12-02",
+    "title": "Commission on Aging Board Agenda 2025-12-02",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Agenda/_12022025-2118",
+    "scraped_at": "2026-03-24T09:48:01.306682",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Commission on Aging Board",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-10-07",
+    "title": "Commission on Aging Board Agenda 2025-10-07",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Agenda/_10072025-2117",
+    "scraped_at": "2026-03-24T09:48:01.306705",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Commission on Aging Board",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-07",
+    "title": "Commission on Aging Board Minutes 2025-10-07",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Minutes/_10072025-2117",
+    "scraped_at": "2026-03-24T09:48:01.306723",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Veteran's Affairs",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-11-20",
+    "title": "Veteran's Affairs Agenda 2025-11-20",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Agenda/_11202025-2113",
+    "scraped_at": "2026-03-24T09:48:01.311094",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Veteran's Affairs",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-10-23",
+    "title": "Veteran's Affairs Agenda 2025-10-23",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Agenda/_10232025-2107",
+    "scraped_at": "2026-03-24T09:48:01.311116",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Veteran's Affairs",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-23",
+    "title": "Veteran's Affairs Minutes 2025-10-23",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Minutes/_10232025-2107",
+    "scraped_at": "2026-03-24T09:48:01.311134",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Veteran's Affairs",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-09-25",
+    "title": "Veteran's Affairs Agenda 2025-09-25",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Agenda/_09252025-2106",
+    "scraped_at": "2026-03-24T09:48:01.311155",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-traverse-county-mi",
+    "body_name": "Veteran's Affairs",
+    "place": "Grand Traverse County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-25",
+    "title": "Veteran's Affairs Minutes 2025-09-25",
+    "url": "https://www.gtcountymi.gov/AgendaCenter/ViewFile/Minutes/_09252025-2106",
+    "scraped_at": "2026-03-24T09:48:01.311173",
+    "source_url": "https://www.gtcountymi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  }
+]

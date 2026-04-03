@@ -1,0 +1,423 @@
+[
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-09",
+    "title": "Rockford City Council Agenda \u2014 2026-03-09",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Agenda%20030926.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394255",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-09",
+    "title": "Rockford City Council Agenda \u2014 2026-02-09",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/A%20February%20Work%20Session%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394290",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-09",
+    "title": "Rockford City Council Agenda \u2014 2026-02-09",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Agenda%20020926.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394311",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-12",
+    "title": "Rockford City Council Agenda \u2014 2026-01-12",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Agenda%20011226.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394328",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-12-08",
+    "title": "Rockford City Council Agenda \u2014 2025-12-08",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/120825%20Agenda-3.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394348",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-11-10",
+    "title": "Rockford City Council Agenda \u2014 2025-11-10",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/111025%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394365",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-10-13",
+    "title": "Rockford City Council Agenda \u2014 2025-10-13",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/101325%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394380",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-09-08",
+    "title": "Rockford City Council Agenda \u2014 2025-09-08",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/090825%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.394395",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-09",
+    "title": "Rockford City Council Minutes \u2014 2026-02-09",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Minutes%20020926%20Work%20Session.pdf",
+    "scraped_at": "2026-03-24T09:42:53.395146",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-09",
+    "title": "Rockford City Council Minutes \u2014 2026-02-09",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Minutes%20020926.pdf",
+    "scraped_at": "2026-03-24T09:42:53.395161",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-12",
+    "title": "Rockford City Council Minutes \u2014 2026-01-12",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Minutes%20011226.pdf",
+    "scraped_at": "2026-03-24T09:42:53.395175",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-12-08",
+    "title": "Rockford City Council Minutes \u2014 2025-12-08",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/120825%20Minutes.pdf",
+    "scraped_at": "2026-03-24T09:42:53.395192",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-11-10",
+    "title": "Rockford City Council Minutes \u2014 2025-11-10",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/111025%20Minutes.pdf",
+    "scraped_at": "2026-03-24T09:42:53.395206",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-13",
+    "title": "Rockford City Council Minutes \u2014 2025-10-13",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/101325%20Minutes.pdf",
+    "scraped_at": "2026-03-24T09:42:53.395220",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-08",
+    "title": "Rockford City Council Minutes \u2014 2025-09-08",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/090825%20Minutes.pdf",
+    "scraped_at": "2026-03-24T09:42:53.395235",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Downtown Development Authority",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-02",
+    "title": "Rockford Downtown Development Authority Agenda \u2014 2026-03-02",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/030226%20DDA%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396122",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Downtown Development Authority",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-05",
+    "title": "Rockford Downtown Development Authority Agenda \u2014 2026-01-05",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/010526%20DDA%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396137",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Downtown Development Authority",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-11-03",
+    "title": "Rockford Downtown Development Authority Agenda \u2014 2025-11-03",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/110325%20DDA%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396153",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Downtown Development Authority",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-05",
+    "title": "Rockford Downtown Development Authority Minutes \u2014 2026-01-05",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/010526%20DDA%20Minutes.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396485",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "dda",
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Downtown Development Authority",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-11-03",
+    "title": "Rockford Downtown Development Authority Minutes \u2014 2025-11-03",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/110325%20DDA%20Minutes.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396500",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "dda",
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Planning Commission",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-05",
+    "title": "Rockford Planning Commission Agenda \u2014 2026-03-05",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/PC%20Agenda%20Special%20Mtg%20030526.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396735",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Planning Commission",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-10-23",
+    "title": "Rockford Planning Commission Agenda \u2014 2025-10-23",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/102325%20PC%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396750",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Planning Commission",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-09-25",
+    "title": "Rockford Planning Commission Agenda \u2014 2025-09-25",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/092525%20PC%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.396764",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Planning Commission",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-23",
+    "title": "Rockford Planning Commission Minutes \u2014 2025-10-23",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/102325.pdf",
+    "scraped_at": "2026-03-24T09:42:53.397222",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Planning Commission",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-25",
+    "title": "Rockford Planning Commission Minutes \u2014 2025-09-25",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/092525%20PC%20Minutes.pdf",
+    "scraped_at": "2026-03-24T09:42:53.397241",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Brownfield Redevelopment Authority",
+    "place": "Rockford",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-09-08",
+    "title": "Rockford Brownfield Redevelopment Authority Agenda \u2014 2025-09-08",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/090825%20BRA%20Agenda.pdf",
+    "scraped_at": "2026-03-24T09:42:53.397650",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "bra"
+    ]
+  }
+]

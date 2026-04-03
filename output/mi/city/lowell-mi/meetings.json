@@ -1,0 +1,3415 @@
+[
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Lowell City Council Packet",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/0295_001.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298663",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-03-16",
+    "title": "Lowell City Council Packet \u2014 2026-03-16",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/03-16-2026.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298690",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-03-02",
+    "title": "Lowell City Council Packet \u2014 2026-03-02",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/03-02-2026.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298714",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-02",
+    "title": "Lowell City Council Minutes \u2014 2026-03-02",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20MINUTES%203-2-26.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298752",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "budget",
+      "city-council",
+      "data-center",
+      "minutes",
+      "moratorium",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 6,
+      "key_phrases": [
+        "riverside",
+        "councilmember",
+        "council",
+        "lowell",
+        "city",
+        "budget",
+        "bartkus",
+        "ritzema",
+        "street",
+        "eric bartkus",
+        "eric",
+        "board",
+        "time",
+        "speed",
+        "like"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$179,352.04",
+          "context": ", City Council Meeting. \u2022 Authorize payment of invoices for $179,352.04. IT WAS MOVED BY ERIC BARTKUS and seconded by BERYL BARTKUS"
+        },
+        {
+          "amount": "$4,000.00",
+          "context": "mt. City of Lowell LCTV Fund Administration Expenses\u2026..\u2026\u2026\u2026\u2026 $4,000.00 FROM 524 Main Street \u2013 Supportive Services \u2013 Office\u2026\u2026 $5,800"
+        },
+        {
+          "amount": "$5,800.00",
+          "context": "00.00 FROM 524 Main Street \u2013 Supportive Services \u2013 Office\u2026\u2026 $5,800.00 Greater Lowell Chamber Appliances and Equipment \u2026\u2026..\u2026\u2026\u2026\u2026\u2026\u2026\u2026"
+        },
+        {
+          "amount": "$2,642.00",
+          "context": "Greater Lowell Chamber Appliances and Equipment \u2026\u2026..\u2026\u2026\u2026\u2026\u2026\u2026\u2026 $2,642.00 Lowell Area Fire Depart. Battery Cutoff Saws\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.. $"
+        },
+        {
+          "amount": "$7,500.00",
+          "context": "Lowell Area Fire Depart. Battery Cutoff Saws\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.. $7,500.00 Lowell Area Hist. Museum Along Main St/Missing Along Main St"
+        },
+        {
+          "amount": "$5,900.00",
+          "context": "well Showboat VI Showboat VI Facility Enhancements\u2026\u2026.\u2026\u2026.\u2026.. $5,900.00 Lowell Womens Club Technology Update\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.. $1,535.00"
+        },
+        {
+          "amount": "$1,535.00",
+          "context": "5,900.00 Lowell Womens Club Technology Update\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.. $1,535.00 Lowell Youth Football Rec Park\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.\u2026\u2026\u2026\u2026. $40,000.00"
+        },
+        {
+          "amount": "$40,000.00",
+          "context": "$1,535.00 Lowell Youth Football Rec Park\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026\u2026.\u2026\u2026\u2026\u2026. $40,000.00 Schneider Manor Campus Security Upgrades\u2026\u2026\u2026\u2026..\u2026\u2026\u2026\u2026\u2026. $28,000"
+        },
+        {
+          "amount": "$28,000.00",
+          "context": "000.00 Schneider Manor Campus Security Upgrades\u2026\u2026\u2026\u2026..\u2026\u2026\u2026\u2026\u2026. $28,000.00 The Barn for Equine Learn Electricity and Water Extension.\u2026\u2026"
+        },
+        {
+          "amount": "$6,810.00",
+          "context": "for Equine Learn Electricity and Water Extension.\u2026\u2026\u2026 \u2026.\u2026\u2026\u2026 $6,810.00 YMCA of Greater GR Expanding Access to Health and Wellness/L"
+        },
+        {
+          "amount": "$5,000.00",
+          "context": "Greater GR Expanding Access to Health and Wellness/Lowell.. $5,000.00 It should be noted Lowell Area Fire Department received an a"
+        },
+        {
+          "amount": "$2,500",
+          "context": "be noted Lowell Area Fire Department received an additional $2,500 and Schneider Manor received an additional $3,000 above thei"
+        },
+        {
+          "amount": "$3,000",
+          "context": "dditional $2,500 and Schneider Manor received an additional $3,000 above their requested amounts. IT WAS MOVED BY RITZEMA and s"
+        },
+        {
+          "amount": "$111,187.00",
+          "context": "nt applicants for their approved amounts, combined total of $111,187.00. YES: Councilmember Salzwedel, Councilmember Eric Bartkus,"
+        },
+        {
+          "amount": "$25,000",
+          "context": "k at the end of the year with an allotment of approximately $25,000 for part-time staffing on evenings and/or weekends. Councilm"
+        },
+        {
+          "amount": "$174 Million",
+          "context": "numbers. The City\u2019s taxable value has gone up from approx. $174 Million to $186 Million. $12 Million Dollar increase is a pretty si"
+        },
+        {
+          "amount": "$186 Million",
+          "context": "ty\u2019s taxable value has gone up from approx. $174 Million to $186 Million. $12 Million Dollar increase is a pretty significant increa"
+        },
+        {
+          "amount": "$12 Million",
+          "context": "alue has gone up from approx. $174 Million to $186 Million. $12 Million Dollar increase is a pretty significant increase in propert"
+        },
+        {
+          "amount": "$200,000",
+          "context": "t of uncapped sales. What that brings dollar wise, is about $200,000 increase, but it is not yet determined whether it goes to th"
+        },
+        {
+          "amount": "$270,000",
+          "context": "ana excise tax, we were notified. We received approximately $270,000. about $20,000 more than I estimated and that will go to lo"
+        }
+      ],
+      "derived_tags": [
+        "budget",
+        "data-center",
+        "moratorium",
+        "public-safety"
+      ],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Perry Beachum",
+          "address": "924 Riverside",
+          "topic": "spoke and congratulated Lowell\u2019s High School Wrestling"
+        },
+        {
+          "name": "Bruce Matthews",
+          "address": "226 Riverside",
+          "topic": "thanked the Council for considering alternatives and trying"
+        },
+        {
+          "name": "Kimball Dloughy",
+          "address": "810 Riverside",
+          "topic": "stated he feels that the barricade that was previously placed"
+        },
+        {
+          "name": "Annette Ritzema",
+          "address": "525 N Hudson Street",
+          "topic": "commented on people saying Riverside is"
+        },
+        {
+          "name": "Steve Doyle",
+          "address": "706 Riverside Drive",
+          "topic": "believes the issue was solved the day the barrier was"
+        },
+        {
+          "name": "Susan Stevens",
+          "address": "610 N. Jefferson",
+          "topic": "views the angled parking and Riverside as two separate"
+        },
+        {
+          "name": "Robert Newman",
+          "address": "928 Riverside Drive",
+          "topic": "the traffic was less when the barriers were at"
+        },
+        {
+          "name": "Molly Hilton",
+          "address": "14094 Thompson",
+          "topic": "gave some information about water in Michigan. Some"
+        }
+      ],
+      "comment_summary": {
+        "count": 8,
+        "in_favor": 0,
+        "opposed": 2,
+        "neutral": 6,
+        "highlights": [
+          {
+            "name": "Steve Doyle",
+            "topic": "believes the issue was solved the day the barrier was",
+            "sentiment": "opposed"
+          },
+          {
+            "name": "Robert Newman",
+            "topic": "the traffic was less when the barriers were at",
+            "sentiment": "opposed"
+          }
+        ]
+      },
+      "vote_records": [
+        {
+          "mover": "Ritzema",
+          "seconder": null,
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Eric Bartkus",
+          "seconder": "Beryl Bartkus",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Beryl Bartkus",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Eric Bartkus",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmembers Eric Bartkus",
+          "role": null
+        },
+        {
+          "name": "Mark Ritzema",
+          "role": null
+        },
+        {
+          "name": "Beryl Bartkus",
+          "role": null
+        },
+        {
+          "name": "Mayor Pro",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Approved",
+          "subject": "amounts, combined total of $111,187"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2026-03-02. Present: Councilmembers Eric Bartkus, Mark Ritzema, Beryl Bartkus, and Mayor Pro-Tem Jim \u2022 Approve and place on file the regular minutes of February 16, 2026, City Council Meeting. Perry Beachum, who resides at 924 Riverside, spoke and congratulated Lowell\u2019s High School Wrestling"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-02-16",
+    "title": "Lowell City Council Packet \u2014 2026-02-16",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/02-16-2026.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298776",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-16",
+    "title": "Lowell City Council Minutes \u2014 2026-02-16",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20MINUTES%202-16-26.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298811",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 10,
+      "key_phrases": [
+        "councilmember",
+        "riverside",
+        "city",
+        "road",
+        "bartkus",
+        "speed",
+        "like",
+        "people",
+        "resides",
+        "stop",
+        "traffic",
+        "stated",
+        "salzwedel",
+        "drive",
+        "eric"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$639,904.63",
+          "context": ", City Council Meeting. \u2022 Authorize payment of invoices for $639,904.63 IT WAS MOVED BY RITZEMA and seconded by SALZWEDEL to approve"
+        },
+        {
+          "amount": "$17,280",
+          "context": "received recommending Clearing Solutions from Greenville at $17,280. Dave Austin with Williams and Works answered Salzwedel\u2019s q"
+        },
+        {
+          "amount": "$24,130",
+          "context": "eceived by CL Trucking of Ionia for an amount not to exceed $24,130. for the North Washington storm drain improvements. YES: Co"
+        },
+        {
+          "amount": "$15,000",
+          "context": "proposes completing the professional services for a fee of $15,000. Councilmember Eric Bartkus asked what the interest rate pe"
+        },
+        {
+          "amount": "$100K",
+          "context": "ve any more money for anything. Our other options are doing $100K to $150K a year like we are doing, but over time that will"
+        },
+        {
+          "amount": "$150K",
+          "context": "re money for anything. Our other options are doing $100K to $150K a year like we are doing, but over time that will not get u"
+        },
+        {
+          "amount": "$1.25 Million",
+          "context": "y, we did receive a letter last week that the city received $1.25 Million Dollars from Representative Moolenaar\u2019s office through a co"
+        }
+      ],
+      "derived_tags": [],
+      "named_orgs": [
+        "Downtown Development",
+        "ROWE Professional Services Company"
+      ],
+      "known_actors": [
+        {
+          "name": "Downtown Development"
+        },
+        {
+          "name": "ROWE Professional Services Company"
+        }
+      ],
+      "public_comments": [
+        {
+          "name": "Lisa Vanrensburg",
+          "address": "624 Riverside Drive",
+          "topic": "thought ADU\u2019s were a closed subject and was"
+        },
+        {
+          "name": "Perry Beachum",
+          "address": "924 Riverside",
+          "topic": "he is in favor of bollards, not in favor of a gate."
+        },
+        {
+          "name": "Bruce Matthews",
+          "address": "326 Riverside Drive concerned with speed and safety",
+          "topic": "feels the barriers"
+        },
+        {
+          "name": "Gerid Schwartz",
+          "address": "420 Riverside",
+          "topic": "not in favor of speed bumps, good to reduce speed but"
+        },
+        {
+          "name": "Phil Drummond",
+          "address": "2911 Montcalm",
+          "topic": "doesn\u2019t like the barricade, but thinks stop signs are a"
+        },
+        {
+          "name": "Larry Martin",
+          "address": "1140 Cumberland",
+          "topic": "stated it is one of the most beautiful roads. Believes"
+        },
+        {
+          "name": "Linda Matthews",
+          "address": "326 Riverside Drive",
+          "topic": "would like the barricades to remain up. Perhaps a"
+        },
+        {
+          "name": "Liz Sparks",
+          "address": "257 Donna Drive",
+          "topic": "spoke not in favor of speed bumps and barricades,"
+        },
+        {
+          "name": "Paula Lawrence",
+          "address": "158 Bahala Drive",
+          "topic": "is a landscape architect by profession, suggested a"
+        },
+        {
+          "name": "Susan Stevens",
+          "address": "610 N. Jefferson",
+          "topic": "states she sees this as two different problems. From"
+        },
+        {
+          "name": "Gina Ladner",
+          "address": "1451 Bowes",
+          "topic": "stated the barricade is ugly and an eyesore on such a"
+        },
+        {
+          "name": "Tom Grimm",
+          "address": "316 Spring",
+          "topic": "stated since the barricade was installed, traffic on Spring Street"
+        },
+        {
+          "name": "Jody Horton",
+          "address": "514 N. Monroe",
+          "topic": "thinks the barricades are ugly, doesn\u2019t like the bollards"
+        },
+        {
+          "name": "Dale Latva",
+          "address": "904 Riverside",
+          "topic": "barricade has got to go. Stop signs or speed bumps, maybe"
+        },
+        {
+          "name": "Annette Ritzema",
+          "address": "525 N Hudson",
+          "topic": "asked if the barricades have slowed things down."
+        },
+        {
+          "name": "Dennis Kent",
+          "address": "1700 Faith",
+          "topic": "states he hopes that emergency vehicles can continue to get"
+        },
+        {
+          "name": "Rob Newman",
+          "address": "928 Riverside Drive",
+          "topic": "thanked the Council for listening. Safety is an issue."
+        },
+        {
+          "name": "Michelle Doyle",
+          "address": "706\nRiverside Drive",
+          "topic": "in favor of continuing the traffic barrier. Riverside is not closed."
+        },
+        {
+          "name": "letter from Bonnie Meiste",
+          "address": "606 Riverside Drive",
+          "topic": null
+        },
+        {
+          "name": "letter from David Bonga",
+          "address": "804 Riverside Dr",
+          "topic": "who"
+        },
+        {
+          "name": "Tyler Kent",
+          "address": "280 Jane Ellen",
+          "topic": "wanted to thank Representative Moolenaar for providing some"
+        },
+        {
+          "name": "Molly Hilton",
+          "address": "14094 Thompson",
+          "topic": "was thankful for the closed captioning and asked about the"
+        }
+      ],
+      "comment_summary": {
+        "count": 22,
+        "in_favor": 4,
+        "opposed": 2,
+        "neutral": 16,
+        "highlights": [
+          {
+            "name": "Perry Beachum",
+            "topic": "he is in favor of bollards, not in favor of a gate.",
+            "sentiment": "support"
+          },
+          {
+            "name": "Tom Grimm",
+            "topic": "stated since the barricade was installed, traffic on Spring Street",
+            "sentiment": "opposed"
+          },
+          {
+            "name": "Rob Newman",
+            "topic": "thanked the Council for listening. Safety is an issue.",
+            "sentiment": "opposed"
+          }
+        ]
+      },
+      "vote_records": [
+        {
+          "mover": "Ritzema",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Eric Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Eric Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Eric Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmembers Eric Bartkus",
+          "role": null
+        },
+        {
+          "name": "Mark Ritzema",
+          "role": null
+        },
+        {
+          "name": "Beryl Bartkus",
+          "role": null
+        },
+        {
+          "name": "Jim Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor\nMike DeVore",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Amended",
+          "subject": "setbacks, what R2 and R3 mean as"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2026-02-16. Present: City Manager Michael Burns, City Clerk Susan Ullery, Chief of Police Dennis Alberts. City Manager Michael Burns read the memo regarding the two bids received recommending Clearing Bruce Matthews, who resides at 326 Riverside Drive concerned with speed and safety, feels the barriers"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-02-02",
+    "title": "Lowell City Council Packet \u2014 2026-02-02",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/2026/02-02-2026.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298833",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-02",
+    "title": "Lowell City Council Minutes \u2014 2026-02-02",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20MINUTES%202-2-26%20draft.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298868",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "housing",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 4,
+      "key_phrases": [
+        "city",
+        "water",
+        "councilmember",
+        "meeting",
+        "bartkus",
+        "good",
+        "agenda",
+        "time",
+        "wastewater",
+        "works",
+        "salzwedel",
+        "public",
+        "working",
+        "hard",
+        "labombard"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$124,422.06",
+          "context": ", City Council Meeting. \u2022 Authorize payment of invoices for $124,422.06. IT WAS MOVED BY RITZEMA and seconded by BERYL BARTKUS to a"
+        }
+      ],
+      "derived_tags": [
+        "housing"
+      ],
+      "named_orgs": [
+        "United States Economic Development"
+      ],
+      "known_actors": [
+        {
+          "name": "United States Economic Development"
+        }
+      ],
+      "public_comments": [
+        {
+          "name": "Tyler Shepard",
+          "address": "18238 Water Street in Lowell Charter Township",
+          "topic": "spoke regarding his"
+        }
+      ],
+      "comment_summary": {
+        "count": 1,
+        "in_favor": 0,
+        "opposed": 0,
+        "neutral": 1,
+        "highlights": []
+      },
+      "vote_records": [
+        {
+          "mover": "Ritzema",
+          "seconder": "Beryl Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Eric Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmembers Eric Bartkus",
+          "role": null
+        },
+        {
+          "name": "Mark Ritzema",
+          "role": null
+        },
+        {
+          "name": "Beryl Bartkus",
+          "role": null
+        },
+        {
+          "name": "Jim Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor\nDeVore",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council \u2014 2026-02-02. Present: City Manager Michael Burns, City Clerk Susan Ullery, Police officer Ian Shears, \u2022 Approve and place on file the minutes of January 20, 2026, City Council Meeting. Assistant City Manager Rich LaBombard read his memo regarding the creation of a new position for a"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-01-20",
+    "title": "Lowell City Council Packet \u2014 2026-01-20",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/01-20-2026.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298891",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-01-05",
+    "title": "Lowell City Council Packet \u2014 2026-01-05",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/CC%20COVER%2001-05-2026%20-%20LEW%20BENDER.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298936",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ],
+    "extracted": {
+      "page_count": 1,
+      "key_phrases": [
+        "agenda",
+        "public",
+        "item",
+        "approval agenda",
+        "approval",
+        "occur",
+        "comment",
+        "public comment",
+        "order roll",
+        "order",
+        "roll",
+        "council",
+        "agenda item",
+        "address",
+        "public comment occur"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "agenda_items": [
+        {
+          "section": "Look Memorial Fire Station",
+          "number": "1",
+          "item": "CALL TO ORDER; ROLL CALL"
+        },
+        {
+          "section": "Look Memorial Fire Station",
+          "number": "2",
+          "item": "APPROVAL OF THE AGENDA"
+        },
+        {
+          "section": "Look Memorial Fire Station",
+          "number": "3",
+          "item": "CITIZEN COMMENTS FOR ITEMS NOT ON THE AGENDA"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "4",
+          "item": "FACILITATION TRAINING WITH LEW BENDER"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "5",
+          "item": "COUNCIL COMMENTS"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "6",
+          "item": "ADJOURNMENT"
+        }
+      ],
+      "resolutions": [],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council \u2014 2026-01-05. IF YOU WISH TO ADDRESS AN AGENDA ITEM, PUBLIC COMMENT FOR EACH ITEM WILL NOTE: Any person who wishes to speak on an item included on the printed meeting agenda may do so. will be recognized by the Chair, at which time they will be required to state their name and will be allowed five (5)"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-01-05",
+    "title": "Lowell City Council Packet \u2014 2026-01-05",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/CC%20COVER%2001-05-2026%20-%20SPECIAL%20MEETING.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298958",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ],
+    "extracted": {
+      "page_count": 1,
+      "key_phrases": [
+        "agenda",
+        "public",
+        "item",
+        "approval",
+        "approval agenda",
+        "occur",
+        "public comment",
+        "comment",
+        "council",
+        "roll",
+        "order",
+        "order roll",
+        "agenda item",
+        "address",
+        "meeting"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "agenda_items": [
+        {
+          "section": "Council Chambers",
+          "number": "1",
+          "item": "CALL TO ORDER; ROLL CALL"
+        },
+        {
+          "section": "Council Chambers",
+          "number": "2",
+          "item": "APPROVAL OF THE AGENDA"
+        },
+        {
+          "section": "Council Chambers",
+          "number": "3",
+          "item": "CITIZEN COMMENTS FOR AGENDA ITEMS"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "4",
+          "item": "SELECTION OF BOARDS AND COMMISSION MEMBERS"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "5",
+          "item": "COUNCIL COMMENTS"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "6",
+          "item": "ADJOURNMENT"
+        }
+      ],
+      "resolutions": [],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council \u2014 2026-01-05. IF YOU WISH TO ADDRESS AN AGENDA ITEM, PUBLIC COMMENT FOR EACH ITEM WILL NOTE: Any person who wishes to speak on an item included on the printed meeting agenda may do so. will be recognized by the Chair, at which time they will be required to state their name and will be allowed three (3)"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2026-01-05",
+    "title": "Lowell City Council Packet \u2014 2026-01-05",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/01-05-2026.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298979",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-06",
+    "title": "Lowell City Council Minutes \u2014 2026-01-06",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20MINUTES%201-6-2026.pdf",
+    "scraped_at": "2026-03-24T09:42:54.298999",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 4,
+      "key_phrases": [
+        "councilmember",
+        "bartkus",
+        "mayor",
+        "salzwedel",
+        "ritzema",
+        "city",
+        "devore",
+        "beryl",
+        "beryl bartkus",
+        "bartkus councilmember",
+        "councilmember beryl",
+        "councilmember ritzema",
+        "councilmember salzwedel",
+        "councilmember beryl bartkus",
+        "mayor devore"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$731,961,.31",
+          "context": "roperty Taxes for 2026. \u2022 Authorize payment of invoices for $731,961,.31. IT WAS MOVED BY SALZWEDEL and seconded by BARTKUS to appro"
+        }
+      ],
+      "derived_tags": [
+        "public-safety"
+      ],
+      "named_orgs": [
+        "United States Economic Development"
+      ],
+      "known_actors": [
+        {
+          "name": "United States Economic Development"
+        }
+      ],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Bartkus",
+          "seconder": "Ritzema",
+          "yeas": 6,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Bartkus",
+          "yeas": 6,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Devore",
+          "seconder": "Ritzema",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Devore",
+          "seconder": "Ritzema",
+          "yeas": 6,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Devore",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Eric Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Beryl Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Ritzema",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Awarded",
+          "subject": "Small Urban Program for 2028 funding to pave Hunt, Beech &"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2026-01-06. City Clerk Sue Ullery swore in Councilmembers Jim Salzwedel and Mark Ritzema. \u2022 Approve and place on file the minutes of December 15, 2025, Regular City Council Meeting. \u2022 MDOT awarded the Small Urban Program for 2028 funding to pave Hunt, Beech &"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2025-12-15",
+    "title": "Lowell City Council Packet \u2014 2025-12-15",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/12-15-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299019",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-12-15",
+    "title": "Lowell City Council Minutes \u2014 2025-12-15",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20MINUTES%2012-15-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299039",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "data-center",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 5,
+      "key_phrases": [
+        "councilmember",
+        "city",
+        "bartkus",
+        "salzwedel",
+        "chambers",
+        "ritzema",
+        "doing",
+        "plan",
+        "councilmember bartkus",
+        "devore",
+        "agenda",
+        "mayor",
+        "councilmember salzwedel",
+        "absent councilmember",
+        "absent"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$283,738.18",
+          "context": "r City Council Meeting. \u2022 Authorize payment of invoices for $283,738.18. IT WAS MOVED BY SALZWEDEL and seconded by BARTKUS to appro"
+        },
+        {
+          "amount": "$56,000",
+          "context": "ment plant slaker control panel for an amount not to exceed $56,000. YES: Councilmember Bartkus, Mayor DeVore, Councilmember Sa"
+        },
+        {
+          "amount": "$107,000",
+          "context": "cil for approval for funds to be distributed. Approximately $107,000 to distribute. Beryl Bartkus stated at Fire Authority, they"
+        },
+        {
+          "amount": "$100,000",
+          "context": "rt master plan efforts. Next year, they would like to raise $100,000 to put murals in the downtown and various areas of the city."
+        },
+        {
+          "amount": "$50,000",
+          "context": "rking on asking DDA and Community Fund for a portion of the $50,000 fundraising before the match. \u2022 Last week, Andrew Moore and"
+        }
+      ],
+      "derived_tags": [
+        "data-center",
+        "public-safety"
+      ],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Jody Horton",
+          "address": "514 North Monroe",
+          "topic": "asked questions regarding the potential development of"
+        },
+        {
+          "name": "Liz Sparks",
+          "address": "257 Donna",
+          "topic": "also can not hear the microphones either. Thank you to the City for"
+        }
+      ],
+      "comment_summary": {
+        "count": 2,
+        "in_favor": 1,
+        "opposed": 0,
+        "neutral": 1,
+        "highlights": [
+          {
+            "name": "Liz Sparks",
+            "topic": "also can not hear the microphones either. Thank you to the City for",
+            "sentiment": "support"
+          }
+        ]
+      },
+      "vote_records": [
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 3,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 3,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Devore",
+          "yeas": 2,
+          "nays": 1,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Bartkus",
+          "seconder": "Salzwedel",
+          "yeas": 3,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 3,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council \u2014 2025-12-15. Present: City Manager Michael Burns, City Clerk Susan Ullery, Chief of Police Albert, Assistant \u2022 Approve and place on file the minutes of December 01, 2025, Regular City Council Meeting. Chief of Police Dennis Albert read his memo about the Kent County Sherrif\u2019s office launching a"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-12-01",
+    "title": "Lowell City Council Minutes \u2014 2025-12-01",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20MINUTES%2012-01-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299062",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "budget",
+      "city-council",
+      "data-center",
+      "energy",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 6,
+      "key_phrases": [
+        "city",
+        "councilmember",
+        "lowell",
+        "information",
+        "bartkus",
+        "salzwedel",
+        "chambers",
+        "million",
+        "fund",
+        "township",
+        "agreement",
+        "site",
+        "presented",
+        "councilmember bartkus",
+        "ritzema"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$418,501.09",
+          "context": "r City Council Meeting. \u2022 Authorize payment of invoices for $418,501.09. IT WAS MOVED BY RITZEMA and seconded by BARTKUS to approve"
+        },
+        {
+          "amount": "$131,340",
+          "context": "is memo stating the audit found that we added approximately $131,340 to our General Fund reserves, bringing our unassigned fund b"
+        },
+        {
+          "amount": "$1,736,185",
+          "context": "eral Fund reserves, bringing our unassigned fund balance to $1,736,185. This represents a fund balance of about 39%, which is very"
+        },
+        {
+          "amount": "$292,340,",
+          "context": "ining conservative to avoid exceeding our budget. With this $292,340, I have the following recommendations to address expenses tha"
+        },
+        {
+          "amount": "$170,000",
+          "context": "that the General Fund will ultimately be responsible for: \u2022 $170,000 transfer to Ware Road Fund \u2022 $50,000 MERS surplus payment \u2022"
+        },
+        {
+          "amount": "$50,000 M",
+          "context": "be responsible for: \u2022 $170,000 transfer to Ware Road Fund \u2022 $50,000 MERS surplus payment \u2022 $50,000 for City Hall security upgrade"
+        },
+        {
+          "amount": "$50,000",
+          "context": "transfer to Ware Road Fund \u2022 $50,000 MERS surplus payment \u2022 $50,000 for City Hall security upgrades \u2022 $22,390 to address unfores"
+        },
+        {
+          "amount": "$22,390",
+          "context": "surplus payment \u2022 $50,000 for City Hall security upgrades \u2022 $22,390 to address unforeseen and unbudgeted personnel expense the C"
+        },
+        {
+          "amount": "$292,000",
+          "context": "ARTKUS that the Lowell City Council allocate the additional $292,000 in unassigned fund balance as presented. YES: Councilmember"
+        },
+        {
+          "amount": "$40,000",
+          "context": "nd address the Brook Street Culvert at a cost not to exceed $40,000. YES: Councilmember Chambers, Councilmember Ritzema, Mayor"
+        },
+        {
+          "amount": "$25 million",
+          "context": "Development Administration about a possible grant of up to $25 million that could be used for the infrastructure and upgrades at t"
+        },
+        {
+          "amount": "$10 million",
+          "context": "avings in expanding to anything less. The estimated cost is $10 million dollars, and this expansion will be necessary regardless of"
+        },
+        {
+          "amount": "$6 million",
+          "context": "apitol improvements are required at a cost of approximately $6 million dollars. The city and township have not yet selected which"
+        }
+      ],
+      "derived_tags": [
+        "budget",
+        "data-center",
+        "energy"
+      ],
+      "named_orgs": [
+        "Vredeveld Haefner LLC",
+        "United States Economic\nDevelopment",
+        "Consumers Energy"
+      ],
+      "known_actors": [
+        {
+          "name": "Consumers Energy",
+          "label": "Michigan electric & gas utility",
+          "type": "utility",
+          "signal": "energy"
+        },
+        {
+          "name": "Vredeveld Haefner LLC"
+        },
+        {
+          "name": "United States Economic\nDevelopment"
+        }
+      ],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Ritzema",
+          "seconder": "Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Ritzema",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Salzwedel",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Chambers",
+          "role": null
+        },
+        {
+          "name": "Councilmember Ritzema",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Accepted",
+          "subject": "auditing standards, as well as certain information"
+        },
+        {
+          "action": "Accepted",
+          "subject": "in the United States of America and the standards applicable to financial"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2025-12-01. City Manger Michael Burns read his memo regarding the Recreation Park Lease with Lowell Youth City Manager Michael Burns read his memo regarding Laurie Gail and Brook Design Engineering. a design engineering proposal with Williams & Works to pave Laurie Gail and address the Brook Street"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2025-11-17",
+    "title": "Lowell City Council Packet \u2014 2025-11-17",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/11-17-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299083",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-11-17",
+    "title": "Lowell City Council Minutes \u2014 2025-11-17",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20MINUTES%2011-17-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299102",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "energy",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 5,
+      "key_phrases": [
+        "city",
+        "councilmember",
+        "working",
+        "project",
+        "lowell",
+        "bartkus",
+        "salzwedel",
+        "ritzema",
+        "years",
+        "chambers",
+        "absent",
+        "councilmember ritzema",
+        "absent councilmember ritzema",
+        "absent councilmember",
+        "council"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$235,992.13",
+          "context": "d City Council Meeting. \u2022 Authorize payment of invoices for $235,992.13. IT WAS MOVED BY SALZWEDEL and seconded by BARTKUS to appro"
+        },
+        {
+          "amount": "$10,000",
+          "context": "d money from a snow-mobile club that had closed and donated $10,000 to the purpose. When they wrote the bylaws, they included a"
+        },
+        {
+          "amount": "$175\nMillion",
+          "context": "es the city\u2019s current taxable value. Current value is about $175 Million Dollars. If it were to come, there has never been a project"
+        },
+        {
+          "amount": "$420,000",
+          "context": "projects every two years. Eligible funding for this will be $420,000 with an estimated $100,000 local match. Currently the estima"
+        },
+        {
+          "amount": "$100,000",
+          "context": "ligible funding for this will be $420,000 with an estimated $100,000 local match. Currently the estimated project cost is approxi"
+        },
+        {
+          "amount": "$930,000",
+          "context": "atch. Currently the estimated project cost is approximately $930,000. 8. CITIZEN COMMENTS FOR ITEMS ON OR NOT ON THE AGENDA. Per"
+        }
+      ],
+      "derived_tags": [
+        "energy",
+        "public-safety"
+      ],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Emma Sparks who resides at",
+          "address": "257 Donna Dr",
+          "topic": null
+        }
+      ],
+      "comment_summary": {
+        "count": 1,
+        "in_favor": 0,
+        "opposed": 0,
+        "neutral": 1,
+        "highlights": []
+      },
+      "vote_records": [
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 3,
+          "nays": 1,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Bartkus",
+          "seconder": "Salzwedel",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Salzwedel",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Chambers",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Accepted",
+          "subject": "and recommended that the City Council"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2025-11-17. Present: City Manager Michael Burns, City Deputy Clerk Amy Brown, Chief of Police Albert, City Manager Michael Burns read his memo stating on September 22, 2025, the city accepted Requests ago, they established this non-profit trail by using some seed money from a snow-mobile club that"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2025-11-03",
+    "title": "Lowell City Council Packet \u2014 2025-11-03",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/11-03-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299122",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-11-03",
+    "title": "Lowell City Council Minutes \u2014 2025-11-03",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20MINUTES%2011-03-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299142",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 5,
+      "key_phrases": [
+        "councilmember",
+        "city",
+        "comments",
+        "going",
+        "ritzema",
+        "lowell",
+        "councilmember ritzema",
+        "planning",
+        "bartkus",
+        "commission",
+        "council",
+        "just",
+        "plan",
+        "agenda",
+        "devore"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$1,193,880.17",
+          "context": "r City Council Meeting. \u2022 Authorize payment of invoices for $1,193,880.17. IT WAS MOVED BY CHAMBERS and seconded by RITZEMA to approv"
+        },
+        {
+          "amount": "1.8 million dollars",
+          "context": "scal budget: in that budget they added approximately 1.5 to 1.8 million dollars in new funding for local streets. At the last meeting, I in"
+        },
+        {
+          "amount": "$188,000",
+          "context": "two years. The first year the city would receive just under $188,000 in additional revenue. And then for the following year that"
+        },
+        {
+          "amount": "$290,000",
+          "context": "then for the following year that amount would be just over $290,000 in additional revenue, so that is obviously significant incr"
+        },
+        {
+          "amount": "$9000",
+          "context": "e received. Also, there was a reduction in revenue of about $9000. Based upon this information, I built out a financial model"
+        },
+        {
+          "amount": "$250,000",
+          "context": ". Also, Governor Whitmer informed us that the city received $250,000 through the category B grant for Laurie Gail and Brook Stree"
+        },
+        {
+          "amount": "$5000",
+          "context": "have saved up their maintenance money. The City contributes $5000 a year to the LARA Trails for maintenance and we have been s"
+        }
+      ],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Perry Beachum",
+          "address": "924 Riverside Dr",
+          "topic": null
+        }
+      ],
+      "comment_summary": {
+        "count": 1,
+        "in_favor": 0,
+        "opposed": 0,
+        "neutral": 1,
+        "highlights": []
+      },
+      "vote_records": [
+        {
+          "mover": "Chambers",
+          "seconder": "Ritzema",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Bartkus",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Ritzema",
+          "yeas": 1,
+          "nays": 1,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Chambers",
+          "role": null
+        },
+        {
+          "name": "Councilmember Ritzema",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Approved",
+          "subject": "their 2026 fiscal budget: in that"
+        },
+        {
+          "action": "Approved",
+          "subject": "by the County of Kent, now goes to the State of Michigan"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2025-11-03. Present: City Manager Michael Burns, City Treasurer Sue Olin, Chief of Police Albert, City Manager read his memo stating the State of Michigan approved their 2026 fiscal budget: in that City Manager Michael Burns read his memo regarding Recreation Park and an arrangement with Ken"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Lowell City Council Packet",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/LACK%20OF%20BUSINESS%20NOTICE.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299175",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ],
+    "extracted": {
+      "page_count": 1,
+      "key_phrases": [
+        "lowell",
+        "lack",
+        "meeting held",
+        "meeting",
+        "business",
+        "held",
+        "lack business",
+        "city",
+        "city council",
+        "council",
+        "michigan 49331",
+        "michigan",
+        "lowell city",
+        "lowell city council",
+        "lowell michigan"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "agenda_items": [],
+      "resolutions": [],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2025-10-06",
+    "title": "Lowell City Council Packet \u2014 2025-10-06",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/10-06-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299196",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-06",
+    "title": "Lowell City Council Minutes \u2014 2025-10-06",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20MINUTES%2010-06-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299217",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 5,
+      "key_phrases": [
+        "councilmember",
+        "city",
+        "salzwedel",
+        "ritzema",
+        "councilmember salzwedel",
+        "lowell",
+        "chambers",
+        "mayor",
+        "councilmember ritzema",
+        "devore",
+        "councilmember bartkus",
+        "bartkus",
+        "district",
+        "mayor devore",
+        "changes"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$3,102,511.75",
+          "context": "City Council Meetings. \u2022 Authorize payment of invoices for $3,102,511.75. IT WAS MOVED BY CHAMBERS and seconded by SALZWEDEL to appr"
+        },
+        {
+          "amount": "$57,240.00",
+          "context": "by CHAMBERS that the Lowell City Council accept the bid of $57,240.00 and award the mowing and trimming bid for the 2026 calendar"
+        },
+        {
+          "amount": "$40,766",
+          "context": "assis. The quoted MiDeal bid price for this service body is $40,766. This price includes fabrication, painting, and installatio"
+        },
+        {
+          "amount": "$40,906.00",
+          "context": "ecialties Inc of Dutton, Michigan, for a cost not to exceed $40,906.00. YES: Councilmember Bartkus, Councilmember Chambers, Counci"
+        }
+      ],
+      "derived_tags": [
+        "public-safety"
+      ],
+      "named_orgs": [
+        "Trailer Specialties Inc",
+        "Moravian Sons Distilling, LLC"
+      ],
+      "known_actors": [
+        {
+          "name": "Trailer Specialties Inc"
+        },
+        {
+          "name": "Moravian Sons Distilling, LLC"
+        }
+      ],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Chambers",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Chambers",
+          "role": null
+        },
+        {
+          "name": "Councilmember Ritzema",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Approved",
+          "subject": "via City Council Resolution"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2025-10-06. Present: City Manager Michael Burns, City Clerk Sue Ullery, Chief of Police Albert, Resolution 17-25 and amend the ACT 51 map to add that portion of platted Chatham Street located west MiDeal bid pricing for a new utility service box for the recently purchased Chevrolet 3500HD cab and"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-15",
+    "title": "Lowell City Council Minutes \u2014 2025-09-15",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20MINUTES%2009-15-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299239",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 4,
+      "key_phrases": [
+        "councilmember",
+        "ritzema",
+        "city",
+        "councilmember ritzema",
+        "bartkus",
+        "salzwedel",
+        "councilmember bartkus",
+        "councilmember salzwedel",
+        "mayor",
+        "devore",
+        "chambers",
+        "mayor devore",
+        "council",
+        "city council",
+        "2025"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$205,957.05",
+          "context": "r City Council Meeting. \u2022 Authorize payment of invoices for $205,957.05. IT WAS MOVED BY CHAMBERS and seconded by RITZEMA to approv"
+        }
+      ],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Tyler Kent",
+          "address": "280 Jane Ellen",
+          "topic": "appreciates Mike Burns and city staff. Concerned seeing the"
+        },
+        {
+          "name": "Perry Beachum",
+          "address": "924 Riverside",
+          "topic": "wanted to commend the council and the administration on"
+        },
+        {
+          "name": "Elizabeth Sparks",
+          "address": "257 Donna",
+          "topic": "spoke not in favor of the new parking spaces on Monroe in"
+        }
+      ],
+      "comment_summary": {
+        "count": 3,
+        "in_favor": 1,
+        "opposed": 0,
+        "neutral": 2,
+        "highlights": [
+          {
+            "name": "Elizabeth Sparks",
+            "topic": "spoke not in favor of the new parking spaces on Monroe in",
+            "sentiment": "support"
+          }
+        ]
+      },
+      "vote_records": [
+        {
+          "mover": "Chambers",
+          "seconder": "Ritzema",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Bartkus",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Ritzema",
+          "yeas": 1,
+          "nays": 3,
+          "result": "MOTION DENIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Chambers",
+          "role": null
+        },
+        {
+          "name": "Councilmember Ritzema",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council \u2014 2025-09-15. City Manager Michael Burns read his memo stating at its meeting of September 8, 2025, the Planning Commission held a public hearing and reviewed a draft ordinance to rezone 119 Lincoln Lake to Mixed City Clerk Sue Ullery read her memo stating Michigan Election Law allows for the consolidation of"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-15",
+    "title": "Lowell City Council Minutes \u2014 2025-09-15",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20%26%20PC%20JT%20MEETING%20MINUTES%2009-15-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299264",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 3,
+      "key_phrases": [
+        "councilmember",
+        "commissioners",
+        "city",
+        "agenda",
+        "chambers",
+        "holst",
+        "cadwallader",
+        "ritzema",
+        "bartkus",
+        "commissioner",
+        "commissioners holst cadwallader",
+        "commissioners holst",
+        "holst cadwallader",
+        "review",
+        "public"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Tyler Kent",
+          "address": "280 Jane Ellen",
+          "topic": "wanted to thank everyone for their hard work on the master"
+        }
+      ],
+      "comment_summary": {
+        "count": 1,
+        "in_favor": 1,
+        "opposed": 0,
+        "neutral": 0,
+        "highlights": [
+          {
+            "name": "Tyler Kent",
+            "topic": "wanted to thank everyone for their hard work on the master",
+            "sentiment": "support"
+          }
+        ]
+      },
+      "vote_records": [
+        {
+          "mover": "Ritzema",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Salzwedel",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Ritzema",
+          "role": null
+        },
+        {
+          "name": "Councilmember Chambers",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council \u2014 2025-09-15. Planning Commissioners Present: Colin Plank, Chair Ellis, Marty Chambers, Michael Gadula & John Tyler Kent, who resides at 280 Jane Ellen, wanted to thank everyone for their hard work on the master Maryalene Laponsie who resides at 775 Alden Nash/717 E Main spoke regarding public hearing notices"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": "2025-09-02",
+    "title": "Lowell City Council Packet \u2014 2025-09-02",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/09-02-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299286",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-02",
+    "title": "Lowell City Council Minutes \u2014 2025-09-02",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2025/CC%20MINUTES%2009-2-2025.pdf",
+    "scraped_at": "2026-03-24T09:42:54.299306",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 6,
+      "key_phrases": [
+        "councilmember",
+        "lowell",
+        "city",
+        "chambers",
+        "absent councilmember chambers",
+        "absent councilmember",
+        "councilmember chambers",
+        "absent",
+        "project",
+        "bartkus",
+        "ritzema",
+        "salzwedel",
+        "mayor",
+        "devore",
+        "power"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$362,013.37",
+          "context": "r City Council Meeting. \u2022 Authorize payment of invoices for $362,013.37. IT WAS MOVED BY SALZWEDEL and seconded by BARTKUS to appro"
+        },
+        {
+          "amount": "$390,065",
+          "context": "eet. The two lowest bidders were Georgetown Construction at $390,065 and B & L at $398,416. City Council has previously Lowell Ci"
+        },
+        {
+          "amount": "$398,416",
+          "context": "dders were Georgetown Construction at $390,065 and B & L at $398,416. City Council has previously Lowell City Council Sep 2, 202"
+        },
+        {
+          "amount": "$49,500",
+          "context": "n Street Project from Williams and Works. The total cost is $49,500 and will be allocated to what was budgeted from each fund fo"
+        },
+        {
+          "amount": "$36,718.32",
+          "context": "ation of three servers, with the City\u2019s share not to exceed $36,718.32. YES: Councilmember Salzwedel, Councilmember Bartkus, Counc"
+        },
+        {
+          "amount": "$0.95",
+          "context": "rogram. Lowell Light & Power Board approved to start with a $0.95 per month per meter charge for the PA 95 \u2013 the states charge"
+        },
+        {
+          "amount": "$1.25",
+          "context": "month per meter charge for the PA 95 \u2013 the states charge is $1.25 per month per meter. 100% of the funds we collect from our c"
+        },
+        {
+          "amount": "$385,000",
+          "context": "funding for the small urban project with James St. We have $385,000 we can use with a 20% match. \u2022 The Axon cameras were install"
+        }
+      ],
+      "derived_tags": [
+        "public-safety"
+      ],
+      "named_orgs": [
+        "Michigan Energy",
+        "Lowell Energy"
+      ],
+      "known_actors": [
+        {
+          "name": "Michigan Energy"
+        },
+        {
+          "name": "Lowell Energy"
+        }
+      ],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Salzwedel",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Bartkus",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Bartkus",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Ritzema",
+          "seconder": "Bartkus",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Ritzema",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmember Bartkus",
+          "role": null
+        },
+        {
+          "name": "Councilmember Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Councilmember Ritzema",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Approved",
+          "subject": "to start with a $0"
+        }
+      ],
+      "summary": "Lowell City Council \u2014 2025-09-02. City Manager Michael Burns read his memo stating on August 21, 2025, the city opened proposals City Manager Michael Burns read his memo stating the City and Lowell Light & Power agreed to split Lowell Light & Power (LL&P) General Manager Charlie West provided an update of their services for"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Lowell City Council Minutes",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2023/CC%20MINUTES%206-5-2023draft.pdf",
+    "scraped_at": "2026-03-24T09:42:54.301486",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 5,
+      "key_phrases": [
+        "councilmember",
+        "groves",
+        "salzwedel",
+        "city",
+        "chambers",
+        "lowell",
+        "councilmember salzwedel",
+        "council",
+        "mayor",
+        "devore",
+        "mayor devore",
+        "councilmember groves",
+        "approve",
+        "pride",
+        "event"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$333,210.35",
+          "context": "City Council meetings. \uf0b7 Authorize payment of invoices for $333,210.35. IT WAS MOVED BY GROVES and seconded by CHAMBERS to approve"
+        },
+        {
+          "amount": "$48,596",
+          "context": "ith all phases of this process. The cost of the proposal is $48,596 and was budgeted for the upcoming fiscal year. We believe th"
+        },
+        {
+          "amount": "$30,420",
+          "context": "MI, as outlined in the bid Proposal A, for a yearly cost of $30,420 ($585/wk), plus Proposal B semi-annual deep cleaning for $10"
+        },
+        {
+          "amount": "$585",
+          "context": "tlined in the bid Proposal A, for a yearly cost of $30,420 ($585/wk), plus Proposal B semi-annual deep cleaning for $10,522/"
+        },
+        {
+          "amount": "$10,522",
+          "context": "20 ($585/wk), plus Proposal B semi-annual deep cleaning for $10,522/yr, for a total yearly cost of $40,942.00, for a three-year"
+        },
+        {
+          "amount": "$40,942.00",
+          "context": "al deep cleaning for $10,522/yr, for a total yearly cost of $40,942.00, for a three-year period ( June 6, 2023 through June 30, 20"
+        }
+      ],
+      "derived_tags": [
+        "public-safety"
+      ],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Groves",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Yankovich",
+          "seconder": "Groves",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmembers Marty Chambers",
+          "role": null
+        },
+        {
+          "name": "Leah Groves",
+          "role": null
+        },
+        {
+          "name": "Cliff Yankovich",
+          "role": null
+        },
+        {
+          "name": "Jim Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council. Present: City Clerk Sue Ullery, DPW Director Dan Czarnecki, City Manager Michael Burns. Mayor Devore also thanked the Lowell Pride Board for creating a welcoming safe place that is also fun and City Manager Michael Burns read his memo stating the city would like to begin updating the Master"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Lowell City Council Minutes",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2023/CC%20%26%20DDA%20MINUTES%206-05-2023draft.pdf",
+    "scraped_at": "2026-03-24T09:42:54.301524",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 2,
+      "key_phrases": [
+        "comments",
+        "city",
+        "reports",
+        "lowell",
+        "devore",
+        "city council",
+        "council",
+        "absent",
+        "salzwedel",
+        "councilmember",
+        "chambers",
+        "mayor",
+        "area",
+        "martha",
+        "davis"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [
+        "public-safety"
+      ],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Chambers",
+          "seconder": "Groves",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "City Clerk Sue Ullery",
+          "role": null
+        },
+        {
+          "name": "DPW Director Dan Czarnecki",
+          "role": null
+        },
+        {
+          "name": "City Manager Michael Burns",
+          "role": null
+        },
+        {
+          "name": "City Attorney Jessica Wood",
+          "role": null
+        },
+        {
+          "name": "Chief of Police Chris Hurst",
+          "role": null
+        },
+        {
+          "name": "Policewoman Aubrey Culver",
+          "role": null
+        },
+        {
+          "name": "Police Sergeant Gordy Lauren",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council. Present for DDA: Board members Eric Bartkus, Brain Doyle, Mike DeVore, Rick Seese, Laurie Also Present: City Clerk Sue Ullery, DPW Director Dan Czarnecki, City Manager Michael Burns, City Attorney Jessica Wood, Chief of Police Chris Hurst, Policewoman Aubrey Culver,"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Lowell City Council Minutes",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2023/CC%20MINUTES%204-17-2023draft.pdf",
+    "scraped_at": "2026-03-24T09:42:54.301626",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes",
+      "public-safety"
+    ],
+    "extracted": {
+      "page_count": 4,
+      "key_phrases": [
+        "councilmember",
+        "city",
+        "chambers",
+        "councilmember chambers",
+        "yankovich",
+        "councilmember yankovich",
+        "congratulations",
+        "salzwedel",
+        "lowell",
+        "devore",
+        "mayor",
+        "police",
+        "mayor devore",
+        "agenda",
+        "council"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$273,216.10",
+          "context": "g minutes. \uf0b7 Authorize payment of invoices in the amount of $273,216.10. IT WAS MOVED BY YANKOVICH and seconded by GROVES to approv"
+        },
+        {
+          "amount": "$250",
+          "context": "explained his frustration with getting ROW permits and the $250 fee charged, would like to know how we came to that amount."
+        },
+        {
+          "amount": "$4,136.00",
+          "context": "ined om their letter dated April 10, 2023, in the amount of $4,136.00. YES: Councilmember Groves, Mayor DeVore, Councilmember Sal"
+        },
+        {
+          "amount": "$25,147.98",
+          "context": "iable Speed Drives on Filter Pumps #1 and #2, for a cost of $25,147.98. YES: Councilmember Chambers, Councilmember Groves, Mayor D"
+        }
+      ],
+      "derived_tags": [
+        "public-safety"
+      ],
+      "named_orgs": [
+        "RS Technical Services, Inc"
+      ],
+      "known_actors": [
+        {
+          "name": "RS Technical Services, Inc"
+        }
+      ],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Yankovich",
+          "seconder": "Groves",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Chambers",
+          "seconder": "Yankovich",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Groves",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmembers Leah Groves",
+          "role": null
+        },
+        {
+          "name": "Cliff Yankovich",
+          "role": null
+        },
+        {
+          "name": "Jim Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        },
+        {
+          "name": "Marty\nChambers",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council. Present: City Clerk Sue Ullery, DPW Director Dan Czarnecki, City Manager Michael Burns, Lowell Light & Power General Manager Charlie West then gave an update on the trees on Bowes Road. Councilmember Salzwedel attended Lowell Light & Power the State APPA 17 Edition Safety Standards"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Lowell City Council Minutes",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2020/CC%20MINUTES%2008-17-2020doc..pdf",
+    "scraped_at": "2026-03-24T09:42:54.303599",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 6,
+      "key_phrases": [
+        "city",
+        "councilmember",
+        "lowell",
+        "council",
+        "meeting",
+        "2020",
+        "going",
+        "canfield",
+        "chambers",
+        "city council",
+        "stated",
+        "yankovich",
+        "people",
+        "devore",
+        "august"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$485,318.25",
+          "context": "meetings. \uf0b7 Authorize payment of invoices in the amount of $485,318.25. IT WAS MOVED BY YANKOVICH and seconded by SALZWEDEL to app"
+        },
+        {
+          "amount": "$15,000",
+          "context": "ng to them further, we anticipate this cost will not exceed $15,000 and we can split the cost between the water and the sewer fu"
+        },
+        {
+          "amount": "$36,500",
+          "context": "e Austin from Williams and Works. Williams and Works quoted $36,500 for services to design and help the city bid out the project"
+        },
+        {
+          "amount": "$78,",
+          "context": "tings. \uf0b7 The City received our funds from the Staal Estate. $78, 000. We put $50,000 towards the Showboat. $25,000 for the tr"
+        },
+        {
+          "amount": "$50,000",
+          "context": "received our funds from the Staal Estate. $78, 000. We put $50,000 towards the Showboat. $25,000 for the trail as directed and"
+        },
+        {
+          "amount": "$25,000",
+          "context": "taal Estate. $78, 000. We put $50,000 towards the Showboat. $25,000 for the trail as directed and the remaining will go for a be"
+        }
+      ],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Perry Beachum who resides at",
+          "address": "924 Riverside Dr",
+          "topic": null
+        }
+      ],
+      "comment_summary": {
+        "count": 1,
+        "in_favor": 0,
+        "opposed": 0,
+        "neutral": 1,
+        "highlights": []
+      },
+      "vote_records": [
+        {
+          "mover": "Yankovich",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Yankovich",
+          "seconder": "Chambers",
+          "yeas": 4,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Yankovich",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Canfield",
+          "seconder": "Salzwedel",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Devore",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Yankovich",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Canfield",
+          "yeas": 1,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        }
+      ],
+      "resolutions": [
+        "2020-160",
+        "2020-144"
+      ],
+      "attendees": [
+        {
+          "name": "Councilmembers Cliff Yankovich",
+          "role": null
+        },
+        {
+          "name": "Greg Canfield",
+          "role": null
+        },
+        {
+          "name": "Jim Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Marty Chambers",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [
+        {
+          "action": "Approved",
+          "subject": "and recommended to the City Council (for final approval) a Utility Easement"
+        }
+      ],
+      "summary": "Lowell City Council. Also Present: City Manage Michael Burns, City Clerk Sue Ullery, DPW Director Dan Czarnecki and Mark Mundt stated the City Council and the Showboat committee met last Tuesday August 11, 2020 and do is review the feasibility study for the water/sewer capital cost, bonding costs, operational, maintenance"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Lowell City Council Minutes",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2020/CC%20MINUTES%2008-11-2020doc.pdf",
+    "scraped_at": "2026-03-24T09:42:54.303655",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 3,
+      "key_phrases": [
+        "councilmember",
+        "showboat",
+        "committee",
+        "city",
+        "showboat committee",
+        "yankovich",
+        "canfield",
+        "asked",
+        "devore",
+        "mayor",
+        "veneklasen",
+        "chambers mayor devore",
+        "chambers",
+        "mayor devore",
+        "chambers mayor"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$1,858,488",
+          "context": "ractor for the interior of the showboat: \uf0b7 Pel Construction $1,858,488 \uf0b7 AJ Veneklasen $1,347,116 \uf0b7 Wolverine Building Group $1,340"
+        },
+        {
+          "amount": "$1,347,116",
+          "context": "the showboat: \uf0b7 Pel Construction $1,858,488 \uf0b7 AJ Veneklasen $1,347,116 \uf0b7 Wolverine Building Group $1,340,483 Shortly thereafter, th"
+        },
+        {
+          "amount": "$1,340,483",
+          "context": "8,488 \uf0b7 AJ Veneklasen $1,347,116 \uf0b7 Wolverine Building Group $1,340,483 Shortly thereafter, the Committee and our Consultants met an"
+        },
+        {
+          "amount": "$1,412,820",
+          "context": "sed stacking doors. AJ Veneklasen provided a revised bid of $1,412,820. Their cost for snowmelt was $15,820 and they included a de"
+        },
+        {
+          "amount": "$15,820",
+          "context": "ed a revised bid of $1,412,820. Their cost for snowmelt was $15,820 and they included a deduction of $21,500 for the doors. Wolv"
+        },
+        {
+          "amount": "$21,500",
+          "context": "t for snowmelt was $15,820 and they included a deduction of $21,500 for the doors. Wolverine submitted a bid $1,435,638.81. They"
+        },
+        {
+          "amount": "$1,435,638.81",
+          "context": "duction of $21,500 for the doors. Wolverine submitted a bid $1,435,638.81. They provided a deduction of $20,745. Once we received the"
+        },
+        {
+          "amount": "$20,745",
+          "context": "submitted a bid $1,435,638.81. They provided a deduction of $20,745. Once we received the revised bids, the committee chose to"
+        },
+        {
+          "amount": "$35,000",
+          "context": "t was determined this would be an increase of approximately $35,000 to their bid. We also learned AJ Veneklasen used a different"
+        },
+        {
+          "amount": "$1,414,611.57",
+          "context": "lt alternate bid from their proposal and reduced the bid to $1,414,611.57. Councilmembers and Showboat Committee discussed at length."
+        }
+      ],
+      "derived_tags": [],
+      "named_orgs": [
+        "Wolverine Building Group"
+      ],
+      "known_actors": [
+        {
+          "name": "Wolverine Building Group",
+          "label": "West Michigan general contractor",
+          "type": "contractor",
+          "signal": "development"
+        }
+      ],
+      "public_comments": [],
+      "comment_summary": {},
+      "vote_records": [
+        {
+          "mover": "Yankovich",
+          "seconder": "Canfield",
+          "yeas": 3,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Yankovich",
+          "seconder": "Canfield",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        },
+        {
+          "mover": "Canfield",
+          "seconder": "Yankovich",
+          "yeas": 3,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Canfield",
+          "seconder": "Yankovich",
+          "yeas": 1,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmembers Cliff Yankovich",
+          "role": null
+        },
+        {
+          "name": "Greg Canfield",
+          "role": null
+        },
+        {
+          "name": "Jim Salzwedel",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council. Also Present: City Manage Michael Burns, City Deputy Clerk Amy Brown, DPW Director Dan City Manager Michael Burns suggested that tonight we review the bids, discuss the financing issue and didn\u2019t separate the snowmelt alternate bid from their proposal and reduced the bid to $1,414,611.57."
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Lowell City Council Packet",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2020/City%20Council%20Packet.pdf",
+    "scraped_at": "2026-03-24T09:42:54.304197",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Lowell City Council Packet",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2019/CC%20Agenda%20Packet%2011.18.19.pdf",
+    "scraped_at": "2026-03-24T09:42:54.304691",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Lowell City Council Packet",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2019/Special%20City%20Council%20and%20LLP%2011.18.19.pdf",
+    "scraped_at": "2026-03-24T09:42:54.304747",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Lowell City Council Agenda",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2019/CC%20AND%20PC%20SPECIAL%20MEETING.pdf",
+    "scraped_at": "2026-03-24T09:42:54.305569",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ],
+    "extracted": {
+      "page_count": 1,
+      "key_phrases": [
+        "agenda",
+        "public",
+        "lowell",
+        "item",
+        "council",
+        "address",
+        "meeting",
+        "approval",
+        "approval agenda",
+        "occur",
+        "comment",
+        "public comment",
+        "address council",
+        "minutes",
+        "order roll"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "agenda_items": [
+        {
+          "section": "Lowell Planning Commission Meeting",
+          "number": "1",
+          "item": "CALL TO ORDER; ROLL CALL"
+        },
+        {
+          "section": "Lowell Planning Commission Meeting",
+          "number": "2",
+          "item": "APPROVAL OF THE AGENDA"
+        },
+        {
+          "section": "Lowell Planning Commission Meeting",
+          "number": "3",
+          "item": "CITIZEN DISCUSSION FOR ITEMS NOT ON THE AGENDA"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "4",
+          "item": "S. BROADWAY PROJECT"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "5",
+          "item": "ADJOURNMENT"
+        }
+      ],
+      "resolutions": [],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council. IF YOU WISH TO ADDRESS AN AGENDA ITEM, PUBLIC COMMENT FOR EACH ITEM WILL NOTE: Any person who wishes to speak on an item included on the printed meeting agenda may do so. will be recognized by the Chair, at which time they will be required to state their name and will be allowed five (5)"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Lowell City Council Agenda",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2019/CC%20AND%20LL%26P%20SPECIAL%20MEETING.pdf",
+    "scraped_at": "2026-03-24T09:42:54.305716",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ],
+    "extracted": {
+      "page_count": 1,
+      "key_phrases": [
+        "agenda",
+        "item",
+        "public",
+        "address",
+        "council",
+        "lowell",
+        "approval agenda",
+        "approval",
+        "public comment",
+        "comment",
+        "occur",
+        "address council",
+        "minutes",
+        "order",
+        "order roll"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "agenda_items": [
+        {
+          "section": null,
+          "number": "1",
+          "item": "CALL TO ORDER; ROLL CALL"
+        },
+        {
+          "section": null,
+          "number": "2",
+          "item": "APPROVAL OF THE AGENDA"
+        },
+        {
+          "section": null,
+          "number": "3",
+          "item": "CITIZEN DISCUSSION FOR ITEMS NOT ON THE AGENDA"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "4",
+          "item": "CLOSED SESSION"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "5",
+          "item": "RETURN TO OPEN SESSION"
+        },
+        {
+          "section": "Vote On The Agenda Item Occurs",
+          "number": "6",
+          "item": "ADJOURNMENT"
+        }
+      ],
+      "resolutions": [],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council. SPECIAL MEETING OF THE LOWELL CITY COUNCIL AND LOWELL LIGHT AND POWER NOTE: Any person who wishes to speak on an item included on the printed meeting agenda may do so. will be recognized by the Chair, at which time they will be required to state their name and will be allowed five (5)"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Lowell City Council Agenda",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2018/CC%20Meeting%20Monday%20Jan%207,%202019.pdf",
+    "scraped_at": "2026-03-24T09:42:54.306533",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Lowell City Council Minutes",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2018/CC%20MINUTES%20%2004-02-2018pdf.pdf",
+    "scraped_at": "2026-03-24T09:42:54.308077",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ],
+    "extracted": {
+      "page_count": 6,
+      "key_phrases": [
+        "councilmember",
+        "city",
+        "chambers",
+        "april",
+        "burns",
+        "sidewalk",
+        "meeting",
+        "devore",
+        "salzwedel",
+        "kcrc",
+        "traffic",
+        "councilmember chambers",
+        "trail",
+        "mayor",
+        "hudson"
+      ],
+      "dollar_amounts": [
+        {
+          "amount": "$153,362.50",
+          "context": "l meeting. \u2022 Authorize payment of invoices in the amount of $153,362.50. IT WAS MOVED BY SALZWEDEL and seconded by CHAMBERS to appr"
+        },
+        {
+          "amount": "$177,000",
+          "context": "x. Godfrey) that would be estimated at a cost not to exceed $177,000. They also provided an estimate to mill and overlay Hudson"
+        },
+        {
+          "amount": "$125,000",
+          "context": "orth of the bridge at the Grand River to Main not to exceed $125,000. If we opted to complete both projects, the total cost woul"
+        },
+        {
+          "amount": "$302,000",
+          "context": "omplete both projects, the total cost would be estimated at $302,000. Burns went on to explain in 1988, Michigan Department of T"
+        },
+        {
+          "amount": "$151,000",
+          "context": "eed with resurfacing Hudson, our cost would be estimated at $151,000. Funds are available in the Major Street fund to cover this"
+        },
+        {
+          "amount": "$120,000",
+          "context": "llation of the traffic signal and equipment is no more than $120,000 and since the intersection is shared 50/50 between the City"
+        },
+        {
+          "amount": "$3.2 million",
+          "context": "ection. Funds for this project have been allocated from the $3.2 million bond issued in 2017. IT WAS MOVED BY CANFIELD, and seconded"
+        },
+        {
+          "amount": "$27,000",
+          "context": "rd that is currently in place. He went on to say we did get $27,000 for improvement to sidewalks and parks so we are making an e"
+        }
+      ],
+      "derived_tags": [],
+      "named_orgs": [],
+      "known_actors": [],
+      "public_comments": [
+        {
+          "name": "Perry Beachum at",
+          "address": "924 Riverside Dr",
+          "topic": null
+        }
+      ],
+      "comment_summary": {
+        "count": 1,
+        "in_favor": 0,
+        "opposed": 0,
+        "neutral": 1,
+        "highlights": []
+      },
+      "vote_records": [
+        {
+          "mover": "Salzwedel",
+          "seconder": "Chambers",
+          "yeas": 5,
+          "nays": 0,
+          "result": "MOTION CARRIED"
+        },
+        {
+          "mover": "Salzwedel",
+          "seconder": "Chambers",
+          "yeas": null,
+          "nays": null,
+          "result": null
+        }
+      ],
+      "resolutions": [],
+      "attendees": [
+        {
+          "name": "Councilmembers Greg Canfield",
+          "role": null
+        },
+        {
+          "name": "Marty Chambers",
+          "role": null
+        },
+        {
+          "name": "Jeff Phillips",
+          "role": null
+        },
+        {
+          "name": "Jim Salzwedel",
+          "role": null
+        },
+        {
+          "name": "Mayor DeVore",
+          "role": null
+        }
+      ],
+      "cases": [],
+      "action_items": [],
+      "summary": "Lowell City Council. Also Present: City Manager Michael Burns, City Treasurer Sue Olin, Deputy City Clerk Amy Brown \u2022 Approve and place on file the regular minutes of the March 19, 2018 City Council meeting. meeting regarding the South Broadway Project, hoping the City would consider a change order and look at"
+    }
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Lowell City Council Minutes",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2017/Joint%20Meeting%20Minutes%201%2024%2017.pdf",
+    "scraped_at": "2026-03-24T09:42:54.309804",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  }
+]

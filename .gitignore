@@ -24,8 +24,8 @@ venv/
 ENV/
 
 # Scraper output
-output/
-mi/
+#output/
+#mi/
 /tmp/
 
 # LaTeX build artifacts

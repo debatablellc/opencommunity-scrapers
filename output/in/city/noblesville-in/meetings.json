@@ -1,0 +1,929 @@
+[
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Parks and Recreation",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-04",
+    "title": "Board of Parks and Recreation Agenda 2026-02-04",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02042026-217",
+    "scraped_at": "2026-04-02T14:21:40.849503",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Parks and Recreation",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-14",
+    "title": "Board of Parks and Recreation Agenda 2026-01-14",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01142026-212",
+    "scraped_at": "2026-04-02T14:21:40.849551",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Parks and Recreation",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-14",
+    "title": "Board of Parks and Recreation Minutes 2026-01-14",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01142026-212",
+    "scraped_at": "2026-04-02T14:21:40.849571",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-24",
+    "title": "Board of Public Works & Safety Agenda 2026-03-24",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03242026-253",
+    "scraped_at": "2026-04-02T14:21:40.849610",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-10",
+    "title": "Board of Public Works & Safety Agenda 2026-03-10",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03102026-241",
+    "scraped_at": "2026-04-02T14:21:40.849642",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-24",
+    "title": "Board of Public Works & Safety Agenda 2026-02-24",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02242026-233",
+    "scraped_at": "2026-04-02T14:21:40.849672",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-10",
+    "title": "Board of Public Works & Safety Agenda 2026-02-10",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02102026-218",
+    "scraped_at": "2026-04-02T14:21:40.849704",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-10",
+    "title": "Board of Public Works & Safety Minutes 2026-02-10",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_02102026-218",
+    "scraped_at": "2026-04-02T14:21:40.849728",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-27",
+    "title": "Board of Public Works & Safety Agenda 2026-01-27",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01272026-214",
+    "scraped_at": "2026-04-02T14:21:40.849777",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-27",
+    "title": "Board of Public Works & Safety Minutes 2026-01-27",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01272026-214",
+    "scraped_at": "2026-04-02T14:21:40.849800",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-13",
+    "title": "Board of Public Works & Safety Agenda 2026-01-13",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01132026-197",
+    "scraped_at": "2026-04-02T14:21:40.849837",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Public Works & Safety",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-13",
+    "title": "Board of Public Works & Safety Minutes 2026-01-13",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01132026-197",
+    "scraped_at": "2026-04-02T14:21:40.849853",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-06",
+    "title": "Board of Zoning Appeals Agenda 2026-04-06",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_04062026-255",
+    "scraped_at": "2026-04-02T14:21:40.849890",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-02",
+    "title": "Board of Zoning Appeals Agenda 2026-03-02",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03022026-232",
+    "scraped_at": "2026-04-02T14:21:40.849918",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-02",
+    "title": "Board of Zoning Appeals Agenda 2026-02-02",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02022026-200",
+    "scraped_at": "2026-04-02T14:21:40.849945",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-24",
+    "title": "Common Council Agenda 2026-03-24",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03242026-252",
+    "scraped_at": "2026-04-02T14:21:40.849981",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-10",
+    "title": "Common Council Agenda 2026-03-10",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03102026-242",
+    "scraped_at": "2026-04-02T14:21:40.850047",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-24",
+    "title": "Common Council Agenda 2026-02-24",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02242026-234",
+    "scraped_at": "2026-04-02T14:21:40.850124",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-24",
+    "title": "Common Council Minutes 2026-02-24",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_02242026-234",
+    "scraped_at": "2026-04-02T14:21:40.850145",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-10",
+    "title": "Common Council Agenda 2026-02-10",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02102026-225",
+    "scraped_at": "2026-04-02T14:21:40.850193",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-10",
+    "title": "Common Council Minutes 2026-02-10",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_02102026-225",
+    "scraped_at": "2026-04-02T14:21:40.850221",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-27",
+    "title": "Common Council Agenda 2026-01-27",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01272026-215",
+    "scraped_at": "2026-04-02T14:21:40.850255",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-27",
+    "title": "Common Council Minutes 2026-01-27",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01272026-215",
+    "scraped_at": "2026-04-02T14:21:40.850272",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-13",
+    "title": "Common Council Agenda 2026-01-13",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01132026-198",
+    "scraped_at": "2026-04-02T14:21:40.850302",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Common Council",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-13",
+    "title": "Common Council Minutes 2026-01-13",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01132026-198",
+    "scraped_at": "2026-04-02T14:21:40.850318",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-27",
+    "title": "Council Committees Agenda 2026-03-27",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03272026-256",
+    "scraped_at": "2026-04-02T14:21:40.850360",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-19",
+    "title": "Council Committees Agenda 2026-03-19",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03192026-251",
+    "scraped_at": "2026-04-02T14:21:40.850392",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-19",
+    "title": "Council Committees Minutes 2026-03-19",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_03192026-251",
+    "scraped_at": "2026-04-02T14:21:40.850408",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-06",
+    "title": "Council Committees Agenda 2026-03-06",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03062026-244",
+    "scraped_at": "2026-04-02T14:21:40.850433",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-06",
+    "title": "Council Committees Minutes 2026-03-06",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_03062026-244",
+    "scraped_at": "2026-04-02T14:21:40.850448",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-05",
+    "title": "Council Committees Agenda 2026-03-05",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03052026-238",
+    "scraped_at": "2026-04-02T14:21:40.850476",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-05",
+    "title": "Council Committees Minutes 2026-03-05",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_03052026-238",
+    "scraped_at": "2026-04-02T14:21:40.850491",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-27",
+    "title": "Council Committees Agenda 2026-02-27",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02272026-240",
+    "scraped_at": "2026-04-02T14:21:40.850516",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-27",
+    "title": "Council Committees Minutes 2026-02-27",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_02272026-240",
+    "scraped_at": "2026-04-02T14:21:40.850531",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-19",
+    "title": "Council Committees Agenda 2026-02-19",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02192026-235",
+    "scraped_at": "2026-04-02T14:21:40.850583",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-19",
+    "title": "Council Committees Minutes 2026-02-19",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_02192026-235",
+    "scraped_at": "2026-04-02T14:21:40.850603",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-06",
+    "title": "Council Committees Agenda 2026-02-06",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02062026-237",
+    "scraped_at": "2026-04-02T14:21:40.850630",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-06",
+    "title": "Council Committees Minutes 2026-02-06",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_02062026-237",
+    "scraped_at": "2026-04-02T14:21:40.850648",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-05",
+    "title": "Council Committees Agenda 2026-02-05",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02052026-224",
+    "scraped_at": "2026-04-02T14:21:40.850677",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-05",
+    "title": "Council Committees Minutes 2026-02-05",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_02052026-224",
+    "scraped_at": "2026-04-02T14:21:40.850703",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-23",
+    "title": "Council Committees Agenda 2026-01-23",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01232026-239",
+    "scraped_at": "2026-04-02T14:21:40.850739",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-23",
+    "title": "Council Committees Minutes 2026-01-23",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01232026-239",
+    "scraped_at": "2026-04-02T14:21:40.850761",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-22",
+    "title": "Council Committees Agenda 2026-01-22",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01222026-223",
+    "scraped_at": "2026-04-02T14:21:40.850789",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-22",
+    "title": "Council Committees Minutes 2026-01-22",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01222026-223",
+    "scraped_at": "2026-04-02T14:21:40.850805",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-09",
+    "title": "Council Committees Agenda 2026-01-09",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01092026-236",
+    "scraped_at": "2026-04-02T14:21:40.850830",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-09",
+    "title": "Council Committees Minutes 2026-01-09",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01092026-236",
+    "scraped_at": "2026-04-02T14:21:40.850845",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-08",
+    "title": "Council Committees Agenda 2026-01-08",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01082026-222",
+    "scraped_at": "2026-04-02T14:21:40.850871",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Council Committees",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-08",
+    "title": "Council Committees Minutes 2026-01-08",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Minutes/_01082026-222",
+    "scraped_at": "2026-04-02T14:21:40.850886",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Plan Commission",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-20",
+    "title": "Plan Commission Agenda 2026-04-20",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_04202026-250",
+    "scraped_at": "2026-04-02T14:21:40.850916",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Plan Commission",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-16",
+    "title": "Plan Commission Agenda 2026-03-16",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03162026-231",
+    "scraped_at": "2026-04-02T14:21:40.850941",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Plan Commission",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-17",
+    "title": "Plan Commission Agenda 2026-02-17",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_02172026-230",
+    "scraped_at": "2026-04-02T14:21:40.850969",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Plan Commission",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-20",
+    "title": "Plan Commission Agenda 2026-01-20",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_01202026-211",
+    "scraped_at": "2026-04-02T14:21:40.850995",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Redevelopment Authority",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-16",
+    "title": "Redevelopment Authority Agenda 2026-03-16",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03162026-248",
+    "scraped_at": "2026-04-02T14:21:40.851025",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "noblesville-in",
+    "body_name": "Redevelopment Commission",
+    "place": "Noblesville",
+    "state": "in",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-12",
+    "title": "Redevelopment Commission Agenda 2026-03-12",
+    "url": "https://www.noblesville.in.gov/AgendaCenter/ViewFile/Agenda/_03122026-247",
+    "scraped_at": "2026-04-02T14:21:40.851055",
+    "source_url": "https://www.noblesville.in.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  }
+]

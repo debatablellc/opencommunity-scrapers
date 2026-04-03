@@ -1,0 +1,34 @@
+org_slug: cascade-township-mi
+place: Cascade Township
+state: mi
+body_name: Cascade Charter Township Board of Trustees
+source_url: https://www.cascadetwp.com/government/township-board
+
+officials:
+  - name: Grace Lesperance
+    role: Supervisor
+    email: glesperance@cascadetwp.com
+
+  - name: Susan Slater
+    role: Clerk
+    email: sslater@cascadetwp.com
+
+  - name: Windy Korstange
+    role: Treasurer
+    email: wkorstange@cascadetwp.com
+
+  - name: Chris Noordyke
+    role: Trustee
+    email: cnoordyke@cascadetwp.com
+
+  - name: John Shipley
+    role: Trustee
+    email: jshipley@cascadetwp.com
+
+  - name: Timmy Noordhoek
+    role: Trustee
+    email: tnoordhoek@cascadetwp.com
+
+  - name: Scott Rissi
+    role: Trustee
+    email: srissi@cascadetwp.com

@@ -1,0 +1,43 @@
+org_slug: kentwood-mi
+place: Kentwood
+state: mi
+body_name: Kentwood City Commission
+source_url: https://www.kentwood.us/city_services/committees_and_boards/city_commission/index.php
+notes: 7-member Commission; Clerk and Treasurer are separately elected. Individual commissioner emails not publicly listed.
+
+officials:
+  - name: Stephen Kepley
+    role: Mayor
+    email: mayor@kentwood.us
+
+  - name: Clarkston Morgan
+    role: Commissioner
+    # 1st Ward
+
+  - name: Robert Coughlin
+    role: Commissioner
+    # 1st Ward
+
+  - name: Jessica Ann Tyson
+    role: Commissioner
+    # 2nd Ward
+
+  - name: David Moore II
+    role: Commissioner
+    # 2nd Ward
+
+  - name: Betsy Artz
+    role: Commissioner
+    # At-Large
+
+  - name: Dustin Moseley
+    role: Commissioner
+    # At-Large
+
+  - name: Ana Jose
+    role: City Clerk
+    # Separately elected
+
+  - name: Laurie Sheldon
+    role: City Treasurer
+    # Separately elected

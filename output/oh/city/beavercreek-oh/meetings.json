@@ -1,0 +1,666 @@
+[
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-23",
+    "title": "City Council Agenda 2026-03-23",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_03232026-787",
+    "scraped_at": "2026-04-02T13:34:16.809644",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-16",
+    "title": "City Council Agenda 2026-03-16",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_03162026-786",
+    "scraped_at": "2026-04-02T13:34:16.809706",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-09",
+    "title": "City Council Agenda 2026-03-09",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_03092026-785",
+    "scraped_at": "2026-04-02T13:34:16.809741",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-09",
+    "title": "City Council Minutes 2026-03-09",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_03092026-785",
+    "scraped_at": "2026-04-02T13:34:16.809759",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-23",
+    "title": "City Council Agenda 2026-02-23",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_02232026-783",
+    "scraped_at": "2026-04-02T13:34:16.809793",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-23",
+    "title": "City Council Minutes 2026-02-23",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_02232026-783",
+    "scraped_at": "2026-04-02T13:34:16.809810",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-17",
+    "title": "City Council Agenda 2026-02-17",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_02172026-782",
+    "scraped_at": "2026-04-02T13:34:16.809842",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-17",
+    "title": "City Council Minutes 2026-02-17",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_02172026-782",
+    "scraped_at": "2026-04-02T13:34:16.809858",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-09",
+    "title": "City Council Agenda 2026-02-09",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_02092026-781",
+    "scraped_at": "2026-04-02T13:34:16.809905",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-09",
+    "title": "City Council Minutes 2026-02-09",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_02092026-781",
+    "scraped_at": "2026-04-02T13:34:16.809926",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-02",
+    "title": "City Council Agenda 2026-02-02",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_02022026-779",
+    "scraped_at": "2026-04-02T13:34:16.809970",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-02",
+    "title": "City Council Minutes 2026-02-02",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_02022026-779",
+    "scraped_at": "2026-04-02T13:34:16.809986",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-26",
+    "title": "City Council Agenda 2026-01-26",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_01262026-777",
+    "scraped_at": "2026-04-02T13:34:16.810019",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-26",
+    "title": "City Council Agenda 2026-01-26",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_01262026-778",
+    "scraped_at": "2026-04-02T13:34:16.810047",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-26",
+    "title": "City Council Minutes 2026-01-26",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_01262026-778",
+    "scraped_at": "2026-04-02T13:34:16.810063",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-20",
+    "title": "City Council Agenda 2026-01-20",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_01202026-776",
+    "scraped_at": "2026-04-02T13:34:16.810094",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-20",
+    "title": "City Council Minutes 2026-01-20",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_01202026-776",
+    "scraped_at": "2026-04-02T13:34:16.810110",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-12",
+    "title": "City Council Agenda 2026-01-12",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_01122026-775",
+    "scraped_at": "2026-04-02T13:34:16.810149",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "City Council",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-12",
+    "title": "City Council Minutes 2026-01-12",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_01122026-775",
+    "scraped_at": "2026-04-02T13:34:16.810169",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Planning Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-01",
+    "title": "Planning Commission Agenda 2026-04-01",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_04012026-788",
+    "scraped_at": "2026-04-02T13:34:16.810217",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Planning Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-04",
+    "title": "Planning Commission Agenda 2026-03-04",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_03042026-784",
+    "scraped_at": "2026-04-02T13:34:16.810248",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Planning Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-04",
+    "title": "Planning Commission Agenda 2026-02-04",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_02042026-780",
+    "scraped_at": "2026-04-02T13:34:16.810278",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Planning Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-07",
+    "title": "Planning Commission Agenda 2026-01-07",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_01072026-774",
+    "scraped_at": "2026-04-02T13:34:16.810310",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2025-12-10",
+    "title": "Board of Zoning Appeals Agenda 2025-12-10",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_12102025-773",
+    "scraped_at": "2026-04-02T13:34:16.810346",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2025-11-12",
+    "title": "Board of Zoning Appeals Agenda 2025-11-12",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_11122025-767",
+    "scraped_at": "2026-04-02T13:34:16.810376",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2025-07-09",
+    "title": "Board of Zoning Appeals Agenda 2025-07-09",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_07092025-747",
+    "scraped_at": "2026-04-02T13:34:16.810406",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2025-06-11",
+    "title": "Board of Zoning Appeals Agenda 2025-06-11",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_06112025-741",
+    "scraped_at": "2026-04-02T13:34:16.810435",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2025-06-11",
+    "title": "Board of Zoning Appeals Agenda 2025-06-11",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_06112025-742",
+    "scraped_at": "2026-04-02T13:34:16.810464",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Board of Zoning Appeals",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-14",
+    "title": "Board of Zoning Appeals Agenda 2025-05-14",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_05142025-737",
+    "scraped_at": "2026-04-02T13:34:16.810491",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2019-04-24",
+    "title": "Charter Review Commission Agenda 2019-04-24",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_04242019-413",
+    "scraped_at": "2026-04-02T13:34:16.810524",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2019-04-24",
+    "title": "Charter Review Commission Minutes 2019-04-24",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_04242019-413",
+    "scraped_at": "2026-04-02T13:34:16.810558",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2019-04-16",
+    "title": "Charter Review Commission Agenda 2019-04-16",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_04162019-411",
+    "scraped_at": "2026-04-02T13:34:16.810591",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2019-04-16",
+    "title": "Charter Review Commission Minutes 2019-04-16",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_04162019-411",
+    "scraped_at": "2026-04-02T13:34:16.810607",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2019-04-10",
+    "title": "Charter Review Commission Agenda 2019-04-10",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_04102019-409",
+    "scraped_at": "2026-04-02T13:34:16.810645",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2019-04-10",
+    "title": "Charter Review Commission Minutes 2019-04-10",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_04102019-409",
+    "scraped_at": "2026-04-02T13:34:16.810661",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "agenda",
+    "meeting_date": "2019-04-02",
+    "title": "Charter Review Commission Agenda 2019-04-02",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Agenda/_04022019-406",
+    "scraped_at": "2026-04-02T13:34:16.810689",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "beavercreek-oh",
+    "body_name": "Charter Review Commission",
+    "place": "Beavercreek",
+    "state": "oh",
+    "level": "city",
+    "county": "",
+    "asset_type": "minutes",
+    "meeting_date": "2019-04-02",
+    "title": "Charter Review Commission Minutes 2019-04-02",
+    "url": "https://www.beavercreekohio.gov/AgendaCenter/ViewFile/Minutes/_04022019-406",
+    "scraped_at": "2026-04-02T13:34:16.810704",
+    "source_url": "https://www.beavercreekohio.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  }
+]

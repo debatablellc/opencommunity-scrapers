@@ -1,0 +1,432 @@
+[
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Street Directory",
+    "url": "https://www.kentcountyroads.net/Documents/About/Maps/Street_Directories.pdf",
+    "scraped_at": "2026-03-24T09:47:10.381694",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "agenda",
+      "county-board",
+      "housing",
+      "road-commission",
+      "roads"
+    ],
+    "extracted": {
+      "page_count": 157,
+      "key_phrases": [
+        "runs",
+        "east",
+        "runs east",
+        "west",
+        "south",
+        "north",
+        "kenowa",
+        "kenowa ave",
+        "street",
+        "byron",
+        "lake",
+        "streets",
+        "mile",
+        "runs west",
+        "byron runs"
+      ],
+      "dollar_amounts": [],
+      "derived_tags": [
+        "housing"
+      ],
+      "named_orgs": [
+        "Waterleaf Development",
+        "White Pines Development",
+        "Shaffer Development",
+        "Welch Residential Development",
+        "Family Fare Development",
+        "RBC Development",
+        "Commercial Development",
+        "Foremost Corp",
+        "Winterwood Development"
+      ],
+      "known_actors": [
+        {
+          "name": "Waterleaf Development"
+        },
+        {
+          "name": "White Pines Development"
+        },
+        {
+          "name": "Shaffer Development"
+        },
+        {
+          "name": "Welch Residential Development"
+        },
+        {
+          "name": "Family Fare Development"
+        },
+        {
+          "name": "RBC Development"
+        },
+        {
+          "name": "Commercial Development"
+        },
+        {
+          "name": "Foremost Corp"
+        },
+        {
+          "name": "Winterwood Development"
+        }
+      ],
+      "agenda_items": [],
+      "resolutions": [],
+      "cases": [],
+      "action_items": [],
+      "summary": "Kent County Board of County Road Commissioners. PVT Gaines (Southwood Village Mobile Home Park) Runs west off Caravan Lane, 1 street south of 60 th St. PVT Byron (Maplewood Mobile Home Park) Runs west off South Division Ave., 3 streets north of 68 th St. Spencer (Silver Beach Resort) Runs west off Lincoln Lake Ave., 2 streets south of 19 Mile Road \"paper street\"."
+    }
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-01",
+    "title": "Packet",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2026/2026 Board Meetings.pdf?t=202601112144570",
+    "scraped_at": "2026-03-24T09:47:10.381914",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2026/Agendas/26 Mar 10a.pdf?t=202603070816270",
+    "scraped_at": "2026-03-24T09:47:10.381989",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2026/Agendas/26 February 10agenda.pdf?t=202602061604100",
+    "scraped_at": "2026-03-24T09:47:10.382047",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2026/Agendas/26 January 27agenda.pdf?t=202601251006580",
+    "scraped_at": "2026-03-24T09:47:10.382102",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2026/Agendas/26 January 13a.pdf?t=202601112143470",
+    "scraped_at": "2026-03-24T09:47:10.382154",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-12-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2025/Agenda/25 December 9a.pdf?t=202512080828570",
+    "scraped_at": "2026-03-24T09:47:10.382228",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-12-01",
+    "title": "Minutes",
+    "url": "https://www.kentcountyroads.net/25 December 9.pdf?t=202602131436430",
+    "scraped_at": "2026-03-24T09:47:10.382270",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-11-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/25 November 25a.pdf?t=202512081117340",
+    "scraped_at": "2026-03-24T09:47:10.382311",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "agenda",
+      "county-board",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-11-01",
+    "title": "Minutes",
+    "url": "https://www.kentcountyroads.net/25 November 25.pdf?t=202601090834280",
+    "scraped_at": "2026-03-24T09:47:10.382350",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-11-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2025/Agenda/25 November 11a.pdf?t=202511100714110",
+    "scraped_at": "2026-03-24T09:47:10.382405",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-11-01",
+    "title": "Minutes",
+    "url": "https://www.kentcountyroads.net/25 November 11.pdf?t=202512081119050",
+    "scraped_at": "2026-03-24T09:47:10.382450",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2025/Agenda/25 October 28a.pdf?t=202510270829250",
+    "scraped_at": "2026-03-24T09:47:10.382501",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-01",
+    "title": "Minutes",
+    "url": "https://www.kentcountyroads.net/25 October 28.pdf?t=202511231955210",
+    "scraped_at": "2026-03-24T09:47:10.382541",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2025/Agenda/25 October 14a.pdf?t=202510101209280",
+    "scraped_at": "2026-03-24T09:47:10.382591",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-01",
+    "title": "Minutes",
+    "url": "https://www.kentcountyroads.net/25 October 14.pdf?t=202511250754350",
+    "scraped_at": "2026-03-24T09:47:10.382631",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2025/Agenda/25 September 23a.pdf.pdf?t=202509221046190",
+    "scraped_at": "2026-03-24T09:47:10.382683",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-01",
+    "title": "Minutes",
+    "url": "https://www.kentcountyroads.net/25 September 23.pdf?t=202511250755150",
+    "scraped_at": "2026-03-24T09:47:10.382725",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "agenda",
+    "meeting_date": "2025-09-01",
+    "title": "Agenda",
+    "url": "https://www.kentcountyroads.net/25 September 9a.pdf?t=202509051538450",
+    "scraped_at": "2026-03-24T09:47:10.382827",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "agenda",
+      "county-board",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "kent-county-road-commission-mi",
+    "body_name": "Kent County Board of County Road Commissioners",
+    "place": "Kent County",
+    "state": "mi",
+    "asset_type": "minutes",
+    "meeting_date": "2025-09-01",
+    "title": "Minutes",
+    "url": "https://www.kentcountyroads.net/Documents/About/Our Board/Agendas and Minutes/2025/Minutes/25 September 9.pdf?t=202510091310510",
+    "scraped_at": "2026-03-24T09:47:10.382886",
+    "source_url": "https://www.kentcountyroads.net/about/our_board/agendas_minutes.php",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  }
+]

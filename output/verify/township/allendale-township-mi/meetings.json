@@ -1,0 +1,418 @@
+[
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Fee Schedule",
+    "url": "https://allendalemi.gov/wp-content/uploads/2025/09/NEW-Online-Fee-Schedule-2025.pdf",
+    "scraped_at": "2026-04-01T00:48:28.894849",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Auto Bill Pay Enrollment",
+    "url": "https://allendalemi.gov/wp-content/uploads/2024/03/Water-Auto-Pay-form-Submittable.pdf",
+    "scraped_at": "2026-04-01T00:48:28.894889",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-23",
+    "title": "Agenda \u2014 2026-03-23",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/03/3-23-2026-Board-Agenda.pdf",
+    "scraped_at": "2026-04-01T00:48:28.894954",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "packet",
+    "meeting_date": "2026-03-23",
+    "title": "Packet \u2014 2026-03-23",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/03/3-23-2026-Board-Packet.pdf",
+    "scraped_at": "2026-04-01T00:48:28.894973",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "Minutes \u2014 2026-03-23",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/03/3-23-2026-Proposed-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.894990",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-09",
+    "title": "Agenda \u2014 2026-03-09",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/03/3-9-2026-Board-Agenda.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895008",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "packet",
+    "meeting_date": "2026-03-09",
+    "title": "Packet \u2014 2026-03-09",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/03/3-9-2026-Board-Packet.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895024",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-09",
+    "title": "Minutes \u2014 2026-03-09",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/03/3-9-2026-Approved-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895048",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-23",
+    "title": "Agenda \u2014 2026-02-23",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/02/2-23-2026-Board-Agenda.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895069",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "packet",
+    "meeting_date": "2026-02-23",
+    "title": "Packet \u2014 2026-02-23",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/02/2-23-2026-Board-Packet.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895094",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-23",
+    "title": "Minutes \u2014 2026-02-23",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/03/2-23-2026-Approved-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895111",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-09",
+    "title": "Agenda \u2014 2026-02-09",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/02/2-9-2026-Board-Agenda.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895126",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "packet",
+    "meeting_date": "2026-02-09",
+    "title": "Packet \u2014 2026-02-09",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/02/2-9-2026-Board-Packet.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895141",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-09",
+    "title": "Minutes \u2014 2026-02-09",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/02/2-9-2026-Approved-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895156",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-26",
+    "title": "Agenda \u2014 2026-01-26",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/01/1-26-2026-Board-Agenda.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895172",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "packet",
+    "meeting_date": "2026-01-26",
+    "title": "Packet \u2014 2026-01-26",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/01/1-26-2026-Board-Packet.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895186",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-26",
+    "title": "Minutes \u2014 2026-01-26",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/02/1-26-2026-Approved-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895214",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-12",
+    "title": "Agenda \u2014 2026-01-12",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/01/1-12-2026-Board-Agenda.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895230",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "packet",
+    "meeting_date": "2026-01-12",
+    "title": "Packet \u2014 2026-01-12",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/01/1-12-2026-Board-Packet-1.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895247",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-12",
+    "title": "Minutes \u2014 2026-01-12",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/01/1-12-2026-Approved-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895263",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/01/2025-minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895283",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://allendalemi.gov/wp-content/uploads/2026/01/2024-minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895300",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://allendalemi.gov//wp-content/uploads/2024/03/2023-Board-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895318",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://allendalemi.gov//wp-content/uploads/2024/03/2022-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895334",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://allendalemi.gov//wp-content/uploads/2024/03/2021-Board-Minutes.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895350",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "allendale-township-mi",
+    "body_name": "Allendale Charter Township",
+    "place": "Allendale Township",
+    "state": "mi",
+    "level": "township",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://allendalemi.gov//wp-content/uploads/2024/03/2020.pdf",
+    "scraped_at": "2026-04-01T00:48:28.895366",
+    "source_url": "https://allendalemi.gov/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  }
+]
