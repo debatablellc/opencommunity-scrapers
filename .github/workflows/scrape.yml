@@ -328,7 +328,7 @@ jobs:
         env:
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
           GITLAB_PROJECT_ID: ${{ secrets.GITLAB_PROJECT_ID }}
-          GITLAB_BASE_URL: ${{ secrets.GITLAB_BASE_URL || 'http://m7.mercatoid.com:9080' }}
+          GITLAB_BASE_URL: ${{ secrets.GITLAB_BASE_URL || 'http://merc7.local:9080' }}
         run: |
           echo "Found ${{ steps.alert.outputs.new_item_count }} new items — creating GitLab story_seed issues"
           python -m tools.gitlab_issues \
