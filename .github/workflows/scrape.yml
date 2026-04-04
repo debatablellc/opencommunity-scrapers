@@ -323,18 +323,17 @@ jobs:
             reports/dashboard.html
           retention-days: 30
 
-      - name: Notify if notable items found
-        if: ${{ steps.alert.outputs.new_item_count > 0 && secrets.DEBATABLE_WEBHOOK_URL != '' }}
+      - name: Create GitLab story_seed issues for notable items
+        if: ${{ steps.alert.outputs.new_item_count > 0 && secrets.GITLAB_TOKEN != '' }}
         env:
-          DEBATABLE_WEBHOOK_URL: ${{ secrets.DEBATABLE_WEBHOOK_URL }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          GITLAB_PROJECT_ID: ${{ secrets.GITLAB_PROJECT_ID }}
+          GITLAB_BASE_URL: ${{ secrets.GITLAB_BASE_URL || 'http://m7.mercatoid.com:9080' }}
         run: |
-          echo "Found ${{ steps.alert.outputs.new_item_count }} new items — pushing to debatable-pl"
-          curl -X POST "$DEBATABLE_WEBHOOK_URL" \
-            -H "Content-Type: application/json" \
-            --max-time 15 \
-            --retry 2 \
-            --retry-delay 3 \
-            --fail-with-body \
-            -d @output/alert_combined.json \
-          && echo "Webhook delivered OK" \
-          || echo "Webhook delivery failed (non-fatal)"
+          echo "Found ${{ steps.alert.outputs.new_item_count }} new items — creating GitLab story_seed issues"
+          python -m tools.gitlab_issues \
+            --alert-file output/alert_new_items.json \
+            --min-score 4 \
+            --max-issues 20 \
+          && echo "GitLab issue creation OK" \
+          || echo "GitLab issue creation failed (non-fatal)"
