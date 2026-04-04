@@ -323,6 +323,24 @@ jobs:
             reports/dashboard.html
           retention-days: 30
 
+      - name: Send weekly email digest via Listmonk (Tuesdays only)
+        if: ${{ secrets.LISTMONK_URL != '' && (github.event_name == 'schedule' && startsWith(github.event.schedule, '0 6')) }}
+        env:
+          LISTMONK_URL: ${{ secrets.LISTMONK_URL }}
+          LISTMONK_USER: ${{ secrets.LISTMONK_USER }}
+          LISTMONK_PASSWORD: ${{ secrets.LISTMONK_PASSWORD }}
+          LISTMONK_LIST_ID: ${{ secrets.LISTMONK_LIST_ID }}
+        run: |
+          DAY=$(date +%u)   # 1=Mon … 7=Sun
+          if [ "$DAY" = "2" ]; then
+            echo "Tuesday — creating Listmonk draft campaign"
+            python -m tools.listmonk_send \
+            && echo "Listmonk draft created OK" \
+            || echo "Listmonk send failed (non-fatal)"
+          else
+            echo "Not Tuesday (day=$DAY) — skipping newsletter"
+          fi
+
       - name: Create GitLab story_seed issues for notable items
         if: ${{ steps.alert.outputs.new_item_count > 0 && secrets.GITLAB_TOKEN != '' }}
         env:
