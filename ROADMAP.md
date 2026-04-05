@@ -3,16 +3,51 @@
 **Website:** [opencommunityproject.org](https://opencommunityproject.org)
 **GitHub:** [github.com/debatablellc/opencommunity-scrapers](https://github.com/debatablellc/opencommunity-scrapers)
 
-Current coverage: **130 registered Michigan bodies** + **21 Ohio (beta)** + **16 Indiana (beta)**
+Current coverage: **202 registered Michigan bodies** + **29 Ohio** + **15 Indiana**
 
-**Scraper status as of 2026-04-01:**
-- **130 Michigan bodies** — up from 88 at start of sprint
-- **Legistar platform scraper** added — covers Detroit, Ann Arbor, Lansing, Flint, Kalamazoo, Saginaw, Bay City (MI); Columbus, Cleveland, Cincinnati, Akron (OH); Indianapolis, South Bend, Fort Wayne (IN)
-- **Washtenaw County** added — Ann Arbor metro (Ypsilanti, Pittsfield Twp, Superior Twp, Saline)
-- **Oakland County** added — Detroit suburbs (Pontiac, Royal Oak, Troy, Farmington Hills, Auburn Hills, Southfield, Novi)
-- **Indiana registry** (`registry/indiana.yaml`) added — 16 bodies, third proof-of-concept state
-- ~80 Michigan bodies confirmed producing records (run-confirmed through 2026-03-31)
+**Scraper status as of 2026-04-04:**
+- **202 Michigan bodies**, 0 unsupported — all have active scrapers
+- **29 Ohio bodies** — Van Wert County cluster + rural data center debate jurisdictions added Apr 2026
+- **15 Indiana bodies** — third state proof-of-concept
+- ~80 Michigan bodies confirmed producing records
 - All new bodies marked `# TODO verify` pending first live run
+
+---
+
+## National AI data center beat — geographic expansion
+
+The current priority. OpenCommunity is monitoring the government meeting record behind the US AI data center siting crisis — the only project doing this at multi-state scale. Each phase adds a state registry and a corresponding social account. **Do not add a registry without also planning the social account.**
+
+Full strategy, story frames, pipeline details, and editorial rationale: **[docs/dc-beat-strategy.md](docs/dc-beat-strategy.md)**
+
+### Phase 1 — Ohio (in progress, Apr 2026)
+Registry exists. Van Wert County cluster (Thor Equities $10B campus), Jerome Township (first OH moratorium), Allen County (Google), Perry Township (proactive zoning) all added. **What's left:** wire `registry/ohio.yaml` into CI, add alert merge step, create `@debatableoh`.
+
+### Phase 2 — Virginia (next sprint)
+Highest national editorial value. Loudoun County is already on Legistar — immediate coverage. Prince William County "Digital Gateway" is the paradigm case for democratic capture in data center siting.
+
+Bodies: `loudoun-county-va` (Legistar), `prince-william-county-va` (CivicClerk), `fauquier-county-va`, `stafford-county-va`.
+
+Create: `registry/virginia.yaml`, `@debatableva`.
+
+### Phase 3 — Iowa
+Structurally different story: a state that bought the industry with a 100% equipment tax exemption. Microsoft, Meta, Google all have major Iowa campuses. Farmland conversion + state subsidy ROI angle.
+
+Bodies: `dallas-county-ia`, `linn-county-ia`.
+
+Create: `registry/iowa.yaml`, `@debatableia`.
+
+### Phase 4 — Arizona
+Water angle. Phoenix metro is in a megadrought; several cities have quietly paused new data center water commitments. Mesa and Maricopa County are on Legistar.
+
+Bodies: `mesa-az`, `goodyear-az`, `chandler-az`, `maricopa-county-az`.
+
+Create: `registry/arizona.yaml`, `@debatableaz`.
+
+### Phase 5 — Georgia, North Carolina, Pennsylvania
+- **Georgia (Newton County):** Meta campus, rural Southern template, school tax windfall story
+- **North Carolina (Catawba/Davidson):** Apple/Google/Meta, state incentive accountability
+- **Pennsylvania (Lancaster/York):** PJM interconnection queue crisis, grid capacity story
 
 ---
 

@@ -91,6 +91,47 @@ Complete these steps in order before making `opencommunity-scrapers` public:
 
 ---
 
+## How the three repos work together on an active campaign
+
+The AI data center beat is the first campaign where all three layers are running simultaneously. Here's the concrete flow:
+
+```
+scrape.yml (this repo, runs 6AM/6PM UTC)
+  │
+  ├─ run.py --registry registry/ohio.yaml → output/oh/
+  ├─ run.py --registry registry/virginia.yaml → output/va/
+  │
+  ├─ tools/alert.py → output/alert_new_items.json
+  │   (items tagged data-center/moratorium/hyperscaler score high)
+  │
+  ├─ tools/feed.py --interests data-center ai moratorium
+  │   → output/dc_ai_feed.rss  (consumed by debatable-pl)
+  │
+  └─ tools/gitlab_issues.py → marketing-and-creative GitLab
+      (creates ~seed ~dc ~oh issues automatically)
+
+opencommunity-tools (internal, runs after webhook fires)
+  │
+  └─ debatable-pl reads dc_ai_feed.rss + alert_combined.json
+      → enriches seed issue bodies with "why it matters" text
+      → generates social copy drafts
+      → queues newsletter section items
+
+debatable (private brand layer)
+  │
+  ├─ @debatableoh / @debatableva / @debatableworld post social copy
+  ├─ Listmonk sends Tuesday newsletter with dc section
+  └─ moratorium tracker page (fed from registry YAML)
+```
+
+The marketing-and-creative GitLab repo (hosted at `merc7.local`) is the handoff point between scrapers and publishing. Seed issues created here carry labels `~seed ~dc ~{state}` and flow through: `~seed → ~researching → ~drafting → ~editing → ~scheduled → ~published`.
+
+Story files live in `campaigns/dc/stories/dc_N.md` in marketing-and-creative. Each has frontmatter: `state`, `body_slugs`, `frame` (one of the five story frames), `account_routing`.
+
+For the full campaign strategy including geographic expansion phases, story frames, and what to do next: **[docs/dc-beat-strategy.md](dc-beat-strategy.md)**
+
+---
+
 ## The open source pitch
 
 The platform scrapers (CivicEngage, BoardDocs, CivicWeb, CivicClerk, BoardBook, PrimeGov, and more) work against any U.S. state — not just Michigan. Any civic technologist, journalist, or researcher can fork this repo, write a state registry YAML, and get the same full pipeline: automated scraping, PDF extraction, structured exports, search, and alerting.

@@ -291,3 +291,135 @@
   notes: >
     Akron uses Granicus Legistar. Portal confirmed at akron.legistar.com.
     Public API returns 500 — needs alternative approach.
+
+# -----------------------------------------------------------------------
+# VAN WERT COUNTY — rural data center debates (Thor Equities / Form8tion)
+# $10B+ campus proposed on Van Wert Mega Site along US-30.
+# City council approved data center zoning; debate over I-2 permitted use
+# vs. conditional use. Reservoir construction for Town Creek non-potable water.
+# -----------------------------------------------------------------------
+
+- name: "Van Wert County Board of Commissioners"
+  org_slug: "van-wert-county-oh"
+  place: "Van Wert"
+  state: oh
+  level: county
+  platform: html_board
+  platform_url: "https://www.vanwertcountyohio.gov/government/county_commissioners/agendas.php"  # TODO verify
+  priority: 1
+  notes: >
+    Van Wert County, NW Ohio. Revize CMS backend (cms5.revize.com).
+    Key body for $10B+ Thor Equities / Form8tion data center campus on Van Wert Mega Site (US-30).
+    Commissioners: Stan Owens, Thad Lichtensteiger, Todd Wolfrum. Meet Tue/Thu 8:30am.
+    Also check 2025 agendas page: /government/county_commissioners/2025_agendas.php
+
+- name: "Van Wert County Regional Planning Commission"
+  org_slug: "van-wert-county-planning-oh"
+  place: "Van Wert"
+  state: oh
+  level: county
+  platform: html_board
+  platform_url: "https://www.vanwertcountyohio.gov/services/regional_planning.php"  # TODO verify
+  priority: 1
+  notes: >
+    Van Wert County Regional Planning Commission. Courthouse Room 106, 121 E. Main St.
+    Director: Cathie Malone. Meets quarterly (3rd Tuesday, 6pm).
+    Zoning recommendations for data center I-2 designation were routed through this body.
+    Same Revize CMS site as county commissioners.
+
+- name: "Van Wert City Council"
+  org_slug: "van-wert-city-oh"
+  place: "Van Wert"
+  state: oh
+  level: city
+  platform: html_board
+  platform_url: "https://vanwert.org/agenda/"  # TODO verify
+  priority: 1
+  notes: >
+    City of Van Wert, Ohio. WordPress/custom CMS. Also check /meeting-minutes/ and
+    /committee-meetings/ for additional docs. Livestream at chvid.com (vwcc org).
+    Council approved data center zoning ordinances (Feb-Mar 2026); debate over conditional
+    use permit requirement. Councilman Hall Block motion for conditional use died.
+    Meets 2nd and 4th Monday at 6:30pm, 515 E. Main St.
+
+- name: "Pleasant Township Board of Trustees"
+  org_slug: "pleasant-township-vw-oh"
+  place: "Van Wert"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://www.pleasanttownshipvw.com/calendar"  # TODO verify — no dedicated agendas page found
+  priority: 2
+  notes: >
+    Pleasant Township, Van Wert County. Joomla CMS site. Data center campus is sited
+    in this township. Calendar shows meetings (2nd/last Wed 7pm, 10507 Old Tile Factory Rd)
+    but no dedicated agendas/minutes page confirmed — html_board may return 0 assets.
+    Check /zoning-information for any planning docs.
+
+- name: "Lincolnview Local Schools Board of Education"
+  org_slug: "lincolnview-local-schools-oh"
+  place: "Van Wert"
+  state: oh
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/oh/lls/Board.nsf/Public"  # TODO verify
+  priority: 3
+  notes: >
+    Lincolnview Local Schools, Van Wert County area. BoardDocs confirmed at oh/lls.
+    Board code 'lls' — verify at go.boarddocs.com/oh/lls/Board.nsf/Public.
+
+# -----------------------------------------------------------------------
+# RURAL OHIO DATA CENTER DEBATES — moratoriums & major siting decisions
+# Multiple rural Ohio jurisdictions enacted moratoriums (2025-2026) as AI
+# infrastructure buildout collided with rural zoning frameworks.
+# -----------------------------------------------------------------------
+
+- name: "Jerome Township Board of Trustees"
+  org_slug: "jerome-township-oh"
+  place: "Plain City"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://www.jerometownship.com/township-officials/trustees/meeting-minutes-and-agendas"  # TODO verify
+  priority: 1
+  notes: >
+    Jerome Township, Union County OH (near Plain City / Columbus exurbs).
+    First Ohio jurisdiction to impose a data center moratorium (September 2025).
+    Also track Zoning Commission: /departments/zoning/zoning-commission/minutes-and-agendas
+    Trustees meet 1st/3rd Tuesday 7pm, 9777 Industrial Pkwy, Plain City OH 43064.
+    Zoning moratorium was high-profile statewide policy precedent.
+
+# -----------------------------------------------------------------------
+# ALLEN COUNTY — Google data center (Lima area)
+# $500M+ Google facility in American Township / Perry Township, Allen County.
+# Perry Township updated zoning language for I-1/I-2 data centers.
+# -----------------------------------------------------------------------
+
+- name: "Allen County Board of Commissioners"
+  org_slug: "allen-county-oh"
+  place: "Lima"
+  state: oh
+  level: county
+  platform: html_board
+  platform_url: "https://commissioners.allencountyohio.com/meeting-agendas-2026/"  # TODO verify
+  priority: 1
+  notes: >
+    Allen County, OH (Lima area). WordPress site. Google data center ($500M+) sited
+    in American Township / Perry Township. General sessions Tue/Thu 9am, 204 N. Main St Suite 301.
+    Also check /meeting-minutes/ — agendas and minutes on separate pages.
+    Year-specific URLs: /meeting-agendas-{year}/ and /meeting-minutes/
+
+- name: "Perry Township Board of Trustees"
+  org_slug: "perry-township-allen-oh"
+  place: "Lima"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://perryallenohio.com/administration-trustees/meeting-archives/"  # TODO verify
+  priority: 1
+  notes: >
+    Perry Township, Allen County OH. WordPress with Elementor. Updated zoning language
+    to address data centers in I-1 and I-2 zones — direct response to Google campus.
+    Minutes archive confirmed at /administration-trustees/meeting-archives/
+    Trustees meet 1st/3rd Tuesday 6:30pm, 2408 E. Breese Rd, Lima OH 45806.
+    Only minutes available (no separate agendas page).
