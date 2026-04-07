@@ -183,6 +183,62 @@ _TOPIC_TAGS: list[tuple[str, list[str]]] = [
                          r"\bvirtual\b.*\bsession\b", r"\bjoin\b.*\bonline\b",
                          r"\bjoin\b.*\bvirtually\b", r"\bzoom\b.*\bmeeting\b",
                          r"\bteams\b.*\bmeeting\b", r"\bwebex\b.*\bmeeting\b"]),
+
+    # ---------------------------------------------------------------------------
+    # New topic patterns — added 2026-04-07 for TOPICS-UNIVERSE expansion
+    # ---------------------------------------------------------------------------
+    ("warehouse",       [r"\bwarehouse\b", r"\bfulfillment cent(?:er|re)\b",
+                         r"\bdistribution cent(?:er|re)\b", r"\blogistics park\b",
+                         r"\blogistics cent(?:er|re)\b", r"\bload(?:ing)?\s+dock\b",
+                         r"\btruck\s+terminal\b", r"\bfreight\s+facilit",
+                         r"\bindustrial.*logistics\b"]),
+
+    ("hospital",        [r"\bhospital\b", r"\bemergency\s+(?:room|department|dept)\b",
+                         r"\bER\b.*\bclosur", r"\bhealth\s+system\b.*\bclosur",
+                         r"\bcritical\s+access\s+hospital\b", r"\brunning\s+hospital\b",
+                         r"\bhospital.*acqui", r"\bhealth\s+campus\b"]),
+
+    ("insurance",       [r"\binsurance\b.*\brate\b", r"\bpremium\s+increas",
+                         r"\bpolicy\s+non.?renewal\b", r"\bflood\s+insurance\b",
+                         r"\bNFIP\b", r"\bhomeowner.*insur", r"\bproperty\s+insur",
+                         r"\binsurer.*exit\b", r"\binsurer.*withdraw"]),
+
+    ("childcare",       [r"\bchildcare\b", r"\bchild\s+care\b", r"\bdaycare\b",
+                         r"\bday\s+care\b", r"\bpre.?k\b", r"\bpreschool\b",
+                         r"\bhead\s+start\b", r"\binfant\s+care\b",
+                         r"\bchildcare\s+desert\b", r"\bchildcare.*provider\b"]),
+
+    ("pension",         [r"\bpension\b", r"\bOPEB\b", r"\bretirement\s+system\b",
+                         r"\bunfunded\s+(?:pension\s+)?liability\b", r"\bactuarial\b",
+                         r"\bdefined\s+benefit\b", r"\bpension\s+obligation\b",
+                         r"\bretirement\s+fund\b"]),
+
+    ("ev-charging",     [r"\belectric\s+vehicle\b", r"\bEV\s+charg", r"\bcharging\s+station\b",
+                         r"\bNEVI\b", r"\bLevel\s+[23]\s+charg", r"\bfast\s+charg",
+                         r"\bDC\s+fast\s+charg", r"\bEVSE\b"]),
+
+    ("mining",          [r"\blithium\b", r"\bcritical\s+mineral\b",
+                         r"\bmine\b.*\bpermit\b", r"\bmining\s+permit\b",
+                         r"\bgravel\s+mining\b", r"\bsand\s+mining\b",
+                         r"\bextraction\s+permit\b", r"\bquarry\b.*\bpermit\b",
+                         r"\bcobalt\b", r"\bnickel\b.*\bmin"]),
+
+    ("manufactured-housing", [r"\bmobile\s+home\s+park\b", r"\bmanufactured\s+hous",
+                               r"\blot\s+rent\b", r"\bmanufactured\s+home\b",
+                               r"\bMHC\b", r"\bmanufactured\s+communit"]),
+
+    ("transit",         [r"\bpublic\s+transit\b", r"\bbus\s+(?:route|service|rapid|line)\b",
+                         r"\bBRT\b", r"\blight\s+rail\b", r"\btransit\s+authority\b",
+                         r"\bOTA\b", r"\bRTA\b", r"\bsubway\b",
+                         r"\btransit\s+millage\b", r"\bfare\b.*\btransit"]),
+
+    ("stormwater",      [r"\bstormwater\b", r"\bdrain\s+commission\b",
+                         r"\bflood(?:ing|plain)?\b", r"\bwatershed\b",
+                         r"\bMS4\b", r"\bculvert\b", r"\bdrain.*district\b"]),
+
+    ("food-access",     [r"\bgrocery\b", r"\bfood\s+desert\b", r"\bfood\s+access\b",
+                         r"\bfood\s+bank\b", r"\bEBT\b.*\baccept",
+                         r"\bsupermarket\b.*\bclos", r"\bfresh\s+food\b.*\baccess"]),
 ]
 
 # Pre-compile all patterns for speed
