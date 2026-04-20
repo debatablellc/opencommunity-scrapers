@@ -1,14 +1,34 @@
 [
   {
     "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-04-14",
+    "title": "Cannon Township Planning Commission Document \u2014 2026-04-14",
+    "url": "https://cannontwp.civicweb.net/document/74449/Planning%20Commission%20-%2014%20Apr%202026.pdf?handle=4CB9008EFA90499A9E91D36066039D8C",
+    "scraped_at": "2026-04-20T17:06:31.115427",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5442",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
     "body_name": "Cannon Township Zoning Board of Appeals",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-03-16",
     "title": "Cannon Township Zoning Board of Appeals Document \u2014 2026-03-16",
     "url": "https://cannontwp.civicweb.net/document/74376/Zoning%20Board%20of%20Appeals%20-%2016%20Mar%202026%20-%20CANCELL.pdf?handle=63B9F450600648A0A1FEC08F7179665F",
-    "scraped_at": "2026-03-24T09:45:20.338404",
+    "scraped_at": "2026-04-20T17:06:31.280136",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5441",
     "tags": [
       "document",
@@ -21,11 +41,13 @@
     "body_name": "Cannon Township Planning Commission",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-03-10",
     "title": "Cannon Township Planning Commission Document \u2014 2026-03-10",
     "url": "https://cannontwp.civicweb.net/document/74305/Planning%20Commission%20-%2010%20Mar%202026.pdf?handle=1147186EDEE44CD49574D77EFC5BAF2A",
-    "scraped_at": "2026-03-24T09:45:20.511571",
+    "scraped_at": "2026-04-20T17:06:31.451601",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5440",
     "tags": [
       "document",
@@ -37,11 +59,13 @@
     "body_name": "Cannon Township Planning Commission",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-02-10",
     "title": "Cannon Township Planning Commission Document \u2014 2026-02-10",
     "url": "https://cannontwp.civicweb.net/document/74133/Planning%20Commission%20-%2010%20Feb%202026.pdf?handle=4D71D5258ABD4AC9963BD1BECBD72972",
-    "scraped_at": "2026-03-24T09:45:20.653252",
+    "scraped_at": "2026-04-20T17:06:31.634935",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5439",
     "tags": [
       "document",
@@ -53,11 +77,13 @@
     "body_name": "Cannon Township Zoning Board of Appeals",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-02-16",
     "title": "Cannon Township Zoning Board of Appeals Document \u2014 2026-02-16",
     "url": "https://cannontwp.civicweb.net/document/74157/Zoning%20Board%20of%20Appeals%20-%2016%20Feb%202026.pdf?handle=968D3DD5A8574C0BBFA2073F0A1BAF0A",
-    "scraped_at": "2026-03-24T09:45:20.831395",
+    "scraped_at": "2026-04-20T17:06:31.826845",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5438",
     "tags": [
       "document",
@@ -70,11 +96,13 @@
     "body_name": "Cannon Township Zoning Board of Appeals",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-01-19",
     "title": "Cannon Township Zoning Board of Appeals Document \u2014 2026-01-19",
     "url": "https://cannontwp.civicweb.net/document/74023/Zoning%20Board%20of%20Appeals%20-%2019%20Jan%202026%20-%20CANCELL.pdf?handle=983EE52BC2514EA0B557A93FCE95A40D",
-    "scraped_at": "2026-03-24T09:45:20.987819",
+    "scraped_at": "2026-04-20T17:06:31.994680",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5437",
     "tags": [
       "document",
@@ -87,11 +115,13 @@
     "body_name": "Cannon Township Planning Commission",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-01-13",
     "title": "Cannon Township Planning Commission Document \u2014 2026-01-13",
     "url": "https://cannontwp.civicweb.net/document/74000/Planning%20Commission%20-%2013%20Jan%202026.pdf?handle=17DF0972714940EF8E619EF886F50BF1",
-    "scraped_at": "2026-03-24T09:45:21.151634",
+    "scraped_at": "2026-04-20T17:06:32.218850",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5436",
     "tags": [
       "document",
@@ -103,11 +133,31 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-04-13",
+    "title": "Cannon Township Board Document \u2014 2026-04-13",
+    "url": "https://cannontwp.civicweb.net/document/74526/Township%20Board%20-%2013%20Apr%202026.pdf?handle=CE5B39E747F14657869021A0115FFE39",
+    "scraped_at": "2026-04-20T17:06:35.083407",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5420",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-03-23",
     "title": "Cannon Township Board Document \u2014 2026-03-23",
     "url": "https://cannontwp.civicweb.net/document/74407/Township%20Board%20-%2023%20Mar%202026.pdf?handle=2BEB1AAC782643188043B827B228EB31",
-    "scraped_at": "2026-03-24T09:45:24.215732",
+    "scraped_at": "2026-04-20T17:06:35.275063",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5419",
     "tags": [
       "document",
@@ -119,11 +169,13 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-03-09",
     "title": "Cannon Township Board Document \u2014 2026-03-09",
     "url": "https://cannontwp.civicweb.net/document/74353/Township%20Board%20-%2009%20Mar%202026.pdf?handle=7FAAF56AB62A4C80B5A83CFB86065C01",
-    "scraped_at": "2026-03-24T09:45:24.434342",
+    "scraped_at": "2026-04-20T17:06:35.463280",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5418",
     "tags": [
       "document",
@@ -135,11 +187,13 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-02-23",
     "title": "Cannon Township Board Document \u2014 2026-02-23",
     "url": "https://cannontwp.civicweb.net/document/74267/Township%20Board%20-%2023%20Feb%202026.pdf?handle=C1E615FDE507401E832C1829BCB8C6DA",
-    "scraped_at": "2026-03-24T09:45:24.603376",
+    "scraped_at": "2026-04-20T17:06:35.648249",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5417",
     "tags": [
       "document",
@@ -151,11 +205,13 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-02-09",
     "title": "Cannon Township Board Document \u2014 2026-02-09",
     "url": "https://cannontwp.civicweb.net/document/74223/Township%20Board%20-%2009%20Feb%202026.pdf?handle=4D3AC9C6F6AD497D9F2DAA097637F3D9",
-    "scraped_at": "2026-03-24T09:45:24.797690",
+    "scraped_at": "2026-04-20T17:06:35.835752",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5416",
     "tags": [
       "document",
@@ -167,11 +223,13 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-01-26",
     "title": "Cannon Township Board Document \u2014 2026-01-26",
     "url": "https://cannontwp.civicweb.net/document/74111/Township%20Board%20-%2026%20Jan%202026.pdf?handle=9CD0F22E2BCF4BF3A283AB0253B6CFC5",
-    "scraped_at": "2026-03-24T09:45:24.968552",
+    "scraped_at": "2026-04-20T17:06:36.114097",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5415",
     "tags": [
       "document",
@@ -183,11 +241,13 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2026-01-12",
     "title": "Cannon Township Board Document \u2014 2026-01-12",
     "url": "https://cannontwp.civicweb.net/document/73996/Township%20Board%20-%2012%20Jan%202026.pdf?handle=A5C32BD40FD14680848A3AFAB46212B8",
-    "scraped_at": "2026-03-24T09:45:25.191306",
+    "scraped_at": "2026-04-20T17:06:36.327443",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5414",
     "tags": [
       "document",
@@ -199,11 +259,13 @@
     "body_name": "Cannon Township Zoning Board of Appeals",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-12-15",
     "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-12-15",
     "url": "https://cannontwp.civicweb.net/document/73217/Zoning%20Board%20of%20Appeals%20-%2015%20Dec%202025.pdf?handle=9192B508AECA49FA87A4FEDA233E7D8F",
-    "scraped_at": "2026-03-24T09:45:25.348209",
+    "scraped_at": "2026-04-20T17:06:36.510473",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5413",
     "tags": [
       "document",
@@ -216,11 +278,13 @@
     "body_name": "Cannon Township Planning Commission",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-11-12",
     "title": "Cannon Township Planning Commission Document \u2014 2025-11-12",
     "url": "https://cannontwp.civicweb.net/document/72990/Planning%20Commission%20-%2012%20Nov%202025.pdf?handle=6A6BA78F50E345559EEA7ACDC6ED2B9C",
-    "scraped_at": "2026-03-24T09:45:25.644146",
+    "scraped_at": "2026-04-20T17:06:36.859142",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5411",
     "tags": [
       "document",
@@ -232,11 +296,13 @@
     "body_name": "Cannon Township Zoning Board of Appeals",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-10-20",
     "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-10-20",
     "url": "https://cannontwp.civicweb.net/document/72888/Zoning%20Board%20of%20Appeals%20-%2020%20Oct%202025.pdf?handle=20F53A71F6B44FEA8995A59DD04EA958",
-    "scraped_at": "2026-03-24T09:45:25.824870",
+    "scraped_at": "2026-04-20T17:06:37.963019",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5410",
     "tags": [
       "document",
@@ -249,11 +315,13 @@
     "body_name": "Cannon Township Planning Commission",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-10-14",
     "title": "Cannon Township Planning Commission Document \u2014 2025-10-14",
     "url": "https://cannontwp.civicweb.net/document/72807/Planning%20Commission%20-%2014%20Oct%202025.pdf?handle=D1F2A935DA734B49BC4E86353EEF4EA6",
-    "scraped_at": "2026-03-24T09:45:25.972730",
+    "scraped_at": "2026-04-20T17:06:38.183375",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5409",
     "tags": [
       "document",
@@ -265,11 +333,13 @@
     "body_name": "Cannon Township Zoning Board of Appeals",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-09-15",
     "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-09-15",
     "url": "https://cannontwp.civicweb.net/document/72705/Zoning%20Board%20of%20Appeals%20-%2015%20Sep%202025.pdf?handle=F0055D3DC75846D69723331C89FF59D9",
-    "scraped_at": "2026-03-24T09:45:26.148694",
+    "scraped_at": "2026-04-20T17:06:38.565935",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5408",
     "tags": [
       "document",
@@ -279,14 +349,53 @@
   },
   {
     "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-08-18",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-08-18",
+    "url": "https://cannontwp.civicweb.net/document/72557/Zoning%20Board%20of%20Appeals%20-%2018%20Aug%202025.pdf?handle=FA0B3E5105684D74B3820B40963DE5CD",
+    "scraped_at": "2026-04-20T17:06:38.751920",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5407",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-08-12",
+    "title": "Cannon Township Planning Commission Document \u2014 2025-08-12",
+    "url": "https://cannontwp.civicweb.net/document/72497/Planning%20Commission%20-%2012%20Aug%202025.pdf?handle=843314A629DD4DCAA36008F8D39A4A51",
+    "scraped_at": "2026-04-20T17:06:38.911671",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5406",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
     "body_name": "Cannon Township The Communicator and Announcements",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": null,
     "title": "Cannon Township The Communicator and Announcements Document",
     "url": "https://cannontwp.civicweb.net/document/72445/The%20Communicator%20and%20Announcements%20-%2001%20Aug%20202.pdf?handle=8B8480BF5DCD4E02B541ED373E790EA8",
-    "scraped_at": "2026-03-24T09:45:26.609944",
+    "scraped_at": "2026-04-20T17:06:39.069388",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5405",
     "tags": [
       "document"
@@ -294,14 +403,90 @@
   },
   {
     "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-06-16",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-06-16",
+    "url": "https://cannontwp.civicweb.net/document/72286/Zoning%20Board%20of%20Appeals%20-%2016%20Jun%202025.pdf?handle=3321D3AE465D4394A73E0342A1DD3C95",
+    "scraped_at": "2026-04-20T17:06:39.256781",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5404",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-06-10",
+    "title": "Cannon Township Planning Commission Document \u2014 2025-06-10",
+    "url": "https://cannontwp.civicweb.net/document/72236/Planning%20Commission%20-%2010%20Jun%202025.pdf?handle=3EE86866E6AA4B968C0C6D18BB6482DD",
+    "scraped_at": "2026-04-20T17:06:39.462564",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5403",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-05-19",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-05-19",
+    "url": "https://cannontwp.civicweb.net/document/72134/Zoning%20Board%20of%20Appeals%20-%2019%20May%202025.pdf?handle=739926F599744010A73049D9487A0128",
+    "scraped_at": "2026-04-20T17:06:39.629714",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5402",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-05-13",
+    "title": "Cannon Township Planning Commission Document \u2014 2025-05-13",
+    "url": "https://cannontwp.civicweb.net/document/72094/Planning%20Commission%20-%2013%20May%202025.pdf?handle=D67C1965E4CA47589D90A1FE538B8815",
+    "scraped_at": "2026-04-20T17:06:39.812277",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5401",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
     "body_name": "Cannon Township The Communicator and Announcements",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": null,
     "title": "Cannon Township The Communicator and Announcements Document",
     "url": "https://cannontwp.civicweb.net/document/71998/The%20Communicator%20and%20Announcements%20-%2002%20May%20202.pdf?handle=4EA6E7E7E7584522A6B0985823DC5F92",
-    "scraped_at": "2026-03-24T09:45:27.364466",
+    "scraped_at": "2026-04-20T17:06:39.936977",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5400",
     "tags": [
       "document"
@@ -309,14 +494,90 @@
   },
   {
     "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-04-21",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-04-21",
+    "url": "https://cannontwp.civicweb.net/document/71957/Zoning%20Board%20of%20Appeals%20-%2021%20Apr%202025.pdf?handle=EF110F86603847F4B659D5BF9DB62ED9",
+    "scraped_at": "2026-04-20T17:06:40.142303",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5399",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-04-08",
+    "title": "Cannon Township Planning Commission Document \u2014 2025-04-08",
+    "url": "https://cannontwp.civicweb.net/document/71876/Planning%20Commission%20-%2008%20Apr%202025.pdf?handle=1734CABEAC9F4AEC9A20DBECC859D88F",
+    "scraped_at": "2026-04-20T17:06:40.307929",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5398",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-03-17",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-03-17",
+    "url": "https://cannontwp.civicweb.net/document/71751/Zoning%20Board%20of%20Appeals%20-%2017%20Mar%202025.pdf?handle=9F399BB79F2848C2970918469405B3B2",
+    "scraped_at": "2026-04-20T17:06:40.514292",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5397",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-03-11",
+    "title": "Cannon Township Planning Commission Document \u2014 2025-03-11",
+    "url": "https://cannontwp.civicweb.net/document/71710/Planning%20Commission%20-%2011%20Mar%202025.pdf?handle=3B12C148031744EAAA8F92EE7F11F44F",
+    "scraped_at": "2026-04-20T17:06:40.693978",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5396",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-11-24",
     "title": "Cannon Township Board Document \u2014 2025-11-24",
     "url": "https://cannontwp.civicweb.net/document/73101/Township%20Board%20-%2024%20Nov%202025.pdf?handle=8F548EF85CF0440E8C26BA9EF3D3839B",
-    "scraped_at": "2026-03-24T09:45:28.187284",
+    "scraped_at": "2026-04-20T17:06:40.874542",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5395",
     "tags": [
       "document",
@@ -328,11 +589,13 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-10-27",
     "title": "Cannon Township Board Document \u2014 2025-10-27",
     "url": "https://cannontwp.civicweb.net/document/72932/Township%20Board%20-%2027%20Oct%202025.pdf?handle=1B2103663FB2411E9AEADC939D281CB8",
-    "scraped_at": "2026-03-24T09:45:28.387113",
+    "scraped_at": "2026-04-20T17:06:41.076469",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5394",
     "tags": [
       "document",
@@ -344,11 +607,13 @@
     "body_name": "Cannon Township",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-11-10",
     "title": "Cannon Township Document \u2014 2025-11-10",
     "url": "https://cannontwp.civicweb.net/document/73045/10%20Nov%202025.pdf?handle=24F1DB056FF14C7289449ABD36C42BAC",
-    "scraped_at": "2026-03-24T09:45:28.583107",
+    "scraped_at": "2026-04-20T17:06:41.287339",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5393",
     "tags": [
       "document"
@@ -359,11 +624,13 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-10-13",
     "title": "Cannon Township Board Document \u2014 2025-10-13",
     "url": "https://cannontwp.civicweb.net/document/72851/Township%20Board%20-%2013%20Oct%202025.pdf?handle=5925BD4E4D574883994AE40E48B45ED3",
-    "scraped_at": "2026-03-24T09:45:28.771014",
+    "scraped_at": "2026-04-20T17:06:41.572755",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5392",
     "tags": [
       "document",
@@ -375,11 +642,13 @@
     "body_name": "Cannon Township",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-09-22",
     "title": "Cannon Township Document \u2014 2025-09-22",
     "url": "https://cannontwp.civicweb.net/document/72758/22%20Sep%202025.pdf?handle=8AF23210CE974F1289195597A0A7C01D",
-    "scraped_at": "2026-03-24T09:45:28.937392",
+    "scraped_at": "2026-04-20T17:06:41.761603",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5391",
     "tags": [
       "document"
@@ -390,12 +659,31 @@
     "body_name": "Cannon Township",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-09-08",
     "title": "Cannon Township Document \u2014 2025-09-08",
     "url": "https://cannontwp.civicweb.net/document/72667/08%20Sep%202025.pdf?handle=1A8C33276012467C90FE07730A214B32",
-    "scraped_at": "2026-03-24T09:45:29.127367",
+    "scraped_at": "2026-04-20T17:06:41.968369",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5390",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-08-25",
+    "title": "Cannon Township Document \u2014 2025-08-25",
+    "url": "https://cannontwp.civicweb.net/document/72613/25%20Aug%202025.pdf?handle=15F8E237F8FC403AA893FC6C8B747DED",
+    "scraped_at": "2026-04-20T17:06:42.151969",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5389",
     "tags": [
       "document"
     ]
@@ -405,11 +693,153 @@
     "body_name": "Cannon Township Board",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-08-11",
+    "title": "Cannon Township Board Document \u2014 2025-08-11",
+    "url": "https://cannontwp.civicweb.net/document/72542/Township%20Board%20-%2011%20Aug%202025.pdf?handle=64700F93EA064D8490E11999DB3887E2",
+    "scraped_at": "2026-04-20T17:06:42.649432",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5388",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-07-28",
+    "title": "Cannon Township Document \u2014 2025-07-28",
+    "url": "https://cannontwp.civicweb.net/document/72435/28%20Jul%202025.pdf?handle=0563BD8C5C8B4A28881AAF6DDD0942F7",
+    "scraped_at": "2026-04-20T17:06:42.859257",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5387",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-07-14",
+    "title": "Cannon Township Document \u2014 2025-07-14",
+    "url": "https://cannontwp.civicweb.net/document/72382/14%20Jul%202025.pdf?handle=AE87DD0ABBB7440BB151204F14878D04",
+    "scraped_at": "2026-04-20T17:06:43.067724",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5386",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-06-23",
+    "title": "Cannon Township Document \u2014 2025-06-23",
+    "url": "https://cannontwp.civicweb.net/document/72332/23%20Jun%202025.pdf?handle=B4E3C297C29748E08C53C342D7DF478D",
+    "scraped_at": "2026-04-20T17:06:43.681217",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5385",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-06-09",
+    "title": "Cannon Township Document \u2014 2025-06-09",
+    "url": "https://cannontwp.civicweb.net/document/72246/09%20Jun%202025.pdf?handle=E54C266C5B1A4A88963366E94986D3CC",
+    "scraped_at": "2026-04-20T17:06:44.801117",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5383",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-05-12",
+    "title": "Cannon Township Board Document \u2014 2025-05-12",
+    "url": "https://cannontwp.civicweb.net/document/72090/Township%20Board%20-%2012%20May%202025.pdf?handle=90E7F4AAC35342659ABEADF4C2C4DCE1",
+    "scraped_at": "2026-04-20T17:06:44.999642",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5382",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-04-28",
+    "title": "Cannon Township Board Document \u2014 2025-04-28",
+    "url": "https://cannontwp.civicweb.net/document/71995/Township%20Board%20-%2028%20Apr%202025.pdf?handle=9A8F50AD330F4026947DF315B0450714",
+    "scraped_at": "2026-04-20T17:06:45.215481",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5381",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-04-14",
+    "title": "Cannon Township Board Document \u2014 2025-04-14",
+    "url": "https://cannontwp.civicweb.net/document/71906/Township%20Board%20-%2014%20Apr%202025.pdf?handle=D0910720E1C745B6B474498634517723",
+    "scraped_at": "2026-04-20T17:06:46.006075",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5380",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": "2025-12-08",
     "title": "Cannon Township Board Document \u2014 2025-12-08",
     "url": "https://cannontwp.civicweb.net/document/73191/Township%20Board%20-%2008%20Dec%202025.pdf?handle=A53CA598DBF645FD9EDF8EF19BA6BB8C",
-    "scraped_at": "2026-03-24T09:45:31.159708",
+    "scraped_at": "2026-04-20T17:06:46.230418",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5379",
     "tags": [
       "document",
@@ -421,14 +851,886 @@
     "body_name": "Cannon Township The Communicator and Announcements",
     "place": "Cannon Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "document",
     "meeting_date": null,
     "title": "Cannon Township The Communicator and Announcements Document",
     "url": "https://cannontwp.civicweb.net/document/71036/The%20Communicator%20and%20Announcements%20-%2023%20Jan%20202.pdf?handle=1D7E3C0180C84E1F982F7F8606F865E9",
-    "scraped_at": "2026-03-24T09:45:31.278161",
+    "scraped_at": "2026-04-20T17:06:46.362410",
     "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5378",
     "tags": [
       "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-02-11",
+    "title": "Cannon Township Planning Commission Document \u2014 2025-02-11",
+    "url": "https://cannontwp.civicweb.net/document/70982/Planning%20Commission%20-%2011%20Feb%202025.pdf?handle=4A834E16CB1D41B98CC429528BD79547",
+    "scraped_at": "2026-04-20T17:06:46.566894",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5377",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-01-20",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2025-01-20",
+    "url": "https://cannontwp.civicweb.net/document/70881/Zoning%20Board%20of%20Appeals%20-%2020%20Jan%202025.pdf?handle=9315162469DD4214AEB430717D3A5B99",
+    "scraped_at": "2026-04-20T17:06:46.739611",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5376",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-03-10",
+    "title": "Cannon Township Board Document \u2014 2025-03-10",
+    "url": "https://cannontwp.civicweb.net/document/71698/Township%20Board%20-%2010%20Mar%202025.pdf?handle=D7120C91F09747EBA00BB49413680DB3",
+    "scraped_at": "2026-04-20T17:06:46.953783",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5375",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-02-24",
+    "title": "Cannon Township Board Document \u2014 2025-02-24",
+    "url": "https://cannontwp.civicweb.net/document/71591/Township%20Board%20-%2024%20Feb%202025.pdf?handle=C849892DB4C14BE088D34E9B21B7F3C8",
+    "scraped_at": "2026-04-20T17:06:47.155229",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5374",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-03-24",
+    "title": "Cannon Township Document \u2014 2025-03-24",
+    "url": "https://cannontwp.civicweb.net/document/71802/24%20Mar%202025.pdf?handle=603522327B754EF19EE77EB85BC0140F",
+    "scraped_at": "2026-04-20T17:06:47.369138",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5373",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-02-10",
+    "title": "Cannon Township Document \u2014 2025-02-10",
+    "url": "https://cannontwp.civicweb.net/document/71029/10%20Feb%202025.pdf?handle=9ED1A282DF284C18B470151636DBB9EE",
+    "scraped_at": "2026-04-20T17:06:47.576306",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5372",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-01-27",
+    "title": "Cannon Township Document \u2014 2025-01-27",
+    "url": "https://cannontwp.civicweb.net/document/70945/27%20Jan%202025.pdf?handle=52859DA7ABAD4ECCA22A96197A6D0786",
+    "scraped_at": "2026-04-20T17:06:47.801979",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5371",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2025-01-13",
+    "title": "Cannon Township Board Document \u2014 2025-01-13",
+    "url": "https://cannontwp.civicweb.net/document/70843/Township%20Board%20-%2013%20Jan%202025.pdf?handle=74B9563071E349FD8479A75F4523A85B",
+    "scraped_at": "2026-04-20T17:06:47.997953",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5370",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-12-10",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-12-10",
+    "url": "https://cannontwp.civicweb.net/document/70555/Planning%20Commission%20-%2010%20Dec%202024.pdf?handle=DDF51D6E395E423AB6B8A22B96F4A6F8",
+    "scraped_at": "2026-04-20T17:06:48.168242",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5369",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-11-18",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-11-18",
+    "url": "https://cannontwp.civicweb.net/document/70423/Zoning%20Board%20of%20Appeals%20-%2018%20Nov%202024.pdf?handle=3FCCC97FB8A44EE8A799616748D1B8C6",
+    "scraped_at": "2026-04-20T17:06:48.379009",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5368",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-11-12",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-11-12",
+    "url": "https://cannontwp.civicweb.net/document/70390/Planning%20Commission%20-%2012%20Nov%202024.pdf?handle=680DE72B79274A4686E5A4362617D33A",
+    "scraped_at": "2026-04-20T17:06:48.564021",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5367",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-10-21",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-10-21",
+    "url": "https://cannontwp.civicweb.net/document/70308/Zoning%20Board%20of%20Appeals%20-%2021%20Oct%202024.pdf?handle=F818F527FEA44B1083296E1FCA646362",
+    "scraped_at": "2026-04-20T17:06:48.757794",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5366",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-09-03",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-09-03",
+    "url": "https://cannontwp.civicweb.net/document/70128/Zoning%20Board%20of%20Appeals%20-%2003%20Sep%202024.pdf?handle=38961749878E49979226C711F23C9823",
+    "scraped_at": "2026-04-20T17:06:48.950318",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5365",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-09-10",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-09-10",
+    "url": "https://cannontwp.civicweb.net/document/70176/Planning%20Commission%20-%2010%20Sep%202024.pdf?handle=124A38B399BE4D8CB3DFD652CF597425",
+    "scraped_at": "2026-04-20T17:06:49.139809",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5364",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-08-13",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-08-13",
+    "url": "https://cannontwp.civicweb.net/document/69955/Planning%20Commission%20-%2013%20Aug%202024.pdf?handle=ED8FD97360AA42D7B9CD04ACEE9F6C41",
+    "scraped_at": "2026-04-20T17:06:49.507484",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5362",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-07-15",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-07-15",
+    "url": "https://cannontwp.civicweb.net/document/69862/Zoning%20Board%20of%20Appeals%20-%2015%20Jul%202024.pdf?handle=0DC87304381E4724BF0B1CB85A492857",
+    "scraped_at": "2026-04-20T17:06:49.802665",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5361",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-07-09",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-07-09",
+    "url": "https://cannontwp.civicweb.net/document/69818/Planning%20Commission%20-%2009%20Jul%202024.pdf?handle=6902907C18544184A6385887E753949C",
+    "scraped_at": "2026-04-20T17:06:50.006808",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5360",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Special Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-06-25",
+    "title": "Cannon Township Special Planning Commission Document \u2014 2024-06-25",
+    "url": "https://cannontwp.civicweb.net/document/69696/Special%20Planning%20Commission%20-%2025%20Jun%202024.pdf?handle=FA84053C72614F0385B3570E506A9478",
+    "scraped_at": "2026-04-20T17:06:50.213079",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5359",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-05-20",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-05-20",
+    "url": "https://cannontwp.civicweb.net/document/69527/Zoning%20Board%20of%20Appeals%20-%2020%20May%202024.pdf?handle=F94A16C13C024498BB4E8B2CF67DCBEC",
+    "scraped_at": "2026-04-20T17:06:50.838919",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5358",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-05-14",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-05-14",
+    "url": "https://cannontwp.civicweb.net/document/69463/Planning%20Commission%20-%2014%20May%202024.pdf?handle=9199B02119DE46768DFC53C2C4C661C1",
+    "scraped_at": "2026-04-20T17:06:51.044447",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5357",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-04-15",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-04-15",
+    "url": "https://cannontwp.civicweb.net/document/69197/Zoning%20Board%20of%20Appeals%20-%2015%20Apr%202024.pdf?handle=0D7538F4B91643C3B4382D0740F5631B",
+    "scraped_at": "2026-04-20T17:06:51.539845",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5354",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-03-18",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-03-18",
+    "url": "https://cannontwp.civicweb.net/document/68960/Zoning%20Board%20of%20Appeals%20-%2018%20Mar%202024.pdf?handle=F3B1B6872BC74243922D5DFDF0162E9C",
+    "scraped_at": "2026-04-20T17:06:51.771995",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5353",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-03-12",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-03-12",
+    "url": "https://cannontwp.civicweb.net/document/68890/Planning%20Commission%20-%2012%20Mar%202024.pdf?handle=7734BC7939094503B8C3C77B6D5BAD3A",
+    "scraped_at": "2026-04-20T17:06:51.941741",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5352",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-04-09",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-04-09",
+    "url": "https://cannontwp.civicweb.net/document/69141/Planning%20Commission%20-%2009%20Apr%202024.pdf?handle=1C7034A11ADB4819BE385CEFA916794F",
+    "scraped_at": "2026-04-20T17:06:52.104746",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5351",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-12-09",
+    "title": "Cannon Township Board Document \u2014 2024-12-09",
+    "url": "https://cannontwp.civicweb.net/document/70596/Township%20Board%20-%2009%20Dec%202024.pdf?handle=677EEF92964640978E72FEBAFA876A0C",
+    "scraped_at": "2026-04-20T17:06:52.473587",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5349",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-11-25",
+    "title": "Cannon Township Board Document \u2014 2024-11-25",
+    "url": "https://cannontwp.civicweb.net/document/70505/Township%20Board%20-%2025%20Nov%202024.pdf?handle=EF1BF42E1743440F849241FD58A85C3D",
+    "scraped_at": "2026-04-20T17:06:52.669007",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5348",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-10-28",
+    "title": "Cannon Township Board Document \u2014 2024-10-28",
+    "url": "https://cannontwp.civicweb.net/document/70349/Township%20Board%20-%2028%20Oct%202024.pdf?handle=B7A41E217883448DACA2A701AF809F21",
+    "scraped_at": "2026-04-20T17:06:52.895227",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5347",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-10-14",
+    "title": "Cannon Township Board Document \u2014 2024-10-14",
+    "url": "https://cannontwp.civicweb.net/document/70271/Township%20Board%20-%2014%20Oct%202024.pdf?handle=3F2A5FB1D0DF43A4B51480CA0D1F171F",
+    "scraped_at": "2026-04-20T17:06:53.096471",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5346",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-09-23",
+    "title": "Cannon Township Board Document \u2014 2024-09-23",
+    "url": "https://cannontwp.civicweb.net/document/70241/Township%20Board%20-%2023%20Sep%202024.pdf?handle=D733FD7749FB465188F9E0EC7D8A00D8",
+    "scraped_at": "2026-04-20T17:06:53.275210",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5345",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-09-09",
+    "title": "Cannon Township Board Document \u2014 2024-09-09",
+    "url": "https://cannontwp.civicweb.net/document/70202/Township%20Board%20-%2009%20Sep%202024.pdf?handle=F300A25B1C814F648FBBE49438CC58E6",
+    "scraped_at": "2026-04-20T17:06:53.733722",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5344",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-08-26",
+    "title": "Cannon Township Board Document \u2014 2024-08-26",
+    "url": "https://cannontwp.civicweb.net/document/70093/Township%20Board%20-%2026%20Aug%202024.pdf?handle=A3311E20CF554C2DA474AC58DA09DF39",
+    "scraped_at": "2026-04-20T17:06:53.927655",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5343",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-08-12",
+    "title": "Cannon Township Board Document \u2014 2024-08-12",
+    "url": "https://cannontwp.civicweb.net/document/70015/Township%20Board%20-%2012%20Aug%202024.pdf?handle=7006BB2E6AAC4863B52A5C182B336560",
+    "scraped_at": "2026-04-20T17:06:54.180379",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5342",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-07-22",
+    "title": "Cannon Township Board Document \u2014 2024-07-22",
+    "url": "https://cannontwp.civicweb.net/document/69909/Township%20Board%20-%2022%20Jul%202024.pdf?handle=9A203F9C1E7A47E995F4F38DDC8150FC",
+    "scraped_at": "2026-04-20T17:06:54.474980",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5341",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-07-08",
+    "title": "Cannon Township Board Document \u2014 2024-07-08",
+    "url": "https://cannontwp.civicweb.net/document/69816/Township%20Board%20-%2008%20Jul%202024.pdf?handle=3145C0FBA25D44D8B1A8DBD24F8D6A0D",
+    "scraped_at": "2026-04-20T17:06:54.678409",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5340",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-06-24",
+    "title": "Cannon Township Board Document \u2014 2024-06-24",
+    "url": "https://cannontwp.civicweb.net/document/69694/Township%20Board%20-%2024%20Jun%202024.pdf?handle=91FE6F7F27EA4F0DAAAC125C08F13002",
+    "scraped_at": "2026-04-20T17:06:54.869751",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5339",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-06-10",
+    "title": "Cannon Township Board Document \u2014 2024-06-10",
+    "url": "https://cannontwp.civicweb.net/document/69585/Township%20Board%20-%2010%20Jun%202024.pdf?handle=AF296E4B961741C78200E53442DB403A",
+    "scraped_at": "2026-04-20T17:06:55.101514",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5338",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-05-13",
+    "title": "Cannon Township Board Document \u2014 2024-05-13",
+    "url": "https://cannontwp.civicweb.net/document/69490/Township%20Board%20-%2013%20May%202024.pdf?handle=6FAFDCE280124A669A99265508502CF0",
+    "scraped_at": "2026-04-20T17:06:55.319711",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5337",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-04-22",
+    "title": "Cannon Township Board Document \u2014 2024-04-22",
+    "url": "https://cannontwp.civicweb.net/document/69364/Township%20Board%20-%2022%20Apr%202024.pdf?handle=36FDD04D78EB493D9B4F0B673C3B16C4",
+    "scraped_at": "2026-04-20T17:06:55.494603",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5336",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-04-08",
+    "title": "Cannon Township Board Document \u2014 2024-04-08",
+    "url": "https://cannontwp.civicweb.net/document/69152/Township%20Board%20-%2008%20Apr%202024.pdf?handle=9C7F48ECAA0C49499184DDCBAF14609B",
+    "scraped_at": "2026-04-20T17:06:55.690216",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5335",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-03-25",
+    "title": "Cannon Township Board Document \u2014 2024-03-25",
+    "url": "https://cannontwp.civicweb.net/document/69075/Township%20Board%20-%2025%20Mar%202024.pdf?handle=2EF6E57E7DA94756A08E30F7C0D29705",
+    "scraped_at": "2026-04-20T17:06:55.867662",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5334",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-03-11",
+    "title": "Cannon Township Board Document \u2014 2024-03-11",
+    "url": "https://cannontwp.civicweb.net/document/68921/Township%20Board%20-%2011%20Mar%202024.pdf?handle=CDCCBF8674164D23AC3215BCEB7D4136",
+    "scraped_at": "2026-04-20T17:06:56.150969",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5333",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-02-12",
+    "title": "Cannon Township Board Document \u2014 2024-02-12",
+    "url": "https://cannontwp.civicweb.net/document/68797/Township%20Board%20-%2012%20Feb%202024.pdf?handle=CE003A4669DE4943BCF96FD35734C3EA",
+    "scraped_at": "2026-04-20T17:06:56.332817",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5332",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-01-09",
+    "title": "Cannon Township Planning Commission Document \u2014 2024-01-09",
+    "url": "https://cannontwp.civicweb.net/document/68323/Planning%20Commission%20-%2009%20Jan%202024.pdf?handle=D41B14DC4D4D4B5B985C3F4155EDD03B",
+    "scraped_at": "2026-04-20T17:06:56.512964",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5331",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-01-22",
+    "title": "Cannon Township Board Document \u2014 2024-01-22",
+    "url": "https://cannontwp.civicweb.net/document/68662/Township%20Board%20-%2022%20Jan%202024.pdf?handle=55D72DD88D1844EEA40832F0AF0BFE9C",
+    "scraped_at": "2026-04-20T17:06:56.697014",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5330",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Board",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-01-08",
+    "title": "Cannon Township Board Document \u2014 2024-01-08",
+    "url": "https://cannontwp.civicweb.net/document/68360/Township%20Board%20-%2008%20Jan%202024.pdf?handle=19171D4275F5411397387E655C5CE3D6",
+    "scraped_at": "2026-04-20T17:06:56.928424",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5329",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Zoning Board of Appeals",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2024-01-15",
+    "title": "Cannon Township Zoning Board of Appeals Document \u2014 2024-01-15",
+    "url": "https://cannontwp.civicweb.net/document/68611/Zoning%20Board%20of%20Appeals%20-%2015%20Jan%202024.pdf?handle=C481AB4E18FA49F098B16193FED48F1F",
+    "scraped_at": "2026-04-20T17:06:57.097695",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5328",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Sewer Committee",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2023-12-20",
+    "title": "Cannon Township Sewer Committee Document \u2014 2023-12-20",
+    "url": "https://cannontwp.civicweb.net/document/67900/Sewer%20Committee%20-%2020%20Dec%202023.pdf?handle=03AB454CF0CD48D6ABAAC2E645429841",
+    "scraped_at": "2026-04-20T17:06:57.261475",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5327",
+    "tags": [
+      "document",
+      "water"
+    ]
+  },
+  {
+    "org_slug": "cannon-township-mi",
+    "body_name": "Cannon Township Planning Commission",
+    "place": "Cannon Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2023-12-12",
+    "title": "Cannon Township Planning Commission Document \u2014 2023-12-12",
+    "url": "https://cannontwp.civicweb.net/document/67868/Planning%20Commission%20-%2012%20Dec%202023.pdf?handle=C6E5665438634354833257BA274D042D",
+    "scraped_at": "2026-04-20T17:06:57.420096",
+    "source_url": "https://cannontwp.civicweb.net/Portal/MeetingInformation.aspx?Id=5326",
+    "tags": [
+      "document",
+      "planning-commission"
     ]
   }
 ]

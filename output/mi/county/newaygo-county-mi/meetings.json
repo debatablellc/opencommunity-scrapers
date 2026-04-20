@@ -1,0 +1,74 @@
+[
+  {
+    "org_slug": "newaygo-county-mi",
+    "body_name": "Newaygo County Board of Commissioners",
+    "place": "Newaygo County",
+    "state": "mi",
+    "level": "county",
+    "county": "newaygo",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-25",
+    "title": "Agenda \u2014 2026-03-25",
+    "url": "https://www.newaygocountymi.gov/wp-content/uploads/2026/01/3-25-2026-Health-Education-and-Human-Services-Committee-Meeting-Agenda.pdf",
+    "scraped_at": "2026-04-20T17:14:36.183297",
+    "source_url": "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "newaygo-county-mi",
+    "body_name": "Newaygo County Board of Commissioners",
+    "place": "Newaygo County",
+    "state": "mi",
+    "level": "county",
+    "county": "newaygo",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-04",
+    "title": "Agenda \u2014 2026-03-04",
+    "url": "https://www.newaygocountymi.gov/wp-content/uploads/2026/01/3-4-2026-Physical-and-Economic-Development-Committee-Meeting-Agenda.pdf",
+    "scraped_at": "2026-04-20T17:14:36.183317",
+    "source_url": "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "newaygo-county-mi",
+    "body_name": "Newaygo County Board of Commissioners",
+    "place": "Newaygo County",
+    "state": "mi",
+    "level": "county",
+    "county": "newaygo",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-04",
+    "title": "Minutes \u2014 2026-03-04",
+    "url": "https://www.newaygocountymi.gov/wp-content/uploads/2026/01/3-4-2026-Physical-and-Economic-Development-Committee-Meeting-Minutes.pdf",
+    "scraped_at": "2026-04-20T17:14:36.183331",
+    "source_url": "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "newaygo-county-mi",
+    "body_name": "Newaygo County Board of Commissioners",
+    "place": "Newaygo County",
+    "state": "mi",
+    "level": "county",
+    "county": "newaygo",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-11",
+    "title": "Agenda \u2014 2026-03-11",
+    "url": "https://www.newaygocountymi.gov/wp-content/uploads/2026/01/3-11-2026-Public-Safety-and-Judicial-Committee-Meeting-Agenda.pdf",
+    "scraped_at": "2026-04-20T17:14:36.183343",
+    "source_url": "https://www.newaygocountymi.gov/board_of_commissione/agendas-minutes-videos/",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  }
+]

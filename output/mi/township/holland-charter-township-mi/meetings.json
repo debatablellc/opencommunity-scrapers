@@ -1,0 +1,381 @@
+[
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Water Quality Report",
+    "url": "https://hct.holland.mi.us/images/FINAL_Holland%20Water%20Report_2024.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616522",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "water"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Agenda",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Agenda_041626.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616550",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "March 2026 Building Report",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_4b_-_March_2026_Building_Report.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616575",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "development",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "March\u00a0Fire Department Activity Report",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_4b_-_March_Fire_Department_Activity_Report.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616601",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "March\u00a0Sheriff Activity Report",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_4b_-_March_Sheriff_Activity_Report.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616623",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Approve bills and financial transactions for the month of March",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_4c_-_Bills_and_Financial_Transactions_for_Month_of_March_2026.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616650",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "budget",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-19",
+    "title": "Regular Board Meeting Minutes from March 19, 2026 \u2014 2026-03-19",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_4d_-_March_19_2026.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616672",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Second Reading and Consideration of Adoption of Zoning Ordinance Map Amendment \u2013 0 (vac) Quincy St. (Parcel #70-16-09-10",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_6_-_2nd_Reading_-_Rezoning_-_0_vac_Quincy_St_70-16-09-100-012_-_04.16.26.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616723",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "ordinance",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-03-31",
+    "title": "March 31, 2026 interim financial report \u2014 2026-03-31",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_7_-_Interim_Financial_Report_March_31_2026.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616736",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "budget",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-08-04",
+    "title": "resolution concerning a Public Safety millage proposition to be placed on the ballot for the August 4, 2026 primary elec",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_8_-_Resolution_concerning_a_public_safety_millage_proposition.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616757",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "budget",
+      "document",
+      "election",
+      "ordinance",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "request for installation of a streetlight \u2013 588 Howard Avenue",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_9_-_Streetlight_installation_request_588_Howard_Avenue.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616786",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "resolution to approve annual appropriations for contracted community services",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_10_-_Resolution_for_Renewal_of_Contracted_Services_Agreements.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616813",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Quit-Claim Deed for abandoned Ottawa Street rights-of-way",
+    "url": "https://hct.holland.mi.us/images/4-16-26-TB/Item_11a-b_-_Consideration_of_Quit-Claim_Deeds_for_abandoned_Ottawa_Street_right-of-way.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616846",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Agenda",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/1._Agenda_-_04-14-26.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616878",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-03",
+    "title": "minutes for regular meeting of March 3, 2026 \u2014 2026-03-03",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/3._03-03-2026_-_Minutes_-_Draft.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616894",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-18",
+    "title": "special meeting of March 18, 2026 \u2014 2026-03-18",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/3._03-18-2026_-_Special_Meeting_Minutes_-_Draft.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616906",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "352 Beeline Rd (70-16-20-200-016) \u2013 Zoning Ordinance Map Amendment",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/4a._352_Beeline_Rd_-_Rezoning_Application_-_041426.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616937",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "ordinance",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Zoning Ordinance Text Amendment",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/4b._Zoning_Text_Amendment_Application_Section_9.20_-_041426.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616960",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "document",
+      "ordinance",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "3717 Beeline Rd (70-16-09-200-037) \u2013 Planned Unit Development, Preliminary Development Plan",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/4c._3717_Beeline_Rd_-_Preliminary_PUD_Application_The_Cottages_at_Holland_-_041426.pdf",
+    "scraped_at": "2026-04-20T17:13:51.616994",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "development",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "0 (vac) Crossings Ct (70-16-22-271-011) \u2013 Amendment to the Crossings Court Planned Unit Development Final Development Pl",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/4d._0_Vac_Crossings_Court_-_PUD_Amendment_Application_-_041426.pdf",
+    "scraped_at": "2026-04-20T17:13:51.617028",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "development",
+      "document",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "holland-charter-township-mi",
+    "body_name": "Holland Charter Township",
+    "place": "Holland Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "3320-3228 West Shore Dr (70-16-09-300-086) \u2013 Special Land Use Permit",
+    "url": "https://hct.holland.mi.us/images/4-14-26-PC/4e._3320-3228_West_Shore_Dr_-_SLU_Permit_Application_-_041426.pdf",
+    "scraped_at": "2026-04-20T17:13:51.617058",
+    "source_url": "https://hct.holland.mi.us/agendas-minutes",
+    "tags": [
+      "development",
+      "document"
+    ]
+  }
+]

@@ -4,11 +4,13 @@
     "body_name": "9-1-1 District Board",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-27",
     "title": "9-1-1 District Board Agenda 2026-01-27",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01272026-563",
-    "scraped_at": "2026-03-24T09:48:13.426819",
+    "scraped_at": "2026-04-20T17:12:54.535943",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -16,14 +18,67 @@
   },
   {
     "org_slug": "monroe-county-mi",
+    "body_name": "Apportionment Commission",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2021-09-07",
+    "title": "Apportionment Commission Agenda 2021-09-07",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_09072021-56",
+    "scraped_at": "2026-04-20T17:12:54.535984",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Apportionment Commission",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2021-05-26",
+    "title": "Apportionment Commission Agenda 2021-05-26",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_05262021-57",
+    "scraped_at": "2026-04-20T17:12:54.536013",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Apportionment Commission",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2021-05-26",
+    "title": "Apportionment Commission Minutes 2021-05-26",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_05262021-57",
+    "scraped_at": "2026-04-20T17:12:54.536030",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
     "body_name": "Bicycle & Pedestrian Advisory Panel",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-02-26",
     "title": "Bicycle & Pedestrian Advisory Panel Agenda 2026-02-26",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02262026-572",
-    "scraped_at": "2026-03-24T09:48:13.426940",
+    "scraped_at": "2026-04-20T17:12:54.536072",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -34,11 +89,13 @@
     "body_name": "Bicycle & Pedestrian Advisory Panel",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "minutes",
     "meeting_date": "2026-02-26",
     "title": "Bicycle & Pedestrian Advisory Panel Minutes 2026-02-26",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_02262026-572",
-    "scraped_at": "2026-03-24T09:48:13.426959",
+    "scraped_at": "2026-04-20T17:12:54.536089",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "minutes"
@@ -49,11 +106,13 @@
     "body_name": "Bicycle & Pedestrian Advisory Panel",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-29",
     "title": "Bicycle & Pedestrian Advisory Panel Agenda 2026-01-29",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01292026-565",
-    "scraped_at": "2026-03-24T09:48:13.426982",
+    "scraped_at": "2026-04-20T17:12:54.536117",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -64,11 +123,13 @@
     "body_name": "Board of Commissioners",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-02-17",
     "title": "Board of Commissioners Agenda 2026-02-17",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02172026-571",
-    "scraped_at": "2026-03-24T09:48:13.427011",
+    "scraped_at": "2026-04-20T17:12:54.536154",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda",
@@ -80,11 +141,13 @@
     "body_name": "Board of Commissioners",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-02-03",
     "title": "Board of Commissioners Agenda 2026-02-03",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02032026-567",
-    "scraped_at": "2026-03-24T09:48:13.427035",
+    "scraped_at": "2026-04-20T17:12:54.536183",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda",
@@ -96,11 +159,13 @@
     "body_name": "Board of Commissioners",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "minutes",
     "meeting_date": "2026-02-03",
     "title": "Board of Commissioners Minutes 2026-02-03",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_02032026-567",
-    "scraped_at": "2026-03-24T09:48:13.427055",
+    "scraped_at": "2026-04-20T17:12:54.536199",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "county-board",
@@ -112,11 +177,13 @@
     "body_name": "Board of Commissioners",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-20",
     "title": "Board of Commissioners Agenda 2026-01-20",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01202026-561",
-    "scraped_at": "2026-03-24T09:48:13.427077",
+    "scraped_at": "2026-04-20T17:12:54.536233",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda",
@@ -128,11 +195,13 @@
     "body_name": "Board of Commissioners",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "minutes",
     "meeting_date": "2026-01-20",
     "title": "Board of Commissioners Minutes 2026-01-20",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_01202026-561",
-    "scraped_at": "2026-03-24T09:48:13.427095",
+    "scraped_at": "2026-04-20T17:12:54.536254",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "county-board",
@@ -144,11 +213,13 @@
     "body_name": "Board of Commissioners",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-06",
     "title": "Board of Commissioners Agenda 2026-01-06",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01062026-556",
-    "scraped_at": "2026-03-24T09:48:13.427118",
+    "scraped_at": "2026-04-20T17:12:54.536285",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda",
@@ -160,11 +231,13 @@
     "body_name": "Board of Commissioners",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "minutes",
     "meeting_date": "2026-01-06",
     "title": "Board of Commissioners Minutes 2026-01-06",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_01062026-556",
-    "scraped_at": "2026-03-24T09:48:13.427136",
+    "scraped_at": "2026-04-20T17:12:54.536301",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "county-board",
@@ -176,11 +249,13 @@
     "body_name": "Commission on Aging",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-02-11",
     "title": "Commission on Aging Agenda 2026-02-11",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02112026-566",
-    "scraped_at": "2026-03-24T09:48:13.427165",
+    "scraped_at": "2026-04-20T17:12:54.536340",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -191,11 +266,13 @@
     "body_name": "Commission on Aging",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-14",
     "title": "Commission on Aging Agenda 2026-01-14",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01142026-557",
-    "scraped_at": "2026-03-24T09:48:13.427232",
+    "scraped_at": "2026-04-20T17:12:54.536368",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -206,11 +283,13 @@
     "body_name": "Community Corrections",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-27",
     "title": "Community Corrections Agenda 2026-01-27",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01272026-560",
-    "scraped_at": "2026-03-24T09:48:13.427264",
+    "scraped_at": "2026-04-20T17:12:54.536404",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -218,14 +297,142 @@
   },
   {
     "org_slug": "monroe-county-mi",
+    "body_name": "Economic Development Corporation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2023-12-12",
+    "title": "Economic Development Corporation Agenda 2023-12-12",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_12122023-291",
+    "scraped_at": "2026-04-20T17:12:54.536438",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Economic Development Corporation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2023-09-12",
+    "title": "Economic Development Corporation Agenda 2023-09-12",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_09122023-257",
+    "scraped_at": "2026-04-20T17:12:54.536464",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Economic Development Corporation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2023-09-12",
+    "title": "Economic Development Corporation Minutes 2023-09-12",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_09122023-257",
+    "scraped_at": "2026-04-20T17:12:54.536480",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Economic Development Corporation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2023-06-13",
+    "title": "Economic Development Corporation Agenda 2023-06-13",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_06132023-236",
+    "scraped_at": "2026-04-20T17:12:54.536509",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Economic Development Corporation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2023-06-13",
+    "title": "Economic Development Corporation Minutes 2023-06-13",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_06132023-236",
+    "scraped_at": "2026-04-20T17:12:54.536524",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Economic Development Corporation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2023-03-14",
+    "title": "Economic Development Corporation Agenda 2023-03-14",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_03142023-207",
+    "scraped_at": "2026-04-20T17:12:54.536552",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Economic Development Corporation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2023-03-14",
+    "title": "Economic Development Corporation Minutes 2023-03-14",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_03142023-207",
+    "scraped_at": "2026-04-20T17:12:54.536568",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
     "body_name": "Emergency Medical Authority",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-28",
     "title": "Emergency Medical Authority Agenda 2026-01-28",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01282026-564",
-    "scraped_at": "2026-03-24T09:48:13.427462",
+    "scraped_at": "2026-04-20T17:12:54.536604",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -236,11 +443,47 @@
     "body_name": "Land Bank Authority",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-11-12",
     "title": "Land Bank Authority Agenda 2025-11-12",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_11122025-538",
-    "scraped_at": "2026-03-24T09:48:13.427500",
+    "scraped_at": "2026-04-20T17:12:54.536639",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Land Bank Authority",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-14",
+    "title": "Land Bank Authority Agenda 2025-05-14",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_05142025-480",
+    "scraped_at": "2026-04-20T17:12:54.536664",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Land Bank Authority",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-03-20",
+    "title": "Land Bank Authority Agenda 2025-03-20",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_03202025-462",
+    "scraped_at": "2026-04-20T17:12:54.536690",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -251,11 +494,13 @@
     "body_name": "Materials Management Planning Committee",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-12-11",
     "title": "Materials Management Planning Committee Agenda 2025-12-11",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_12112025-548",
-    "scraped_at": "2026-03-24T09:48:13.427565",
+    "scraped_at": "2026-04-20T17:12:54.536720",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -266,11 +511,13 @@
     "body_name": "Materials Management Planning Committee",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-10-09",
     "title": "Materials Management Planning Committee Agenda 2025-10-09",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_10092025-524",
-    "scraped_at": "2026-03-24T09:48:13.427585",
+    "scraped_at": "2026-04-20T17:12:54.536747",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -281,14 +528,169 @@
     "body_name": "Materials Management Planning Committee",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-09-11",
     "title": "Materials Management Planning Committee Agenda 2025-09-11",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_09112025-516",
-    "scraped_at": "2026-03-24T09:48:13.427605",
+    "scraped_at": "2026-04-20T17:12:54.536780",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-08-14",
+    "title": "Materials Management Planning Committee Agenda 2025-08-14",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_08142025-505",
+    "scraped_at": "2026-04-20T17:12:54.536808",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-07-10",
+    "title": "Materials Management Planning Committee Agenda 2025-07-10",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_07102025-494",
+    "scraped_at": "2026-04-20T17:12:54.536833",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-06-12",
+    "title": "Materials Management Planning Committee Agenda 2025-06-12",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_06122025-490",
+    "scraped_at": "2026-04-20T17:12:54.536859",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-08",
+    "title": "Materials Management Planning Committee Agenda 2025-05-08",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_05082025-476",
+    "scraped_at": "2026-04-20T17:12:54.536885",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-04-10",
+    "title": "Materials Management Planning Committee Agenda 2025-04-10",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_04102025-464",
+    "scraped_at": "2026-04-20T17:12:54.536912",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-03-13",
+    "title": "Materials Management Planning Committee Agenda 2025-03-13",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_03132025-455",
+    "scraped_at": "2026-04-20T17:12:54.536936",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-02-13",
+    "title": "Materials Management Planning Committee Agenda 2025-02-13",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02132025-446",
+    "scraped_at": "2026-04-20T17:12:54.536962",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-01-17",
+    "title": "Materials Management Planning Committee Agenda 2025-01-17",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01172025-438",
+    "scraped_at": "2026-04-20T17:12:54.536987",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2025-01-17",
+    "title": "Materials Management Planning Committee Minutes 2025-01-17",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_01172025-438",
+    "scraped_at": "2026-04-20T17:12:54.537003",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
     ]
   },
   {
@@ -296,11 +698,13 @@
     "body_name": "Monroe County Municipal Building Authority",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-09-08",
     "title": "Monroe County Municipal Building Authority Agenda 2025-09-08",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_09082025-518",
-    "scraped_at": "2026-03-24T09:48:13.427812",
+    "scraped_at": "2026-04-20T17:12:54.537034",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda",
@@ -312,11 +716,13 @@
     "body_name": "Monroe County Museum System Board of Trustees",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-02-11",
     "title": "Monroe County Museum System Board of Trustees Agenda 2026-02-11",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02112026-570",
-    "scraped_at": "2026-03-24T09:48:13.427840",
+    "scraped_at": "2026-04-20T17:12:54.537068",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda",
@@ -328,11 +734,13 @@
     "body_name": "Monroe County Museum System Board of Trustees",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-20",
     "title": "Monroe County Museum System Board of Trustees Agenda 2026-01-20",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01202026-562",
-    "scraped_at": "2026-03-24T09:48:13.427860",
+    "scraped_at": "2026-04-20T17:12:54.537093",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda",
@@ -344,11 +752,13 @@
     "body_name": "Operations Committee",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-12-04",
     "title": "Operations Committee Agenda 2025-12-04",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_12042025-547",
-    "scraped_at": "2026-03-24T09:48:13.427886",
+    "scraped_at": "2026-04-20T17:12:54.537125",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -359,11 +769,13 @@
     "body_name": "Operations Committee",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-11-04",
     "title": "Operations Committee Agenda 2025-11-04",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_11042025-535",
-    "scraped_at": "2026-03-24T09:48:13.427907",
+    "scraped_at": "2026-04-20T17:12:54.537151",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -374,11 +786,13 @@
     "body_name": "Operations Committee",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2025-10-02",
     "title": "Operations Committee Agenda 2025-10-02",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_10022025-523",
-    "scraped_at": "2026-03-24T09:48:13.427927",
+    "scraped_at": "2026-04-20T17:12:54.537177",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -389,14 +803,204 @@
     "body_name": "Operations Committee",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "minutes",
     "meeting_date": "2025-10-02",
     "title": "Operations Committee Minutes 2025-10-02",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_10022025-523",
-    "scraped_at": "2026-03-24T09:48:13.427945",
+    "scraped_at": "2026-04-20T17:12:54.537193",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-08-14",
+    "title": "Operations Committee Agenda 2025-08-14",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_08142025-508",
+    "scraped_at": "2026-04-20T17:12:54.537218",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2025-08-14",
+    "title": "Operations Committee Minutes 2025-08-14",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_08142025-508",
+    "scraped_at": "2026-04-20T17:12:54.537236",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-07-10",
+    "title": "Operations Committee Agenda 2025-07-10",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_07102025-499",
+    "scraped_at": "2026-04-20T17:12:54.537267",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2025-07-10",
+    "title": "Operations Committee Minutes 2025-07-10",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_07102025-499",
+    "scraped_at": "2026-04-20T17:12:54.537282",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-20",
+    "title": "Operations Committee Agenda 2025-05-20",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_05202025-484",
+    "scraped_at": "2026-04-20T17:12:54.537310",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2025-05-20",
+    "title": "Operations Committee Minutes 2025-05-20",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_05202025-484",
+    "scraped_at": "2026-04-20T17:12:54.537326",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-04-10",
+    "title": "Operations Committee Agenda 2025-04-10",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_04102025-472",
+    "scraped_at": "2026-04-20T17:12:54.537353",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2025-04-10",
+    "title": "Operations Committee Minutes 2025-04-10",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_04102025-472",
+    "scraped_at": "2026-04-20T17:12:54.537368",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-03-13",
+    "title": "Operations Committee Agenda 2025-03-13",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_03132025-458",
+    "scraped_at": "2026-04-20T17:12:54.537395",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Operations Committee",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2025-03-13",
+    "title": "Operations Committee Minutes 2025-03-13",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_03132025-458",
+    "scraped_at": "2026-04-20T17:12:54.537411",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-mi",
+    "body_name": "Parks & Recreation",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2025-01-06",
+    "title": "Parks & Recreation Agenda 2025-01-06",
+    "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01062025-433",
+    "scraped_at": "2026-04-20T17:12:54.537442",
+    "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks"
     ]
   },
   {
@@ -404,11 +1008,13 @@
     "body_name": "Retiree Healthcare",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-02-09",
     "title": "Retiree Healthcare Agenda 2026-02-09",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02092026-569",
-    "scraped_at": "2026-03-24T09:48:13.428193",
+    "scraped_at": "2026-04-20T17:12:54.537475",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -419,11 +1025,13 @@
     "body_name": "Veterans Affairs Committee (VAC)",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-02-03",
     "title": "Veterans Affairs Committee (VAC) Agenda 2026-02-03",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_02032026-568",
-    "scraped_at": "2026-03-24T09:48:13.428220",
+    "scraped_at": "2026-04-20T17:12:54.537509",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -434,11 +1042,13 @@
     "body_name": "Veterans Affairs Committee (VAC)",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "minutes",
     "meeting_date": "2026-02-03",
     "title": "Veterans Affairs Committee (VAC) Minutes 2026-02-03",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_02032026-568",
-    "scraped_at": "2026-03-24T09:48:13.428238",
+    "scraped_at": "2026-04-20T17:12:54.537525",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "minutes"
@@ -449,11 +1059,13 @@
     "body_name": "Veterans Affairs Committee (VAC)",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "agenda",
     "meeting_date": "2026-01-06",
     "title": "Veterans Affairs Committee (VAC) Agenda 2026-01-06",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Agenda/_01062026-559",
-    "scraped_at": "2026-03-24T09:48:13.428259",
+    "scraped_at": "2026-04-20T17:12:54.537550",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "agenda"
@@ -464,11 +1076,13 @@
     "body_name": "Veterans Affairs Committee (VAC)",
     "place": "Monroe County",
     "state": "mi",
+    "level": "county",
+    "county": "monroe",
     "asset_type": "minutes",
     "meeting_date": "2026-01-06",
     "title": "Veterans Affairs Committee (VAC) Minutes 2026-01-06",
     "url": "https://www.co.monroe.mi.us/AgendaCenter/ViewFile/Minutes/_01062026-559",
-    "scraped_at": "2026-03-24T09:48:13.428276",
+    "scraped_at": "2026-04-20T17:12:54.537565",
     "source_url": "https://www.co.monroe.mi.us/AgendaCenter",
     "tags": [
       "minutes"

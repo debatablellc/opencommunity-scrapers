@@ -4,11 +4,32 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-20",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2026-04-20",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DSNH9K476AE1",
+    "scraped_at": "2026-04-20T17:12:36.930745",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2026-03-09",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2026-03-09",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DREN4F5D06D8",
-    "scraped_at": "2026-03-24T09:47:58.418112",
+    "scraped_at": "2026-04-20T17:12:36.930756",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -21,11 +42,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2026-02-09",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2026-02-09",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DQLKEW519353",
-    "scraped_at": "2026-03-24T09:47:58.418123",
+    "scraped_at": "2026-04-20T17:12:36.930762",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -38,11 +61,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2026-01-15",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2026-01-15",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DQBQNE6A1C73",
-    "scraped_at": "2026-03-24T09:47:58.418128",
+    "scraped_at": "2026-04-20T17:12:36.930766",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -55,11 +80,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2026-01-12",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2026-01-12",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DQ3L4C54B6C8",
-    "scraped_at": "2026-03-24T09:47:58.418133",
+    "scraped_at": "2026-04-20T17:12:36.930770",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -72,11 +99,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2025-12-15",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING - SUPERINTENDENT'S EVALUATION \u2014 2025-12-15",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DPAKW453CCA1",
-    "scraped_at": "2026-03-24T09:47:58.418138",
+    "scraped_at": "2026-04-20T17:12:36.930775",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -89,11 +118,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2025-12-08",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-12-08",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DNXRBK6D359C",
-    "scraped_at": "2026-03-24T09:47:58.418142",
+    "scraped_at": "2026-04-20T17:12:36.930779",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -106,11 +137,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2025-11-10",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-11-10",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DN3PZA670455",
-    "scraped_at": "2026-03-24T09:47:58.418147",
+    "scraped_at": "2026-04-20T17:12:36.930783",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -123,11 +156,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2025-10-13",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-10-13",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DM7NR3611ED4",
-    "scraped_at": "2026-03-24T09:47:58.418151",
+    "scraped_at": "2026-04-20T17:12:36.930786",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -140,11 +175,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2025-09-30",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD POLICY COMMITTEE MEETING \u2014 2025-09-30",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DLYQXB6B6804",
-    "scraped_at": "2026-03-24T09:47:58.418156",
+    "scraped_at": "2026-04-20T17:12:36.930791",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -158,11 +195,13 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2025-09-08",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-09-08",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DL6JW44BCE5E",
-    "scraped_at": "2026-03-24T09:47:58.418160",
+    "scraped_at": "2026-04-20T17:12:36.930796",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
@@ -175,15 +214,986 @@
     "body_name": "Thornapple Kellogg Schools Board of Education",
     "place": "Thornapple Kellogg",
     "state": "mi",
+    "level": "school",
+    "county": "barry",
     "asset_type": "agenda",
     "meeting_date": "2025-09-02",
     "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD POLICY COMMITTEE MEETING \u2014 2025-09-02",
     "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DKYPT96621F4",
-    "scraped_at": "2026-03-24T09:47:58.418164",
+    "scraped_at": "2026-04-20T17:12:36.930800",
     "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
     "tags": [
       "agenda",
       "ordinance",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-08-18",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-08-18",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DKKHEP482B3F",
+    "scraped_at": "2026-04-20T17:12:36.930805",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-08-11",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-08-11",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DK9MVQ5D1F33",
+    "scraped_at": "2026-04-20T17:12:36.930809",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-07-31",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-07-31",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DK2PC963EF5B",
+    "scraped_at": "2026-04-20T17:12:36.930813",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-07-21",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-07-21",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DHRLPH57803C",
+    "scraped_at": "2026-04-20T17:12:36.930817",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-06-09",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-06-09",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DH3LFG5654A8",
+    "scraped_at": "2026-04-20T17:12:36.930821",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-12",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-05-12",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DGDQVV6B335F",
+    "scraped_at": "2026-04-20T17:12:36.930825",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-12",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-05-12",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DGFS6Y71394E",
+    "scraped_at": "2026-04-20T17:12:36.930830",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-06",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-05-06",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DGAMZD5DA789",
+    "scraped_at": "2026-04-20T17:12:36.930834",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-04-29",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-04-29",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DG3KGF51CC8E",
+    "scraped_at": "2026-04-20T17:12:36.930839",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-04-21",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-04-21",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DFRLXL5872CC",
+    "scraped_at": "2026-04-20T17:12:36.930843",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-04-15",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-04-15",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DFQH3A467F2B",
+    "scraped_at": "2026-04-20T17:12:36.930847",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-04-14",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-04-14",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DFQGL74448DB",
+    "scraped_at": "2026-04-20T17:12:36.930851",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-03-27",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-03-27",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DF4QAW686D42",
+    "scraped_at": "2026-04-20T17:12:36.930855",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-03-19",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-03-19",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DEUP24627267",
+    "scraped_at": "2026-04-20T17:12:36.930860",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-03-10",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-03-10",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DEFHB2479F14",
+    "scraped_at": "2026-04-20T17:12:36.930864",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-02-10",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-02-10",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DDJQ37674BC4",
+    "scraped_at": "2026-04-20T17:12:36.930868",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-01-21",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2025-01-21",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DCZSXU74D88C",
+    "scraped_at": "2026-04-20T17:12:36.930872",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2025-01-13",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2025-01-13",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DCPPXU6604BC",
+    "scraped_at": "2026-04-20T17:12:36.930876",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-09",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-12-09",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DBLJEY4CE4E0",
+    "scraped_at": "2026-04-20T17:12:36.930880",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-11",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-11-11",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DAQJER4CDD57",
+    "scraped_at": "2026-04-20T17:12:36.930884",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-04",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-11-04",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=DAKG8X42A39B",
+    "scraped_at": "2026-04-20T17:12:36.930888",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-14",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-10-14",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D9TH6546EA5F",
+    "scraped_at": "2026-04-20T17:12:36.930892",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-26",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2024-09-26",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D9FK2A4FB791",
+    "scraped_at": "2026-04-20T17:12:36.930896",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-18",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2024-09-18",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D96GCT433515",
+    "scraped_at": "2026-04-20T17:12:36.930900",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-09",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-09-09",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D8RP4M62D18A",
+    "scraped_at": "2026-04-20T17:12:36.930904",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-12",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-08-12",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D7UPLY653645",
+    "scraped_at": "2026-04-20T17:12:36.930908",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-15",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-07-15",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D6YGAJ42DF72",
+    "scraped_at": "2026-04-20T17:12:36.930938",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-10",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-06-10",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D5VLJW55FFD1",
+    "scraped_at": "2026-04-20T17:12:36.930943",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-05-13",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-05-13",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D4PP4Z62E071",
+    "scraped_at": "2026-04-20T17:12:36.930948",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-04-15",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-04-15",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D3RQDN68D503",
+    "scraped_at": "2026-04-20T17:12:36.930952",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-03-11",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-03-11",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=D2VS4Q70E194",
+    "scraped_at": "2026-04-20T17:12:36.930969",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-02-12",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-02-12",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CZQSV87456A9",
+    "scraped_at": "2026-04-20T17:12:36.930973",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-01-15",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2024-01-15",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CZAT6A73475B",
+    "scraped_at": "2026-04-20T17:12:36.930977",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-01-09",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2024-01-09",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CZAHVR4A367A",
+    "scraped_at": "2026-04-20T17:12:36.930981",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2024-01-04",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2024-01-04",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CZ3MVT5D21EE",
+    "scraped_at": "2026-04-20T17:12:36.930985",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-12-13",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2023-12-13",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CY8HUB4A2928",
+    "scraped_at": "2026-04-20T17:12:36.930989",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-12-11",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-12-11",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CXNSGL729027",
+    "scraped_at": "2026-04-20T17:12:36.930994",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-11-13",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-11-13",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CX7GMR448378",
+    "scraped_at": "2026-04-20T17:12:36.930998",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-10-09",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-10-09",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CVUNKE604BA9",
+    "scraped_at": "2026-04-20T17:12:36.931002",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-09-11",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-09-11",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CVDJYL4F7AFB",
+    "scraped_at": "2026-04-20T17:12:36.931006",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-08-14",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-08-14",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CUGGZU4647CD",
+    "scraped_at": "2026-04-20T17:12:36.931011",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-07-17",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-07-17",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CT9H5E46CFB5",
+    "scraped_at": "2026-04-20T17:12:36.931015",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-06-26",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2023-06-26",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CSYMUC5C8371",
+    "scraped_at": "2026-04-20T17:12:36.931019",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-06-12",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-06-12",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CSJGGL43C295",
+    "scraped_at": "2026-04-20T17:12:36.931024",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-05-23",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2023-05-23",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CRWQHP6526F3",
+    "scraped_at": "2026-04-20T17:12:36.931033",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-05-08",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-05-08",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CR9P5Y625C72",
+    "scraped_at": "2026-04-20T17:12:36.931037",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-04-17",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-04-17",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CQ5K59501FB1",
+    "scraped_at": "2026-04-20T17:12:36.931042",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-03-28",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - SPECIAL MEETING \u2014 2023-03-28",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CQ7QHH69227E",
+    "scraped_at": "2026-04-20T17:12:36.931046",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-03-13",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 BOARD OF EDUCATION - REGULAR MEETING \u2014 2023-03-13",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CPFLRC57CAD8",
+    "scraped_at": "2026-04-20T17:12:36.931050",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-02-13",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 REGULAR MEETING \u2014 2023-02-13",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CMZLNK575C39",
+    "scraped_at": "2026-04-20T17:12:36.931054",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "thornapple-kellogg-schools-mi",
+    "body_name": "Thornapple Kellogg Schools Board of Education",
+    "place": "Thornapple Kellogg",
+    "state": "mi",
+    "level": "school",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-23",
+    "title": "Thornapple Kellogg Schools Board of Education \u2014 SPECIAL MEETING \u2014 2023-01-23",
+    "url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public?open&id=CN8MMS5A9A67",
+    "scraped_at": "2026-04-20T17:12:36.931058",
+    "source_url": "https://go.boarddocs.com/mi/thor/Board.nsf/Public",
+    "tags": [
+      "agenda",
       "school-board",
       "schools"
     ]

@@ -1,0 +1,94 @@
+[
+  {
+    "org_slug": "montague-mi",
+    "body_name": "City of Montague City Council",
+    "place": "Montague",
+    "state": "mi",
+    "level": "city",
+    "county": "muskegon",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Spring Newsletter",
+    "url": "https://cityofmontague.org/wp-content/uploads/2026/04/202604_MMessenger.pdf",
+    "scraped_at": "2026-04-20T17:15:19.173417",
+    "source_url": "https://www.cityofmontague.org/government/agendas-minutes",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "montague-mi",
+    "body_name": "City of Montague City Council",
+    "place": "Montague",
+    "state": "mi",
+    "level": "city",
+    "county": "muskegon",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "State of the City",
+    "url": "https://cityofmontague.org/wp-content/uploads/2026/01/2026_CofM_State_of_the_City.pdf",
+    "scraped_at": "2026-04-20T17:15:19.173444",
+    "source_url": "https://www.cityofmontague.org/government/agendas-minutes",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "montague-mi",
+    "body_name": "City of Montague City Council",
+    "place": "Montague",
+    "state": "mi",
+    "level": "city",
+    "county": "muskegon",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "2026 City Council Schedule (PDF)",
+    "url": "https://cityofmontague.org/wp-content/uploads/2026/01/2026_CofM_Council_Schedule.pdf",
+    "scraped_at": "2026-04-20T17:15:19.173479",
+    "source_url": "https://www.cityofmontague.org/government/agendas-minutes",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "montague-mi",
+    "body_name": "City of Montague City Council",
+    "place": "Montague",
+    "state": "mi",
+    "level": "city",
+    "county": "muskegon",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Current Fiscal Year Budget (PDF)",
+    "url": "https://cityofmontague.org/wp-content/uploads/2025/09/CofM_FY25_26_BUDGET.pdf",
+    "scraped_at": "2026-04-20T17:15:19.173499",
+    "source_url": "https://www.cityofmontague.org/government/agendas-minutes",
+    "tags": [
+      "budget",
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "montague-mi",
+    "body_name": "City of Montague City Council",
+    "place": "Montague",
+    "state": "mi",
+    "level": "city",
+    "county": "muskegon",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "2025 Water Quality/CCR (PDF)",
+    "url": "https://cityofmontague.org/CCR_2025.pdf",
+    "scraped_at": "2026-04-20T17:15:19.173515",
+    "source_url": "https://www.cityofmontague.org/government/agendas-minutes",
+    "tags": [
+      "city-council",
+      "document",
+      "water"
+    ]
+  }
+]

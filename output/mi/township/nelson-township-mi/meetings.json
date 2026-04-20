@@ -4,11 +4,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-01-18",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2026-01-18",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-18-26_approved_special_meeting_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.169522",
+    "scraped_at": "2026-04-20T17:04:17.379216",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -20,11 +22,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-01-13",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2026-01-13",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/01-13-26_approved_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.169577",
+    "scraped_at": "2026-04-20T17:04:17.379277",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -36,11 +40,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-02-07",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2026-02-07",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-7-26_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.169611",
+    "scraped_at": "2026-04-20T17:04:17.379313",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -52,11 +58,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-02-10",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2026-02-10",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/02-10-26_approved_bd_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.169651",
+    "scraped_at": "2026-04-20T17:04:17.379355",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -68,11 +76,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-02-11",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2026-02-11",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/02-11-26_budget_workshop_approved_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.169699",
+    "scraped_at": "2026-04-20T17:04:17.379399",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -84,11 +94,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-02-21",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2026-02-21",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/02-21-26_approved_special_meeting_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.169755",
+    "scraped_at": "2026-04-20T17:04:17.379450",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -100,11 +112,229 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2026-03-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/march_10_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379475",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-26",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2026-03-26",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/march_26_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379498",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-01-29",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-01-29",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/january_29_2025_special_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379532",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-01-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-01-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/january_14_2025_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379561",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-02-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-02-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-11-25_approved_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379600",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-12-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-12-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-10-24_revised_meeting_minutes_-_approved.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379643",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-03-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-03-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-11-25_approved_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379674",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-04-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-04-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/04-08-25_-_approved_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379709",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-05-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-05-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/05-13-25_-_approved_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379748",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-06-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-06-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-10-25_approved_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379789",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-07-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-07-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/july_8_2025_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379820",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2025-08-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2025-08-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-12-25_approved_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379846",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2025-09-09",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2025-09-09",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/09-09-25_approved_meeting_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.170102",
+    "scraped_at": "2026-04-20T17:04:17.379871",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -116,11 +346,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2025-10-14",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2025-10-14",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-14-25_approved_board_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.170128",
+    "scraped_at": "2026-04-20T17:04:17.379895",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -132,11 +364,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2025-11-11",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2025-11-11",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-10-2025_approved_board_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.170151",
+    "scraped_at": "2026-04-20T17:04:17.379918",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -148,11 +382,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2025-12-09",
     "title": "Nelson Township Board of Trustees Minutes \u2014 2025-12-09",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-9-25_approved_meeting_minutes.pdf",
-    "scraped_at": "2026-03-24T09:43:10.170173",
+    "scraped_at": "2026-04-20T17:04:17.379941",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -164,11 +400,229 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-01-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-01-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-9-2024_nelson_township_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.379987",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-02-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-02-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-13_2024_boad_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380023",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-03-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-03-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-12-2024__board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380058",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-04-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-04-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-9-2024_boad_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380093",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-05-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-05-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-14-2024_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380125",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-06-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-06-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-14-2024_board_minutes_.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380158",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-07-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-07-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7-9-2024_nelson_township_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380191",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-08-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-08-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-13-2024_nelson_township_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380231",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-09-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-09-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-10-2024_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380287",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-10-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-10-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/board_minutes_october_8_2024.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380330",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-11-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-11-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/minutes_november_12_2024.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380362",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-11-26",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2024-11-26",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-26-24_special_meeting_minutes_-_approved.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380401",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/board_meeting_dec_10_2024.pdf",
-    "scraped_at": "2026-03-24T09:43:10.170650",
+    "scraped_at": "2026-04-20T17:04:17.380449",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -180,11 +634,67 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-01-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-01-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-10-2023__board_meeting_amended_2-14-23.docx.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380486",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-02-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-02-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-14-2023__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380519",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-03-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-03-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-14-2023__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380551",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4_11_23__board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.170777",
+    "scraped_at": "2026-04-20T17:04:17.380585",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -196,11 +706,85 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-05-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-05-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-9-2023_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380613",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-06-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-06-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-13-2023_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380655",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-08-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-08-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-8-2023_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380695",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-09-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-09-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-12-2023_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380729",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/board_minutes_october10_2023.pdf",
-    "scraped_at": "2026-03-24T09:43:10.170936",
+    "scraped_at": "2026-04-20T17:04:17.380765",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -212,11 +796,49 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-11-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-11-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-14-2023_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380801",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2023-12-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2023-12-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-12-2023_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380847",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-11-_2022_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.171045",
+    "scraped_at": "2026-04-20T17:04:17.380898",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -228,11 +850,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1.3.2022_special_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.171085",
+    "scraped_at": "2026-04-20T17:04:17.380942",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -244,11 +868,67 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-01-20",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-01-20",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-20-2020_amended_nelson_township_budget_workshop_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.380989",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-01-20",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-01-20",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-20-2022_budget_workshop_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381031",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-02-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-02-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-8-2022_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381070",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-8-_2022_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.171252",
+    "scraped_at": "2026-04-20T17:04:17.381108",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -260,11 +940,409 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-04-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-04-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-12-2022_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381147",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-05-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-05-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-10-2022_nelson_township_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381190",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-06-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-06-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-14-2022_nelson_township_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381224",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-07-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-07-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7-12-2022__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381255",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-08-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-08-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-9-2022__board_meeting_amended_9-13-2022.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381289",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-09-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-09-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-13-2022__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381320",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-10-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-10-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-11-2022__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381353",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-11-17",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-11-17",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-17-2022__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381385",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2022-12-15",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2022-12-15",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-15-2022__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381417",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-01-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-01-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-12-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381448",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-02-03",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-02-03",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-3-2021__budget_workshop_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381484",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-02-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-02-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-9-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381516",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-03-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-03-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-9-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381546",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-04-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-04-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-13-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381578",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-05-05",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-05-05",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-5-2021_special_meeting_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381613",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-05-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-05-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-11-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381643",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-06-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-06-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-8-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381680",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-06-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-06-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-9-2021_joint_meeting_village__pc.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381724",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-07-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-07-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7-13-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381755",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-08-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-08-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-10-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381787",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-09-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-09-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-14-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381819",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2021-10-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2021-10-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-12-2021_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381851",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11.12.2021_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172028",
+    "scraped_at": "2026-04-20T17:04:17.381889",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -276,11 +1354,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12.14.2021_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172062",
+    "scraped_at": "2026-04-20T17:04:17.381929",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -292,11 +1372,67 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-01-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-01-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-14-2020_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.381975",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-02-04",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-02-04",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-4-2020__budget_workshop_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382012",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-02-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-02-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-11-2020_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382060",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3.3.2020_bd_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172195",
+    "scraped_at": "2026-04-20T17:04:17.382108",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -308,11 +1444,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3.31.2020_special_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172230",
+    "scraped_at": "2026-04-20T17:04:17.382148",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -324,11 +1462,67 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-05-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-05-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-12-2020_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382186",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-06-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-06-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-9-2020_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382231",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-06-22",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-06-22",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-22-2020_special_bd_mtg_to_re-open_township.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382267",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7.14.2020_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172383",
+    "scraped_at": "2026-04-20T17:04:17.382299",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -340,11 +1534,31 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-08-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-08-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-14-2020_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382330",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9.8.2020_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172446",
+    "scraped_at": "2026-04-20T17:04:17.382363",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -356,11 +1570,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10.13.2020_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172478",
+    "scraped_at": "2026-04-20T17:04:17.382399",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -372,11 +1588,31 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-10-27",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2020-10-27",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-27-2020_nelson_township_special_meeting__004_.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382441",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11.10.2020_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172547",
+    "scraped_at": "2026-04-20T17:04:17.382475",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -388,11 +1624,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12.08.2020_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172585",
+    "scraped_at": "2026-04-20T17:04:17.382509",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -404,11 +1642,67 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2019-01-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2019-01-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-8-2019_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382540",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2019-02-07",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2019-02-07",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-7-2019_budget_workshop_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382574",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2019-02-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2019-02-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-12-2019_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382606",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3.12.2019_bd_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172724",
+    "scraped_at": "2026-04-20T17:04:17.382639",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -420,11 +1714,49 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2019-04-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2019-04-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-9-2019__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382670",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2019-04-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2019-04-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-9-2019_board_meeting.docx.pdf",
+    "scraped_at": "2026-04-20T17:04:17.382707",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5.15.2019_board_meeting_-_amended.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172821",
+    "scraped_at": "2026-04-20T17:04:17.382772",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -436,11 +1768,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6.11.2019_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172852",
+    "scraped_at": "2026-04-20T17:04:17.382822",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -452,11 +1786,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7.9.2019_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172882",
+    "scraped_at": "2026-04-20T17:04:17.382864",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -468,11 +1804,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8.13.2019_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172917",
+    "scraped_at": "2026-04-20T17:04:17.382897",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -484,11 +1822,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9.10.2019_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172954",
+    "scraped_at": "2026-04-20T17:04:17.382930",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -500,11 +1840,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10.8.2019_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.172985",
+    "scraped_at": "2026-04-20T17:04:17.382963",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -516,11 +1858,13 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11.12.2019_board_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.173016",
+    "scraped_at": "2026-04-20T17:04:17.382996",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -532,11 +1876,301 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2019-12-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2019-12-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-10-2019_board_minutes.doc_amended__1_.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383032",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-01-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-01-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-9-2018_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383065",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-01-31",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-01-31",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-31-2018_budget_workshop_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383103",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-02-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-02-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-13-2018_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383141",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-03-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-03-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-13-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383193",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-04-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-04-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-10-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383242",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-05-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-05-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-8-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383289",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-06-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-06-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-12-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383322",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-07-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-07-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7-10-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383352",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-08-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-08-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-14-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383383",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-09-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-09-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-11-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383414",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-10-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-10-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-9-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383451",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-11-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-11-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-13-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383493",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2018-12-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2018-12-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-11-2018_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383525",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-01-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-01-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-10-2017_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383556",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-02-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-02-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-14-2017_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383587",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2017_feb_2_budget_workshop_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.173672",
+    "scraped_at": "2026-04-20T17:04:17.383625",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -548,11 +2182,229 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-03-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-03-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-14-2017_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383663",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-04-04",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-04-04",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-4-2017_board_minute_-_by_mahoney_-_amended_-_approved.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383708",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-05-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-05-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-9-2017_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383739",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-06-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-06-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-13-2017_board_minutes_amended.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383787",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-07-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-07-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7-11-2017_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383821",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-08-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-08-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-8-2017_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383857",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-09-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-09-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-12-2017__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383890",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-10-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-10-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-10-2017_board_meeting_amended_2.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383923",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-11-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-11-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-14-2017_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383956",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-12-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-12-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-12-2017_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.383987",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-01-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-01-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-12-2016_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384018",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-02-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-02-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-9-2016__board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384049",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2016_feb_11_budget_workshop_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.174125",
+    "scraped_at": "2026-04-20T17:04:17.384088",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
@@ -564,14 +2416,664 @@
     "body_name": "Nelson Township Board of Trustees",
     "place": "Nelson Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-03-15",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-03-15",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-15-2016_board_meeting.doc.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384120",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-04-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-04-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-12-2016_board_meeting-_amended.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384153",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-04-18",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-04-18",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-18-2016_special_bd_mtg_assessor_position.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384189",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-05-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-05-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-10-2016_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384219",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-05-26",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-05-26",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-26-2016_special_bd_mtg_assessor_position.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384273",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-05-31",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-05-31",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-31-2016_special_bd_mtg_assessor_position_hiring.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384321",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-06-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-06-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-14-2016_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384352",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-07-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-07-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7-12-2016_board_meeting_amended.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384398",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-08-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-08-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-9-2016_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384446",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2017-09-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2017-09-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-12-2017__board_meeting__1_.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384502",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-10-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-10-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-11-2016_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384545",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-11-15",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-11-15",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-15-2016_nelson_bd_meeting_minutes_amended.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384586",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2016-12-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2016-12-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-13-2016_board_minutes.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384618",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-01-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-01-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-13-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384650",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-02-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-02-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2-10-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384682",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": null,
     "title": "Nelson Township Board of Trustees Minutes",
     "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2015_feb_11_budget_workshop_meeting.pdf",
-    "scraped_at": "2026-03-24T09:43:10.175172",
+    "scraped_at": "2026-04-20T17:04:17.384721",
     "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
     "tags": [
       "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-03-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-03-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/3-10-15_minutes_edited.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384756",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-04-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-04-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/4-14-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384788",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-05-12",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-05-12",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/5-12-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384818",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-06-09",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-06-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/6-9-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384848",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-07-14",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-07-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/7-14-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384878",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-08-11",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-08-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/8-11-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384909",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-09-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-09-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/9-8-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384939",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-10-13",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-10-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/10-13-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.384970",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-11-10",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-11-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/11-10-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385001",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2015-12-08",
+    "title": "Nelson Township Board of Trustees Minutes \u2014 2015-12-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/12-8-2015_board_meeting.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385032",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-10",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-01-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_1-10-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385070",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-02-14",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-02-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_2-14-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385118",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-04-11",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-04-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_4-11-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385150",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-06-13",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-06-13",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_06-13-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385189",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-08-08",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-08-08",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_08-8-2023__1_.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385228",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-10-10",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-10-10",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_10-10-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385265",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-24",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-01-24",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/1-24-2023__budget_workshop_agenda.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385325",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-03-14",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-03-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_3-14-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385372",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-05-09",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-05-09",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_05-9-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385404",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-07-11",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-07-11",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_07-11-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385435",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "nelson-township-mi",
+    "body_name": "Nelson Township Board of Trustees",
+    "place": "Nelson Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-11-14",
+    "title": "Nelson Township Board of Trustees Agenda \u2014 2023-11-14",
+    "url": "https://www.nelsontownship.org/uploads/1/4/2/8/142816264/2023_agenda_11-14-2023.pdf",
+    "scraped_at": "2026-04-20T17:04:17.385467",
+    "source_url": "https://www.nelsontownship.org/township-meeting-minutes.html",
+    "tags": [
+      "agenda",
       "township-board"
     ]
   }

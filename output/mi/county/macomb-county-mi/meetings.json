@@ -1,0 +1,534 @@
+[
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Board of Trustees",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-25",
+    "title": "Board of Trustees Agenda 2023-01-25",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_01252023-927",
+    "scraped_at": "2026-04-20T17:16:05.715800",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Board of Trustees",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-11",
+    "title": "Board of Trustees Agenda 2023-01-11",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_01112023-925",
+    "scraped_at": "2026-04-20T17:16:05.715846",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Act 345 Fire Retirement System Board",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-12-04",
+    "title": "Act 345 Fire Retirement System Board Agenda 2026-12-04",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_12042026-981",
+    "scraped_at": "2026-04-20T17:16:05.715901",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Act 345 Fire Retirement System Board",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-09-11",
+    "title": "Act 345 Fire Retirement System Board Agenda 2026-09-11",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_09112026-979",
+    "scraped_at": "2026-04-20T17:16:05.715938",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Act 345 Fire Retirement System Board",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-05",
+    "title": "Act 345 Fire Retirement System Board Agenda 2026-06-05",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_06052026-980",
+    "scraped_at": "2026-04-20T17:16:05.715972",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Act 345 Fire Retirement System Board",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-06",
+    "title": "Act 345 Fire Retirement System Board Agenda 2026-03-06",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_03062026-978",
+    "scraped_at": "2026-04-20T17:16:05.716007",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Board of Ethics",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-01-23",
+    "title": "Board of Ethics Agenda 2026-01-23",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_01232026-975",
+    "scraped_at": "2026-04-20T17:16:05.716047",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Building Authority Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-03",
+    "title": "Building Authority Commission Agenda 2026-03-03",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_03032026-976",
+    "scraped_at": "2026-04-20T17:16:05.716095",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-15",
+    "title": "Election Commission Agenda 2024-10-15",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_10152024-964",
+    "scraped_at": "2026-04-20T17:16:05.716138",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-16",
+    "title": "Election Commission Agenda 2024-07-16",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_07162024-963",
+    "scraped_at": "2026-04-20T17:16:05.716168",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2024-07-16",
+    "title": "Election Commission Minutes 2024-07-16",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_07162024-963",
+    "scraped_at": "2026-04-20T17:16:05.716193",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2024-04-16",
+    "title": "Election Commission Agenda 2024-04-16",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_04162024-956",
+    "scraped_at": "2026-04-20T17:16:05.716234",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2024-04-16",
+    "title": "Election Commission Minutes 2024-04-16",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_04162024-956",
+    "scraped_at": "2026-04-20T17:16:05.716251",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2024-03-15",
+    "title": "Election Commission Agenda 2024-03-15",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_03152024-955",
+    "scraped_at": "2026-04-20T17:16:05.716281",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2024-03-15",
+    "title": "Election Commission Minutes 2024-03-15",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_03152024-955",
+    "scraped_at": "2026-04-20T17:16:05.716298",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2024-03-05",
+    "title": "Election Commission Agenda 2024-03-05",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_03052024-953",
+    "scraped_at": "2026-04-20T17:16:05.716340",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2024-03-05",
+    "title": "Election Commission Minutes 2024-03-05",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_03052024-953",
+    "scraped_at": "2026-04-20T17:16:05.716359",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2024-02-06",
+    "title": "Election Commission Agenda 2024-02-06",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_02062024-951",
+    "scraped_at": "2026-04-20T17:16:05.716400",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Election Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2024-02-06",
+    "title": "Election Commission Minutes 2024-02-06",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_02062024-951",
+    "scraped_at": "2026-04-20T17:16:05.716422",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Historical Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2023-10-26",
+    "title": "Historical Commission Agenda 2023-10-26",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_10262023-940",
+    "scraped_at": "2026-04-20T17:16:05.716469",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Historical Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2023-09-23",
+    "title": "Historical Commission Agenda 2023-09-23",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_09232023-941",
+    "scraped_at": "2026-04-20T17:16:05.716505",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Historical Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2023-09-23",
+    "title": "Historical Commission Minutes 2023-09-23",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_09232023-941",
+    "scraped_at": "2026-04-20T17:16:05.716522",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Planning Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-17",
+    "title": "Planning Commission Agenda 2023-01-17",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_01172023-926",
+    "scraped_at": "2026-04-20T17:16:05.716567",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Planning Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2023-01-17",
+    "title": "Planning Commission Minutes 2023-01-17",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_01172023-926",
+    "scraped_at": "2026-04-20T17:16:05.716583",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Planning Commission",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-03",
+    "title": "Planning Commission Agenda 2023-01-03",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_01032023-923",
+    "scraped_at": "2026-04-20T17:16:05.716615",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Road Committee",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2019-03-28",
+    "title": "Road Committee Agenda 2019-03-28",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_03282019-596",
+    "scraped_at": "2026-04-20T17:16:05.716656",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Single Waste Hauler Committee",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2017-01-05",
+    "title": "Single Waste Hauler Committee Agenda 2017-01-05",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_01052017-394",
+    "scraped_at": "2026-04-20T17:16:05.716689",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Single Waste Hauler Committee",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2017-01-05",
+    "title": "Single Waste Hauler Committee Minutes 2017-01-05",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Minutes/_01052017-394",
+    "scraped_at": "2026-04-20T17:16:05.716719",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "macomb-county-mi",
+    "body_name": "Zoning Board of Appeals",
+    "place": "Macomb County",
+    "state": "mi",
+    "level": "county",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-05",
+    "title": "Zoning Board of Appeals Agenda 2023-01-05",
+    "url": "https://www.macomb-mi.gov/AgendaCenter/ViewFile/Agenda/_01052023-924",
+    "scraped_at": "2026-04-20T17:16:05.716764",
+    "source_url": "https://www.macomb-mi.gov/agendacenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  }
+]

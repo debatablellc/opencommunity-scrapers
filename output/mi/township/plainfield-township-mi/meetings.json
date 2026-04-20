@@ -4,11 +4,31 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-13",
+    "title": "Board of Trustees Agenda \u2014 2026-04-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/7/files",
+    "scraped_at": "2026-04-20T17:08:38.428591",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/7/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-11-10",
     "title": "Board of Trustees Agenda \u2014 2025-11-10",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2118,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.472395",
+    "scraped_at": "2026-04-20T17:08:39.180716",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/42/files",
     "tags": [
       "agenda",
@@ -20,11 +40,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2025-11-10",
     "title": "Board of Trustees Minutes \u2014 2025-11-10",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2119,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.472403",
+    "scraped_at": "2026-04-20T17:08:39.180724",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/42/files",
     "tags": [
       "minutes",
@@ -36,11 +58,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-01-12",
     "title": "Board of Trustees Agenda \u2014 2026-01-12",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2122,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.543306",
+    "scraped_at": "2026-04-20T17:08:39.282776",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/44/files",
     "tags": [
       "agenda",
@@ -52,11 +76,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-01-12",
     "title": "Board of Trustees Minutes \u2014 2026-01-12",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2123,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.543313",
+    "scraped_at": "2026-04-20T17:08:39.282784",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/44/files",
     "tags": [
       "minutes",
@@ -68,11 +94,13 @@
     "body_name": "Planning Commission",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-01-27",
     "title": "Planning Commission Agenda \u2014 2026-01-27",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2178,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.620011",
+    "scraped_at": "2026-04-20T17:08:39.375296",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/72/files",
     "tags": [
       "agenda",
@@ -84,11 +112,13 @@
     "body_name": "Planning Commission",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-01-27",
     "title": "Planning Commission Minutes \u2014 2026-01-27",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2179,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.620018",
+    "scraped_at": "2026-04-20T17:08:39.375304",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/72/files",
     "tags": [
       "minutes",
@@ -100,11 +130,13 @@
     "body_name": "Planning Commission",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-02-24",
     "title": "Planning Commission Agenda \u2014 2026-02-24",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2180,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.696798",
+    "scraped_at": "2026-04-20T17:08:39.468904",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/73/files",
     "tags": [
       "agenda",
@@ -116,11 +148,13 @@
     "body_name": "Planning Commission",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-02-24",
     "title": "Planning Commission Minutes \u2014 2026-02-24",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2181,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.696805",
+    "scraped_at": "2026-04-20T17:08:39.468912",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/73/files",
     "tags": [
       "minutes",
@@ -132,11 +166,13 @@
     "body_name": "Plainfield Avenue Corridor Improvement Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-03-12",
     "title": "Plainfield Avenue Corridor Improvement Authority Agenda \u2014 2026-03-12",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2210,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.773473",
+    "scraped_at": "2026-04-20T17:08:40.100504",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/88/files",
     "tags": [
       "agenda"
@@ -147,11 +183,13 @@
     "body_name": "Plainfield Avenue Corridor Improvement Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-03-12",
     "title": "Plainfield Avenue Corridor Improvement Authority Minutes \u2014 2026-03-12",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2211,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.773482",
+    "scraped_at": "2026-04-20T17:08:40.100512",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/88/files",
     "tags": [
       "minutes"
@@ -162,11 +200,13 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-11-18",
     "title": "Comstock Park Downtown Development Authority Agenda \u2014 2025-11-18",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2228,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.849658",
+    "scraped_at": "2026-04-20T17:08:40.185617",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/97/files",
     "tags": [
       "agenda",
@@ -180,11 +220,13 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2025-11-18",
     "title": "Comstock Park Downtown Development Authority Minutes \u2014 2025-11-18",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2229,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.849666",
+    "scraped_at": "2026-04-20T17:08:40.185624",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/97/files",
     "tags": [
       "dda",
@@ -198,11 +240,13 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-01-20",
     "title": "Comstock Park Downtown Development Authority Agenda \u2014 2026-01-20",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2232,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.925609",
+    "scraped_at": "2026-04-20T17:08:40.308541",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/99/files",
     "tags": [
       "agenda",
@@ -216,11 +260,13 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-01-20",
     "title": "Comstock Park Downtown Development Authority Minutes \u2014 2026-01-20",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2233,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:08.925617",
+    "scraped_at": "2026-04-20T17:08:40.308549",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/99/files",
     "tags": [
       "dda",
@@ -234,11 +280,13 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-02-17",
     "title": "Comstock Park Downtown Development Authority Agenda \u2014 2026-02-17",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2234,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.000096",
+    "scraped_at": "2026-04-20T17:08:40.435551",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/100/files",
     "tags": [
       "agenda",
@@ -252,11 +300,13 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-02-17",
     "title": "Comstock Park Downtown Development Authority Minutes \u2014 2026-02-17",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2235,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.000104",
+    "scraped_at": "2026-04-20T17:08:40.435559",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/100/files",
     "tags": [
       "dda",
@@ -270,11 +320,13 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-03-17",
     "title": "Comstock Park Downtown Development Authority Agenda \u2014 2026-03-17",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2236,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.075665",
+    "scraped_at": "2026-04-20T17:08:40.559148",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/101/files",
     "tags": [
       "agenda",
@@ -288,12 +340,54 @@
     "body_name": "Comstock Park Downtown Development Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-03-17",
     "title": "Comstock Park Downtown Development Authority Minutes \u2014 2026-03-17",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2237,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.075672",
+    "scraped_at": "2026-04-20T17:08:40.559175",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/101/files",
+    "tags": [
+      "dda",
+      "development",
+      "minutes",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Comstock Park Downtown Development Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-21",
+    "title": "Comstock Park Downtown Development Authority Agenda \u2014 2026-04-21",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2238,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:40.654630",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/102/files",
+    "tags": [
+      "agenda",
+      "dda",
+      "development",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Comstock Park Downtown Development Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-21",
+    "title": "Comstock Park Downtown Development Authority Minutes \u2014 2026-04-21",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2239,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:40.654638",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/102/files",
     "tags": [
       "dda",
       "development",
@@ -306,11 +400,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-02-09",
     "title": "Board of Trustees Agenda \u2014 2026-02-09",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2256,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.150476",
+    "scraped_at": "2026-04-20T17:08:40.860039",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/111/files",
     "tags": [
       "agenda",
@@ -322,11 +418,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-02-09",
     "title": "Board of Trustees Minutes \u2014 2026-02-09",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2257,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.150483",
+    "scraped_at": "2026-04-20T17:08:40.860046",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/111/files",
     "tags": [
       "minutes",
@@ -338,11 +436,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-03-09",
     "title": "Board of Trustees Agenda \u2014 2026-03-09",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2258,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.223604",
+    "scraped_at": "2026-04-20T17:08:41.509255",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/112/files",
     "tags": [
       "agenda",
@@ -354,11 +454,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2026-03-09",
     "title": "Board of Trustees Minutes \u2014 2026-03-09",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2259,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.223612",
+    "scraped_at": "2026-04-20T17:08:41.509263",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/112/files",
     "tags": [
       "minutes",
@@ -370,11 +472,13 @@
     "body_name": "General",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-12-15",
     "title": "General Agenda \u2014 2025-12-15",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2280,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.302065",
+    "scraped_at": "2026-04-20T17:08:42.039446",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/123/files",
     "tags": [
       "agenda"
@@ -385,11 +489,13 @@
     "body_name": "General",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "minutes",
     "meeting_date": "2025-12-15",
     "title": "General Minutes \u2014 2025-12-15",
     "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2281,plainText=false)",
-    "scraped_at": "2026-03-24T09:47:09.302073",
+    "scraped_at": "2026-04-20T17:08:42.039454",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/123/files",
     "tags": [
       "minutes"
@@ -400,11 +506,13 @@
     "body_name": "Zoning Board of Appeals",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-01-20",
     "title": "Zoning Board of Appeals Agenda \u2014 2026-01-20",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1136/files",
-    "scraped_at": "2026-03-24T09:47:09.368561",
+    "scraped_at": "2026-04-20T17:08:42.123497",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1136/files",
     "tags": [
       "agenda",
@@ -417,11 +525,13 @@
     "body_name": "Zoning Board of Appeals",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-03-17",
     "title": "Zoning Board of Appeals Agenda \u2014 2026-03-17",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1138/files",
-    "scraped_at": "2026-03-24T09:47:09.436784",
+    "scraped_at": "2026-04-20T17:08:42.204365",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1138/files",
     "tags": [
       "agenda",
@@ -434,11 +544,2317 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-01-13",
+    "title": "Board of Trustees Agenda \u2014 2020-01-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1154/files",
+    "scraped_at": "2026-04-20T17:08:42.292081",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1154/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-01-27",
+    "title": "Board of Trustees Agenda \u2014 2020-01-27",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1155/files",
+    "scraped_at": "2026-04-20T17:08:42.373745",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1155/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-02-10",
+    "title": "Board of Trustees Agenda \u2014 2020-02-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1156/files",
+    "scraped_at": "2026-04-20T17:08:42.525482",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1156/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-02-24",
+    "title": "Board of Trustees Agenda \u2014 2020-02-24",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1157/files",
+    "scraped_at": "2026-04-20T17:08:42.660032",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1157/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-03-09",
+    "title": "Board of Trustees Agenda \u2014 2020-03-09",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=5370,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:43.484014",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1158/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-03-09",
+    "title": "Board of Trustees Packet \u2014 2020-03-09",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=5371,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:43.484023",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1158/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-03-09",
+    "title": "Board of Trustees Minutes \u2014 2020-03-09",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6378,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:43.484027",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1158/files",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-03-23",
+    "title": "Board of Trustees Agenda \u2014 2020-03-23",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6376,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:44.446562",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1159/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-03-23",
+    "title": "Board of Trustees Packet \u2014 2020-03-23",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6377,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:44.446584",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1159/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2020-03-23",
+    "title": "Board of Trustees Minutes \u2014 2020-03-23",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6391,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:44.446588",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1159/files",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-04-13",
+    "title": "Board of Trustees Agenda \u2014 2020-04-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1160/files",
+    "scraped_at": "2026-04-20T17:08:44.524146",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1160/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-04-27",
+    "title": "Board of Trustees Agenda \u2014 2020-04-27",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6380,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:45.056241",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1161/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-04-27",
+    "title": "Board of Trustees Packet \u2014 2020-04-27",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6381,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:45.056249",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1161/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-05-11",
+    "title": "Board of Trustees Agenda \u2014 2020-05-11",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6382,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:45.317862",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1162/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-05-11",
+    "title": "Board of Trustees Packet \u2014 2020-05-11",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6383,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:45.317870",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1162/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-05-26",
+    "title": "Board of Trustees Agenda \u2014 2020-05-26",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6384,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:45.837645",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1163/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-05-26",
+    "title": "Board of Trustees Packet \u2014 2020-05-26",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6385,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:45.837653",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1163/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-06-08",
+    "title": "Board of Trustees Agenda \u2014 2020-06-08",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6388,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:46.030551",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1164/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-06-08",
+    "title": "Board of Trustees Packet \u2014 2020-06-08",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6390,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:46.030560",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1164/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-06-22",
+    "title": "Board of Trustees Agenda \u2014 2020-06-22",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6396,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:47.060805",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1165/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-06-22",
+    "title": "Board of Trustees Packet \u2014 2020-06-22",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6399,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:47.060813",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1165/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-07-13",
+    "title": "Board of Trustees Agenda \u2014 2020-07-13",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6393,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:47.296788",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1166/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-07-13",
+    "title": "Board of Trustees Packet \u2014 2020-07-13",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6395,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:47.296797",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1166/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-07-27",
+    "title": "Board of Trustees Agenda \u2014 2020-07-27",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6400,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:48.788893",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1167/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-07-27",
+    "title": "Board of Trustees Packet \u2014 2020-07-27",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6401,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:48.788901",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1167/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-08-10",
+    "title": "Board of Trustees Agenda \u2014 2020-08-10",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6404,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:49.129284",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1168/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2020-08-10",
+    "title": "Board of Trustees Packet \u2014 2020-08-10",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=6406,plainText=false)",
+    "scraped_at": "2026-04-20T17:08:49.129292",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1168/files",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-08-24",
+    "title": "Board of Trustees Agenda \u2014 2020-08-24",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1169/files",
+    "scraped_at": "2026-04-20T17:08:49.204028",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1169/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-09-14",
+    "title": "Board of Trustees Agenda \u2014 2020-09-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1170/files",
+    "scraped_at": "2026-04-20T17:08:49.275226",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1170/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-09-28",
+    "title": "Board of Trustees Agenda \u2014 2020-09-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1171/files",
+    "scraped_at": "2026-04-20T17:08:49.343609",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1171/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-10-12",
+    "title": "Board of Trustees Agenda \u2014 2020-10-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1172/files",
+    "scraped_at": "2026-04-20T17:08:49.412524",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1172/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-10-26",
+    "title": "Board of Trustees Agenda \u2014 2020-10-26",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1173/files",
+    "scraped_at": "2026-04-20T17:08:49.483738",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1173/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-11-09",
+    "title": "Board of Trustees Agenda \u2014 2020-11-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1174/files",
+    "scraped_at": "2026-04-20T17:08:49.563579",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1174/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-11-23",
+    "title": "Board of Trustees Agenda \u2014 2020-11-23",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1175/files",
+    "scraped_at": "2026-04-20T17:08:49.635554",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1175/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-11-30",
+    "title": "Board of Trustees Agenda \u2014 2020-11-30",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1176/files",
+    "scraped_at": "2026-04-20T17:08:49.707279",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1176/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-12-14",
+    "title": "Board of Trustees Agenda \u2014 2020-12-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1177/files",
+    "scraped_at": "2026-04-20T17:08:49.777778",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1177/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-01-11",
+    "title": "Board of Trustees Agenda \u2014 2021-01-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1178/files",
+    "scraped_at": "2026-04-20T17:08:49.854737",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1178/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-01-25",
+    "title": "Board of Trustees Agenda \u2014 2021-01-25",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1179/files",
+    "scraped_at": "2026-04-20T17:08:49.927341",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1179/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-02-08",
+    "title": "Board of Trustees Agenda \u2014 2021-02-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1180/files",
+    "scraped_at": "2026-04-20T17:08:50.007664",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1180/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-02-22",
+    "title": "Board of Trustees Agenda \u2014 2021-02-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1181/files",
+    "scraped_at": "2026-04-20T17:08:50.186339",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1181/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-03-08",
+    "title": "Board of Trustees Agenda \u2014 2021-03-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1182/files",
+    "scraped_at": "2026-04-20T17:08:50.266541",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1182/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-03-22",
+    "title": "Board of Trustees Agenda \u2014 2021-03-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1183/files",
+    "scraped_at": "2026-04-20T17:08:50.343580",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1183/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-04-12",
+    "title": "Board of Trustees Agenda \u2014 2021-04-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1184/files",
+    "scraped_at": "2026-04-20T17:08:50.413622",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1184/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-04-26",
+    "title": "Board of Trustees Agenda \u2014 2021-04-26",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1185/files",
+    "scraped_at": "2026-04-20T17:08:50.484403",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1185/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-05-10",
+    "title": "Board of Trustees Agenda \u2014 2021-05-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1186/files",
+    "scraped_at": "2026-04-20T17:08:50.566457",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1186/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-05-24",
+    "title": "Board of Trustees Agenda \u2014 2021-05-24",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1187/files",
+    "scraped_at": "2026-04-20T17:08:50.639090",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1187/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-06-14",
+    "title": "Board of Trustees Agenda \u2014 2021-06-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1188/files",
+    "scraped_at": "2026-04-20T17:08:50.710765",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1188/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-06-28",
+    "title": "Board of Trustees Agenda \u2014 2021-06-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1189/files",
+    "scraped_at": "2026-04-20T17:08:50.783120",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1189/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-07-12",
+    "title": "Board of Trustees Agenda \u2014 2021-07-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1190/files",
+    "scraped_at": "2026-04-20T17:08:50.851874",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1190/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-07-26",
+    "title": "Board of Trustees Agenda \u2014 2021-07-26",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1191/files",
+    "scraped_at": "2026-04-20T17:08:50.921990",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1191/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-08-09",
+    "title": "Board of Trustees Agenda \u2014 2021-08-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1192/files",
+    "scraped_at": "2026-04-20T17:08:50.994754",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1192/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-08-23",
+    "title": "Board of Trustees Agenda \u2014 2021-08-23",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1193/files",
+    "scraped_at": "2026-04-20T17:08:51.064277",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1193/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-09-13",
+    "title": "Board of Trustees Agenda \u2014 2021-09-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1194/files",
+    "scraped_at": "2026-04-20T17:08:51.139341",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1194/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-09-27",
+    "title": "Board of Trustees Agenda \u2014 2021-09-27",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1195/files",
+    "scraped_at": "2026-04-20T17:08:51.214253",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1195/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-10-11",
+    "title": "Board of Trustees Agenda \u2014 2021-10-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1196/files",
+    "scraped_at": "2026-04-20T17:08:51.287052",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1196/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-10-25",
+    "title": "Board of Trustees Agenda \u2014 2021-10-25",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1197/files",
+    "scraped_at": "2026-04-20T17:08:51.362540",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1197/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-11-08",
+    "title": "Board of Trustees Agenda \u2014 2021-11-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1198/files",
+    "scraped_at": "2026-04-20T17:08:51.432706",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1198/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-11-22",
+    "title": "Board of Trustees Agenda \u2014 2021-11-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1199/files",
+    "scraped_at": "2026-04-20T17:08:51.505039",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1199/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-12-13",
+    "title": "Board of Trustees Agenda \u2014 2021-12-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1200/files",
+    "scraped_at": "2026-04-20T17:08:51.588442",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1200/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-01-10",
+    "title": "Board of Trustees Agenda \u2014 2022-01-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1201/files",
+    "scraped_at": "2026-04-20T17:08:51.658127",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1201/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-01-24",
+    "title": "Board of Trustees Agenda \u2014 2022-01-24",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1202/files",
+    "scraped_at": "2026-04-20T17:08:51.727965",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1202/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-02-14",
+    "title": "Board of Trustees Agenda \u2014 2022-02-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1203/files",
+    "scraped_at": "2026-04-20T17:08:51.800298",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1203/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-02-28",
+    "title": "Board of Trustees Agenda \u2014 2022-02-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1204/files",
+    "scraped_at": "2026-04-20T17:08:51.868075",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1204/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-03-14",
+    "title": "Board of Trustees Agenda \u2014 2022-03-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1205/files",
+    "scraped_at": "2026-04-20T17:08:51.939793",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1205/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-03-28",
+    "title": "Board of Trustees Agenda \u2014 2022-03-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1206/files",
+    "scraped_at": "2026-04-20T17:08:52.010257",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1206/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-04-11",
+    "title": "Board of Trustees Agenda \u2014 2022-04-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1207/files",
+    "scraped_at": "2026-04-20T17:08:52.083714",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1207/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-04-25",
+    "title": "Board of Trustees Agenda \u2014 2022-04-25",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1208/files",
+    "scraped_at": "2026-04-20T17:08:52.158909",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1208/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-05-09",
+    "title": "Board of Trustees Agenda \u2014 2022-05-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1209/files",
+    "scraped_at": "2026-04-20T17:08:52.235834",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1209/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-05-23",
+    "title": "Board of Trustees Agenda \u2014 2022-05-23",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1210/files",
+    "scraped_at": "2026-04-20T17:08:52.314811",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1210/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-06-13",
+    "title": "Board of Trustees Agenda \u2014 2022-06-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1211/files",
+    "scraped_at": "2026-04-20T17:08:52.387345",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1211/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-06-27",
+    "title": "Board of Trustees Agenda \u2014 2022-06-27",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1212/files",
+    "scraped_at": "2026-04-20T17:08:52.463622",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1212/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-07-11",
+    "title": "Board of Trustees Agenda \u2014 2022-07-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1213/files",
+    "scraped_at": "2026-04-20T17:08:52.543465",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1213/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-07-25",
+    "title": "Board of Trustees Agenda \u2014 2022-07-25",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1214/files",
+    "scraped_at": "2026-04-20T17:08:52.618280",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1214/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-08-08",
+    "title": "Board of Trustees Agenda \u2014 2022-08-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1215/files",
+    "scraped_at": "2026-04-20T17:08:52.693238",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1215/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-08-22",
+    "title": "Board of Trustees Agenda \u2014 2022-08-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1216/files",
+    "scraped_at": "2026-04-20T17:08:52.767806",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1216/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-09-12",
+    "title": "Board of Trustees Agenda \u2014 2022-09-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1217/files",
+    "scraped_at": "2026-04-20T17:08:52.842104",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1217/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-09-26",
+    "title": "Board of Trustees Agenda \u2014 2022-09-26",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1218/files",
+    "scraped_at": "2026-04-20T17:08:52.914641",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1218/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-10-10",
+    "title": "Board of Trustees Agenda \u2014 2022-10-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1219/files",
+    "scraped_at": "2026-04-20T17:08:52.988122",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1219/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-10-24",
+    "title": "Board of Trustees Agenda \u2014 2022-10-24",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1220/files",
+    "scraped_at": "2026-04-20T17:08:53.067247",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1220/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-11-14",
+    "title": "Board of Trustees Agenda \u2014 2022-11-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1221/files",
+    "scraped_at": "2026-04-20T17:08:53.202932",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1221/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-11-28",
+    "title": "Board of Trustees Agenda \u2014 2022-11-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1222/files",
+    "scraped_at": "2026-04-20T17:08:53.293874",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1222/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2022-12-12",
+    "title": "Board of Trustees Agenda \u2014 2022-12-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1223/files",
+    "scraped_at": "2026-04-20T17:08:53.368857",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1223/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-01-09",
+    "title": "Board of Trustees Agenda \u2014 2023-01-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1224/files",
+    "scraped_at": "2026-04-20T17:08:53.455673",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1224/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-02-13",
+    "title": "Board of Trustees Agenda \u2014 2023-02-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1225/files",
+    "scraped_at": "2026-04-20T17:08:53.520206",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1225/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-03-13",
+    "title": "Board of Trustees Agenda \u2014 2023-03-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1226/files",
+    "scraped_at": "2026-04-20T17:08:53.602257",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1226/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-03-27",
+    "title": "Board of Trustees Agenda \u2014 2023-03-27",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1227/files",
+    "scraped_at": "2026-04-20T17:08:53.676341",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1227/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-04-10",
+    "title": "Board of Trustees Agenda \u2014 2023-04-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1228/files",
+    "scraped_at": "2026-04-20T17:08:53.745619",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1228/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-04-24",
+    "title": "Board of Trustees Agenda \u2014 2023-04-24",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1229/files",
+    "scraped_at": "2026-04-20T17:08:53.818968",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1229/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-05-08",
+    "title": "Board of Trustees Agenda \u2014 2023-05-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1230/files",
+    "scraped_at": "2026-04-20T17:08:53.899119",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1230/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-05-22",
+    "title": "Board of Trustees Agenda \u2014 2023-05-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1231/files",
+    "scraped_at": "2026-04-20T17:08:53.979878",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1231/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-06-12",
+    "title": "Board of Trustees Agenda \u2014 2023-06-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1232/files",
+    "scraped_at": "2026-04-20T17:08:54.060198",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1232/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-07-10",
+    "title": "Board of Trustees Agenda \u2014 2023-07-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1233/files",
+    "scraped_at": "2026-04-20T17:08:54.134072",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1233/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-08-14",
+    "title": "Board of Trustees Agenda \u2014 2023-08-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1234/files",
+    "scraped_at": "2026-04-20T17:08:54.205612",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1234/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-08-28",
+    "title": "Board of Trustees Agenda \u2014 2023-08-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1235/files",
+    "scraped_at": "2026-04-20T17:08:54.279368",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1235/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-09-11",
+    "title": "Board of Trustees Agenda \u2014 2023-09-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1236/files",
+    "scraped_at": "2026-04-20T17:08:54.351675",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1236/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-09-25",
+    "title": "Board of Trustees Agenda \u2014 2023-09-25",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1237/files",
+    "scraped_at": "2026-04-20T17:08:54.424874",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1237/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-10-09",
+    "title": "Board of Trustees Agenda \u2014 2023-10-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1238/files",
+    "scraped_at": "2026-04-20T17:08:54.497328",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1238/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-10-23",
+    "title": "Board of Trustees Agenda \u2014 2023-10-23",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1239/files",
+    "scraped_at": "2026-04-20T17:08:54.576370",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1239/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-11-13",
+    "title": "Board of Trustees Agenda \u2014 2023-11-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1240/files",
+    "scraped_at": "2026-04-20T17:08:54.653126",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1240/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-11-27",
+    "title": "Board of Trustees Agenda \u2014 2023-11-27",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1241/files",
+    "scraped_at": "2026-04-20T17:08:54.726411",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1241/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-12-11",
+    "title": "Board of Trustees Agenda \u2014 2023-12-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1242/files",
+    "scraped_at": "2026-04-20T17:08:54.801600",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1242/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-01-08",
+    "title": "Board of Trustees Agenda \u2014 2024-01-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1243/files",
+    "scraped_at": "2026-04-20T17:08:54.876352",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1243/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-01-22",
+    "title": "Board of Trustees Agenda \u2014 2024-01-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1244/files",
+    "scraped_at": "2026-04-20T17:08:54.944716",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1244/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-02-12",
+    "title": "Board of Trustees Agenda \u2014 2024-02-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1245/files",
+    "scraped_at": "2026-04-20T17:08:55.019353",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1245/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-03-11",
+    "title": "Board of Trustees Agenda \u2014 2024-03-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1246/files",
+    "scraped_at": "2026-04-20T17:08:55.094383",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1246/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-03-25",
+    "title": "Board of Trustees Agenda \u2014 2024-03-25",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1247/files",
+    "scraped_at": "2026-04-20T17:08:55.167721",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1247/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-04-08",
+    "title": "Board of Trustees Agenda \u2014 2024-04-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1248/files",
+    "scraped_at": "2026-04-20T17:08:55.240818",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1248/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-04-22",
+    "title": "Board of Trustees Agenda \u2014 2024-04-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1249/files",
+    "scraped_at": "2026-04-20T17:08:55.312858",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1249/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-05-13",
+    "title": "Board of Trustees Agenda \u2014 2024-05-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1250/files",
+    "scraped_at": "2026-04-20T17:08:55.387097",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1250/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-10",
+    "title": "Board of Trustees Agenda \u2014 2024-06-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1251/files",
+    "scraped_at": "2026-04-20T17:08:55.461384",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1251/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-08",
+    "title": "Board of Trustees Agenda \u2014 2024-07-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1252/files",
+    "scraped_at": "2026-04-20T17:08:55.534418",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1252/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-22",
+    "title": "Board of Trustees Agenda \u2014 2024-07-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1253/files",
+    "scraped_at": "2026-04-20T17:08:55.606476",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1253/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-12",
+    "title": "Board of Trustees Agenda \u2014 2024-08-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1254/files",
+    "scraped_at": "2026-04-20T17:08:55.679857",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1254/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-26",
+    "title": "Board of Trustees Agenda \u2014 2024-08-26",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1255/files",
+    "scraped_at": "2026-04-20T17:08:55.753683",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1255/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-09",
+    "title": "Board of Trustees Agenda \u2014 2024-09-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1256/files",
+    "scraped_at": "2026-04-20T17:08:55.825520",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1256/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-23",
+    "title": "Board of Trustees Agenda \u2014 2024-09-23",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1257/files",
+    "scraped_at": "2026-04-20T17:08:55.902690",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1257/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-14",
+    "title": "Board of Trustees Agenda \u2014 2024-10-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1258/files",
+    "scraped_at": "2026-04-20T17:08:55.976101",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1258/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-28",
+    "title": "Board of Trustees Agenda \u2014 2024-10-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1259/files",
+    "scraped_at": "2026-04-20T17:08:56.047709",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1259/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-11",
+    "title": "Board of Trustees Agenda \u2014 2024-11-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1260/files",
+    "scraped_at": "2026-04-20T17:08:56.122540",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1260/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-16",
+    "title": "Board of Trustees Agenda \u2014 2024-12-16",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1261/files",
+    "scraped_at": "2026-04-20T17:08:56.195857",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1261/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-01-13",
+    "title": "Board of Trustees Agenda \u2014 2025-01-13",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1262/files",
+    "scraped_at": "2026-04-20T17:08:56.268514",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1262/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-02-10",
+    "title": "Board of Trustees Agenda \u2014 2025-02-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1263/files",
+    "scraped_at": "2026-04-20T17:08:56.341516",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1263/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-03-10",
+    "title": "Board of Trustees Agenda \u2014 2025-03-10",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1264/files",
+    "scraped_at": "2026-04-20T17:08:56.410282",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1264/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-04-14",
+    "title": "Board of Trustees Agenda \u2014 2025-04-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1265/files",
+    "scraped_at": "2026-04-20T17:08:56.487607",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1265/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-05-12",
+    "title": "Board of Trustees Agenda \u2014 2025-05-12",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1266/files",
+    "scraped_at": "2026-04-20T17:08:56.560258",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1266/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-06-09",
+    "title": "Board of Trustees Agenda \u2014 2025-06-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1267/files",
+    "scraped_at": "2026-04-20T17:08:56.632346",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1267/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-07-14",
+    "title": "Board of Trustees Agenda \u2014 2025-07-14",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1268/files",
+    "scraped_at": "2026-04-20T17:08:56.703005",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1268/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-08-11",
+    "title": "Board of Trustees Agenda \u2014 2025-08-11",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1269/files",
+    "scraped_at": "2026-04-20T17:08:56.775236",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1269/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-09-08",
     "title": "Board of Trustees Agenda \u2014 2025-09-08",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1270/files",
-    "scraped_at": "2026-03-24T09:47:09.502890",
+    "scraped_at": "2026-04-20T17:08:56.850598",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1270/files",
     "tags": [
       "agenda",
@@ -450,11 +2866,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-10-13",
     "title": "Board of Trustees Agenda \u2014 2025-10-13",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1271/files",
-    "scraped_at": "2026-03-24T09:47:09.575255",
+    "scraped_at": "2026-04-20T17:08:56.931519",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1271/files",
     "tags": [
       "agenda",
@@ -466,11 +2884,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-11-10",
     "title": "Board of Trustees Agenda \u2014 2025-11-10",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1272/files",
-    "scraped_at": "2026-03-24T09:47:09.643056",
+    "scraped_at": "2026-04-20T17:08:57.042334",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1272/files",
     "tags": [
       "agenda",
@@ -482,11 +2902,13 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-12-15",
     "title": "Board of Trustees Agenda \u2014 2025-12-15",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1273/files",
-    "scraped_at": "2026-03-24T09:47:09.709701",
+    "scraped_at": "2026-04-20T17:08:57.126686",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1273/files",
     "tags": [
       "agenda",
@@ -498,11 +2920,157 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2023-03-22",
+    "title": "Board of Trustees Agenda \u2014 2023-03-22",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1274/files",
+    "scraped_at": "2026-04-20T17:08:57.198726",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1274/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-08-16",
+    "title": "Board of Trustees Agenda \u2014 2021-08-16",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1275/files",
+    "scraped_at": "2026-04-20T17:08:57.271193",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1275/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-09-01",
+    "title": "Board of Trustees Agenda \u2014 2021-09-01",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1276/files",
+    "scraped_at": "2026-04-20T17:08:57.359096",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1276/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-09-20",
+    "title": "Board of Trustees Agenda \u2014 2021-09-20",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1277/files",
+    "scraped_at": "2026-04-20T17:08:57.486081",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1277/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-09-21",
+    "title": "Board of Trustees Agenda \u2014 2020-09-21",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1278/files",
+    "scraped_at": "2026-04-20T17:08:57.560401",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1278/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2021-10-18",
+    "title": "Board of Trustees Agenda \u2014 2021-10-18",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1279/files",
+    "scraped_at": "2026-04-20T17:08:57.633525",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1279/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2020-10-19",
+    "title": "Board of Trustees Agenda \u2014 2020-10-19",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1280/files",
+    "scraped_at": "2026-04-20T17:08:57.705175",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1280/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2025-08-25",
+    "title": "Board of Trustees Agenda \u2014 2025-08-25",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1281/files",
+    "scraped_at": "2026-04-20T17:08:57.783354",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1281/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-09-22",
     "title": "Board of Trustees Agenda \u2014 2025-09-22",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1282/files",
-    "scraped_at": "2026-03-24T09:47:09.776380",
+    "scraped_at": "2026-04-20T17:08:57.865037",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1282/files",
     "tags": [
       "agenda",
@@ -514,12 +3082,70 @@
     "body_name": "Board of Trustees",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2025-10-06",
     "title": "Board of Trustees Agenda \u2014 2025-10-06",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1283/files",
-    "scraped_at": "2026-03-24T09:47:09.843371",
+    "scraped_at": "2026-04-20T17:08:57.984632",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1283/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Comstock Park Downtown Development Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-20",
+    "title": "Comstock Park Downtown Development Authority Agenda \u2014 2024-11-20",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1284/files",
+    "scraped_at": "2026-04-20T17:08:58.055186",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1284/files",
+    "tags": [
+      "agenda",
+      "dda",
+      "development",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-02-15",
+    "title": "Board of Trustees Agenda \u2014 2024-02-15",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1285/files",
+    "scraped_at": "2026-04-20T17:08:58.128306",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1285/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-03-04",
+    "title": "Board of Trustees Agenda \u2014 2024-03-04",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1286/files",
+    "scraped_at": "2026-04-20T17:08:58.195580",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1286/files",
     "tags": [
       "agenda",
       "township-board"
@@ -530,11 +3156,13 @@
     "body_name": "Parks and Recreation Advisory Committee",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-01-28",
     "title": "Parks and Recreation Advisory Committee Agenda \u2014 2026-01-28",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1287/files",
-    "scraped_at": "2026-03-24T09:47:09.910345",
+    "scraped_at": "2026-04-20T17:08:58.331310",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1287/files",
     "tags": [
       "agenda",
@@ -546,11 +3174,13 @@
     "body_name": "Brownfield Redevelopment Authority Meeting",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-02-26",
     "title": "Brownfield Redevelopment Authority Meeting Agenda \u2014 2026-02-26",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1289/files",
-    "scraped_at": "2026-03-24T09:47:09.977114",
+    "scraped_at": "2026-04-20T17:08:58.420116",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1289/files",
     "tags": [
       "agenda",
@@ -562,14 +3192,87 @@
     "body_name": "Plainfield Avenue Corridor Improvement Authority",
     "place": "Plainfield Township",
     "state": "mi",
+    "level": "township",
+    "county": "kent",
     "asset_type": "agenda",
     "meeting_date": "2026-02-12",
     "title": "Plainfield Avenue Corridor Improvement Authority Agenda \u2014 2026-02-12",
     "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1290/files",
-    "scraped_at": "2026-03-24T09:47:10.041948",
+    "scraped_at": "2026-04-20T17:08:58.509204",
     "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1290/files",
     "tags": [
       "agenda"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Plainfield Avenue Corridor Improvement Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-09",
+    "title": "Plainfield Avenue Corridor Improvement Authority Agenda \u2014 2026-04-09",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1292/files",
+    "scraped_at": "2026-04-20T17:08:58.583339",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1292/files",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Parks and Recreation Advisory Committee",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-01",
+    "title": "Parks and Recreation Advisory Committee Agenda \u2014 2026-04-01",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1304/files",
+    "scraped_at": "2026-04-20T17:08:58.655465",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1304/files",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Brownfield Redevelopment Authority Meeting",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-16",
+    "title": "Brownfield Redevelopment Authority Meeting Agenda \u2014 2026-04-16",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1306/files",
+    "scraped_at": "2026-04-20T17:08:58.728841",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1306/files",
+    "tags": [
+      "agenda",
+      "bra"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Board of Trustees Agenda \u2014 2026-04-27",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1307/files",
+    "scraped_at": "2026-04-20T17:08:58.817387",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1307/files",
+    "tags": [
+      "agenda",
+      "township-board"
     ]
   }
 ]

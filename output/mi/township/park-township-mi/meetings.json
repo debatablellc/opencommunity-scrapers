@@ -1,0 +1,39 @@
+[
+  {
+    "org_slug": "park-township-mi",
+    "body_name": "Park Charter Township",
+    "place": "Park Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Board Policy Manual",
+    "url": "https://ecode360.com/documents/PA3519/public/416842353.pdf",
+    "scraped_at": "2026-04-20T17:13:34.570672",
+    "source_url": "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/board_of_trustees.php",
+    "tags": [
+      "document",
+      "ordinance",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "park-township-mi",
+    "body_name": "Park Charter Township",
+    "place": "Park Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2025-02-01",
+    "title": "Code Enforcement Complaint Form \u2014 2025-02-01",
+    "url": "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/Document_Center/Our Offices/Code Enforcement/complaint form fillable revised Feb 2025.pdf",
+    "scraped_at": "2026-04-20T17:13:34.570714",
+    "source_url": "https://parktownship.org/our_township/board_of_trustees/meeting_agendas,_minutes___packets/board_of_trustees.php",
+    "tags": [
+      "document",
+      "parks"
+    ]
+  }
+]
