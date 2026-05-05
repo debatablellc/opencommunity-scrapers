@@ -1,0 +1,254 @@
+# minnesota.yaml
+# ---------
+# OpenCommunity Project — registry of Minnesota government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: Twin Cities metro (post-Floyd policing reform, rent stabilization, transit)
+# and Greater Minnesota (refugee resettlement communities, Micron-adjacent communities,
+# Iron Range energy transition). High midterm contest density in MN-3 and MN-2 suburbs.
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until confirmed.
+#   Run: python run.py --registry registry/minnesota.yaml --segment-dir output/mn --slug <slug>
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-mn  e.g. minneapolis-mn
+
+# -----------------------------------------------------------------------
+# MINNEAPOLIS — police reform epicenter, housing/homelessness, rent stabilization
+# -----------------------------------------------------------------------
+
+- name: "Minneapolis City Council"
+  org_slug: "minneapolis-mn"
+  place: "Minneapolis"
+  state: mn
+  level: city
+  platform: legistar
+  platform_url: "https://minneapolis.legistar.com/Calendar.aspx"  # TODO verify API enabled
+  priority: 1
+  notes: >
+    13-district council. Ground zero of post-Floyd police reform: Prop 2 (defund/replace
+    MPD) failed 2021; MPD federal consent decree 2023 now being implemented.
+    Active: MPCA homelessness response, Roof Depot demolition controversy, rent
+    stabilization (Prop 3 passed 2021 — 3% cap). Legistar client: minneapolis.
+
+- name: "Hennepin County Board of Commissioners"
+  org_slug: "hennepin-county-mn"
+  place: "Hennepin County"
+  state: mn
+  level: county
+  platform: legistar
+  platform_url: "https://hennepin.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Largest county (1.3M residents). Key: adult corrections reform, child protection
+    system, behavioral health levy, property tax policy, homelessness encampment
+    coordination with City of Minneapolis. Legistar client: hennepin.
+
+- name: "Minneapolis Public Schools Board of Education"
+  org_slug: "minneapolis-public-schools-mn"
+  place: "Minneapolis"
+  state: mn
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/mn/mpls/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    Active: teacher contract (2022 historic 2-week strike — first in 50 years),
+    school closure/consolidation (enrollment decline post-COVID), restorative
+    practices, SRO (school police) agreement renewal.
+
+# -----------------------------------------------------------------------
+# SAINT PAUL — immigrant rights, transit, rent stabilization
+# -----------------------------------------------------------------------
+
+- name: "Saint Paul City Council"
+  org_slug: "saint-paul-mn"
+  place: "Saint Paul"
+  state: mn
+  level: city
+  platform: legistar
+  platform_url: "https://stpaul.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Major Hmong, Somali, Latino community hub. Passed first-in-nation 3% rent
+    stabilization cap (Ballot Measure, Nov 2021). Active: Green Line LRT station
+    area development, District Energy heat/cool system, immigrant services funding,
+    Rondo community land trust expansion. Legistar client: stpaul.
+
+- name: "Ramsey County Board of Commissioners"
+  org_slug: "ramsey-county-mn"
+  place: "Ramsey County"
+  state: mn
+  level: county
+  platform: civicengage
+  platform_url: "https://www.ramseycounty.us/your-government/meetings-and-events/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    Covers Saint Paul and inner-ring suburbs. Key: Midway/Snelling (Allianz Field area)
+    development, jail diversion programs, mental health crisis response, Wakota Bridge
+    redevelopment, county attorney accountability.
+
+- name: "Saint Paul Public Schools Board of Education"
+  org_slug: "saint-paul-public-schools-mn"
+  place: "Saint Paul"
+  state: mn
+  level: school
+  platform: civicengage
+  platform_url: "https://www.spps.org/about/board-of-education/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Large district with significant ELL population (Hmong, Somali, Karen). Active:
+    school consolidation, multilingual literacy curriculum, desegregation consent decree
+    implementation, school safety.
+
+# -----------------------------------------------------------------------
+# SUBURBAN TWIN CITIES — battleground communities for MN-3, MN-6, MN-2
+# -----------------------------------------------------------------------
+
+- name: "Brooklyn Center City Council"
+  org_slug: "brooklyn-center-mn"
+  place: "Brooklyn Center"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ci.brooklyn-center.mn.us/government/city-council/meetings-agendas-minutes/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    Site of Daunte Wright police shooting (April 2021). Active: police accountability
+    ordinance (BCPD practices), demographic transition (majority BIPOC — Black,
+    Somali, Latino), housing instability, rental licensing reform.
+    High story density per capita.
+
+- name: "Brooklyn Park City Council"
+  org_slug: "brooklyn-park-mn"
+  place: "Brooklyn Park"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.brooklynpark.org/government/city-council/agendas-and-minutes/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    Diverse northern suburb; emerging political bellwether. Active: housing density
+    mandates, school funding equity, transit access expansion to Minneapolis,
+    immigrant services coordination.
+
+- name: "Bloomington City Council"
+  org_slug: "bloomington-mn"
+  place: "Bloomington"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.bloomingtonmn.gov/government/city-council/agenda-center"  # TODO verify
+  priority: 2
+  notes: >
+    Mall of America anchor city; active: stadium/entertainment district development,
+    MSP airport noise and flight path disputes, affordable housing, hotel corridor
+    redevelopment.
+
+- name: "Plymouth City Council"
+  org_slug: "plymouth-mn"
+  place: "Plymouth"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.plymouthmn.gov/government/city-council/agendas-and-minutes/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Large northwest suburb; active: multi-family housing density debates, commercial
+    strip redevelopment, Hwy 169/55 corridor, light rail extension advocacy.
+
+- name: "Edina City Council"
+  org_slug: "edina-mn"
+  place: "Edina"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.edinamn.gov/496/Agendas-and-Minutes"  # TODO verify — may not be CivicEngage path
+  priority: 2
+  notes: >
+    Affluent inner suburb historically Republican, now trending Democratic. Active:
+    YIMBY/NIMBY housing fights (France Ave corridor), police reform debates,
+    school equity controversies (EPS curriculum), equity resolution backlash.
+
+- name: "Minnetonka City Council"
+  org_slug: "minnetonka-mn"
+  place: "Minnetonka"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.eminnetonka.com/government/agendas-and-minutes/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Affluent western suburb; UnitedHealth Group headquarters community. Active:
+    housing density mandates, Lake Minnetonka shoreline development regulations,
+    corporate campus redevelopment (Best Buy HQ area).
+
+- name: "Eden Prairie City Council"
+  org_slug: "eden-prairie-mn"
+  place: "Eden Prairie"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.edenprairiemn.gov/government/city-council/agendas-and-minutes/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Competitive southwest suburb. Active: Southwest LRT Green Line extension
+    (SWLRT operational 2027 projected), affordable housing density, retail
+    redevelopment of aging strip malls.
+
+# -----------------------------------------------------------------------
+# GREATER MINNESOTA
+# -----------------------------------------------------------------------
+
+- name: "Duluth City Council"
+  org_slug: "duluth-mn"
+  place: "Duluth"
+  state: mn
+  level: city
+  platform: legistar
+  platform_url: "https://duluth.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Lake Superior port city. Key issues: taconite/mining industry future, PFAS water
+    contamination (Duluth-Superior harbor), Enbridge Line 3 aftermath, climate
+    refuge city framing, STR regulation in tourist neighborhoods.
+    Legistar client: duluth.
+
+- name: "Rochester City Council"
+  org_slug: "rochester-mn"
+  place: "Rochester"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.rochestermn.gov/government/city-council/city-council-meetings/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Mayo Clinic company town. Destination Medical Center master plan ($6B investment)
+    drives most local policy: housing for healthcare workforce, international medical
+    tourism community integration, transit, parking ramp finance.
+
+- name: "Saint Cloud City Council"
+  org_slug: "saint-cloud-mn"
+  place: "Saint Cloud"
+  state: mn
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ci.stcloud.mn.us/government/mayor-and-city-council/meetings/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Major refugee resettlement community (Somali — largest per capita in US outside
+    Minneapolis). Active: police-community relations, housing integration, language
+    access to city services, school enrollment policy, downtown revitalization.
+
+- name: "St. Louis County Board of Commissioners"
+  org_slug: "st-louis-county-mn"
+  place: "St. Louis County"
+  state: mn
+  level: county
+  platform: civicengage
+  platform_url: "https://www.stlouiscountymn.gov/government/county-board/agendas-and-minutes/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Iron Range county; active: PolyMet/NorthMet copper-nickel mine permitting,
+    energy transition from taconite economy, broadband expansion in rural areas,
+    PFAS remediation (3M/Cottage Grove plume area not in county but policy adjacent).

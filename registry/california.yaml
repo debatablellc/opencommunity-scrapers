@@ -1,0 +1,395 @@
+# california.yaml
+# ---------
+# OpenCommunity Project — registry of California government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: high-value targets for 2026 midterm coverage —
+#   densely populated metros (LA, SF Bay Area, San Diego, Sacramento),
+#   controversy hotspots (housing mandates, homelessness, police accountability,
+#   rent control, school culture wars), and competitive legislative districts.
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until
+#   confirmed against live endpoints.
+#   Run: python run.py --registry registry/california.yaml --segment-dir output/ca --slug <slug>
+#
+# All platform scrapers (legistar, civicengage, granicus, boarddocs, etc.) are
+# reused verbatim from Michigan — only this registry changes.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-ca  e.g. los-angeles-ca
+
+# -----------------------------------------------------------------------
+# LOS ANGELES METRO — ~13M people; highest midterm contest density in the US
+# -----------------------------------------------------------------------
+
+- name: "Los Angeles City Council"
+  org_slug: "los-angeles-ca"
+  place: "Los Angeles"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://lacity.legistar.com/Calendar.aspx"  # TODO verify API enabled
+  priority: 1
+  notes: >
+    15-district council. Active battlegrounds: homelessness encampment enforcement,
+    housing density (City of Yes equivalent), police oversight (LAPD consent decree
+    ended 2013 but CPRA active), redistricting aftermath, labor contracts.
+    Legistar client: lacity.
+
+- name: "Los Angeles County Board of Supervisors"
+  org_slug: "los-angeles-county-ca"
+  place: "Los Angeles County"
+  state: ca
+  level: county
+  platform: legistar
+  platform_url: "https://lacounty.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    5-member board governs unincorporated areas + county services for 10M residents.
+    Key issues: Altadena wildfire rebuilding (Jan 2025 Eaton Fire), Measure A
+    homelessness funding ($1.1B/year), probation reform, DA oversight, public health.
+    Legistar client: lacounty.
+
+- name: "Long Beach City Council"
+  org_slug: "long-beach-ca"
+  place: "Long Beach"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://longbeach.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Major port city (Port of Long Beach). Active: port emissions ordinance (CAAP),
+    waterfront development, rent control expansion, homelessness safe parking program.
+    Legistar client: longbeach.
+
+- name: "Anaheim City Council"
+  org_slug: "anaheim-ca"
+  place: "Anaheim"
+  state: ca
+  level: city
+  platform: granicus
+  platform_url: "https://anaheim.granicus.com/ViewPublisher.php?view_id=5"  # TODO verify
+  priority: 2
+  notes: >
+    Disney-adjacent council had major corruption scandal 2022 (FBI sting).
+    Active: resort district policy, ARTIC transit hub, Honda Center arena contract,
+    affordable housing in tourist-heavy economy.
+
+- name: "Santa Ana City Council"
+  org_slug: "santa-ana-ca"
+  place: "Santa Ana"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://santaana.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Majority-Latino city; active: sanctuary city policies, ICE enforcement cooperation
+    debates, housing density in transit corridors, redistricting post-2020.
+    Legistar client: santaana.
+
+- name: "Huntington Beach City Council"
+  org_slug: "huntington-beach-ca"
+  place: "Huntington Beach"
+  state: ca
+  level: city
+  platform: civicengage
+  platform_url: "https://www.huntingtonbeachca.gov/government/agendas/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    "Surf City" became a major national controversy hub: charter amendments to end
+    ranked-choice voting, voter ID mandates, homeless ban ordinances, RHNA non-compliance
+    (state threatened to withhold permits). Very high story density per capita.
+
+- name: "Pasadena City Council"
+  org_slug: "pasadena-ca"
+  place: "Pasadena"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://pasadena.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Adjacent to Eaton Fire damage zone. Active: wildfire rebuilding, ADU ordinance,
+    Rose Bowl management, affordable housing in high-land-value city.
+    Legistar client: pasadena.
+
+- name: "Los Angeles Unified School District Board of Education"
+  org_slug: "lausd-ca"
+  place: "Los Angeles"
+  state: ca
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ca/lausd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    Largest school district in CA (400K+ students). Active: charter school
+    authorizations, Measure BAN facilities funding, school police/safety officer
+    debate, curriculum standards, AI use policy for students.
+
+- name: "Glendale City Council"
+  org_slug: "glendale-ca"
+  place: "Glendale"
+  state: ca
+  level: city
+  platform: civicengage
+  platform_url: "https://www.glendaleca.gov/government/departments/city-clerk/agendas-and-minutes/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Armenian-American community; active: genocide recognition resolutions, housing
+    density mandates (RHNA), NIMBYism in established single-family neighborhoods.
+
+# -----------------------------------------------------------------------
+# SF BAY AREA — ~7M people; progressive governance, housing crisis epicenter
+# -----------------------------------------------------------------------
+
+- name: "San Francisco Board of Supervisors"
+  org_slug: "san-francisco-ca"
+  place: "San Francisco"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://sfgov.legistar.com/Calendar.aspx"  # TODO verify API enabled
+  priority: 1
+  notes: >
+    City-county unified government. National flashpoint: homelessness, recall politics
+    (Boudin DA, school board), Prop H "doom loop" recovery debate, housing density
+    (TOD mandates), police staffing crisis. Legistar client: sfgov.
+
+- name: "Oakland City Council"
+  org_slug: "oakland-ca"
+  place: "Oakland"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://oakland.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Active issues: OPD federal consent decree, Oakland A's Coliseum redevelopment,
+    Measure NN gun violence tax, rent control expansion, wildfire risk in hills,
+    downtown crime/vacancy recovery. Legistar client: oakland.
+
+- name: "San Jose City Council"
+  org_slug: "san-jose-ca"
+  place: "San Jose"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://sanjose.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Silicon Valley hub; active: tech-era housing shortage, Google transit village
+    (Diridon Station area), ADU ordinance, homelessness safe sleeping sites,
+    wildfire in foothills. Legistar client: sanjose.
+
+- name: "Berkeley City Council"
+  org_slug: "berkeley-ca"
+  place: "Berkeley"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://berkeleyca.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Progressive policy lab: first CA city to ban natural gas in new construction,
+    active defund/reinvest debate (BPD staffing crisis), single-family zoning
+    abolition debate, rent control, UC Berkeley enrollment expansion tensions.
+    Legistar client: berkeleyca.
+
+- name: "Alameda County Board of Supervisors"
+  org_slug: "alameda-county-ca"
+  place: "Alameda County"
+  state: ca
+  level: county
+  platform: legistar
+  platform_url: "https://acgov.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Covers Oakland, Berkeley, Fremont. Key: Santa Rita Jail conditions + oversight,
+    behavioral health system, homelessness navigation system, unincorporated East Bay
+    development. Legistar client: acgov.
+
+- name: "Santa Clara County Board of Supervisors"
+  org_slug: "santa-clara-county-ca"
+  place: "Santa Clara County"
+  state: ca
+  level: county
+  platform: legistar
+  platform_url: "https://santaclaracounty.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Silicon Valley government. Key: Valley Medical Center public hospital funding,
+    housing mandates, tech-wealth inequality, unincorporated development (Coyote Valley).
+    Legistar client: santaclaracounty.
+
+- name: "San Francisco Unified School District Board of Education"
+  org_slug: "sfusd-ca"
+  place: "San Francisco"
+  state: ca
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ca/sfusd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    District that triggered a national recall (2022) over school renaming during COVID.
+    Active: school closures/mergers (enrollment decline), Prop G funding, Lowell High
+    admissions reform, AI use policy. High national media attention per issue.
+
+- name: "Marin County Board of Supervisors"
+  org_slug: "marin-county-ca"
+  place: "Marin County"
+  state: ca
+  level: county
+  platform: civicengage
+  platform_url: "https://www.marincounty.org/government/board-of-supervisors/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Wealthiest county in CA; epicenter of statewide housing mandate resistance.
+    Active: SB 9 non-compliance litigation, ADU opposition in unincorporated areas,
+    RHNA challenge lawsuits (Sausalito, Tiburon). Bellwether for NIMBY vs state.
+
+# -----------------------------------------------------------------------
+# SAN DIEGO — ~3.3M; swing metro, fast-growing Latino electorate
+# -----------------------------------------------------------------------
+
+- name: "San Diego City Council"
+  org_slug: "san-diego-ca"
+  place: "San Diego"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://sandiego.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Contested majority; active: short-term rental regulation, Convention Center
+    expansion, Pure Water recycled water project, homelessness response, border
+    community immigration services. Legistar client: sandiego.
+
+- name: "San Diego County Board of Supervisors"
+  org_slug: "san-diego-county-ca"
+  place: "San Diego County"
+  state: ca
+  level: county
+  platform: legistar
+  platform_url: "https://sandiegocounty.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Flipped Democratic 2020 after 40 years Republican. Key: unincorporated housing
+    (backcountry sprawl), public health system, wildfire resilience, border
+    infrastructure, mental health funding Prop 1. Legistar client: sandiegocounty.
+
+- name: "Temecula Valley Unified School District Board of Education"
+  org_slug: "temecula-valley-usd-ca"
+  place: "Temecula"
+  state: ca
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ca/tvusd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    National culture-war focal point: book bans, LGBT-inclusive curriculum rejections,
+    "Don't Say Gay" adjacent policies, anti-mask mandate battles. State superintendent
+    intervened 2023. Very high story yield per meeting.
+
+- name: "Chula Vista City Council"
+  org_slug: "chula-vista-ca"
+  place: "Chula Vista"
+  state: ca
+  level: city
+  platform: civicengage
+  platform_url: "https://www.chulavistaca.gov/departments/city-clerk/agendas-and-minutes/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Second-largest city in San Diego County, majority Latino. Fast-growing; active:
+    Bayfront mega-development (Gaylord Pacific Resort), housing supply, border proximity.
+
+# -----------------------------------------------------------------------
+# SACRAMENTO METRO — state capital; policy spillover from legislature
+# -----------------------------------------------------------------------
+
+- name: "Sacramento City Council"
+  org_slug: "sacramento-ca"
+  place: "Sacramento"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://sacramento.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    State capital adjacency drives policy: SB 9/10 compliance, homelessness sweeps
+    near Capitol (often televised), arena district development (Golden 1 Center area),
+    Railyards megaproject, Kings arena district. Legistar client: sacramento.
+
+- name: "Sacramento County Board of Supervisors"
+  org_slug: "sacramento-county-ca"
+  place: "Sacramento County"
+  state: ca
+  level: county
+  platform: legistar
+  platform_url: "https://saccounty.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    Governs unincorporated areas + major county services. Active: Bradshaw
+    correctional facility conditions, mental health Measure B, homeless coordination
+    with city. Legistar client: saccounty.
+
+# -----------------------------------------------------------------------
+# INLAND EMPIRE — fast-growing, contested congressional seats, air quality battles
+# -----------------------------------------------------------------------
+
+- name: "Riverside City Council"
+  org_slug: "riverside-ca"
+  place: "Riverside"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://riversideca.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    UC Riverside proximity; active: warehouse proliferation moratorium fights,
+    air quality (PM2.5 — worst in nation), homeless camp enforcement,
+    downtown revitalization. Legistar client: riversideca.
+
+- name: "San Bernardino County Board of Supervisors"
+  org_slug: "san-bernardino-county-ca"
+  place: "San Bernardino County"
+  state: ca
+  level: county
+  platform: legistar
+  platform_url: "https://sbcounty.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Largest county by area in contiguous US. Active: Amazon/logistics warehouse
+    proliferation ordinances, desert solar/wind development (DRECP), Joshua Tree
+    area growth, air quality enforcement. Competitive midterm districts.
+    Legistar client: sbcounty.
+
+# -----------------------------------------------------------------------
+# CENTRAL VALLEY — agricultural, water rights, fast-growing Latino majority
+# -----------------------------------------------------------------------
+
+- name: "Fresno City Council"
+  org_slug: "fresno-ca"
+  place: "Fresno"
+  state: ca
+  level: city
+  platform: legistar
+  platform_url: "https://fresno.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Inland ag-hub. Key issues: water rights (Kings River, SGMA groundwater
+    mandates), housing affordability, high poverty rate, high-speed rail station
+    area development (California HSR), air quality. Legistar client: fresno.
+
+- name: "Fresno County Board of Supervisors"
+  org_slug: "fresno-county-ca"
+  place: "Fresno County"
+  state: ca
+  level: county
+  platform: legistar
+  platform_url: "https://fresnocounty.legistar.com/Calendar.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Agricultural county; key: SGMA groundwater sustainability plans, farmworker
+    housing, dairy methane regulations, rural broadband. Legistar client: fresnocounty.
