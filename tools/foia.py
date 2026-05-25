@@ -78,7 +78,7 @@ def _load_registry() -> dict[str, dict]:
     """Load org metadata from registry YAML if available."""
     registry: dict[str, dict] = {}
     try:
-        registry_path = Path(__file__).parent.parent / "registry" / "michigan.yaml"
+        registry_path = Path(__file__).parent.parent / "registry" / "mi.yaml"
         if not registry_path.exists():
             return registry
         import re as _re

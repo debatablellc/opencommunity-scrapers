@@ -1,7 +1,7 @@
 # OpenCommunity Scrapers — developer shortcuts
 # Usage: make <target>
 
-.PHONY: help install test lint scrape-mi scrape-oh scrape-in extract export reports clean
+.PHONY: help install test lint probe scrape-mi scrape-oh scrape-in extract export reports clean
 
 PYTHON    := python3
 SEGMENT   := output/mi
@@ -18,6 +18,7 @@ help:
 	@echo "Development:"
 	@echo "  make test           Run the test suite"
 	@echo "  make lint           Run ruff linter"
+	@echo "  make probe URL=https://...   Identify platform, confirm endpoint, get YAML entry"
 	@echo ""
 	@echo "Scraping (Michigan):"
 	@echo "  make scrape-mi      Run all Michigan scrapers (last 30 days)"
@@ -38,7 +39,6 @@ help:
 	@echo ""
 	@echo "Utilities:"
 	@echo "  make calendar       Print upcoming meetings (next 7 days)"
-	@echo "  make digest         Generate weekly news briefing"
 	@echo "  make search Q='...' Full-text search across all records"
 	@echo "  make clean          Remove generated output and reports"
 
@@ -60,8 +60,15 @@ else
 	$(PYTHON) run.py --segment-dir $(SEGMENT) --start $(START)
 endif
 
+probe:
+ifdef URL
+	$(PYTHON) tools/probe.py $(URL)
+else
+	@echo "Usage: make probe URL=https://www.yourgovbody.org/AgendaCenter"
+endif
+
 extract:
-	$(PYTHON) -m extract.pdf_extract \
+	$(PYTHON) -m opencommunity.extract.pdf_extract \
 		--segment-dir $(SEGMENT) \
 		--since-days 30 \
 		--skip-existing \
@@ -85,9 +92,6 @@ reports:
 
 calendar:
 	$(PYTHON) -m tools.report_calendar --segment-dir $(SEGMENT)
-
-digest:
-	$(PYTHON) -m tools.digest --segment-dir $(SEGMENT) --since 7
 
 search:
 ifdef Q

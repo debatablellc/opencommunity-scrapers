@@ -28,9 +28,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-        with:
-          # Use the data branch for output (keeps main clean)
-          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -78,7 +75,7 @@ jobs:
       - name: Extract PDFs
         if: ${{ github.event.inputs.extract_pdfs != 'false' }}
         run: |
-          python -m extract.pdf_extract \
+          python -m opencommunity.extract.pdf_extract \
             --segment-dir output/mi \
             --since-days 30 \
             --skip-existing \
@@ -95,10 +92,9 @@ jobs:
             --output output/opencommunity \
             --format both
 
-      - name: Generate alert (new items + upcoming meetings)
+      - name: Detect new items and upcoming meetings
         id: alert
         run: |
-          # New items since last checkpoint
           python -m tools.alert \
             --segment-dir output/mi \
             --checkpoint output/alert_state.json \
@@ -106,7 +102,6 @@ jobs:
             --format json \
             --output output/alert_new_items.json
 
-          # Upcoming meetings in the next 3 days (for reminder posts)
           python -m tools.alert \
             --segment-dir output/mi \
             --mode upcoming \
@@ -115,58 +110,16 @@ jobs:
             --format json \
             --output output/alert_upcoming.json
 
-          # Combined payload (new + upcoming) for debatable-pl
-          python -m tools.alert \
-            --segment-dir output/mi \
-            --checkpoint output/alert_state.json \
-            --mode both \
-            --within-days 3 \
-            --all-tags \
-            --format json \
-            --output output/alert_combined.json
-
-          NEW_COUNT=$(python3 -c "import json; data=json.load(open('output/alert_new_items.json')); print(len(data))")
-          UPC_COUNT=$(python3 -c "import json; data=json.load(open('output/alert_upcoming.json')); print(len(data))")
+          NEW_COUNT=$(python3 -c "import json; print(len(json.load(open('output/alert_new_items.json'))))" 2>/dev/null || echo 0)
+          UPC_COUNT=$(python3 -c "import json; print(len(json.load(open('output/alert_upcoming.json'))))" 2>/dev/null || echo 0)
           echo "new_item_count=$NEW_COUNT" >> $GITHUB_OUTPUT
           echo "upcoming_count=$UPC_COUNT" >> $GITHUB_OUTPUT
           echo "Found $NEW_COUNT new items, $UPC_COUNT upcoming meetings"
-
-      - name: Generate news digest (social posts + newsletter)
-        run: |
-          # Terminal briefing (logged to GitHub step summary)
-          python -m tools.digest \
-            --segment-dir output/mi \
-            --since 14 \
-            --format text \
-            --output output/digest_brief.txt
-
-          # Social media posts (ready-to-paste copy)
-          python -m tools.digest \
-            --segment-dir output/mi \
-            --checkpoint output/alert_state.json \
-            --new-only \
-            --format social \
-            --output output/digest_social.txt
-
-          # HTML email newsletter
-          python -m tools.digest \
-            --segment-dir output/mi \
-            --since 14 \
-            --format html \
-            --output output/newsletter.html
-
-          # Show briefing in step summary
-          echo "### Debatable Briefing" >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
-          head -60 output/digest_brief.txt >> $GITHUB_STEP_SUMMARY || true
-          echo '```' >> $GITHUB_STEP_SUMMARY
-        continue-on-error: true
 
       - name: Generate accountability reports
         run: |
           mkdir -p reports
 
-          # Transparency scorecard — who's publishing minutes on time
           python -m tools.report_transparency \
             --segment-dir output/mi \
             --format html \
@@ -176,7 +129,6 @@ jobs:
             --format text \
             --output output/transparency_brief.txt
 
-          # Upcoming meetings calendar (next 7 days) — for pre-meeting social posts
           python -m tools.report_calendar \
             --segment-dir output/mi \
             --days 7 \
@@ -185,36 +137,27 @@ jobs:
           python -m tools.report_calendar \
             --segment-dir output/mi \
             --days 7 \
-            --format social \
-            --output output/calendar_social.txt
-          python -m tools.report_calendar \
-            --segment-dir output/mi \
-            --days 7 \
             --format ical \
             --output output/upcoming.ics
 
-          # Roll call tracker — split votes and dissent
           python -m tools.report_votes \
             --segment-dir output/mi \
             --since $(date -d "14 days ago" +%Y-%m-%d) \
             --format html \
             --output reports/votes.html
 
-          # Dollar tracker — public money approved this month
           python -m tools.report_money \
             --segment-dir output/mi \
             --since $(date -d "30 days ago" +%Y-%m-%d) \
             --format html \
             --output reports/money.html
 
-          # Beat sheet — reporter's notebook for each topic
           python -m tools.report_beat \
             --segment-dir output/mi \
             --beat all \
             --format html \
             --output reports/beats.html
 
-          # Anomaly detection — double meetings, silence, special clusters, topic spikes
           python -m tools.report_anomaly \
             --segment-dir output/mi \
             --format html \
@@ -224,42 +167,23 @@ jobs:
             --format json \
             --output output/anomalies.json
 
-          # FOIA letters for Grade-F bodies (min 3 open meetings)
           python -m tools.foia \
             --segment-dir output/mi \
             --min-open-meetings 3 \
-            --requestor-org "debatable" \
             --format html \
             --output reports/foia.html
 
-          # Editorial dashboard — single-page overview for collaborators
           python -m tools.dashboard \
             --segment-dir output/mi \
             --output reports/dashboard.html
 
-          # Add transparency summary to step summary
           echo "### Transparency Scorecard" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
           head -30 output/transparency_brief.txt >> $GITHUB_STEP_SUMMARY || true
           echo '```' >> $GITHUB_STEP_SUMMARY
         continue-on-error: true
 
-      - name: Generate activity feed (data-center + AI focus)
-        run: |
-          python -m tools.feed \
-            --segment-dir output/mi \
-            --interests data-center ai moratorium tax-abatement energy broadband \
-            --format json \
-            --output output/dc_ai_feed.json
-
-          python -m tools.feed \
-            --segment-dir output/mi \
-            --interests data-center ai moratorium tax-abatement energy broadband \
-            --format rss \
-            --feed-title "West Michigan Data Center & AI Watch" \
-            --output output/dc_ai_feed.rss
-
-      - name: Generate full activity feed (RSS)
+      - name: Generate activity feeds (RSS + JSON)
         run: |
           python -m tools.feed \
             --segment-dir output/mi \
@@ -267,30 +191,28 @@ jobs:
             --feed-title "OpenCommunity — West Michigan Government Activity" \
             --output output/all_activity.rss
 
-      - name: Summary
+      - name: Run summary
         run: |
           echo "### OpenCommunity Scrape Summary" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "- **Date range:** ${{ steps.dates.outputs.start }} → ${{ steps.dates.outputs.end }}" >> $GITHUB_STEP_SUMMARY
           echo "- **New items found:** ${{ steps.alert.outputs.new_item_count }}" >> $GITHUB_STEP_SUMMARY
           echo "- **Upcoming meetings (3 days):** ${{ steps.alert.outputs.upcoming_count }}" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-
-          # Show notable new items inline
           python -c "
-          import json
-          data = json.load(open('output/alert_new_items.json'))
-          notable = [x for x in data if x.get('alert_score', 0) >= 4]
-          if notable:
-              print('#### Notable new items')
-              print('')
-              for item in notable[:10]:
-                  tags = ', '.join(item.get('notable_tags', []))
-                  print(f\"- **{item['place']}** — {item['body_name']}\")
-                  print(f\"  {item['title'][:80]}\")
-                  print(f\"  Tags: {tags}\")
-                  print(f\"  {item['url']}\")
-                  print()
+          import json, sys
+          try:
+              data = json.load(open('output/alert_new_items.json'))
+              notable = [x for x in data if x.get('alert_score', 0) >= 4]
+              if notable:
+                  print('#### Notable new items\n')
+                  for item in notable[:10]:
+                      tags = ', '.join(item.get('notable_tags', []))
+                      print(f\"- **{item['place']}** — {item['body_name']}\")
+                      print(f\"  {item['title'][:80]}\")
+                      if tags: print(f'  Tags: {tags}')
+                      print(f\"  {item['url']}\n\")
+          except Exception as e:
+              print(f'(could not load alert output: {e})', file=sys.stderr)
           " >> $GITHUB_STEP_SUMMARY
 
       - name: Upload artifacts
@@ -302,15 +224,8 @@ jobs:
             output/opencommunity.parquet
             output/alert_new_items.json
             output/alert_upcoming.json
-            output/alert_combined.json
-            output/digest_brief.txt
-            output/digest_social.txt
-            output/newsletter.html
             output/transparency_brief.txt
-            output/calendar_social.txt
             output/upcoming.ics
-            output/dc_ai_feed.json
-            output/dc_ai_feed.rss
             output/all_activity.rss
             output/anomalies.json
             reports/transparency.html
@@ -322,36 +237,3 @@ jobs:
             reports/foia.html
             reports/dashboard.html
           retention-days: 30
-
-      - name: Send weekly email digest via Listmonk (Tuesdays only)
-        if: ${{ secrets.LISTMONK_URL != '' && (github.event_name == 'schedule' && startsWith(github.event.schedule, '0 6')) }}
-        env:
-          LISTMONK_URL: ${{ secrets.LISTMONK_URL }}
-          LISTMONK_USER: ${{ secrets.LISTMONK_USER }}
-          LISTMONK_PASSWORD: ${{ secrets.LISTMONK_PASSWORD }}
-          LISTMONK_LIST_ID: ${{ secrets.LISTMONK_LIST_ID }}
-        run: |
-          DAY=$(date +%u)   # 1=Mon … 7=Sun
-          if [ "$DAY" = "2" ]; then
-            echo "Tuesday — creating Listmonk draft campaign"
-            python -m tools.listmonk_send \
-            && echo "Listmonk draft created OK" \
-            || echo "Listmonk send failed (non-fatal)"
-          else
-            echo "Not Tuesday (day=$DAY) — skipping newsletter"
-          fi
-
-      - name: Create GitLab story_seed issues for notable items
-        if: ${{ steps.alert.outputs.new_item_count > 0 && secrets.GITLAB_TOKEN != '' }}
-        env:
-          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
-          GITLAB_PROJECT_ID: ${{ secrets.GITLAB_PROJECT_ID }}
-          GITLAB_BASE_URL: ${{ secrets.GITLAB_BASE_URL || 'http://merc7.local:9080' }}
-        run: |
-          echo "Found ${{ steps.alert.outputs.new_item_count }} new items — creating GitLab story_seed issues"
-          python -m tools.gitlab_issues \
-            --alert-file output/alert_new_items.json \
-            --min-score 4 \
-            --max-issues 20 \
-          && echo "GitLab issue creation OK" \
-          || echo "GitLab issue creation failed (non-fatal)"

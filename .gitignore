@@ -59,3 +59,9 @@ docs/debatable-media-brief.*
 
 # Reports (CI artifacts)
 reports/
+
+# Private staging area — internal files under review before deciding where they live
+_private/
+
+# Claude Code internal config
+.claude/

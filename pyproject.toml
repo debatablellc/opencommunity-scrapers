@@ -5,7 +5,7 @@ build-backend = "setuptools.backends.legacy:build"
 [project]
 name = "opencommunity-scrapers"
 version = "0.3.0"
-description = "Civic data pipeline: scrape Michigan government meeting records, extract NLP signals from PDFs, publish structured data for local accountability journalism."
+description = "Civic data pipeline: scrape government meeting records across all 50 states, extract NLP signals from PDFs, and publish structured data for local accountability journalism."
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
@@ -32,11 +32,10 @@ dependencies = [
     "duckdb>=0.10.0",
     "pyarrow>=14.0.0",
     "matplotlib>=3.7.0",
-    "scikit-learn>=1.3.0",
-    "scipy>=1.11.0",
-    "numpy>=1.24.0",
-    "pandas>=2.0.0",
 ]
+
+[project.scripts]
+oc = "tools.oc:main"
 
 [project.urls]
 Homepage = "https://opencommunityproject.org"
@@ -44,7 +43,7 @@ Repository = "https://github.com/debatablellc/opencommunity-scrapers"
 "Bug Tracker" = "https://github.com/debatablellc/opencommunity-scrapers/issues"
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["t"]
 python_files = ["test_*.py"]
 python_classes = ["Test*"]
 python_functions = ["test_*"]
@@ -52,6 +51,13 @@ addopts = "-v --tb=short"
 filterwarnings = [
     "ignore::DeprecationWarning",
 ]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["opencommunity*", "tools*"]
+
+[tool.setuptools.package-data]
+"opencommunity" = ["orgs/*.yaml"]
 
 [tool.ruff]
 line-length = 100

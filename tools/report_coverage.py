@@ -32,7 +32,7 @@ Usage
   python -m tools.report_coverage --segment-dir output/mi --format html --output reports/coverage.html
 
   # Use a different registry or staleness threshold
-  python -m tools.report_coverage --segment-dir output/mi --registry registry/michigan.yaml --stale-days 30
+  python -m tools.report_coverage --segment-dir output/mi --registry registry/mi.yaml --stale-days 30
 
 Dependencies: stdlib only (yaml via PyYAML, which ships with the project)
 """
@@ -56,7 +56,7 @@ log = logging.getLogger(__name__)
 
 # ── Constants ─────────────────────────────────────────────────────────────────
 
-_DEFAULT_REGISTRY = "registry/michigan.yaml"
+_DEFAULT_REGISTRY = "registry/mi.yaml"
 _DEFAULT_STALE_DAYS = 60
 
 _STATUS_ORDER = ["RICH", "ACTIVE", "STALE", "NO_DATA", "UNSUPPORTED"]
@@ -747,7 +747,7 @@ def main() -> int:
         epilog="""
 Examples:
   %(prog)s --segment-dir output/mi
-  %(prog)s --segment-dir output/mi --registry registry/michigan.yaml
+  %(prog)s --segment-dir output/mi --registry registry/mi.yaml
   %(prog)s --segment-dir output/mi --format html --output reports/coverage.html
   %(prog)s --segment-dir output/mi --stale-days 30
         """,
