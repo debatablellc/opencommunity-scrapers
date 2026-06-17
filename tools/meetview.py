@@ -60,6 +60,7 @@ class Meeting:
         "slug", "date", "title", "body_name", "asset_type", "url",
         "tags", "priority", "priority_reason", "summary",
         "findings", "agenda_items", "dollar_amounts", "has_extracted",
+        "voice_map",
     )
 
     def __init__(self, rec: dict):
@@ -98,8 +99,17 @@ class Meeting:
         else:
             self.findings = _parse_alert_text(ext.get("ai_alerts_md") or "")
 
-        self.agenda_items  = ext.get("agenda_items") or []
+        self.agenda_items   = ext.get("agenda_items") or []
         self.dollar_amounts = ext.get("dollar_amounts") or []
+
+        # Voice map: from gov-transcript-map (stored as extracted.voice_map or sidecar JSON)
+        vm_raw = ext.get("voice_map")
+        if isinstance(vm_raw, str):
+            try:
+                vm_raw = json.loads(vm_raw)
+            except Exception:
+                vm_raw = None
+        self.voice_map: Optional[dict] = vm_raw if isinstance(vm_raw, dict) else None
 
     @property
     def finding_count(self) -> int:
@@ -470,16 +480,130 @@ def _build_detail_lines(m: Meeting, width: int) -> list[tuple[str, int]]:
     return lines
 
 
-def _draw_detail(stdscr, m: Meeting, scroll: int):
+def _build_voice_lines(m: Meeting, width: int) -> list[tuple[str, int]]:
+    """Build display lines for the voice/position map view."""
+    vm = m.voice_map
+    W  = width - 2
+    lines: list[tuple[str, int]] = []
+
+    def add(text: str = "", attr: int = 0):
+        for ln in _wrap_lines(text, W) or [""]:
+            lines.append((ln, attr))
+
+    def rule(char="─"):
+        lines.append((char * W, curses.A_DIM))
+
+    if not vm:
+        add(" No voice map available for this meeting.", curses.A_DIM)
+        add()
+        add(" To generate one:", curses.A_DIM)
+        add("   python3 map-voices.py --org SLUG --date DATE --store", curses.A_DIM)
+        add("   python3 map-voices.py --youtube URL", curses.A_DIM)
+        add("   python3 map-voices.py --file transcript.txt", curses.A_DIM)
+        return lines
+
+    topics = {t["id"]: t for t in (vm.get("topics") or [])}
+
+    def _stance_attr(stance: str) -> int:
+        if stance in ("support", "yes"):  return _cp(PAIR_TIER1) | curses.A_BOLD
+        if stance in ("oppose", "no"):    return _cp(PAIR_HIGH)  | curses.A_BOLD
+        return curses.A_DIM
+
+    # Topics overview
+    if topics:
+        add(" TOPICS DISCUSSED", curses.A_BOLD)
+        rule()
+        for t in topics.values():
+            lines.append((f"  {t['label']}", curses.A_BOLD))
+            if t.get("description"):
+                for ln in _wrap_lines(t["description"], W, "    ") or []:
+                    lines.append((ln, curses.A_DIM))
+        add()
+
+    # Board / officials
+    board = vm.get("board_members") or []
+    if board:
+        add(f" BOARD / OFFICIALS  ({len(board)} members)", curses.A_BOLD)
+        rule()
+        for member in board:
+            add()
+            vote = (member.get("vote") or "").lower()
+            vote_attr = _stance_attr(vote)
+            name_line = f"  {member['name']}  {member.get('role','')}"
+            if vote:
+                lines.append((name_line, curses.A_BOLD))
+                lines.append((f"    Vote: {vote}", vote_attr))
+            else:
+                lines.append((name_line, curses.A_BOLD))
+            for pos in (member.get("positions") or []):
+                topic_label = topics.get(pos["topic_id"], {}).get("label", pos["topic_id"])
+                lines.append((f"    {topic_label}: ", 0))
+                lines.append((f"      → {pos['stance']}", _stance_attr(pos["stance"])))
+                if pos.get("reasoning"):
+                    for ln in _wrap_lines(pos["reasoning"], W, "        ") or []:
+                        lines.append((ln, 0))
+                if pos.get("key_quote"):
+                    q = f'"{pos["key_quote"][:90]}"'
+                    for ln in _wrap_lines(q, W, "        ") or []:
+                        lines.append((ln, curses.A_DIM))
+        add()
+
+    # Public speakers
+    public = vm.get("public_speakers") or []
+    if public:
+        add(f" PUBLIC SPEAKERS  ({len(public)} total)", curses.A_BOLD)
+        rule()
+        for spk in public:
+            add()
+            hint = f"  {spk['address_hint']}" if spk.get("address_hint") else ""
+            lines.append((f"  {spk['name']}  {spk.get('identified_as','')}{hint}",
+                          curses.A_BOLD))
+            for pos in (spk.get("positions") or []):
+                topic_label = topics.get(pos["topic_id"], {}).get("label", pos["topic_id"])
+                lines.append((f"    {topic_label}: {pos['stance']}", _stance_attr(pos["stance"])))
+                if pos.get("main_argument"):
+                    for ln in _wrap_lines(pos["main_argument"], W, "      ") or []:
+                        lines.append((ln, 0))
+        add()
+
+    # Consensus map
+    consensus = vm.get("consensus_map") or []
+    if consensus:
+        add(" SENTIMENT SUMMARY", curses.A_BOLD)
+        rule()
+        for c in consensus:
+            add()
+            topic_label = topics.get(c["topic_id"], {}).get("label", c["topic_id"])
+            lines.append((f"  {topic_label}", curses.A_BOLD))
+            bs = c.get("board_split") or {}
+            ps = c.get("public_split") or {}
+            lines.append((
+                f"    Board:  {bs.get('support',0)} support · "
+                f"{bs.get('oppose',0)} oppose · {bs.get('neutral',0)} neutral", 0))
+            lines.append((
+                f"    Public: {ps.get('support',0)} support · "
+                f"{ps.get('oppose',0)} oppose · {ps.get('neutral',0)} neutral", 0))
+            if c.get("key_tension"):
+                for ln in _wrap_lines(f"    Tension: {c['key_tension']}", W) or []:
+                    lines.append((ln, curses.A_DIM))
+            if c.get("outcome"):
+                lines.append((f"    Outcome: {c['outcome']}", _cp(PAIR_MED)))
+        add()
+
+    return lines
+
+
+def _draw_detail(stdscr, m: Meeting, scroll: int, voice_mode: bool = False):
     stdscr.erase()
     h, w = stdscr.getmaxyx()
 
-    lines = _build_detail_lines(m, w)
+    lines = _build_voice_lines(m, w) if voice_mode else _build_detail_lines(m, w)
     visible_h = h - 2  # reserve top header line + status bar
 
     # Header
-    header = f" {m.date}  {m.asset_type}  —  {m.slug}"
-    _safe_addstr(stdscr, 0, 0, header[:w - 1], curses.color_pair(PAIR_HEADING) | curses.A_BOLD)
+    vm_flag = " [VOICES]" if voice_mode else (" [v=voices]" if m.voice_map else "")
+    header = f" {m.date}  {m.asset_type}  —  {m.slug}{vm_flag}"
+    _safe_addstr(stdscr, 0, 0, header[:w - 1], _cp(PAIR_HEADING) | curses.A_BOLD)
 
     max_scroll = max(0, len(lines) - visible_h)
     scroll = max(0, min(scroll, max_scroll))
@@ -488,7 +612,8 @@ def _draw_detail(stdscr, m: Meeting, scroll: int):
         _safe_addstr(stdscr, 1 + i, 0, " " + text, attr)
 
     pct = f"{100 * (scroll + visible_h) // max(len(lines), 1)}%"
-    _draw_status(stdscr, " j/k scroll · o open URL · q back", f" {pct} ")
+    vm_keys = " · v=voices" if (m.voice_map and not voice_mode) else (" · v=findings" if voice_mode else "")
+    _draw_status(stdscr, f" j/k scroll · o open URL{vm_keys} · q back", f" {pct} ")
 
     stdscr.refresh()
     return scroll, max_scroll
@@ -510,6 +635,7 @@ def _run(stdscr, meetings: list[Meeting]):
     # Detail state
     in_detail    = False
     detail_scroll = 0
+    voice_mode   = False  # toggle between findings and voice/position map
 
     while True:
         if in_detail:
@@ -519,12 +645,13 @@ def _run(stdscr, meetings: list[Meeting]):
                 in_detail = False
                 continue
             m = visible[min(cursor, len(visible) - 1)]
-            detail_scroll, max_scroll = _draw_detail(stdscr, m, detail_scroll)
+            detail_scroll, max_scroll = _draw_detail(stdscr, m, detail_scroll, voice_mode)
             key = stdscr.getch()
 
             if key in (ord('q'), 27, curses.KEY_LEFT):  # q / Esc / ←
                 in_detail = False
                 detail_scroll = 0
+                voice_mode = False
             elif key in (ord('j'), curses.KEY_DOWN, ord(' ')):
                 detail_scroll = min(detail_scroll + 3, max_scroll)
             elif key in (ord('k'), curses.KEY_UP):
@@ -535,6 +662,9 @@ def _run(stdscr, meetings: list[Meeting]):
             elif key in (curses.KEY_PPAGE,):
                 h = stdscr.getmaxyx()[0]
                 detail_scroll = max(detail_scroll - h + 3, 0)
+            elif key == ord('v'):
+                voice_mode = not voice_mode
+                detail_scroll = 0
             elif key == ord('o') and m.url:
                 _open_url(m.url)
 
