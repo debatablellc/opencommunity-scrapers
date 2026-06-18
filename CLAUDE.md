@@ -1,9 +1,8 @@
 # OpenCommunity Scrapers — Claude Constitution
 
 ## Project in one sentence
-Civic data pipeline that scrapes Michigan government meeting records (agendas, minutes, packets),
-extracts NLP signals from PDFs, and publishes structured data + editorial reports for the
-**debatable** local news brand.
+Multi-state civic data pipeline: scrape government meeting records across the US, extract NLP
+signals from PDFs, and publish structured data for accountability journalism and civic tech.
 
 ---
 
@@ -27,13 +26,14 @@ extracts NLP signals from PDFs, and publishes structured data + editorial report
 - Tools in `tools/` must have stdlib-only dependencies.
 - Reports output valid standalone HTML with inline CSS (no external CDN links).
 
-### Registry (`registry/michigan.yaml`)
+### Registry (`registry/mi.yaml`)
 - Slug format: `{city-or-county-name}-{state-abbrev}` e.g. `ottawa-county-mi`
 - Platform scrapers: `boarddocs`, `boardbook`, `civicengage`, `civicweb`, `civicclerk`,
   `thrillshare`, `revize`, `primegov`, `foxbright`, `html_board`, `granicus`
 - Direct scrapers listed in `run.py:DIRECT_SCRAPERS` dict
 - If platform_url is a best-guess (unverified), annotate with `# TODO verify`
 - No `platform: unsupported` entries should exist — always find the real platform
+- All registry files use state abbreviations: `mi.yaml`, `oh.yaml`, `in.yaml`, etc.
 
 ### Commits
 - Commit in logical units: one scraper per commit, or all tools in one batch.
@@ -160,12 +160,111 @@ python -m tools.foia --segment-dir output/mi --format html --output reports/foia
 | Purpose | Path |
 |---|---|
 | Main runner | `run.py` |
-| Registry | `registry/michigan.yaml` |
-| Platform scrapers | `scrapers/platforms/` |
-| Direct scrapers | `scrapers/direct/` |
-| PDF extraction | `extract/pdf_extract.py` |
-| Editorial tools | `tools/` |
+| Registry | `registry/mi.yaml` (and `oh.yaml`, `in.yaml`, etc.) |
+| Schema | `opencommunity/schema.py` |
+| Tagger | `opencommunity/tagger.py` |
+| Platform scrapers | `opencommunity/scrapers/platforms/` |
+| Direct scrapers | `opencommunity/scrapers/direct/` |
+| PDF extraction | `opencommunity/extract/pdf_extract.py` |
+| Extractors | `opencommunity/extract/extractors/` |
+| CLI + tools | `other/bin/` |
 | Scrape output | `output/mi/{level}/{slug}/meetings.json` |
 | Reports | `reports/*.html` (gitignored, CI artifact) |
 | Workflow | `.github/workflows/scrape.yml` |
 | Webhook | `secrets.DEBATABLE_WEBHOOK_URL` in GitHub repo settings |
+
+---
+
+## Downstream: Debatable Platform Integration
+
+This repo is the **retrieval half of RAG** for the Debatable civic AI platform at
+`debatable.world`. After scraping, the pipeline flows to:
+
+```
+opencommunity-scrapers/output/mi/{level}/{slug}/meetings.json
+        ↓
+~/debatable-rag-pipeline/oc-ai-tag.py     ← AI tag + alert each PDF via ai.sh (Ollama/LMStudio)
+        ↓
+~/debatable-rag-pipeline/oc-ingest.py     ← upsert gov_meeting + gov_feed_item in dev_dbt
+        ↓
+~/debatable-rag-pipeline/oc-pipeline.sh   ← full per-org pipeline (scrape → extract → tag → ingest → sync)
+        ↓
+~/debatable-rag-pipeline/multi-org-runner.sh  ← cron loop over all active orgs
+        ↓
+~/debatable-rag-pipeline/cascade-sync.sh  ← push to prod (debatable.world)
+```
+
+### AI analysis scripts
+
+```bash
+# Per-org generalized pipeline (scrape + extract + AI tag + ingest + sync)
+~/debatable-rag-pipeline/oc-pipeline.sh --org kent-county-mi
+
+# YouTube transcript analysis for any org (gov-citizen + gov-transcript-map)
+~/debatable-rag-pipeline/oc-youtube-analyze.py --org cascade-township-mi
+
+# Ingest only (no scraping, no AI)
+~/debatable-rag-pipeline/oc-ingest.py --org grand-rapids-mi --since-days 30
+
+# Run all active orgs
+~/debatable-rag-pipeline/multi-org-runner.sh
+```
+
+### AI backend
+
+Local AI runs on an internal box at `192.168.8.30`:
+- **Ollama** at `:11434` (primary) — `gemma3:4b` default, also `qwen2.5:7b`, `qwen3:32b`
+- **LMStudio** at `:1234` (fallback) — OpenAI-compatible API, supports vision
+
+`ai.sh` in `debatable-rag-pipeline` auto-detects which backend is available and falls through
+from Ollama → LMStudio → error. No flags needed.
+
+### AI task reference (used by oc-ai-tag.py + oc-pipeline.sh)
+
+| Task | Output | Description |
+|------|--------|-------------|
+| `gov-tag` | JSON | Document type, topics, priority, summary |
+| `gov-alert` | Markdown | TIER 1 (resident impact) and TIER 2 (industry intel) story leads |
+| `gov-citizen` | JSON | Citizen-facing findings: what happened, why it matters |
+| `gov-transcript-map` | JSON | Voice map: who said what, per topic, with stances |
+| `gov-meeting-summary` | JSON | Full structured extract: attendance, motions, votes |
+| `gov-extract` | JSON | Motions, dollar amounts, individuals, case numbers |
+
+### Adding a new jurisdiction to the full pipeline
+
+1. **Add to registry** (`registry/mi.yaml` or appropriate state file) — no code required:
+   ```yaml
+   - name: "Example City Commission"
+     org_slug: "example-city-mi"
+     place: "Example City"
+     level: city
+     platform: civicengage
+     platform_url: "https://examplecity.gov/AgendaCenter"
+     priority: 2
+   ```
+
+2. **Add to `gov_org` DB** (via migration in `~/debatable-pl/db/migrations/dbt/`):
+   ```sql
+   INSERT IGNORE INTO gov_org (org_slug, org_name, org_lvl_id, org_website, org_coverage_status)
+   VALUES ('example-city-mi', 'Example City Commission', 6, 'https://examplecity.gov', 'partial');
+   ```
+
+3. **Run the pipeline**:
+   ```bash
+   ~/debatable-rag-pipeline/oc-pipeline.sh --org example-city-mi
+   ```
+
+4. **Verify in dev app**: `curl http://localhost:5002/meetings` or check the GOV portal at
+   `http://localhost:5002/mi/example-city`
+
+### YouTube video analysis
+
+If the org has public YouTube recordings, add a channel mapping in
+`~/debatable-rag-pipeline/org-config.yaml` and run:
+```bash
+python3 ~/debatable-rag-pipeline/oc-youtube-analyze.py --org example-city-mi
+```
+
+This fetches captions via `youtube-transcript-api` (no audio download), runs
+`gov-citizen` and `gov-transcript-map` on each transcript, and writes a synthesis
+report to `~/org-analysis/example-city-mi-analysis.md`.
