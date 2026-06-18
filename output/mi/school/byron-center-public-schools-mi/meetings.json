@@ -929,5 +929,119 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "byron-center-public-schools-mi",
+    "body_name": "Byron Center Public Schools Board of Education",
+    "place": "Byron Center",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Byron Center Public Schools Board of Education Agenda \u2014 2026-05-18",
+    "url": "https://meetings.boardbook.org/Public/Agenda/930?meeting=745853",
+    "scraped_at": "2026-05-24T06:13:32.816770",
+    "source_url": "https://meetings.boardbook.org/public/Organization/930",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-center-public-schools-mi",
+    "body_name": "Byron Center Public Schools Board of Education",
+    "place": "Byron Center",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Byron Center Public Schools Board of Education Agenda \u2014 2026-05-11",
+    "url": "https://meetings.boardbook.org/Public/Agenda/930?meeting=738576",
+    "scraped_at": "2026-05-24T06:13:32.816879",
+    "source_url": "https://meetings.boardbook.org/public/Organization/930",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-center-public-schools-mi",
+    "body_name": "Byron Center Public Schools Board of Education",
+    "place": "Byron Center",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Byron Center Public Schools Board of Education Agenda \u2014 2026-04-27",
+    "url": "https://meetings.boardbook.org/Public/Agenda/930?meeting=736110",
+    "scraped_at": "2026-05-24T06:13:32.816963",
+    "source_url": "https://meetings.boardbook.org/public/Organization/930",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-center-public-schools-mi",
+    "body_name": "Byron Center Public Schools Board of Education",
+    "place": "Byron Center",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Byron Center Public Schools Board of Education Minutes \u2014 2026-04-27",
+    "url": "https://meetings.boardbook.org/Public/Minutes/930?meeting=736110",
+    "scraped_at": "2026-05-24T06:13:32.816970",
+    "source_url": "https://meetings.boardbook.org/public/Organization/930",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-center-public-schools-mi",
+    "body_name": "Byron Center Public Schools Board of Education",
+    "place": "Byron Center",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Byron Center Public Schools Board of Education Minutes \u2014 2026-04-13",
+    "url": "https://meetings.boardbook.org/Public/Minutes/930?meeting=735967",
+    "scraped_at": "2026-05-24T06:13:32.817056",
+    "source_url": "https://meetings.boardbook.org/public/Organization/930",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-center-public-schools-mi",
+    "body_name": "Byron Center Public Schools Board of Education",
+    "place": "Byron Center",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Byron Center Public Schools Board of Education Agenda \u2014 2026-06-08",
+    "url": "https://meetings.boardbook.org/Public/Agenda/930?meeting=740810",
+    "scraped_at": "2026-06-14T06:17:03.626589",
+    "source_url": "https://meetings.boardbook.org/public/Organization/930",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
   }
 ]

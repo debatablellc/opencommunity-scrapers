@@ -3925,5 +3925,124 @@
     "tags": [
       "minutes"
     ]
+  },
+  {
+    "org_slug": "grand-haven-township-mi",
+    "body_name": "Grand Haven Charter Township",
+    "place": "Grand Haven Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Minutes \u2014 2026-04-13",
+    "url": "https://ghtmi.gov/wp-content/uploads/2026/05/04132026-TB-Minutes.pdf",
+    "scraped_at": "2026-05-24T06:14:15.467059",
+    "source_url": "https://www.ghtmi.gov/boards/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-township-mi",
+    "body_name": "Grand Haven Charter Township",
+    "place": "Grand Haven Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Agenda/Packet",
+    "url": "https://ghtmi.gov/wp-content/uploads/2026/05/00-Combined-Meeting-Packet.pdf",
+    "scraped_at": "2026-05-24T06:14:15.467078",
+    "source_url": "https://www.ghtmi.gov/boards/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-township-mi",
+    "body_name": "Grand Haven Charter Township",
+    "place": "Grand Haven Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Minutes \u2014 2026-05-11",
+    "url": "https://ghtmi.gov/wp-content/uploads/2026/05/05112026-TB-Minutes.pdf",
+    "scraped_at": "2026-05-24T06:14:15.467094",
+    "source_url": "https://www.ghtmi.gov/boards/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-township-mi",
+    "body_name": "Grand Haven Charter Township",
+    "place": "Grand Haven Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Agenda/Packet",
+    "url": "https://ghtmi.gov/wp-content/uploads/2026/05/00-Combined-Meeting-Packet-1.pdf",
+    "scraped_at": "2026-05-24T06:14:15.467113",
+    "source_url": "https://www.ghtmi.gov/boards/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-township-mi",
+    "body_name": "Grand Haven Charter Township",
+    "place": "Grand Haven Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-26",
+    "title": "Minutes \u2014 2026-05-26",
+    "url": "https://ghtmi.gov/wp-content/uploads/2026/05/05262026-TB-Minutes.pdf",
+    "scraped_at": "2026-05-31T06:14:32.873971",
+    "source_url": "https://www.ghtmi.gov/boards/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-township-mi",
+    "body_name": "Grand Haven Charter Township",
+    "place": "Grand Haven Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Agenda/Packet",
+    "url": "https://ghtmi.gov/wp-content/uploads/2026/06/00-06082026-Combined-Packet.pdf",
+    "scraped_at": "2026-06-07T06:16:33.839540",
+    "source_url": "https://www.ghtmi.gov/boards/board-of-trustees/",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-township-mi",
+    "body_name": "Grand Haven Charter Township",
+    "place": "Grand Haven Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-08",
+    "title": "Minutes \u2014 2026-06-08",
+    "url": "https://ghtmi.gov/wp-content/uploads/2026/06/06082026-TB-Minutes.pdf",
+    "scraped_at": "2026-06-14T06:17:49.129355",
+    "source_url": "https://www.ghtmi.gov/boards/board-of-trustees/",
+    "tags": [
+      "minutes"
+    ]
   }
 ]

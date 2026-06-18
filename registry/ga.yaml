@@ -1,0 +1,323 @@
+# georgia.yaml
+# ------------
+# OpenCommunity Project — registry of Georgia government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: Atlanta metro (fastest-flipping major metro in the South), Gwinnett County
+#   (majority-minority bellwether), Augusta (GA-12 swing), Savannah (GA-1 swing).
+#   Active battlegrounds: voting rights and election administration (SB 202),
+#   housing affordability and Beltline equity, police accountability (Cop City /
+#   Atlanta Public Safety Training Center), school voucher expansion,
+#   water (Flint River / Lake Lanier adjudication).
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until
+#   confirmed against live endpoints.
+#   Run: python run.py --registry registry/georgia.yaml --segment-dir output/ga --slug <slug>
+#
+# NOTE ON PLATFORMS: Georgia cities commonly use Granicus Legistar (Atlanta,
+#   Sandy Springs), CivicEngage (suburban cities), and Municode iLegislate.
+#   County commissions often use custom sites or CivicEngage.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-ga  e.g. atlanta-ga
+
+# -----------------------------------------------------------------------
+# ATLANTA — national focal point; Cop City, Beltline, gentrification
+# -----------------------------------------------------------------------
+
+- name: "Atlanta City Council"
+  org_slug: "atlanta-ga"
+  place: "Atlanta"
+  state: ga
+  level: city
+  platform: legistar
+  platform_url: "https://atlanta.legistar.com/Calendar.aspx"
+  legistar_client: "atlanta"
+  priority: 1
+  notes: >
+    12+1 district council. Legistar confirmed working.
+    Active: Atlanta Public Safety Training Center ("Cop City") — $90M facility,
+    referendum campaign (first ever citizen referendum in Atlanta history),
+    federal domestic terrorism indictments of protesters; Beltline Affordable
+    Housing Trust Fund implementation (equity vs. gentrification), Missing Middle
+    housing ordinance, water system lead pipe replacement, Mercedes-Benz Stadium
+    area development, NPU (neighborhood planning unit) reform.
+    Legistar client: atlanta.
+
+- name: "Fulton County Board of Commissioners"
+  org_slug: "fulton-county-ga"
+  place: "Fulton County"
+  state: ga
+  level: county
+  platform: legistar
+  platform_url: "https://fulton.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "fulton"
+  priority: 1
+  notes: >
+    1.1M residents; covers Atlanta and northern suburbs. Active: DA Fani Willis —
+    Trump RICO indictment (Fulton County Superior Court proceedings intersect with
+    county policy on courthouse security, DA funding, grand jury management),
+    election administration (SB 202 implementation, State Election Board takeover
+    threat), affordable housing bond, mental health court, Grady Hospital system.
+    Legistar client: fulton.
+
+- name: "Atlanta Independent School System Board of Education"
+  org_slug: "atlanta-public-schools-ga"
+  place: "Atlanta"
+  state: ga
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ga/atl/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    ~50K students. History: 2015 cheating scandal (Beverly Hall — landmark case).
+    Active: enrollment recovery post-scandal, affordable housing for teachers
+    (APS Teacher Housing program), school safety post-Cop City protests,
+    charter school authorizations, Grady High School expansion,
+    ESA voucher impact on urban district enrollment.
+
+# -----------------------------------------------------------------------
+# GWINNETT COUNTY — bellwether majority-minority suburb; GA-7
+# -----------------------------------------------------------------------
+
+- name: "Gwinnett County Board of Commissioners"
+  org_slug: "gwinnett-county-ga"
+  place: "Gwinnett County"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.gwinnettcounty.com/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    960K residents — largest suburban county in GA. Majority-minority since ~2018
+    (Black, Latino, Asian). Flipped Democratic in county commission 2020.
+    GA-7 (safe D now) anchors here. Active: transit (MARTA expansion referendum
+    failed 2019 — next attempt imminent), Sugarloaf Mills corridor redevelopment,
+    affordable housing in fast-gentrifying Norcross/Duluth, immigration enforcement
+    coordination (287g agreement), election administration.
+
+- name: "Gwinnett County Public Schools Board of Education"
+  org_slug: "gwinnett-county-public-schools-ga"
+  place: "Gwinnett County"
+  state: ga
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ga/gcps/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    180K+ students — largest district in Georgia, 14th largest in US. Majority
+    non-white enrollment. Active: ESA voucher impact on high-enrollment diverse
+    district, dual-language programs (Spanish, Mandarin, Vietnamese), school
+    overcrowding in fast-growing suburbs, teacher recruitment from diverse
+    candidate pools, ESOL program funding.
+
+# -----------------------------------------------------------------------
+# DEKALB COUNTY — diverse inner suburb; election admin; GA-4, GA-5
+# -----------------------------------------------------------------------
+
+- name: "DeKalb County Board of Commissioners"
+  org_slug: "dekalb-county-ga"
+  place: "DeKalb County"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.dekalbcountyga.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    770K residents. Dense inner suburb east and northeast of Atlanta.
+    Active: CEO/Commission governance disputes (DeKalb has unique CEO structure),
+    police accountability (DKPD reform post-2021 audit), transit (MARTA expansion
+    in Clifton Corridor), Emory/CDC campus relationship, affordable housing
+    in rapidly gentrifying Decatur/Kirkwood/East Atlanta areas.
+
+- name: "DeKalb County School District Board of Education"
+  org_slug: "dekalb-county-schools-ga"
+  place: "DeKalb County"
+  state: ga
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ga/dcsd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    100K+ students. Majority-minority urban district. Active: state accreditation
+    history (threatened 2013), ongoing governance reform, school safety (SROs),
+    ESA voucher impact, Title I school funding, superintendent searches.
+
+# -----------------------------------------------------------------------
+# COBB COUNTY — suburban swing; GA-6 bellwether; Braves stadium
+# -----------------------------------------------------------------------
+
+- name: "Cobb County Board of Commissioners"
+  org_slug: "cobb-county-ga"
+  place: "Cobb County"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.cobbcounty.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    790K residents. Classic suburban bellwether — was reliably Republican for
+    decades (Newt Gingrich district), now competitive. GA-6 runs through here.
+    Active: Truist Park / Battery Atlanta development (Braves stadium, funded
+    with county bonds — ongoing revenue sharing dispute), transit (CCT/MARTA
+    connection debates), homelessness in Cumberland area, Austell Rd corridor
+    redevelopment.
+
+- name: "Cobb County School District Board of Education"
+  org_slug: "cobb-county-school-district-ga"
+  place: "Cobb County"
+  state: ga
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ga/cobbk12/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    112K+ students. Active: ESA voucher impact on large suburban district,
+    book challenges (Cobb had one of highest book-challenge volumes in GA 2022-23),
+    superintendent search, teacher pay scale, SPLOST school construction funding.
+
+# -----------------------------------------------------------------------
+# HENRY COUNTY AND CLAYTON COUNTY — fast-growing southern suburbs; GA-13
+# -----------------------------------------------------------------------
+
+- name: "Henry County Board of Commissioners"
+  org_slug: "henry-county-ga"
+  place: "Henry County"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.co.henry.ga.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    240K+ residents. GA-13 (safe D). One of fastest-growing counties in GA.
+    Majority-Black county commission since 2020 flip. Active: I-75 corridor
+    warehousing and logistics development (Amazon, Target DCs), road infrastructure
+    bond, water and sewer expansion for new development.
+
+- name: "Clayton County Board of Commissioners"
+  org_slug: "clayton-county-ga"
+  place: "Clayton County"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.claytoncountyga.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    300K residents. GA-13. Majority-Black county; home to Hartsfield-Jackson
+    Atlanta International Airport (jointly with Atlanta/Fulton). Active:
+    airport expansion impact on Clayton communities, MARTA service (Clayton
+    joined MARTA 2019 — first expansion in 40 years), affordable housing,
+    school district reform.
+
+# -----------------------------------------------------------------------
+# CHEROKEE COUNTY — exurban north; fast-growing hard-right; AZ-6 analog
+# -----------------------------------------------------------------------
+
+- name: "Cherokee County Board of Commissioners"
+  org_slug: "cherokee-county-ga"
+  place: "Cherokee County"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.cherokeega.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    290K+ residents. Fast-growing exurban county north of Cobb. Reliably
+    Republican; proxy for exurban growth politics. Active: I-575 corridor
+    commercial development, water supply (Etowah River basin), school
+    overcrowding from housing boom, zoning for warehousing vs. residential.
+
+# -----------------------------------------------------------------------
+# SAVANNAH / CHATHAM COUNTY — GA-1 swing; port; history
+# -----------------------------------------------------------------------
+
+- name: "Chatham County Commission"
+  org_slug: "chatham-county-ga"
+  place: "Chatham County"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.chathamcounty.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    300K residents. GA-1 (competitive — Buddy Carter R incumbent). Port of
+    Savannah (nation's third-busiest container port). Active: mega-site
+    industrial development (Hyundai Metaplant in Bryan County adjacent —
+    massive housing/infrastructure spillover), port expansion logistics,
+    historic district preservation vs. development, tourism economy workforce,
+    homelessness in downtown Savannah.
+
+- name: "City of Savannah City Council"
+  org_slug: "savannah-ga"
+  place: "Savannah"
+  state: ga
+  level: city
+  platform: legistar
+  platform_url: "https://savannah.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "savannah"
+  priority: 1
+  notes: >
+    8+1 aldermanic council. Active: Hyundai Metaplant workforce housing impact
+    on Savannah housing market, historic district STR regulation, homelessness
+    on River Street, police staffing crisis, Savannah Civic Center redevelopment.
+    Legistar client: savannah.
+
+# -----------------------------------------------------------------------
+# AUGUSTA / RICHMOND COUNTY — GA-12 swing; military; consolidation
+# -----------------------------------------------------------------------
+
+- name: "Augusta-Richmond County Commission"
+  org_slug: "augusta-richmond-county-ga"
+  place: "Augusta"
+  state: ga
+  level: county
+  platform: legistar
+  platform_url: "https://augusta.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "augusta"
+  priority: 1
+  notes: >
+    Consolidated city-county government. 210K residents. GA-12 (swing — Lucy McBath
+    D won 2022, competitive in 2026). Fort Gordon (Cyber Command / NSA Georgia)
+    drives workforce housing and broadband policy. Active: Masters Tournament
+    economic impact and traffic management, Savannah River Site (nuclear cleanup),
+    downtown Augusta development, school funding equity.
+    Legistar client: augusta.
+
+# -----------------------------------------------------------------------
+# COLUMBUS / MUSCOGEE COUNTY — GA-2; military; manufacturing
+# -----------------------------------------------------------------------
+
+- name: "Columbus Consolidated Government Council"
+  org_slug: "columbus-ga"
+  place: "Columbus"
+  state: ga
+  level: county
+  platform: legistar
+  platform_url: "https://columbus.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "columbus"
+  priority: 2
+  notes: >
+    Consolidated city-county government. 200K residents. GA-2 (safe D).
+    Fort Benning (now Fort Moore) — largest Army base in US drives local economy.
+    Active: Chattahoochee River waterfront redevelopment, Whittlesey Blvd
+    commercial corridor, affordable housing, Fort Moore workforce transition,
+    opioid crisis response. Legistar client: columbus.
+
+# -----------------------------------------------------------------------
+# MACON / BIBB COUNTY — GA-8; consolidation model; poverty
+# -----------------------------------------------------------------------
+
+- name: "Macon-Bibb County Commission"
+  org_slug: "macon-bibb-county-ga"
+  place: "Macon"
+  state: ga
+  level: county
+  platform: civicengage
+  platform_url: "https://www.maconbibb.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Consolidated government. 155K residents. GA-8 (lean R). One of highest
+    poverty rates among GA metros. Active: downtown revitalization (NewTown Macon),
+    blight demolition program, opioid crisis, affordable housing, Mercer
+    University and Middle Georgia State University economic relationship,
+    gun violence intervention programs.

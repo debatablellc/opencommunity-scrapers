@@ -10830,5 +10830,119 @@
       "road-commission",
       "roads"
     ]
+  },
+  {
+    "org_slug": "barry-county-road-commission-mi",
+    "body_name": "Barry County Road Commission Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-24",
+    "title": "Barry County Road Commission Board \u2014 April 24, 2026",
+    "url": "https://www.barrycrc.org/2026/04/april-24-2026/",
+    "scraped_at": "2026-05-24T06:13:08.475212",
+    "source_url": "https://www.barrycrc.org/category/board-meetings-minutes/",
+    "tags": [
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "barry-county-road-commission-mi",
+    "body_name": "Barry County Road Commission Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-21",
+    "title": "Barry County Road Commission Board \u2014 April 21, 2026",
+    "url": "https://www.barrycrc.org/2026/04/april-21-2026/",
+    "scraped_at": "2026-05-24T06:13:08.475232",
+    "source_url": "https://www.barrycrc.org/category/board-meetings-minutes/",
+    "tags": [
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "barry-county-road-commission-mi",
+    "body_name": "Barry County Road Commission Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-07",
+    "title": "Barry County Road Commission Board \u2014 April 7, 2026",
+    "url": "https://www.barrycrc.org/2026/04/april-7-2026/",
+    "scraped_at": "2026-05-24T06:13:08.475243",
+    "source_url": "https://www.barrycrc.org/category/board-meetings-minutes/",
+    "tags": [
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "barry-county-road-commission-mi",
+    "body_name": "Barry County Road Commission Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-17",
+    "title": "Barry County Road Commission Board \u2014 March 17, 2026",
+    "url": "https://www.barrycrc.org/2026/03/march-17-2026/",
+    "scraped_at": "2026-05-24T06:13:08.475253",
+    "source_url": "https://www.barrycrc.org/category/board-meetings-minutes/",
+    "tags": [
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "barry-county-road-commission-mi",
+    "body_name": "Barry County Road Commission Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-05",
+    "title": "Barry County Road Commission Board \u2014 May 5, 2026",
+    "url": "https://www.barrycrc.org/2026/05/may-5-2026/",
+    "scraped_at": "2026-06-07T06:15:11.259723",
+    "source_url": "https://www.barrycrc.org/category/board-meetings-minutes/",
+    "tags": [
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "barry-county-road-commission-mi",
+    "body_name": "Barry County Road Commission Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "Barry County Road Commission Board \u2014 May 19, 2026",
+    "url": "https://www.barrycrc.org/2026/05/may-19-2026/",
+    "scraped_at": "2026-06-14T06:15:43.757197",
+    "source_url": "https://www.barrycrc.org/category/board-meetings-minutes/",
+    "tags": [
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
   }
 ]

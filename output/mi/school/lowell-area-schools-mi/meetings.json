@@ -150,5 +150,24 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "lowell-area-schools-mi",
+    "body_name": "Lowell Area Schools Board of Education",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Board Brief (May 11)",
+    "url": "https://lowellschools-cdn.fxbrt.com/downloads/board_of_education/may_11_board_brief_1.pdf",
+    "scraped_at": "2026-05-24T06:13:03.201500",
+    "source_url": "https://www.lowellschools.com/our-district/board-of-education/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

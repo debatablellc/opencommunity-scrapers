@@ -916,5 +916,436 @@
       "zba",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Beautification Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Beautification Commission Agenda 2026-05-14",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05142026-828",
+    "scraped_at": "2026-05-24T06:16:39.008487",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "City Council Agenda 2026-05-12",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05122026-821",
+    "scraped_at": "2026-05-24T06:16:39.008749",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "City Council Agenda 2026-05-12",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05122026-827",
+    "scraped_at": "2026-05-24T06:16:39.008777",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "City Council Agenda 2026-04-28",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_04282026-816",
+    "scraped_at": "2026-05-24T06:16:39.008804",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "City Council Agenda 2026-04-28",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_04282026-817",
+    "scraped_at": "2026-05-24T06:16:39.008832",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-14",
+    "title": "City Council Minutes 2026-04-14",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Minutes/_04142026-813",
+    "scraped_at": "2026-05-24T06:16:39.008873",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Downtown Development Authority",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-06",
+    "title": "Downtown Development Authority Agenda 2026-05-06",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05062026-819",
+    "scraped_at": "2026-05-24T06:16:39.009484",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Parks & Recreation",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Parks & Recreation Agenda 2026-05-11",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05112026-820",
+    "scraped_at": "2026-05-24T06:16:39.009630",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Planning Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Planning Commission Agenda 2026-05-18",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05182026-829",
+    "scraped_at": "2026-05-24T06:16:39.009714",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Planning Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "Planning Commission Agenda 2026-05-04",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05042026-818",
+    "scraped_at": "2026-05-24T06:16:39.009739",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Planning Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Planning Commission Minutes 2026-04-20",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Minutes/_04202026-815",
+    "scraped_at": "2026-05-24T06:16:39.009779",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Planning Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "Planning Commission Minutes 2026-03-16",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Minutes/_03162026-805",
+    "scraped_at": "2026-05-24T06:16:39.009847",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Zoning Board of Appeals",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Zoning Board of Appeals Agenda 2026-05-19",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05192026-830",
+    "scraped_at": "2026-05-24T06:16:39.010079",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "City Council Agenda 2026-05-26",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05262026-831",
+    "scraped_at": "2026-05-31T06:16:33.355948",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "City Council Agenda 2026-05-26",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_05262026-832",
+    "scraped_at": "2026-05-31T06:16:33.355975",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Beautification Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-09",
+    "title": "Beautification Commission Minutes 2026-04-09",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Minutes/_04092026-812",
+    "scraped_at": "2026-06-07T06:19:28.931321",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "City Council Minutes 2026-05-12",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Minutes/_05122026-821",
+    "scraped_at": "2026-06-07T06:19:28.931595",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-28",
+    "title": "City Council Minutes 2026-04-28",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Minutes/_04282026-816",
+    "scraped_at": "2026-06-07T06:19:28.931662",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Downtown Development Authority",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-03",
+    "title": "Downtown Development Authority Agenda 2026-06-03",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_06032026-834",
+    "scraped_at": "2026-06-07T06:19:28.932304",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Planning Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-01",
+    "title": "Planning Commission Agenda 2026-06-01",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_06012026-833",
+    "scraped_at": "2026-06-07T06:19:28.932552",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Beautification Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Beautification Commission Agenda 2026-06-11",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_06112026-837",
+    "scraped_at": "2026-06-14T06:20:04.610517",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "Beautification Commission",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Beautification Commission Minutes 2026-05-14",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Minutes/_05142026-828",
+    "scraped_at": "2026-06-14T06:20:04.610578",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "City Council Agenda 2026-06-09",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_06092026-835",
+    "scraped_at": "2026-06-14T06:20:04.610782",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "roseville-mi",
+    "body_name": "City Council",
+    "place": "Roseville",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "City Council Agenda 2026-06-09",
+    "url": "https://www.roseville-mi.gov/AgendaCenter/ViewFile/Agenda/_06092026-836",
+    "scraped_at": "2026-06-14T06:20:04.610808",
+    "source_url": "https://www.roseville-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
   }
 ]

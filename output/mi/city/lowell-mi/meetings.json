@@ -17423,5 +17423,131 @@
       "city-council",
       "minutes"
     ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-04",
+    "title": "Lowell City Council Packet \u2014 2026-05-04",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/05-04-2026.pdf",
+    "scraped_at": "2026-05-07T11:35:35.625119",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Lowell City Council Minutes \u2014 2026-04-20",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20worksession%20MINUTES%204-20-26.pdf",
+    "scraped_at": "2026-05-07T11:35:35.625190",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Lowell City Council Minutes \u2014 2026-04-20",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20MINUTES%204-20-26.pdf",
+    "scraped_at": "2026-05-07T11:35:35.625246",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "Lowell City Council Minutes \u2014 2026-03-16",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20worksession%20MINUTES%203-16-26.pdf",
+    "scraped_at": "2026-05-07T11:35:35.625338",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "Lowell City Council Minutes \u2014 2026-03-16",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20MINUTES%203-16-26.pdf",
+    "scraped_at": "2026-05-07T11:35:35.625401",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-04",
+    "title": "Lowell City Council Minutes \u2014 2026-05-04",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/CC%20MINUTES%2005-04-26.pdf",
+    "scraped_at": "2026-05-24T06:00:58.137783",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "lowell-mi",
+    "body_name": "Lowell City Council",
+    "place": "Lowell",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-01",
+    "title": "Lowell City Council Packet \u2014 2026-06-01",
+    "url": "https://cms7files.revize.com/lowellminew/document_center/Agendas%20%26%20Minutes%20-%20CC/2026/06-01-2026.pdf",
+    "scraped_at": "2026-06-07T06:00:44.917141",
+    "source_url": "https://www.lowellmi.gov/government/city_council/council_agendas_and_minutes.php",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
   }
 ]

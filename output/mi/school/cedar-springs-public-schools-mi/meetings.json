@@ -967,5 +967,100 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "cedar-springs-public-schools-mi",
+    "body_name": "Cedar Springs Public Schools Board of Education",
+    "place": "Cedar Springs",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Cedar Springs Public Schools Board of Education Agenda \u2014 2026-05-11",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1484?meeting=694921",
+    "scraped_at": "2026-05-24T06:12:41.132164",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1484",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "cedar-springs-public-schools-mi",
+    "body_name": "Cedar Springs Public Schools Board of Education",
+    "place": "Cedar Springs",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Cedar Springs Public Schools Board of Education Agenda \u2014 2026-04-23",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1484?meeting=740241",
+    "scraped_at": "2026-05-24T06:12:41.132253",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1484",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "cedar-springs-public-schools-mi",
+    "body_name": "Cedar Springs Public Schools Board of Education",
+    "place": "Cedar Springs",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-23",
+    "title": "Cedar Springs Public Schools Board of Education Minutes \u2014 2026-04-23",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1484?meeting=740241",
+    "scraped_at": "2026-05-24T06:12:41.132260",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1484",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "cedar-springs-public-schools-mi",
+    "body_name": "Cedar Springs Public Schools Board of Education",
+    "place": "Cedar Springs",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Cedar Springs Public Schools Board of Education Minutes \u2014 2026-04-13",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1484?meeting=694920",
+    "scraped_at": "2026-05-24T06:12:41.132347",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1484",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "cedar-springs-public-schools-mi",
+    "body_name": "Cedar Springs Public Schools Board of Education",
+    "place": "Cedar Springs",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Cedar Springs Public Schools Board of Education Agenda \u2014 2026-06-08",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1484?meeting=694922",
+    "scraped_at": "2026-06-14T06:15:13.802603",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1484",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
   }
 ]

@@ -857,5 +857,73 @@
     "tags": [
       "minutes"
     ]
+  },
+  {
+    "org_slug": "muskegon-county-mi",
+    "body_name": "Land Bank Fast Track Authority",
+    "place": "Muskegon County",
+    "state": "mi",
+    "level": "county",
+    "county": "muskegon",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Land Bank Fast Track Authority Agenda 2026-05-19",
+    "url": "https://co.muskegon.mi.us/AgendaCenter/ViewFile/Agenda/_05192026-1520",
+    "scraped_at": "2026-05-24T06:13:29.942229",
+    "source_url": "https://co.muskegon.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "muskegon-county-mi",
+    "body_name": "Land Bank Fast Track Authority",
+    "place": "Muskegon County",
+    "state": "mi",
+    "level": "county",
+    "county": "muskegon",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-21",
+    "title": "Land Bank Fast Track Authority Agenda 2026-04-21",
+    "url": "https://co.muskegon.mi.us/AgendaCenter/ViewFile/Agenda/_04212026-1519",
+    "scraped_at": "2026-05-24T06:13:29.942255",
+    "source_url": "https://co.muskegon.mi.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "muskegon-county-mi",
+    "body_name": "Land Bank Fast Track Authority",
+    "place": "Muskegon County",
+    "state": "mi",
+    "level": "county",
+    "county": "muskegon",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-21",
+    "title": "Land Bank Fast Track Authority Minutes 2026-04-21",
+    "url": "https://co.muskegon.mi.us/AgendaCenter/ViewFile/Minutes/_04212026-1519",
+    "scraped_at": "2026-05-24T06:13:29.942270",
+    "source_url": "https://co.muskegon.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "muskegon-county-mi",
+    "body_name": "Land Bank Fast Track Authority",
+    "place": "Muskegon County",
+    "state": "mi",
+    "level": "county",
+    "county": "muskegon",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-17",
+    "title": "Land Bank Fast Track Authority Minutes 2026-03-17",
+    "url": "https://co.muskegon.mi.us/AgendaCenter/ViewFile/Minutes/_03172026-1518",
+    "scraped_at": "2026-05-24T06:13:29.942310",
+    "source_url": "https://co.muskegon.mi.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
   }
 ]

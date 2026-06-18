@@ -628,5 +628,131 @@
       "county-board",
       "minutes"
     ]
+  },
+  {
+    "org_slug": "ottawa-county-mi",
+    "body_name": "Ottawa County Board of Commissioners",
+    "place": "Ottawa County",
+    "state": "mi",
+    "level": "county",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-30",
+    "title": "Ottawa County Board of Commissioners Agenda \u2014 2026-04-30",
+    "url": "https://boards.miottawa.org/wp-content/uploads/2026/01/04302026-BOC-Agenda.pdf",
+    "scraped_at": "2026-05-07T11:35:36.005086",
+    "source_url": "https://boards.miottawa.org/board/board-of-commissioners/",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "ottawa-county-mi",
+    "body_name": "Ottawa County Board of Commissioners",
+    "place": "Ottawa County",
+    "state": "mi",
+    "level": "county",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-30",
+    "title": "Ottawa County Board of Commissioners Minutes \u2014 2026-04-30",
+    "url": "https://boards.miottawa.org/wp-content/uploads/2026/01/BC043026.pdf",
+    "scraped_at": "2026-05-07T11:35:36.005113",
+    "source_url": "https://boards.miottawa.org/board/board-of-commissioners/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ottawa-county-mi",
+    "body_name": "Ottawa County Board of Commissioners",
+    "place": "Ottawa County",
+    "state": "mi",
+    "level": "county",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-24",
+    "title": "Ottawa County Board of Commissioners Minutes \u2014 2026-03-24",
+    "url": "https://boards.miottawa.org/wp-content/uploads/2026/01/BC032426-1.pdf",
+    "scraped_at": "2026-05-07T11:35:36.005176",
+    "source_url": "https://boards.miottawa.org/board/board-of-commissioners/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ottawa-county-mi",
+    "body_name": "Ottawa County Board of Commissioners",
+    "place": "Ottawa County",
+    "state": "mi",
+    "level": "county",
+    "county": "ottawa",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-19",
+    "title": "Ottawa County Board of Commissioners Packet \u2014 2026-05-19",
+    "url": "https://boards.miottawa.org/wp-content/uploads/2026/01/05192026-BOC-Agenda-Packet-1.pdf",
+    "scraped_at": "2026-05-24T06:00:15.877858",
+    "source_url": "https://boards.miottawa.org/board/board-of-commissioners/",
+    "tags": [
+      "county-board",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "ottawa-county-mi",
+    "body_name": "Ottawa County Board of Commissioners",
+    "place": "Ottawa County",
+    "state": "mi",
+    "level": "county",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Ottawa County Board of Commissioners Agenda \u2014 2026-05-19",
+    "url": "https://boards.miottawa.org/wp-content/uploads/2026/01/05192026-BOC-Agenda.pdf",
+    "scraped_at": "2026-05-24T06:00:15.877887",
+    "source_url": "https://boards.miottawa.org/board/board-of-commissioners/",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "ottawa-county-mi",
+    "body_name": "Ottawa County Board of Commissioners",
+    "place": "Ottawa County",
+    "state": "mi",
+    "level": "county",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "Ottawa County Board of Commissioners Minutes \u2014 2026-05-19",
+    "url": "https://boards.miottawa.org/wp-content/uploads/2026/01/BC051926.pdf",
+    "scraped_at": "2026-05-24T06:00:15.877908",
+    "source_url": "https://boards.miottawa.org/board/board-of-commissioners/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ottawa-county-mi",
+    "body_name": "Ottawa County Board of Commissioners",
+    "place": "Ottawa County",
+    "state": "mi",
+    "level": "county",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-30",
+    "title": "Ottawa County Board of Commissioners Minutes \u2014 2026-04-30",
+    "url": "https://boards.miottawa.org/wp-content/uploads/2026/01/BC043026-1.pdf",
+    "scraped_at": "2026-05-24T06:00:15.877965",
+    "source_url": "https://boards.miottawa.org/board/board-of-commissioners/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
   }
 ]

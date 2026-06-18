@@ -506,5 +506,274 @@
       "development",
       "minutes"
     ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Commission for Arts, Culture and Heritage",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Canton Commission for Arts, Culture and Heritage Agenda 2026-05-14",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_05142026-1056",
+    "scraped_at": "2026-05-24T06:16:40.512879",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Leisure Services Advisory Council",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-20",
+    "title": "Canton Leisure Services Advisory Council Agenda 2026-05-20",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_05202026-1058",
+    "scraped_at": "2026-05-24T06:16:40.513054",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Leisure Services Advisory Council",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-20",
+    "title": "Canton Leisure Services Advisory Council Minutes 2026-05-20",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Minutes/_05202026-1058",
+    "scraped_at": "2026-05-24T06:16:40.513070",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Planning Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Canton Planning Commission Agenda 2026-05-18",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_05182026-1059",
+    "scraped_at": "2026-05-24T06:16:40.513178",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Planning Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "Canton Planning Commission Agenda 2026-05-04",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_05042026-1055",
+    "scraped_at": "2026-05-24T06:16:40.513204",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Planning Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-06",
+    "title": "Canton Planning Commission Minutes 2026-04-06",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Minutes/_04062026-1052",
+    "scraped_at": "2026-05-24T06:16:40.513274",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Planning Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-02",
+    "title": "Canton Planning Commission Minutes 2026-03-02",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Minutes/_03022026-1045",
+    "scraped_at": "2026-05-24T06:16:40.513345",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Zoning Board of Appeals",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Canton Zoning Board of Appeals Agenda 2026-05-14",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_05142026-1057",
+    "scraped_at": "2026-05-24T06:16:40.513538",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Historic District Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-03",
+    "title": "Canton Historic District Commission Agenda 2026-06-03",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_06032026-1061",
+    "scraped_at": "2026-06-07T06:19:30.629523",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Planning Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-01",
+    "title": "Canton Planning Commission Agenda 2026-06-01",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_06012026-1060",
+    "scraped_at": "2026-06-07T06:19:30.629779",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Planning Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-04",
+    "title": "Canton Planning Commission Minutes 2026-05-04",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Minutes/_05042026-1055",
+    "scraped_at": "2026-06-07T06:19:30.629850",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Historic District Commission",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-01",
+    "title": "Canton Historic District Commission Minutes 2026-04-01",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Minutes/_04012026-1050",
+    "scraped_at": "2026-06-14T06:20:06.183859",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Canton Zoning Board of Appeals",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Canton Zoning Board of Appeals Agenda 2026-06-11",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_06112026-1062",
+    "scraped_at": "2026-06-14T06:20:06.184547",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Downtown Development Authority",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-20",
+    "title": "Downtown Development Authority Agenda 2026-05-20",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Agenda/_05202026-1063",
+    "scraped_at": "2026-06-14T06:20:06.184764",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "canton-township-mi",
+    "body_name": "Downtown Development Authority",
+    "place": "Canton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "wayne",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-15",
+    "title": "Downtown Development Authority Minutes 2026-04-15",
+    "url": "https://www.canton-mi.org/AgendaCenter/ViewFile/Minutes/_04152026-1053",
+    "scraped_at": "2026-06-14T06:20:06.184806",
+    "source_url": "https://www.canton-mi.org/AgendaCenter",
+    "tags": [
+      "dda",
+      "development",
+      "minutes"
+    ]
   }
 ]

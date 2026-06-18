@@ -7,7 +7,23 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+- **Package consolidation** — all library code now lives under a single `opencommunity/` package.
+  `normalize/`, `scrapers/`, `extract/`, and `officials/` are gone as top-level directories.
+  Import paths: `from opencommunity.schema import MeetingAsset`, `from opencommunity.scrapers.platforms.legistar import LegistarScraper`, etc.
+- **Registry files renamed** to state abbreviations: `michigan.yaml` → `mi.yaml`, `ohio.yaml` → `oh.yaml`, `indiana.yaml` → `in.yaml`, etc.
+- **`MeetingAsset.state` default** changed from `"mi"` to `""` — state is now always set explicitly from the registry.
+- **`pdf_extract.py` refactored** — extraction logic moved to `opencommunity/extract/extractors/` as 13 standalone classes; `pdf_extract.py` is now a slim orchestrator.
+- **officials/mi YAML seed files removed** — unmanageable at scale; `Official` dataclass and loader remain in `opencommunity/officials.py`.
+
 ### Added
+- **`oc` CLI** (`other/bin/oc.py`) — explore scraped data without writing code: `search`, `bodies`, `stats`, `meetings`, `tags` subcommands. Installable as `oc` via `pip install -e .`
+- **Extraction layer** (`opencommunity/extract/extractors/`) — 13 extractors: `VoteExtractor` (4 formats), `PublicCommentExtractor`, `AgendaItemExtractor`, `CaseExtractor`, `DollarAmountExtractor`, `NamedOrgExtractor`, `AttendeeExtractor`, `ResolutionExtractor`, `VirtualURLExtractor`, `FullTextTagger`, `KeyPhraseExtractor`, `MeetingSummaryGenerator`, `CommentSentimentAnalyzer`
+- **Cross-state topic tags** — `police-accountability`, `rent-control`, `homelessness`, `immigration`, `redistricting`, `recall`, `housing-mandate`, `book-ban`
+- **State-layered org enrichment** — `known_orgs.py` now has national org dictionary + per-state YAML (`opencommunity/orgs/{state}.yaml`) for region-specific enrichment
+- **`MeetingAsset.county` field** — propagated from registry through run.py → to_dict() → DuckDB/Parquet export
+
+### Added (prior)
 - **Legistar platform scraper** (`scrapers/platforms/legistar.py`) — Granicus Legistar is the
   most widely deployed civic meeting management system in the US, used by Detroit, Ann Arbor,
   Lansing, Flint (Michigan), Columbus (Ohio), Chicago, NYC, and hundreds more. The scraper

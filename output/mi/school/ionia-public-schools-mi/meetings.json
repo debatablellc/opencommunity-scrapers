@@ -492,5 +492,62 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "ionia-public-schools-mi",
+    "body_name": "Ionia Public Schools Board of Education",
+    "place": "Ionia",
+    "state": "mi",
+    "level": "school",
+    "county": "ionia",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Ionia Public Schools Board of Education Agenda \u2014 2026-05-18",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1626?meeting=742349",
+    "scraped_at": "2026-05-24T06:15:26.019691",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1626",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "ionia-public-schools-mi",
+    "body_name": "Ionia Public Schools Board of Education",
+    "place": "Ionia",
+    "state": "mi",
+    "level": "school",
+    "county": "ionia",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Ionia Public Schools Board of Education Minutes \u2014 2026-04-20",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1626?meeting=736919",
+    "scraped_at": "2026-05-24T06:15:26.019783",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1626",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "ionia-public-schools-mi",
+    "body_name": "Ionia Public Schools Board of Education",
+    "place": "Ionia",
+    "state": "mi",
+    "level": "school",
+    "county": "ionia",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "Ionia Public Schools Board of Education Minutes \u2014 2026-03-16",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1626?meeting=732558",
+    "scraped_at": "2026-05-24T06:15:26.019867",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1626",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

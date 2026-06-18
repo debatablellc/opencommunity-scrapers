@@ -6757,5 +6757,4328 @@
     "tags": [
       "packet"
     ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "City Commission Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30527&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604193",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5892",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "City Commission Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30530&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604203",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5892",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-19",
+    "title": "City Commission Meeting Packet 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30529&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604206",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5892",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Public Safety Committee Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31312&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604249",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6021",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Public Safety Committee Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31315&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604251",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6021",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-19",
+    "title": "Public Safety Committee Meeting Packet 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31314&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604254",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6021",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Committee of the Whole Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31306&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604289",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6020",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Committee of the Whole Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31309&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604292",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6020",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-19",
+    "title": "Committee of the Whole Meeting Packet 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31308&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604294",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6020",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Community Development Committee Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31300&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604329",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6019",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-19",
+    "title": "Community Development Committee Meeting Packet 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31302&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604332",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6019",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Fiscal Committee Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31294&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604365",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6018",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-19",
+    "title": "Fiscal Committee Meeting Packet 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31296&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604371",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6018",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Committee on Appointments Meeting Agenda 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31288&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604408",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6017",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-19",
+    "title": "Committee on Appointments Meeting Packet 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31290&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604411",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6017",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "May 2026 Mobile GR Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-13",
+    "title": "May 2026 Mobile GR Commission Meeting Agenda 2026-05-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31821&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604444",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6109",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "May 2026 Mobile GR Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-13",
+    "title": "May 2026 Mobile GR Commission Meeting Packet 2026-05-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31823&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604446",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6109",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "City Commission Meeting Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30490&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604479",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5886",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "City Commission Meeting Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30493&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604481",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5886",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "City Commission Meeting Minutes 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30491&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604483",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5886",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-12",
+    "title": "City Commission Meeting Packet 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30492&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604486",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5886",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Economic Development Project Team",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Economic Development Project Team Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31812&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604518",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6107",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Economic Development Project Team",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Economic Development Project Team Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31815&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604520",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6107",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Economic Development Project Team",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-12",
+    "title": "Economic Development Project Team Packet 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31814&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604522",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6107",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Committee of the Whole Meeting Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31282&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604554",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6016",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Committee of the Whole Meeting Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31285&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604557",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6016",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-12",
+    "title": "Committee of the Whole Meeting Packet 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31284&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604561",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6016",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Community Development Committee Meeting Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31276&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604596",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6015",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-12",
+    "title": "Community Development Committee Meeting Packet 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31278&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604598",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6015",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Fiscal Committee Meeting Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31270&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604630",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6014",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-12",
+    "title": "Fiscal Committee Meeting Packet 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31272&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.604632",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6014",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Committee on Appointments Meeting Agenda 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31264&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607801",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6013",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-12",
+    "title": "Committee on Appointments Meeting Packet 2026-05-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31266&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607806",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6013",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Special Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-05",
+    "title": "City Commission Special Meeting Agenda 2026-05-05",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31806&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607866",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6106",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Special Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-05",
+    "title": "City Commission Special Meeting Agenda 2026-05-05",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31809&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607869",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6106",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Special Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-05",
+    "title": "City Commission Special Meeting Minutes 2026-05-05",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31807&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607877",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6106",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "City Commission Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30459&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607924",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5881",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "City Commission Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30462&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607927",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5881",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-28",
+    "title": "City Commission Meeting Minutes 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30460&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607929",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5881",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "City Commission Meeting Packet 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30461&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607931",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5881",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Civil Service Board Meeting ",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Civil Service Board Meeting  Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31776&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607969",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6101",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Civil Service Board Meeting ",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "Civil Service Board Meeting  Packet 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31778&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.607972",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6101",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Public Safety Committee Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31258&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608005",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6012",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Public Safety Committee Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31261&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608007",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6012",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "Public Safety Committee Meeting Packet 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31260&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608009",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6012",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Committee of the Whole Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31252&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608041",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6011",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Committee of the Whole Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31255&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608044",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6011",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "Committee of the Whole Meeting Packet 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31254&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608046",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6011",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Community Development Committee Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31246&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608078",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6010",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "Community Development Committee Meeting Packet 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31248&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608080",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6010",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Fiscal Committee Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31240&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608113",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6009",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "Fiscal Committee Meeting Packet 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31242&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608115",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6009",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Committee on Appointments Meeting Agenda 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31234&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608152",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6008",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "Committee on Appointments Meeting Packet 2026-04-28",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31236&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608155",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6008",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Special City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-22",
+    "title": "Special City Commission Meeting Agenda 2026-04-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31769&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608187",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6100",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Special City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-22",
+    "title": "Special City Commission Meeting Minutes 2026-04-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31770&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608190",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6100",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Special City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-22",
+    "title": "Special City Commission Meeting Packet 2026-04-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31771&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608192",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6100",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "April Mobile GR Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-21",
+    "title": "April Mobile GR Commission Meeting Packet 2026-04-21",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31734&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.608224",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6093",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-17",
+    "title": "City Commission Meeting Agenda 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18632&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.614966",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3435",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-12-17",
+    "title": "City Commission Meeting Minutes 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18633&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.614968",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3435",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-17",
+    "title": "City Commission Meeting Packet 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18634&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.614970",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3435",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-17",
+    "title": "Public Safety Committee Meeting Agenda 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18626&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615001",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3434",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-17",
+    "title": "Public Safety Committee Meeting Packet 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18628&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615005",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3434",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-17",
+    "title": "Committee of the Whole Meeting Agenda 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18620&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615036",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3433",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-17",
+    "title": "Committee of the Whole Meeting Packet 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18622&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615041",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3433",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-17",
+    "title": "Community Development Committee Meeting Agenda 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18614&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615072",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3432",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-17",
+    "title": "Community Development Committee Meeting Packet 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18616&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615074",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3432",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-17",
+    "title": "Fiscal Committee Meeting Agenda 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18608&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615104",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3431",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-17",
+    "title": "Fiscal Committee Meeting Packet 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18610&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615106",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3431",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-17",
+    "title": "Committee on Appointments Meeting Agenda 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18602&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615136",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3430",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-17",
+    "title": "Committee on Appointments Meeting Packet 2024-12-17",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18604&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615138",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3430",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-03",
+    "title": "City Commission Meeting Agenda 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18595&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615169",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3429",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-12-03",
+    "title": "City Commission Meeting Minutes 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18596&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615171",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3429",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-03",
+    "title": "City Commission Meeting Packet 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18597&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615176",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3429",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-03",
+    "title": "Committee of the Whole Meeting Agenda 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18571&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615207",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3425",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-03",
+    "title": "Committee of the Whole Meeting Packet 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18573&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615210",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3425",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-03",
+    "title": "Community Development Committee Meeting Agenda 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18589&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615240",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3428",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-03",
+    "title": "Community Development Committee Meeting Packet 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18591&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615243",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3428",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-03",
+    "title": "Fiscal Committee Meeting Agenda 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18583&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615273",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3427",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-03",
+    "title": "Fiscal Committee Meeting Packet 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18585&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615275",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3427",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-12-03",
+    "title": "Committee on Appointments Meeting Agenda 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18577&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615305",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3426",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-12-03",
+    "title": "Committee on Appointments Meeting Packet 2024-12-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18579&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615308",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3426",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-19",
+    "title": "City Commission Meeting Agenda 2024-11-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18551&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615338",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3422",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-11-19",
+    "title": "City Commission Meeting Minutes 2024-11-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18552&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615340",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3422",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-19",
+    "title": "City Commission Meeting Packet 2024-11-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18553&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615342",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3422",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-19",
+    "title": "Public Safety Committee Meeting Agenda 2024-11-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18558&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615375",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3423",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-19",
+    "title": "Public Safety Committee Meeting Packet 2024-11-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18560&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615377",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3423",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Civil Service Board Meeting November 2024",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-19",
+    "title": "Civil Service Board Meeting November 2024 Packet 2024-11-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=17440&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615408",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3239",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Workshop",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-13",
+    "title": "City Commission Workshop Agenda 2024-11-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=20244&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615439",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3762",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Workshop",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-11-13",
+    "title": "City Commission Workshop Minutes 2024-11-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=20245&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615443",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3762",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-12",
+    "title": "City Commission Meeting Agenda 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15584&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615476",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2876",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-11-12",
+    "title": "City Commission Meeting Minutes 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15585&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615479",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2876",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-12",
+    "title": "City Commission Meeting Packet 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15586&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615481",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2876",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-12",
+    "title": "Committee of the Whole Meeting Agenda 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15578&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615512",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2875",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-12",
+    "title": "Committee of the Whole Meeting Packet 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15580&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615514",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2875",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-12",
+    "title": "Community Development Committee Meeting Agenda 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15572&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615548",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2874",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-12",
+    "title": "Community Development Committee Meeting Packet 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15574&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615550",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2874",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-12",
+    "title": "Fiscal Committee Meeting Agenda 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15566&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615581",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2873",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-12",
+    "title": "Fiscal Committee Meeting Packet 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15568&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615583",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2873",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-12",
+    "title": "Committee on Appointments Meeting Agenda 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15560&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615613",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2872",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-12",
+    "title": "Committee on Appointments Meeting Packet 2024-11-12",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=15562&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615615",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2872",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-11-07",
+    "title": "Mobile GR Commission - Regular Meeting Agenda 2024-11-07",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=20220&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615646",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3758",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-11-07",
+    "title": "Mobile GR Commission - Regular Meeting Minutes 2024-11-07",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=20221&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615649",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3758",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-11-07",
+    "title": "Mobile GR Commission - Regular Meeting Packet 2024-11-07",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=20222&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615651",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3758",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-22",
+    "title": "City Commission Meeting Agenda 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13958&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615685",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2543",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-10-22",
+    "title": "City Commission Meeting Minutes 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13959&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615687",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2543",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-22",
+    "title": "City Commission Meeting Packet 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13960&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615689",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2543",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-22",
+    "title": "Public Safety Committee Meeting Agenda 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13965&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615720",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2544",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-22",
+    "title": "Public Safety Committee Meeting Packet 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13967&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615726",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2544",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-22",
+    "title": "Committee of the Whole Meeting Agenda 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13952&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615756",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2542",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-22",
+    "title": "Committee of the Whole Meeting Packet 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13954&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615759",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2542",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-22",
+    "title": "Community Development Committee Meeting Agenda 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13946&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615789",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2541",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-22",
+    "title": "Community Development Committee Meeting Packet 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13948&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615791",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2541",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-22",
+    "title": "Fiscal Committee Meeting Agenda 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13940&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615821",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2540",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-22",
+    "title": "Fiscal Committee Meeting Packet 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13942&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615826",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2540",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-22",
+    "title": "Committee on Appointments Meeting Agenda 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13934&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615856",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2539",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-22",
+    "title": "Committee on Appointments Meeting Packet 2024-10-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13936&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615859",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2539",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Special Meeting of the City Commission",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-15",
+    "title": "Special Meeting of the City Commission Agenda 2024-10-15",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18564&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615889",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3424",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Special Meeting of the City Commission",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-10-15",
+    "title": "Special Meeting of the City Commission Minutes 2024-10-15",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18565&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615891",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3424",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Special Meeting of the City Commission",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-15",
+    "title": "Special Meeting of the City Commission Packet 2024-10-15",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=18566&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615893",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3424",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-08",
+    "title": "City Commission Meeting Agenda 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13927&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615958",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2538",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-10-08",
+    "title": "City Commission Meeting Minutes 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13928&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615961",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2538",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-08",
+    "title": "City Commission Meeting Packet 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13929&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615963",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2538",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-08",
+    "title": "Committee of the Whole Meeting Agenda 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13921&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615993",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2537",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-08",
+    "title": "Committee of the Whole Meeting Packet 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13923&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.615996",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2537",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-08",
+    "title": "Community Development Committee Meeting Agenda 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13915&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616026",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2536",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-08",
+    "title": "Community Development Committee Meeting Packet 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13917&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616028",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2536",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-08",
+    "title": "Fiscal Committee Meeting Agenda 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13909&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616122",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2535",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-08",
+    "title": "Fiscal Committee Meeting Packet 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13911&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616125",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2535",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-08",
+    "title": "Committee on Appointments Meeting Agenda 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13903&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616327",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2534",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-08",
+    "title": "Committee on Appointments Meeting Packet 2024-10-08",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=13905&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616330",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2534",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-03",
+    "title": "Mobile GR Commission - Regular Meeting Agenda 2024-10-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=17434&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616366",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3238",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-10-03",
+    "title": "Mobile GR Commission - Regular Meeting Minutes 2024-10-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=17435&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616372",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3238",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-10-03",
+    "title": "Mobile GR Commission - Regular Meeting Packet 2024-10-03",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=17436&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616374",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=3238",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-24",
+    "title": "City Commission Meeting Agenda 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11142&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616406",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2010",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-09-24",
+    "title": "City Commission Meeting Minutes 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11143&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616411",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2010",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-24",
+    "title": "City Commission Meeting Packet 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11144&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616415",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2010",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "September 24 Civil Service Board Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-24",
+    "title": "September 24 Civil Service Board Meeting Packet 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=12178&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616447",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2188",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-24",
+    "title": "Public Safety Committee Meeting Agenda 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11173&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616793",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2015",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-24",
+    "title": "Public Safety Committee Meeting Packet 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11175&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616800",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2015",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-24",
+    "title": "Committee of the Whole Meeting Agenda 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11149&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616835",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2011",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-24",
+    "title": "Committee of the Whole Meeting Packet 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11151&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616837",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2011",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-24",
+    "title": "Community Development Committee Meeting Agenda 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11167&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616868",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2014",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-24",
+    "title": "Community Development Committee Meeting Packet 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11169&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616871",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2014",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-24",
+    "title": "Fiscal Committee Meeting Agenda 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11161&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616901",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2013",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-24",
+    "title": "Fiscal Committee Meeting Packet 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11163&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616903",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2013",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-24",
+    "title": "Committee on Appointments Meeting Agenda 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11155&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616934",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2012",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-24",
+    "title": "Committee on Appointments Meeting Packet 2024-09-24",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=11157&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616936",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2012",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-10",
+    "title": "City Commission Meeting Agenda 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9937&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616966",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1859",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-09-10",
+    "title": "City Commission Meeting Minutes 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9938&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616969",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1859",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-10",
+    "title": "City Commission Meeting Packet 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9939&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.616971",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1859",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-10",
+    "title": "Committee of the Whole Meeting Agenda 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9931&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617001",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1858",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-10",
+    "title": "Committee of the Whole Meeting Packet 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9933&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617003",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1858",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-10",
+    "title": "Community Development Committee Meeting Agenda 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9925&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617033",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1857",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-10",
+    "title": "Community Development Committee Meeting Packet 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9927&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617038",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1857",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-10",
+    "title": "Fiscal Committee Meeting Agenda 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9919&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617068",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1856",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-10",
+    "title": "Fiscal Committee Meeting Packet 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9921&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617071",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1856",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-09-10",
+    "title": "Committee on Appointments Meeting Agenda 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9913&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617101",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1855",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-09-10",
+    "title": "Committee on Appointments Meeting Packet 2024-09-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=9915&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617103",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1855",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-27",
+    "title": "City Commission Meeting Agenda 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8611&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617134",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1636",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-08-27",
+    "title": "City Commission Meeting Minutes 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8612&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617136",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1636",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-27",
+    "title": "City Commission Meeting Packet 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8613&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617138",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1636",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-27",
+    "title": "Public Safety Committee Meeting Agenda 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8618&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617171",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1637",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-27",
+    "title": "Public Safety Committee Meeting Packet 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8620&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617174",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1637",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-27",
+    "title": "Committee of the Whole Meeting Agenda 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8605&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617207",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1635",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-27",
+    "title": "Committee of the Whole Meeting Packet 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8607&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617209",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1635",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-27",
+    "title": "Community Development Committee Meeting Agenda 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8599&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617240",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1634",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-27",
+    "title": "Community Development Committee Meeting Packet 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8601&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617243",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1634",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-27",
+    "title": "Fiscal Committee Meeting Agenda 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8593&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617277",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1633",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-27",
+    "title": "Fiscal Committee Meeting Packet 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8595&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617279",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1633",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-27",
+    "title": "Committee on Appointments Meeting Agenda 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8587&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617310",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1632",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-27",
+    "title": "Committee on Appointments Meeting Packet 2024-08-27",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8589&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617312",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1632",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "TEST - PC Streaming TEST",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-22",
+    "title": "TEST - PC Streaming TEST Agenda 2024-08-22",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=12142&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617342",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=2184",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-13",
+    "title": "City Commission Meeting Agenda 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5332&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617373",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=982",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-08-13",
+    "title": "City Commission Meeting Minutes 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5333&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617378",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=982",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-13",
+    "title": "City Commission Meeting Packet 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5334&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617380",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=982",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-13",
+    "title": "Committee of the Whole Meeting Agenda 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5326&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617411",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=981",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-13",
+    "title": "Committee of the Whole Meeting Packet 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5328&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617416",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=981",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-13",
+    "title": "Community Development Committee Meeting Agenda 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5320&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617447",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=980",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-13",
+    "title": "Community Development Committee Meeting Packet 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5322&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617449",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=980",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-13",
+    "title": "Fiscal Committee Meeting Agenda 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5314&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617479",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=979",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-13",
+    "title": "Fiscal Committee Meeting Packet 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5316&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617482",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=979",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-13",
+    "title": "Committee on Appointments Meeting Agenda 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5308&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617512",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=978",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-13",
+    "title": "Committee on Appointments Meeting Packet 2024-08-13",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5310&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617514",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=978",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-08-01",
+    "title": "Mobile GR Commission - Regular Meeting Agenda 2024-08-01",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=29473&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617545",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5718",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-08-01",
+    "title": "Mobile GR Commission - Regular Meeting Minutes 2024-08-01",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=29474&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617547",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5718",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-08-01",
+    "title": "Mobile GR Commission - Regular Meeting Packet 2024-08-01",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=29475&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617549",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5718",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-30",
+    "title": "City Commission Meeting Agenda 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5301&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617579",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=977",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-07-30",
+    "title": "City Commission Meeting Minutes 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5302&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617582",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=977",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-30",
+    "title": "City Commission Meeting Packet 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5303&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617586",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=977",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Civil Service Board Meeting July 30 2024",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-30",
+    "title": "Civil Service Board Meeting July 30 2024 Agenda 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8672&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617618",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1638",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-30",
+    "title": "Public Safety Committee Meeting Agenda 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4999&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617648",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=938",
+    "tags": [
+      "agenda",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Public Safety Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-30",
+    "title": "Public Safety Committee Meeting Packet 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5001&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617651",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=938",
+    "tags": [
+      "packet",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-30",
+    "title": "Committee of the Whole Meeting Agenda 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5295&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617685",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=976",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-30",
+    "title": "Committee of the Whole Meeting Packet 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5297&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617688",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=976",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-30",
+    "title": "Community Development Committee Meeting Agenda 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5289&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617719",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=975",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-30",
+    "title": "Community Development Committee Meeting Packet 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5291&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617721",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=975",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-30",
+    "title": "Fiscal Committee Meeting Agenda 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5283&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617751",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=974",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-30",
+    "title": "Fiscal Committee Meeting Packet 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5285&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617753",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=974",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-30",
+    "title": "Committee on Appointments Meeting Agenda 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5277&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617787",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=973",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-30",
+    "title": "Committee on Appointments Meeting Packet 2024-07-30",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5279&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617792",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=973",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-16",
+    "title": "City Commission Meeting Agenda 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5005&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617823",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=939",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-07-16",
+    "title": "City Commission Meeting Minutes 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5006&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617825",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=939",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-16",
+    "title": "City Commission Meeting Packet 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5007&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617827",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=939",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Special Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-16",
+    "title": "City Commission Special Meeting Agenda 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8581&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617857",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1631",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Special Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-07-16",
+    "title": "City Commission Special Meeting Minutes 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8585&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617860",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1631",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Special Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-16",
+    "title": "City Commission Special Meeting Packet 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=8583&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617862",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=1631",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-16",
+    "title": "Committee of the Whole Meeting Agenda 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4993&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617892",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=937",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-16",
+    "title": "Committee of the Whole Meeting Packet 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4995&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617894",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=937",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-16",
+    "title": "Community Development Committee Meeting Agenda 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4987&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617924",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=936",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-16",
+    "title": "Community Development Committee Meeting Packet 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4989&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617927",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=936",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-16",
+    "title": "Fiscal Committee Meeting Agenda 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4981&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617957",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=935",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-16",
+    "title": "Fiscal Committee Meeting Packet 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4983&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617959",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=935",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-07-16",
+    "title": "Committee on Appointments Meeting Agenda 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4975&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617990",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=934",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-07-16",
+    "title": "Committee on Appointments Meeting Packet 2024-07-16",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=4977&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.617995",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=934",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-06",
+    "title": "Mobile GR Commission - Regular Meeting Agenda 2024-06-06",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=29468&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618025",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5717",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-06-06",
+    "title": "Mobile GR Commission - Regular Meeting Minutes 2024-06-06",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=29469&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618030",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5717",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Mobile GR Commission - Regular Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-06-06",
+    "title": "Mobile GR Commission - Regular Meeting Packet 2024-06-06",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=29470&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618032",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5717",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-04",
+    "title": "City Commission Meeting Agenda 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5037&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618063",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=941",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2024-06-04",
+    "title": "City Commission Meeting Minutes 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5038&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618066",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=941",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-06-04",
+    "title": "City Commission Meeting Packet 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=5039&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618068",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=941",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-04",
+    "title": "Committee of the Whole Meeting Agenda 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3313&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618098",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=624",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-06-04",
+    "title": "Committee of the Whole Meeting Packet 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3315&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618100",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=624",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-04",
+    "title": "Community Development Committee Meeting Agenda 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3307&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618133",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=623",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-06-04",
+    "title": "Community Development Committee Meeting Packet 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3309&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618136",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=623",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-04",
+    "title": "Fiscal Committee Meeting Agenda 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3301&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618167",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=622",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-06-04",
+    "title": "Fiscal Committee Meeting Packet 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3303&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618169",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=622",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2024-06-04",
+    "title": "Committee on Appointments Meeting Agenda 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3295&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618203",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=621",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2024-06-04",
+    "title": "Committee on Appointments Meeting Packet 2024-06-04",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=3297&compileOutputType=1",
+    "scraped_at": "2026-05-24T06:00:17.618205",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=621",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "City Commission Meeting Minutes 2026-05-19",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30528&compileOutputType=1",
+    "scraped_at": "2026-05-31T06:00:25.178453",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5892",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "City Commission Meeting Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30558&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111107",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5897",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-02",
+    "title": "City Commission Meeting Packet 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30560&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111113",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5897",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Economic Development Project Team",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Economic Development Project Team Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31827&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111151",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6110",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Economic Development Project Team",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Economic Development Project Team Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31830&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111154",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6110",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Economic Development Project Team",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-02",
+    "title": "Economic Development Project Team Packet 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31829&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111156",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6110",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Committee of the Whole Meeting Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31336&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111188",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6025",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Committee of the Whole Meeting Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31339&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111191",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6025",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee of the Whole Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-02",
+    "title": "Committee of the Whole Meeting Packet 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31338&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111193",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6025",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Community Development Committee Meeting Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31330&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111225",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6024",
+    "tags": [
+      "agenda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Community Development Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-02",
+    "title": "Community Development Committee Meeting Packet 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31332&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111227",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6024",
+    "tags": [
+      "development",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Fiscal Committee Meeting Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31324&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111260",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6023",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Fiscal Committee Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-02",
+    "title": "Fiscal Committee Meeting Packet 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31326&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111263",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6023",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Committee on Appointments Meeting Agenda 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31318&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111308",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6022",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "Committee on Appointments Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-02",
+    "title": "Committee on Appointments Meeting Packet 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31320&compileOutputType=1",
+    "scraped_at": "2026-06-07T06:00:26.111313",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6022",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "June 2026 Mobile GR Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-10",
+    "title": "June 2026 Mobile GR Commission Meeting Agenda 2026-06-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31835&compileOutputType=1",
+    "scraped_at": "2026-06-14T06:00:23.728670",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6112",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "June 2026 Mobile GR Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-10",
+    "title": "June 2026 Mobile GR Commission Meeting Packet 2026-06-10",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=31837&compileOutputType=1",
+    "scraped_at": "2026-06-14T06:00:23.728676",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=6112",
+    "tags": [
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grand-rapids-mi",
+    "body_name": "City Commission Meeting",
+    "place": "Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-02",
+    "title": "City Commission Meeting Minutes 2026-06-02",
+    "url": "https://grandrapidscity.primegov.com/Public/CompiledDocument?meetingTemplateId=30559&compileOutputType=1",
+    "scraped_at": "2026-06-14T06:00:23.728724",
+    "source_url": "https://grandrapidscity.primegov.com/public/portal?meeting=5897",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
   }
 ]

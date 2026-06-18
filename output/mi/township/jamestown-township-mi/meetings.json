@@ -22142,5 +22142,285 @@
       "minutes",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Township Board Minutes 2026-04-20",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/04/Township-Board-Minutes-2026-04-20.pdf",
+    "scraped_at": "2026-05-07T11:35:55.951100",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "First Reading of Ordinance 26-006 to Amend Ordinance #127 The Jamestown Cost Recovery Ordinance",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/04/First-Reading-of-Ordinance-26-006-to-Amend-Ordinance-127-The-Jamestown-Cost-Recovery-Ordinance.pdf",
+    "scraped_at": "2026-05-07T11:35:55.951216",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "26-005 Zoning Text Amendment Ordinance (Data Center Moratorium)",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/04/26-005-Zoning-Text-Amendment-Ordinance-Data-Center-Moratorium.pdf",
+    "scraped_at": "2026-05-07T11:35:55.951247",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "data-center",
+      "document",
+      "moratorium",
+      "ordinance",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Planning Commission Agenda 2026-05-19",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Planning-Commission-Agenda-2026-05-19.pdf",
+    "scraped_at": "2026-05-24T06:14:25.401005",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-18",
+    "title": "Township Board Minutes 2026-05-18",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Township-Board-Minutes-2026-05-18.pdf",
+    "scraped_at": "2026-05-24T06:14:25.402202",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Township Board Agenda 2026-05-18",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Township-Board-Agenda-2026-05-18.pdf",
+    "scraped_at": "2026-05-24T06:14:25.402208",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-04-30",
+    "title": "Treasurer\u2019s Report 2026-04-30",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Treasurers-Report-2026-04-30.pdf",
+    "scraped_at": "2026-05-24T06:14:25.402217",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Sheriff\u2019s Deputy Report April 2026",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Sheriffs-Deputy-Report-April-2026.pdf",
+    "scraped_at": "2026-05-24T06:14:25.402245",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Planner Report April 2026",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Planner-Report-April-2026.pdf",
+    "scraped_at": "2026-05-24T06:14:25.402267",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-04-30",
+    "title": "Check Register 2026-04-30",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Check-Register-2026-04-30.pdf",
+    "scraped_at": "2026-05-24T06:14:25.402274",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "Planning Commission Minutes 2026-05-19",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/Planning-Commission-Minutes-2026-05-19.pdf",
+    "scraped_at": "2026-05-31T06:14:44.207956",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "26-006 Ordinance to Amend Ordinance No. 127 The Jamestown Cost Recovery Ordinance",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/05/26-006-Ordinance-to-Amend-Ordinance-No.-127-The-Jamestown-Cost-Recovery-Ordinance.pdf",
+    "scraped_at": "2026-05-31T06:14:44.209255",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Treasurer\u2019s Report May 2026",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/06/Treasurers-Report-May-2026.pdf",
+    "scraped_at": "2026-06-14T06:18:01.657294",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Sheriff\u2019s Deputy Report May 2026",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/06/Sheriffs-Deputy-Report-May-2026.pdf",
+    "scraped_at": "2026-06-14T06:18:01.657318",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Planner Report May 2026",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/06/Planner-Report-May-2026.pdf",
+    "scraped_at": "2026-06-14T06:18:01.657340",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "jamestown-township-mi",
+    "body_name": "Jamestown Charter Township",
+    "place": "Jamestown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-05-31",
+    "title": "Check Register 2026-05-31",
+    "url": "https://twp.jamestown.mi.us/wp-content/uploads/2026/06/Check-Register-2026-05-31.pdf",
+    "scraped_at": "2026-06-14T06:18:01.657348",
+    "source_url": "https://twp.jamestown.mi.us/government/boards-and-minutes/",
+    "tags": [
+      "document"
+    ]
   }
 ]

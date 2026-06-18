@@ -1228,5 +1228,94 @@
       "document",
       "planning-commission"
     ]
+  },
+  {
+    "org_slug": "lowell-charter-township-mi",
+    "body_name": "Lowell Charter Township Regular Board Meeting",
+    "place": "Lowell Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-18",
+    "title": "Lowell Charter Township Regular Board Meeting Document \u2014 2026-05-18",
+    "url": "https://lowell.civicweb.net/document/26726/Regular%20Board%20Meeting%20-%2018%20May%202026.pdf?handle=1F08A6BB51B0421394E2B45924D9BFE2",
+    "scraped_at": "2026-05-24T06:09:13.531175",
+    "source_url": "https://lowell.civicweb.net/Portal/MeetingInformation.aspx?Id=1215",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "lowell-charter-township-mi",
+    "body_name": "Lowell Charter Township Parks _ Recreation Committee",
+    "place": "Lowell Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-07",
+    "title": "Lowell Charter Township Parks _ Recreation Committee Document \u2014 2026-05-07",
+    "url": "https://lowell.civicweb.net/document/26627/Parks%20_%20Recreation%20Committee%20-%2007%20May%202026.pdf?handle=96E856619312452EB2CA88D367C2CBDE",
+    "scraped_at": "2026-05-24T06:09:13.857102",
+    "source_url": "https://lowell.civicweb.net/Portal/MeetingInformation.aspx?Id=1213",
+    "tags": [
+      "document",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "lowell-charter-township-mi",
+    "body_name": "Lowell Charter Township Planning Commission Meeting",
+    "place": "Lowell Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-11",
+    "title": "Lowell Charter Township Planning Commission Meeting Document \u2014 2026-05-11",
+    "url": "https://lowell.civicweb.net/document/26664/Planning%20Commission%20Meeting%20-%2011%20May%202026.pdf?handle=8A3AD3F584794271A6FD7E9EF4BA2E46",
+    "scraped_at": "2026-05-24T06:09:18.708076",
+    "source_url": "https://lowell.civicweb.net/Portal/MeetingInformation.aspx?Id=1210",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "lowell-charter-township-mi",
+    "body_name": "Lowell Charter Township Parks _ Recreation Committee Meeting",
+    "place": "Lowell Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Lowell Charter Township Parks _ Recreation Committee Meeting Document",
+    "url": "https://lowell.civicweb.net/document/26820/Parks%20_%20Recreation%20Committee%20Meeting%20-%2004%20Jun%202.pdf?handle=C1D607D460604B28AAE776A2CB2E189F",
+    "scraped_at": "2026-06-07T06:11:28.370017",
+    "source_url": "https://lowell.civicweb.net/Portal/MeetingInformation.aspx?Id=1218",
+    "tags": [
+      "document",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "lowell-charter-township-mi",
+    "body_name": "Lowell Charter Township Planning Commission Meeting",
+    "place": "Lowell Charter Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-06-08",
+    "title": "Lowell Charter Township Planning Commission Meeting Document \u2014 2026-06-08",
+    "url": "https://lowell.civicweb.net/document/26863/Planning%20Commission%20Meeting%20-%2008%20Jun%202026.pdf?handle=2F6E62131AE0416190AD2BD5309F5FE5",
+    "scraped_at": "2026-06-14T06:11:41.078945",
+    "source_url": "https://lowell.civicweb.net/Portal/MeetingInformation.aspx?Id=1214",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
   }
 ]

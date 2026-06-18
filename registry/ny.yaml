@@ -1,0 +1,432 @@
+# new_york.yaml
+# -------------
+# OpenCommunity Project — registry of New York government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: NYC (highest local legislative density in US), Long Island swing suburbs
+#   (NY-3, NY-4), Hudson Valley (NY-17, NY-18), upstate cities (NY-22, NY-24).
+#   Active battlegrounds: housing (City of Yes), migrant shelter siting,
+#   congestion pricing aftermath, police accountability, rent stabilization,
+#   school culture wars in suburban LI districts.
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until
+#   confirmed against live endpoints.
+#   Run: python run.py --registry registry/new_york.yaml --segment-dir output/ny --slug <slug>
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-ny  e.g. new-york-city-ny
+
+# -----------------------------------------------------------------------
+# NEW YORK CITY — ~8.3M people; highest local legislative density in the US
+# -----------------------------------------------------------------------
+
+- name: "New York City Council"
+  org_slug: "new-york-city-ny"
+  place: "New York City"
+  state: ny
+  level: city
+  platform: legistar
+  platform_url: "https://legistar.council.nyc.gov/Calendar.aspx"
+  legistar_client: "nyc"
+  priority: 1
+  notes: >
+    51-district council. Legistar client: nyc — one of the best-documented
+    Legistar deployments in the country with deep API access.
+    Active: City of Yes housing density package (passed Dec 2024 — largest
+    zoning rewrite since 1961), migrant shelter siting and 60-day limit
+    enforcement, NYPD oversight (civilian complaint board powers expanded),
+    congestion pricing aftermath (MTA funding gap), commercial-to-residential
+    conversion incentives, Local Law 97 building emissions enforcement.
+    All 5 borough presidents and Public Advocate also have Legistar presence.
+
+- name: "New York City Department of City Planning — City Planning Commission"
+  org_slug: "nyc-city-planning-ny"
+  place: "New York City"
+  state: ny
+  level: city
+  platform: legistar
+  platform_url: "https://legistar.council.nyc.gov/Calendar.aspx"  # TODO verify separate CPC calendar
+  legistar_client: "nyc"
+  priority: 1
+  notes: >
+    City Planning Commission is the land use body that routes all ULURP
+    (Unified Land Use Review Procedure) applications — rezonings, special permits,
+    city map changes. Separate from City Council but feeds into Council review.
+    City of Yes amendments, individual rezoning applications, and mandatory inclusionary
+    housing are all CPC-first. High story density per hearing.
+
+- name: "New York City Board of Education / Panel for Educational Policy"
+  org_slug: "nyc-pep-ny"
+  place: "New York City"
+  state: ny
+  level: school
+  platform: html_board
+  platform_url: "https://www.schools.nyc.gov/about-us/leadership/panel-for-educational-policy/pep-meetings"  # TODO verify
+  priority: 1
+  notes: >
+    Panel for Educational Policy (PEP) replaced the Board of Education.
+    NYC DOE serves ~900K students — largest school district in the US.
+    Active: school closure/consolidation fights, Chancellor search, AI use policy,
+    school safety officers vs. counselors debate, gifted/selective school admissions.
+    High-profile meetings frequently draw hundreds of public commenters.
+
+# -----------------------------------------------------------------------
+# NYC BOROUGHS — borough-level bodies with independent agenda authority
+# -----------------------------------------------------------------------
+
+- name: "Manhattan Borough Board"
+  org_slug: "manhattan-borough-ny"
+  place: "Manhattan"
+  state: ny
+  level: city
+  platform: html_board
+  platform_url: "https://www.manhattanbp.nyc.gov/meetings/"  # TODO verify
+  priority: 2
+  notes: >
+    Manhattan Borough President's office. Active: Upper West Side/Upper East Side
+    downzoning fights, Midtown East rezoning, Penn Station redevelopment (PENN
+    District), East Harlem rezoning. Borough board coordinates community board input.
+
+- name: "Brooklyn Borough Board"
+  org_slug: "brooklyn-borough-ny"
+  place: "Brooklyn"
+  state: ny
+  level: city
+  platform: html_board
+  platform_url: "https://www.brooklyn-usa.org/meetings/"  # TODO verify
+  priority: 2
+  notes: >
+    Brooklyn Borough President's office. Active: Industry City and
+    Bush Terminal rezoning history, Atlantic Yards (Pacific Park) completion
+    disputes, Gowanus rezoning implementation, Red Hook resiliency infrastructure.
+
+- name: "Queens Borough Board"
+  org_slug: "queens-borough-ny"
+  place: "Queens"
+  state: ny
+  level: city
+  platform: html_board
+  platform_url: "https://queensbp.org/meetings/"  # TODO verify
+  priority: 2
+  notes: >
+    Queens Borough President's office. Active: Willets Point megaproject,
+    Innovation QNS (Astoria), FAR Rockaway revitalization, Jamaica AirTrain
+    opposition, migrant shelter siting in southeast Queens.
+
+# -----------------------------------------------------------------------
+# LONG ISLAND — NY-3 and NY-4 swing districts; highest suburban controversy density
+# -----------------------------------------------------------------------
+
+- name: "Nassau County Legislature"
+  org_slug: "nassau-county-ny"
+  place: "Nassau County"
+  state: ny
+  level: county
+  platform: legistar
+  platform_url: "https://nassaucountyny.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "nassaucountyny"
+  priority: 1
+  notes: >
+    NY-4 district covers much of Nassau County. 19-member legislature.
+    Active: property tax assessment crisis (NIFA oversight history), migrant
+    arrival response, school district funding equity, Nassau Hub (UBS Arena area)
+    redevelopment, opioid settlement fund distribution.
+    High partisan competition — flipped Republican 2023 executive race.
+
+- name: "Suffolk County Legislature"
+  org_slug: "suffolk-county-ny"
+  place: "Suffolk County"
+  state: ny
+  level: county
+  platform: legistar
+  platform_url: "https://suffolkcountyny.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "suffolkcountyny"
+  priority: 1
+  notes: >
+    NY-1 and NY-2 cover much of Suffolk County. 18-member legislature.
+    Active: Ronkonkoma/MacArthur Airport development, affordable housing in
+    Hamptons-adjacent towns, groundwater contamination (PFAS/1,4-dioxane),
+    immigrant labor community in eastern LI agricultural areas.
+
+- name: "Hempstead Town Board"
+  org_slug: "hempstead-town-ny"
+  place: "Hempstead"
+  state: ny
+  level: city
+  platform: html_board
+  platform_url: "https://www.toh.li/town-board/agenda-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    Town of Hempstead — largest town in the US by population (~800K). Covers
+    most of southern Nassau County. Active: Five Towns area housing density,
+    Atlantic Beach and Long Beach coastal resiliency, Lawrence School District
+    controversies, zoning for transit-oriented development near LIRR stations.
+    Historically Republican stronghold now contested.
+
+- name: "Great Neck Union Free School District Board of Education"
+  org_slug: "great-neck-ufsd-ny"
+  place: "Great Neck"
+  state: ny
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ny/gnufsd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    Bellwether affluent Nassau County school district. Active: gifted program
+    access, book challenges, curriculum transparency ordinance debates,
+    and fiscal referenda. Proxy for broader LI suburban school politics.
+
+- name: "Massapequa Union Free School District Board of Education"
+  org_slug: "massapequa-ufsd-ny"
+  place: "Massapequa"
+  state: ny
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/ny/msd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    Nassau County suburban school district in NY-4 corridor. Active: culture war
+    debates over curriculum, parental rights ordinances, DEI programming pushback.
+    High engagement, frequently contested board elections.
+
+# -----------------------------------------------------------------------
+# HUDSON VALLEY — NY-17 and NY-18 battleground districts
+# -----------------------------------------------------------------------
+
+- name: "Rockland County Legislature"
+  org_slug: "rockland-county-ny"
+  place: "Rockland County"
+  state: ny
+  level: county
+  platform: civicengage
+  platform_url: "https://www.rocklandgov.com/departments/legislature/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    NY-17 district (held by Mike Lawler R). Active: ultra-Orthodox community
+    expansion disputes (East Ramapo School District, Kiryas Joel annexation),
+    housing density in Spring Valley/Monsey, Route 59 commercial corridor,
+    Tappan Zee replacement bridge impact. Very high story density.
+
+- name: "East Ramapo Central School District Board of Education"
+  org_slug: "east-ramapo-csd-ny"
+  place: "Spring Valley"
+  state: ny
+  level: school
+  platform: html_board
+  platform_url: "https://www.eastramaposchoolds.org/board-of-education/board-meetings"  # TODO verify
+  priority: 1
+  notes: >
+    One of the most controversial school districts in the US. Majority ultra-Orthodox
+    board governs a majority-Black and Latino public school enrollment. Active: state
+    monitor oversight, special education funding diversions, public school budget cuts
+    to fund private yeshiva transportation. National media attention per meeting.
+
+- name: "Westchester County Board of Legislators"
+  org_slug: "westchester-county-ny"
+  place: "Westchester County"
+  state: ny
+  level: county
+  platform: legistar
+  platform_url: "https://westchesterny.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "westchesterny"
+  priority: 1
+  notes: >
+    NY-16 and NY-17 overlap Westchester. 17-member board.
+    Active: affordable housing mandate (AFFH settlement with HUD — landmark case),
+    Sound Shore development, Playland redevelopment, climate resilience planning,
+    Westchester Medical Center funding.
+
+- name: "Dutchess County Legislature"
+  org_slug: "dutchess-county-ny"
+  place: "Dutchess County"
+  state: ny
+  level: county
+  platform: civicengage
+  platform_url: "https://www.dutchessny.gov/Departments/Legislature/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    NY-18 district (swing). Active: IBM/Vassar/Marist college-town economy
+    transition, affordable housing in Poughkeepsie, opioid crisis response,
+    rail-to-trail development, Hudson Valley data center siting (CHA campus).
+
+- name: "Orange County Legislature"
+  org_slug: "orange-county-ny"
+  place: "Orange County"
+  state: ny
+  level: county
+  platform: civicengage
+  platform_url: "https://www.orangecountygov.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    NY-18 district. Fast-growing exurban county. Active: Amazon/warehouse
+    siting on I-84 corridor, Stewart Airport expansion, Highland Falls
+    (West Point adjacent) housing, Orthodox community expansion in Kiryas Joel.
+
+# -----------------------------------------------------------------------
+# UPSTATE NEW YORK — NY-22, NY-24, NY-25
+# -----------------------------------------------------------------------
+
+- name: "Onondaga County Legislature"
+  org_slug: "onondaga-county-ny"
+  place: "Onondaga County"
+  state: ny
+  level: county
+  platform: civicengage
+  platform_url: "https://www.ongov.net/legislature/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    NY-22 district (swing — flipped D to R 2022). Syracuse metro county.
+    Active: Micron Technology $100B+ chip fab campus (Clay, Onondaga County —
+    largest private investment in US history at announcement), CHIPS Act
+    implementation, semiconductor workforce housing, I-81 viaduct replacement
+    (historic community grid project). Very high story density through 2030.
+
+- name: "City of Syracuse Common Council"
+  org_slug: "syracuse-ny"
+  place: "Syracuse"
+  state: ny
+  level: city
+  platform: legistar
+  platform_url: "https://syracuse.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "syracuse"
+  priority: 1
+  notes: >
+    County seat for NY-22. Active: I-81 community grid implementation,
+    housing affordability adjacent to Micron workforce influx, school funding
+    (Syracuse City School District one of lowest-resourced in state),
+    downtown vacancy and economic recovery. Legistar client: syracuse.
+
+- name: "Monroe County Legislature"
+  org_slug: "monroe-county-ny"
+  place: "Monroe County"
+  state: ny
+  level: county
+  platform: legistar
+  platform_url: "https://monroecounty.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "monroecounty"
+  priority: 1
+  notes: >
+    NY-25 district. Rochester metro. Active: Kodak/Xerox legacy economy
+    transition, housing affordability in city proper, suburban school
+    consolidation debates, Lake Ontario water quality, STAMP (Science
+    Technology and Advanced Manufacturing Park) development in Alabama NY.
+
+- name: "City of Rochester City Council"
+  org_slug: "rochester-ny"
+  place: "Rochester"
+  state: ny
+  level: city
+  platform: legistar
+  platform_url: "https://rochestercitycouncil.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "rochestercitycouncil"
+  priority: 1
+  notes: >
+    Active: Daniel Prude death aftermath (2020) — ongoing RPD reform,
+    mental health crisis response (CAHOOTS-style program), affordable housing
+    in high-poverty urban core, downtown revitalization, school funding crisis
+    (RCSD is one of lowest-performing districts in NY). High story density.
+
+- name: "Erie County Legislature"
+  org_slug: "erie-county-ny"
+  place: "Erie County"
+  state: ny
+  level: county
+  platform: legistar
+  platform_url: "https://erie.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "erie"
+  priority: 1
+  notes: >
+    NY-26 and NY-27. Buffalo metro county. Active: Buffalo Bills new stadium
+    (Orchard Park) funding and infrastructure, Micron supply chain spillover,
+    Lake Erie water quality, affordable housing in city of Buffalo,
+    opioid settlement fund distribution.
+
+- name: "City of Buffalo Common Council"
+  org_slug: "buffalo-ny"
+  place: "Buffalo"
+  state: ny
+  level: city
+  platform: legistar
+  platform_url: "https://buffalo.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "buffalo"
+  priority: 1
+  notes: >
+    Active: Bills stadium infrastructure (downtown vs. Orchard Park), housing
+    affordability in rapidly gentrifying Elmwood Village / Allentown, East Side
+    investment equity, lead pipe remediation, school district collaboration.
+
+# -----------------------------------------------------------------------
+# NEW YORK STATE CAPITAL REGION — Albany metro
+# -----------------------------------------------------------------------
+
+- name: "Albany County Legislature"
+  org_slug: "albany-county-ny"
+  place: "Albany County"
+  state: ny
+  level: county
+  platform: civicengage
+  platform_url: "https://www.albanycounty.com/government/legislature/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    State capital county. Active: state government workforce housing, Harriman
+    Campus redevelopment, GlobalFoundries fab campus (Saratoga County adjacent),
+    broadband rural expansion in Helderbergs, climate law (CLCPA) implementation.
+
+- name: "City of Albany Common Council"
+  org_slug: "albany-ny"
+  place: "Albany"
+  state: ny
+  level: city
+  platform: legistar
+  platform_url: "https://albany.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "albany"
+  priority: 2
+  notes: >
+    State capital city. Active: housing affordability for state workforce,
+    SUNY Albany enrollment shifts, downtown office vacancy (state remote work
+    policy), police accountability legislation. Legistar client: albany.
+
+- name: "Saratoga County Board of Supervisors"
+  org_slug: "saratoga-county-ny"
+  place: "Saratoga County"
+  state: ny
+  level: county
+  platform: html_board
+  platform_url: "https://www.saratogacountyny.gov/departments/board-of-supervisors/meetings"  # TODO verify
+  priority: 1
+  notes: >
+    Home of GlobalFoundries Fab 8 (Malta) — major semiconductor manufacturing.
+    CHIPS Act expansion of Fab 8 is a multibillion-dollar story. Active:
+    workforce housing for semiconductor workers, Malta/Clifton Park rapid growth,
+    Luther Forest Technology Campus expansion, Route 9 corridor development.
+
+# -----------------------------------------------------------------------
+# NYC ADJACENT — New York City school districts with national profile
+# -----------------------------------------------------------------------
+
+- name: "New York City Community Education Council 15"
+  org_slug: "nyc-cec15-ny"
+  place: "Brooklyn"
+  state: ny
+  level: school
+  platform: html_board
+  platform_url: "https://www.schools.nyc.gov/about-us/leadership/community-education-councils/council-15"  # TODO verify
+  priority: 2
+  notes: >
+    CEC 15 (Red Hook, Park Slope, Sunset Park, Carroll Gardens) became national
+    news for its school integration plan — voluntary rezoning to desegregate
+    PS 133/PS 58/PS 29. Ongoing implementation debates. Model for national
+    integration advocates and opponents alike.
+
+- name: "New York City Community Education Council 3"
+  org_slug: "nyc-cec3-ny"
+  place: "Manhattan"
+  state: ny
+  level: school
+  platform: html_board
+  platform_url: "https://www.schools.nyc.gov/about-us/leadership/community-education-councils/council-3"  # TODO verify
+  priority: 2
+  notes: >
+    CEC 3 (Upper West Side, Harlem). Ongoing debates: gifted and talented
+    programs at PS 165/PS 87, integration of District 3 screens, middle school
+    admissions reform, diversity plan implementation.

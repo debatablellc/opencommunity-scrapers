@@ -20077,5 +20077,131 @@
       "county-board",
       "minutes"
     ]
+  },
+  {
+    "org_slug": "ionia-county-mi",
+    "body_name": "Ionia County Board of Commissioners",
+    "place": "Ionia County",
+    "state": "mi",
+    "level": "county",
+    "county": "ionia",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-12",
+    "title": "Agenda Packet \u2014 2026-05-12",
+    "url": "https://ioniacounty.org/wp-content/uploads/2026/05/BOC-Agenda-Packet-May-12-2026.pdf",
+    "scraped_at": "2026-05-24T06:15:09.305737",
+    "source_url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+    "tags": [
+      "county-board",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "ionia-county-mi",
+    "body_name": "Ionia County Board of Commissioners",
+    "place": "Ionia County",
+    "state": "mi",
+    "level": "county",
+    "county": "ionia",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-28",
+    "title": "Agenda Packet \u2014 2026-04-28",
+    "url": "https://ioniacounty.org/wp-content/uploads/2026/04/BOC-Agenda-Packet-April-28-2026-UPDATED.pdf",
+    "scraped_at": "2026-05-24T06:15:09.305754",
+    "source_url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+    "tags": [
+      "county-board",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "ionia-county-mi",
+    "body_name": "Ionia County Board of Commissioners",
+    "place": "Ionia County",
+    "state": "mi",
+    "level": "county",
+    "county": "ionia",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://ioniacounty.org/wp-content/uploads/2026/05/M20260428-Board-of-Commissioners.pdf",
+    "scraped_at": "2026-05-24T06:15:09.305772",
+    "source_url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ionia-county-mi",
+    "body_name": "Ionia County Board of Commissioners",
+    "place": "Ionia County",
+    "state": "mi",
+    "level": "county",
+    "county": "ionia",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://ioniacounty.org/wp-content/uploads/2026/05/M20260414-Board-of-Commissioners.pdf",
+    "scraped_at": "2026-05-24T06:15:09.305805",
+    "source_url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ionia-county-mi",
+    "body_name": "Ionia County Board of Commissioners",
+    "place": "Ionia County",
+    "state": "mi",
+    "level": "county",
+    "county": "ionia",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://ioniacounty.org/wp-content/uploads/2026/04/M20260324-Board-of-Commissioners.pdf",
+    "scraped_at": "2026-05-24T06:15:09.305837",
+    "source_url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ionia-county-mi",
+    "body_name": "Ionia County Board of Commissioners",
+    "place": "Ionia County",
+    "state": "mi",
+    "level": "county",
+    "county": "ionia",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-26",
+    "title": "Agenda Packet \u2014 2026-05-26",
+    "url": "https://ioniacounty.org/wp-content/uploads/2026/05/BOC-Agenda-Packet-May-26-2026-UPDATED.pdf",
+    "scraped_at": "2026-05-31T06:15:09.322613",
+    "source_url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+    "tags": [
+      "county-board",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "ionia-county-mi",
+    "body_name": "Ionia County Board of Commissioners",
+    "place": "Ionia County",
+    "state": "mi",
+    "level": "county",
+    "county": "ionia",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-09",
+    "title": "Agenda Packet \u2014 2026-06-09",
+    "url": "https://ioniacounty.org/wp-content/uploads/2026/06/BOC-Agenda-Packet-June-9-2026.pdf",
+    "scraped_at": "2026-06-14T06:18:36.767700",
+    "source_url": "https://ioniacounty.org/departments-officials/board-of-commissioners/minutes-agendas/",
+    "tags": [
+      "county-board",
+      "packet"
+    ]
   }
 ]

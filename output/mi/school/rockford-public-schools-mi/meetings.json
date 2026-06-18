@@ -1746,5 +1746,139 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "rockford-public-schools-mi",
+    "body_name": "Rockford Public Schools Board of Education",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "5/1/2026 Meeting Agenda",
+    "url": "https://rockford-cdn.fxbrt.com/downloads/boe/2026-files/agenda_may_1_2.pdf",
+    "scraped_at": "2026-05-24T06:12:38.629256",
+    "source_url": "https://www.rockfordschools.org/our-district/board-of-education/",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "rockford-public-schools-mi",
+    "body_name": "Rockford Public Schools Board of Education",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "5/11/2026 Meeting Agenda \u2014 2026-05-11",
+    "url": "https://rockford-cdn.fxbrt.com/downloads/boe/2026-files/agenda_may_11_2026_3.pdf",
+    "scraped_at": "2026-05-24T06:12:38.629269",
+    "source_url": "https://www.rockfordschools.org/our-district/board-of-education/",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "rockford-public-schools-mi",
+    "body_name": "Rockford Public Schools Board of Education",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "5/11/2026 Meeting Packet",
+    "url": "https://rockford-cdn.fxbrt.com/downloads/boe/2026-files/public_packet_3.pdf",
+    "scraped_at": "2026-05-24T06:12:38.629279",
+    "source_url": "https://www.rockfordschools.org/our-district/board-of-education/",
+    "tags": [
+      "packet",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "rockford-public-schools-mi",
+    "body_name": "Rockford Public Schools Board of Education",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "Board of Education Candidate Packet and Ratings",
+    "url": "https://rockford-cdn.fxbrt.com/downloads/boe/2026-files/boe_vacancy_packet_1.pdf",
+    "scraped_at": "2026-05-24T06:12:38.629292",
+    "source_url": "https://www.rockfordschools.org/our-district/board-of-education/",
+    "tags": [
+      "election",
+      "packet",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "rockford-public-schools-mi",
+    "body_name": "Rockford Public Schools Board of Education",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "5/14/2026 Agenda",
+    "url": "https://rockford-cdn.fxbrt.com/downloads/boe/2026-files/agenda_may_14.pdf",
+    "scraped_at": "2026-05-24T06:12:38.629303",
+    "source_url": "https://www.rockfordschools.org/our-district/board-of-education/",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "rockford-public-schools-mi",
+    "body_name": "Rockford Public Schools Board of Education",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "5/28/26 Agenda",
+    "url": "https://rockford-cdn.fxbrt.com/downloads/boe/2026-files/agenda.pdf",
+    "scraped_at": "2026-05-31T06:13:10.232442",
+    "source_url": "https://www.rockfordschools.org/our-district/board-of-education/",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "rockford-public-schools-mi",
+    "body_name": "Rockford Public Schools Board of Education",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": null,
+    "title": "6/8/2026 Meeting Packet",
+    "url": "https://rockford-cdn.fxbrt.com/downloads/boe/2026-files/public_packet_final.pdf",
+    "scraped_at": "2026-06-14T06:15:11.285032",
+    "source_url": "https://www.rockfordschools.org/our-district/board-of-education/",
+    "tags": [
+      "packet",
+      "school-board",
+      "schools"
+    ]
   }
 ]

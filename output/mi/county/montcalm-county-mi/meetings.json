@@ -932,5 +932,183 @@
     "tags": [
       "agenda"
     ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Board of Commissioners Agenda 2026-05-11",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Agenda/_05112026-385",
+    "scraped_at": "2026-05-24T06:13:38.367334",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Board of Commissioners Agenda 2026-04-27",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Agenda/_04272026-383",
+    "scraped_at": "2026-05-24T06:13:38.367365",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Board of Commissioners Minutes 2026-04-27",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Minutes/_04272026-383",
+    "scraped_at": "2026-05-24T06:13:38.367381",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Board of Commissioners Minutes 2026-04-13",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Minutes/_04132026-382",
+    "scraped_at": "2026-05-24T06:13:38.367430",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "County Clerk",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "County Clerk Agenda 2026-05-07",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Agenda/_05072026-384",
+    "scraped_at": "2026-05-24T06:13:38.368109",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Board of Commissioners Agenda 2026-05-26",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Agenda/_05262026-386",
+    "scraped_at": "2026-05-31T06:14:06.049245",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Board of Commissioners Minutes 2026-05-11",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Minutes/_05112026-385",
+    "scraped_at": "2026-05-31T06:14:06.049326",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Materials Management Planning Committee",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Materials Management Planning Committee Agenda 2026-05-28",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Agenda/_05282026-387",
+    "scraped_at": "2026-05-31T06:14:06.050632",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Board of Commissioners Agenda 2026-06-08",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Agenda/_06082026-388",
+    "scraped_at": "2026-06-14T06:17:08.212163",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "montcalm-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Montcalm County",
+    "state": "mi",
+    "level": "county",
+    "county": "montcalm",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-26",
+    "title": "Board of Commissioners Minutes 2026-05-26",
+    "url": "https://www.montcalm.us/AgendaCenter/ViewFile/Minutes/_05262026-386",
+    "scraped_at": "2026-06-14T06:17:08.212236",
+    "source_url": "https://www.montcalm.us/agendacenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
   }
 ]

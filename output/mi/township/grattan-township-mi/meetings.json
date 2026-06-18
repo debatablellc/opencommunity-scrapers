@@ -2372,5 +2372,132 @@
     "tags": [
       "document"
     ]
+  },
+  {
+    "org_slug": "grattan-township-mi",
+    "body_name": "Grattan Township Planning Commission",
+    "place": "Grattan Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-20",
+    "title": "Grattan Township Planning Commission Document \u2014 2026-05-20",
+    "url": "https://grattantownship.civicweb.net/document/145804/Planning%20Commission%20-%2020%20May%202026.pdf?handle=2D0F6AE211DD48E180E93F9D93424094",
+    "scraped_at": "2026-05-24T06:08:14.520181",
+    "source_url": "https://grattantownship.civicweb.net/Portal/MeetingInformation.aspx?Id=7588",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grattan-township-mi",
+    "body_name": "Grattan Township Fire Administrative _ Safety Committee",
+    "place": "Grattan Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Grattan Township Fire Administrative _ Safety Committee Document",
+    "url": "https://grattantownship.civicweb.net/document/145637/Fire%20Administrative%20_%20Safety%20Committee%20-%2013%20May.pdf?handle=868B066BF36D4DCE896B3037D1E73FC6",
+    "scraped_at": "2026-05-24T06:08:15.162033",
+    "source_url": "https://grattantownship.civicweb.net/Portal/MeetingInformation.aspx?Id=7585",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grattan-township-mi",
+    "body_name": "Grattan Township SPECIAL Planning Commission",
+    "place": "Grattan Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-20",
+    "title": "Grattan Township SPECIAL Planning Commission Document \u2014 2026-05-20",
+    "url": "https://grattantownship.civicweb.net/document/145807/SPECIAL%20Planning%20Commission%20-%2020%20May%202026.pdf?handle=33A3FA1367C6435FB3AC16D99A2B9FE5",
+    "scraped_at": "2026-05-24T06:08:15.337352",
+    "source_url": "https://grattantownship.civicweb.net/Portal/MeetingInformation.aspx?Id=7584",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grattan-township-mi",
+    "body_name": "Grattan Township Zoning Board of Appeals",
+    "place": "Grattan Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-06",
+    "title": "Grattan Township Zoning Board of Appeals Document \u2014 2026-05-06",
+    "url": "https://grattantownship.civicweb.net/document/145494/Zoning%20Board%20of%20Appeals%20-%2006%20May%202026.pdf?handle=786EADA2446B4FB3B5CC56F67FFA4097",
+    "scraped_at": "2026-05-24T06:08:15.484118",
+    "source_url": "https://grattantownship.civicweb.net/Portal/MeetingInformation.aspx?Id=7583",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "grattan-township-mi",
+    "body_name": "Grattan Township Board",
+    "place": "Grattan Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-11",
+    "title": "Grattan Township Board Document \u2014 2026-05-11",
+    "url": "https://grattantownship.civicweb.net/document/145563/Board%20-%2011%20May%202026.pdf?handle=9A9DBF2FD3CD466F920AE6B9992363EA",
+    "scraped_at": "2026-05-24T06:08:15.704076",
+    "source_url": "https://grattantownship.civicweb.net/Portal/MeetingInformation.aspx?Id=7582",
+    "tags": [
+      "document",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "grattan-township-mi",
+    "body_name": "Grattan Township Zoning Board of Appeals",
+    "place": "Grattan Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-06-03",
+    "title": "Grattan Township Zoning Board of Appeals Document \u2014 2026-06-03",
+    "url": "https://grattantownship.civicweb.net/document/145870/Zoning%20Board%20of%20Appeals%20-%2003%20Jun%202026.pdf?handle=B97A6E38B0F845959C7F90B76D46DF7E",
+    "scraped_at": "2026-06-07T06:10:40.167916",
+    "source_url": "https://grattantownship.civicweb.net/Portal/MeetingInformation.aspx?Id=7587",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "grattan-township-mi",
+    "body_name": "Grattan Township Board",
+    "place": "Grattan Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-06-08",
+    "title": "Grattan Township Board Document \u2014 2026-06-08",
+    "url": "https://grattantownship.civicweb.net/document/145904/Board%20-%2008%20Jun%202026.pdf?handle=04E7721CBEBE4B29ABBFAED589494BDB",
+    "scraped_at": "2026-06-14T06:10:48.620073",
+    "source_url": "https://grattantownship.civicweb.net/Portal/MeetingInformation.aspx?Id=7586",
+    "tags": [
+      "document",
+      "township-board"
+    ]
   }
 ]

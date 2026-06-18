@@ -292,5 +292,125 @@
     "tags": [
       "minutes"
     ]
+  },
+  {
+    "org_slug": "monroe-county-road-commission-mi",
+    "body_name": "Monroe County Board of County Road Commissioners",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Monroe County Board of County Road Commissioners Agenda 2026-05-11",
+    "url": "https://www.mcrc-mi.org/AgendaCenter/ViewFile/Agenda/_05112026-169",
+    "scraped_at": "2026-05-24T06:13:42.253349",
+    "source_url": "https://www.mcrc-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-road-commission-mi",
+    "body_name": "Monroe County Board of County Road Commissioners",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Monroe County Board of County Road Commissioners Agenda 2026-04-27",
+    "url": "https://www.mcrc-mi.org/AgendaCenter/ViewFile/Agenda/_04272026-168",
+    "scraped_at": "2026-05-24T06:13:42.253384",
+    "source_url": "https://www.mcrc-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-road-commission-mi",
+    "body_name": "Monroe County Board of County Road Commissioners",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Monroe County Board of County Road Commissioners Minutes 2026-04-27",
+    "url": "https://www.mcrc-mi.org/AgendaCenter/ViewFile/Minutes/_04272026-168",
+    "scraped_at": "2026-05-24T06:13:42.253403",
+    "source_url": "https://www.mcrc-mi.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-road-commission-mi",
+    "body_name": "Monroe County Board of County Road Commissioners",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Monroe County Board of County Road Commissioners Minutes 2026-04-13",
+    "url": "https://www.mcrc-mi.org/AgendaCenter/ViewFile/Minutes/_04132026-167",
+    "scraped_at": "2026-05-24T06:13:42.253447",
+    "source_url": "https://www.mcrc-mi.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-road-commission-mi",
+    "body_name": "Monroe County Board of County Road Commissioners",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Monroe County Board of County Road Commissioners Agenda 2026-06-08",
+    "url": "https://www.mcrc-mi.org/AgendaCenter/ViewFile/Agenda/_06082026-170",
+    "scraped_at": "2026-06-14T06:17:10.453394",
+    "source_url": "https://www.mcrc-mi.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board",
+      "road-commission",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "monroe-county-road-commission-mi",
+    "body_name": "Monroe County Board of County Road Commissioners",
+    "place": "Monroe County",
+    "state": "mi",
+    "level": "county",
+    "county": "monroe",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Monroe County Board of County Road Commissioners Minutes 2026-05-11",
+    "url": "https://www.mcrc-mi.org/AgendaCenter/ViewFile/Minutes/_05112026-169",
+    "scraped_at": "2026-06-14T06:17:10.453448",
+    "source_url": "https://www.mcrc-mi.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes",
+      "road-commission",
+      "roads"
+    ]
   }
 ]

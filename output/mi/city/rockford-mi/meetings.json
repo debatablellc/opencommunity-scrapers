@@ -4126,5 +4126,203 @@
       "bra",
       "minutes"
     ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Rockford City Council Agenda \u2014 2026-05-18",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/May%2018%20Special%20Meeting%20Agenda.pdf",
+    "scraped_at": "2026-05-24T06:00:57.138825",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Rockford City Council Agenda \u2014 2026-05-11",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Agenda%20051126.pdf",
+    "scraped_at": "2026-05-24T06:00:57.138857",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "Rockford City Council Agenda \u2014 2026-05-04",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/May%204%20Work%20Session%20Agenda.pdf",
+    "scraped_at": "2026-05-24T06:00:57.138880",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-01",
+    "title": "Rockford City Council Agenda \u2014 2026-05-01",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/May%201%20Work%20Session%20Agenda.pdf",
+    "scraped_at": "2026-05-24T06:00:57.138899",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Rockford City Council Minutes \u2014 2026-04-13",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/April.pdf",
+    "scraped_at": "2026-05-24T06:00:57.139958",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-01",
+    "title": "Rockford City Council Minutes \u2014 2026-05-01",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/May%201%20Work%20Session.pdf",
+    "scraped_at": "2026-05-24T06:00:57.139975",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-04",
+    "title": "Rockford City Council Minutes \u2014 2026-05-04",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/May%204%20Work%20Session.pdf",
+    "scraped_at": "2026-05-24T06:00:57.139991",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford Planning Commission",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-05",
+    "title": "Rockford Planning Commission Minutes \u2014 2026-03-05",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/PC%20Minutes%20Special%20Mtg%20030526.pdf",
+    "scraped_at": "2026-05-24T06:00:57.142142",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Rockford City Council Agenda \u2014 2026-06-08",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Agenga%20060826.pdf",
+    "scraped_at": "2026-06-14T06:00:51.708685",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Rockford City Council Minutes \u2014 2026-05-11",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/C%20May%20Regular%20Meeting%20Minutes.pdf",
+    "scraped_at": "2026-06-14T06:00:51.709745",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "rockford-mi",
+    "body_name": "Rockford City Council",
+    "place": "Rockford",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-18",
+    "title": "Rockford City Council Minutes \u2014 2026-05-18",
+    "url": "https://cms7files1.revize.com/rockford/city_hall/government/Agenda%20051826%20Special%20Meeting.pdf",
+    "scraped_at": "2026-06-14T06:00:51.709762",
+    "source_url": "https://www.rockford.mi.us/city_hall/government/agendas___minutes.php",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
   }
 ]

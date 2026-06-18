@@ -1,0 +1,425 @@
+# texas.yaml
+# ----------
+# OpenCommunity Project — registry of Texas government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: Austin (fast-growing progressive enclave in red state), Houston
+#   (largest US city without zoning), Dallas/Fort Worth (suburban swing),
+#   San Antonio (majority-Latino), Rio Grande Valley (TX-15, TX-28 battlegrounds).
+#   Active battlegrounds: DEI preemption, property tax caps, homeless camping
+#   bans, abortion ordinance enforcement, water rights, ERCOT reform,
+#   school vouchers vs. public school funding, immigration enforcement.
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until
+#   confirmed against live endpoints.
+#   Run: python run.py --registry registry/texas.yaml --segment-dir output/tx --slug <slug>
+#
+# NOTE ON PLATFORMS: Texas cities use a wider variety of platforms than
+#   Michigan. Granicus Legistar is common for major cities. Houston uses
+#   Granicus MediaManager directly. Many suburban cities use CivicEngage
+#   or CivicClerk. Some use Municode iLegislate.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-tx  e.g. austin-tx
+
+# -----------------------------------------------------------------------
+# AUSTIN — progressive enclave; housing density, tech economy, state preemption
+# -----------------------------------------------------------------------
+
+- name: "Austin City Council"
+  org_slug: "austin-tx"
+  place: "Austin"
+  state: tx
+  level: city
+  platform: legistar
+  platform_url: "https://austin.legistar.com/Calendar.aspx"
+  legistar_client: "austin"
+  priority: 1
+  notes: >
+    10+1 district council (switched from at-large 2014). Legistar confirmed working.
+    Active: HOME Initiative (ADU + missing middle housing — passed 2023, historic
+    upzoning), Project Connect light rail implementation and funding shortfall,
+    homeless camping ban (Prop B passed 2021), RISE Fund homelessness, Sixth Street
+    entertainment district management, Formula 1 Circuit of the Americas impact,
+    state legislative preemption (SB 2 property tax, DEI ban at UT).
+    Legistar client: austin.
+
+- name: "Travis County Commissioners Court"
+  org_slug: "travis-county-tx"
+  place: "Travis County"
+  state: tx
+  level: county
+  platform: legistar
+  platform_url: "https://traviscounty.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "traviscounty"
+  priority: 1
+  notes: >
+    County encompassing Austin. 5-member court (Judge + 4 commissioners).
+    Active: criminal justice reform (DA José Garza — abortion non-prosecution
+    policy, police union pushback), unincorporated Austin ETJ housing,
+    PFAS groundwater in eastern Travis County, homeless camp response
+    in unincorporated areas.
+
+- name: "Austin Independent School District Board of Trustees"
+  org_slug: "austin-isd-tx"
+  place: "Austin"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/aisd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    78K+ students. Active: school closure/consolidation (declining enrollment
+    in urban core as families move to suburbs), voucher program impact on
+    enrollment, Prop A school safety tax ratification, teacher pay supplement
+    fight with state, dual-language program expansion.
+
+- name: "Round Rock Independent School District Board of Trustees"
+  org_slug: "round-rock-isd-tx"
+  place: "Round Rock"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/rrisd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    National flashpoint: 2021 board recall campaign over masking, book challenges,
+    and a sexual harassment cover-up allegation involving the superintendent.
+    Three members recalled Nov 2021 — one of the highest-profile local recall
+    races of the COVID era. Active: voucher enrollment impact, curriculum
+    transparency, continued culture-war board dynamics.
+
+- name: "Williamson County Commissioners Court"
+  org_slug: "williamson-county-tx"
+  place: "Williamson County"
+  state: tx
+  level: county
+  platform: civicengage
+  platform_url: "https://www.wilco.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Fast-growing suburban county north of Austin (Round Rock, Georgetown, Cedar Park).
+    Active: Samsung chip fab (Taylor TX — $17B investment), supply chain housing
+    pressure, toll road expansion, groundwater conservation district policy.
+
+# -----------------------------------------------------------------------
+# HOUSTON — largest US city without zoning; energy capital; port
+# -----------------------------------------------------------------------
+
+- name: "Houston City Council"
+  org_slug: "houston-tx"
+  place: "Houston"
+  state: tx
+  level: city
+  platform: legistar
+  platform_url: "https://houston.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "houston"
+  priority: 1
+  notes: >
+    16+1 district council. No zoning code — all land use through deed restrictions
+    and special districts. Active: Harvey recovery and stormwater infrastructure
+    (after 2017 — still $2B+ in unfinished projects), Project Conexión transit
+    overhaul, homelessness (Harvey Hotel shelter closure), port expansion
+    (Bayport/Barbours Cut), refinancing of pension debt, HISD state takeover
+    reversal. Legistar client: houston.
+
+- name: "Harris County Commissioners Court"
+  org_slug: "harris-county-tx"
+  place: "Harris County"
+  state: tx
+  level: county
+  platform: legistar
+  platform_url: "https://harriscounty.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "harriscounty"
+  priority: 1
+  notes: >
+    4.8M residents — 3rd largest county in US. Flipped Democratic 2018 (Lina
+    Hidalgo as Judge). Active: flood bond implementation ($2.5B Prop A),
+    criminal justice reform (bail reform consent decree), constable/sheriff
+    accountability, partisan budget fights (R commissioners boycotts 2022-23),
+    air quality enforcement in refinery corridor (Manchester, Galena Park).
+
+- name: "Houston Independent School District Board of Education"
+  org_slug: "houston-isd-tx"
+  place: "Houston"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/hisd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    194K students — largest district in Texas, 8th largest in US. Texas Education
+    Agency took over HISD in June 2023 — appointed superintendent Mike Miles
+    replaced elected board. Active: TEA conservatorship governance, New
+    Education System rollout (controversial instructional model), board
+    reinstatement timeline, charter school relationship, Wheatley HS turnaround.
+
+- name: "Fort Bend County Commissioners Court"
+  org_slug: "fort-bend-county-tx"
+  place: "Fort Bend County"
+  state: tx
+  level: county
+  platform: civicengage
+  platform_url: "https://www.fortbendcountytx.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    Bellwether swing county — most diverse county in the US (2019 analysis).
+    Flipped Democratic 2018 (county judge KP George). Fast-growing southwest
+    Houston suburbs (Sugar Land, Missouri City, Katy). Active: road bond,
+    flood mitigation on Brazos River, unincorporated development pressure,
+    school district growth funding.
+
+- name: "Katy Independent School District Board of Trustees"
+  org_slug: "katy-isd-tx"
+  place: "Katy"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/katyisd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    85K+ students spanning Harris, Fort Bend, and Waller counties. Fast-growing;
+    active: school construction bond ($748M), library book challenges,
+    curriculum transparency ordinance, teacher retention pay.
+
+# -----------------------------------------------------------------------
+# DALLAS / FORT WORTH — suburban swing belt; TX-6, TX-24, TX-32
+# -----------------------------------------------------------------------
+
+- name: "Dallas City Council"
+  org_slug: "dallas-tx"
+  place: "Dallas"
+  state: tx
+  level: city
+  platform: legistar
+  platform_url: "https://dallas.legistar.com/Calendar.aspx"
+  legistar_client: "dallas"
+  priority: 1
+  notes: >
+    14+1 district council. Legistar confirmed working.
+    Active: Dallas Police and Fire Pension crisis (still underfunded ~$3B),
+    ForwardDallas comprehensive plan (first rewrite since 1998 — controversial
+    density provisions), homelessness (Camp Rhonda sweeps), Southern Dallas
+    investment equity, Trinity River park development, DART transit governance.
+    Legistar client: dallas.
+
+- name: "Dallas County Commissioners Court"
+  org_slug: "dallas-county-tx"
+  place: "Dallas County"
+  state: tx
+  level: county
+  platform: html_board
+  platform_url: "https://www.dallascounty.org/government/commissioners_court/agenda_minutes.php"  # TODO verify
+  priority: 1
+  notes: >
+    2.6M residents. Active: criminal justice reform (DA John Creuzot — marijuana
+    non-prosecution), jail conditions and overcrowding, Parkland Hospital system
+    funding (indigent care), Commissioners Court partisan dynamics (4D-1R).
+
+- name: "Tarrant County Commissioners Court"
+  org_slug: "tarrant-county-tx"
+  place: "Tarrant County"
+  state: tx
+  level: county
+  platform: civicengage
+  platform_url: "https://www.tarrantcounty.com/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    2.1M residents. Fort Worth metro. Flipped from R supermajority to 3D-2R in 2024
+    (first Democratic commissioner wins since 1980s). Active: intense partisan
+    fights over DEI, library books, election administration (county clerk
+    controversy), JPS Health Network funding.
+
+- name: "Fort Worth City Council"
+  org_slug: "fort-worth-tx"
+  place: "Fort Worth"
+  state: tx
+  level: city
+  platform: legistar
+  platform_url: "https://fortworthtexas.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "fortworthtexas"
+  priority: 1
+  notes: >
+    9+1 district council. Active: Trinity Metro bus rapid transit, Panther Island
+    flood control megaproject (decades delayed), homelessness, downtown
+    revitalization, Dickies Arena area development. Legistar client: fortworthtexas.
+
+- name: "Collin County Commissioners Court"
+  org_slug: "collin-county-tx"
+  place: "Collin County"
+  state: tx
+  level: county
+  platform: html_board
+  platform_url: "https://www.collincountytx.gov/commissioners_court/Pages/agendas_minutes.aspx"  # TODO verify
+  priority: 2
+  notes: >
+    Fast-growing north Dallas suburb county (1.2M+, growing ~5%/year). Reliably
+    Republican but with emerging competitive legislative districts. Active:
+    road and water infrastructure, semiconductor supply chain (TI Fab in Sherman
+    Grayson County adjacent), development pressure in Frisco/McKinney/Prosper.
+
+- name: "Plano City Council"
+  org_slug: "plano-tx"
+  place: "Plano"
+  state: tx
+  level: city
+  platform: civicengage
+  platform_url: "https://www.plano.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Major Collin County city (285K). Corporate HQ hub (Toyota, JPMorgan, Liberty
+    Mutual). Active: Legacy West corporate campus expansion, affordable housing
+    near DART stations, crime narrative vs. actual data, suburban density debates.
+
+- name: "Carroll Independent School District Board of Trustees"
+  org_slug: "carroll-isd-tx"
+  place: "Southlake"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/chisd/Board.nsf/Public"  # TODO verify board code
+  priority: 1
+  notes: >
+    Southlake Carroll ISD became a national flashpoint in 2021: parents opposed
+    a Cultural Competency Action Plan (anti-racism training), recall campaign
+    ousted two pro-CCAP board members, conservative PAC model was replicated
+    nationwide. Active: ongoing culture war board dynamics, book challenges,
+    curriculum transparency. One of the highest story-yield school boards in the US.
+
+- name: "Grapevine-Colleyville Independent School District Board of Trustees"
+  org_slug: "grapevine-colleyville-isd-tx"
+  place: "Grapevine"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/gcisd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    Tarrant/Dallas border district. Active: book ban resolutions, LGBTQ+
+    student policy, parental rights curriculum notifications. Adjacent to
+    DFW Airport; significant diversity. Proxy for Tarrant County suburban shift.
+
+# -----------------------------------------------------------------------
+# SAN ANTONIO — majority-Latino; military, tourism, healthcare economy
+# -----------------------------------------------------------------------
+
+- name: "San Antonio City Council"
+  org_slug: "san-antonio-tx"
+  place: "San Antonio"
+  state: tx
+  level: city
+  platform: legistar
+  platform_url: "https://sanantonio.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "sanantonio"
+  priority: 1
+  notes: >
+    10+1 district council. Majority-Latino city; large military presence
+    (Lackland, Fort Sam Houston, Randolph). Active: Proposition A (abortion
+    Fund — voters approved 2022, state AG sued to block), homelessness (Haven
+    for Hope), Project Tech workforce pipeline, VIA Metropolitan Transit
+    expansion, hotel/tourism recovery, lack of zoning enforcement.
+    Legistar client: sanantonio.
+
+- name: "Bexar County Commissioners Court"
+  org_slug: "bexar-county-tx"
+  place: "Bexar County"
+  state: tx
+  level: county
+  platform: civicengage
+  platform_url: "https://www.bexar.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    2.1M residents. Active: criminal justice reform (DA Joe Gonzales abortion
+    non-prosecution), jail diversion (CHCS behavioral health), unincorporated
+    development in rapidly growing north Bexar, fire district formation
+    controversies, Edgewood ISD funding equity.
+
+- name: "Northside Independent School District Board of Trustees"
+  org_slug: "northside-isd-tx"
+  place: "San Antonio"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/nisd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    Largest district in San Antonio (~103K students). Active: voucher enrollment
+    impact, school safety bond ($970M passed 2022), teacher retention in
+    competitive labor market, bilingual education expansion.
+
+# -----------------------------------------------------------------------
+# RIO GRANDE VALLEY — TX-15 and TX-28; Latino swing electorate
+# -----------------------------------------------------------------------
+
+- name: "Hidalgo County Commissioners Court"
+  org_slug: "hidalgo-county-tx"
+  place: "Hidalgo County"
+  state: tx
+  level: county
+  platform: civicengage
+  platform_url: "https://www.co.hidalgo.tx.us/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    870K residents; McAllen metro. TX-15 (competitive) runs through this county.
+    Active: border infrastructure and security spending, ERCOT grid reliability
+    (Feb 2021 freeze devastated colonias), SpaceX Starbase impact on Boca Chica,
+    hospital district funding, migrant processing coordination.
+
+- name: "City of McAllen City Commission"
+  org_slug: "mcallen-tx"
+  place: "McAllen"
+  state: tx
+  level: city
+  platform: civicengage
+  platform_url: "https://www.mcallen.net/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    Largest city in RGV. Retail hub for northern Mexico. Active: migrant arrival
+    response (city set up convention center shelter 2022-23), SpaceX supply chain
+    economic development, bridge commerce, ERCOT reliability improvements.
+
+- name: "Mission Consolidated Independent School District Board of Trustees"
+  org_slug: "mission-cisd-tx"
+  place: "Mission"
+  state: tx
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/tx/mcisd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    Hidalgo County district serving Mission TX. Active: bilingual education, teacher
+    pay in low-property-wealth district, state voucher program impact on public school
+    funding equity in border communities. TX-15 bellwether.
+
+# -----------------------------------------------------------------------
+# EL PASO — border city; military, immigration, gun violence (Walmart shooting)
+# -----------------------------------------------------------------------
+
+- name: "El Paso City Council"
+  org_slug: "el-paso-tx"
+  place: "El Paso"
+  state: tx
+  level: city
+  platform: legistar
+  platform_url: "https://elpaso.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "elpaso"
+  priority: 1
+  notes: >
+    8+1 district council. Active: Walmart mass shooting memorial and gun
+    violence prevention policy, Fort Bliss economic relationship, Ascarate
+    Park area development, migrant processing (largest CBP processing center
+    in region), Ciudad Juárez cross-border economic integration.
+    Legistar client: elpaso.
+
+- name: "El Paso County Commissioners Court"
+  org_slug: "el-paso-county-tx"
+  place: "El Paso County"
+  state: tx
+  level: county
+  platform: civicengage
+  platform_url: "https://www.epcounty.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    865K residents. Active: border infrastructure, migrant sheltering costs,
+    Camino Real Regional Mobility Authority road projects, indigent healthcare
+    funding, opioid crisis response in border community.

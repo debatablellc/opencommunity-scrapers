@@ -787,5 +787,184 @@
       "zba",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-13",
+    "title": "Board of Trustees Agenda 2026-05-13",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_05132026-989",
+    "scraped_at": "2026-05-24T06:15:34.038116",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Historic District Commission",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Historic District Commission Agenda 2026-05-12",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_05122026-990",
+    "scraped_at": "2026-05-24T06:15:34.038810",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Park Commission",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Park Commission Agenda 2026-05-19",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_05192026-991",
+    "scraped_at": "2026-05-24T06:15:34.038964",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Planning Commission Agenda 2026-05-21",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_05212026-992",
+    "scraped_at": "2026-05-24T06:15:34.039088",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Planning Commission Agenda 2026-05-07",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_05072026-988",
+    "scraped_at": "2026-05-24T06:15:34.039114",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Zoning Board of Appeals",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Zoning Board of Appeals Agenda 2026-05-18",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_05182026-987",
+    "scraped_at": "2026-05-24T06:15:34.040000",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-27",
+    "title": "Board of Trustees Agenda 2026-05-27",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_05272026-993",
+    "scraped_at": "2026-05-31T06:15:33.134843",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Historic District Commission",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Historic District Commission Agenda 2026-06-02",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_06022026-995",
+    "scraped_at": "2026-06-07T06:17:35.585216",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Park Commission",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Park Commission Agenda 2026-06-02",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_06022026-994",
+    "scraped_at": "2026-06-07T06:17:35.585348",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "pittsfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Pittsfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-10",
+    "title": "Board of Trustees Agenda 2026-06-10",
+    "url": "https://www.pittsfield-mi.gov/AgendaCenter/ViewFile/Agenda/_06102026-997",
+    "scraped_at": "2026-06-14T06:19:01.776422",
+    "source_url": "https://www.pittsfield-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
   }
 ]

@@ -1,0 +1,333 @@
+# arizona.yaml
+# ------------
+# OpenCommunity Project — registry of Arizona government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: Maricopa County (most-watched county in America post-2020), Phoenix metro
+#   suburban swing belt (AZ-1, AZ-6, AZ-8), Tucson (AZ-7), rural water rights.
+#   Active battlegrounds: election administration, water (Colorado River CAP
+#   Tier 2/3 cuts), housing (fastest-growing state), immigration enforcement,
+#   school voucher ESA expansion, abortion (Prop 139 passed Nov 2024).
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until
+#   confirmed against live endpoints.
+#   Run: python run.py --registry registry/arizona.yaml --segment-dir output/az --slug <slug>
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-az  e.g. phoenix-az
+
+# -----------------------------------------------------------------------
+# MARICOPA COUNTY — ~4.5M people; most-litigated county in America
+# -----------------------------------------------------------------------
+
+- name: "Maricopa County Board of Supervisors"
+  org_slug: "maricopa-county-az"
+  place: "Maricopa County"
+  state: az
+  level: county
+  platform: legistar
+  platform_url: "https://maricopa.legistar.com/Calendar.aspx"
+  legistar_client: "maricopa"
+  priority: 1
+  notes: >
+    5-member board. Confirmed Legistar deployment. The single most nationally
+    scrutinized county government in the US since 2020. Active: Cyber Ninja
+    audit aftermath and election system rebuilding, Prop 400 regional
+    transportation tax (failed 2024 — transit funding crisis), water augmentation
+    (LNG import via Red Sea corridor), homelessness (Proposition 414/HB 2771
+    enforcement), opioid overdose response, TSMC fab (North Phoenix — $40B).
+    Legistar client: maricopa.
+
+- name: "Maricopa County Elections Department — Board of Supervisors (Elections)"
+  org_slug: "maricopa-county-elections-az"
+  place: "Maricopa County"
+  state: az
+  level: county
+  platform: legistar
+  platform_url: "https://maricopa.legistar.com/Calendar.aspx"
+  legistar_client: "maricopa"
+  priority: 1
+  notes: >
+    Election administration decisions run through the Board of Supervisors.
+    Worth tracking separately from general BOS for election-specific agenda items:
+    tabulation equipment certification, poll worker recruitment, early voting
+    policies, and any litigation responses. Active through every election cycle.
+
+- name: "Phoenix City Council"
+  org_slug: "phoenix-az"
+  place: "Phoenix"
+  state: az
+  level: city
+  platform: legistar
+  platform_url: "https://phoenix.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "phoenix"
+  priority: 1
+  notes: >
+    8+1 district council. Active: water supply (CAP Tier 2 cuts — Phoenix
+    has senior rights but regional supply shrinks), homelessness (Zone 1 camp
+    sweep — largest in US at time), housing density (missing middle), TSMC
+    North Phoenix workforce housing, transit (light rail extension fights,
+    Prop 105/106 history), Phoenix Suns arena district development.
+    Legistar client: phoenix.
+
+- name: "Phoenix Union High School District Governing Board"
+  org_slug: "phoenix-union-hsd-az"
+  place: "Phoenix"
+  state: az
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/az/puhsd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    Largest high school-only district in Arizona (~28K students, 12 high schools).
+    Active: ESA voucher enrollment impact on public school budget, teacher
+    retention pay, mental health counseling expansion, AI use policy.
+    Diverse urban district — majority Hispanic enrollment.
+
+- name: "Mesa City Council"
+  org_slug: "mesa-az"
+  place: "Mesa"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.mesaaz.gov/government/city-council/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    ~500K residents — 3rd largest AZ city and 36th largest in US. AZ-5 district.
+    Active: Eastmark megadevelopment (Legacy Traditional Schools HQ, data
+    centers), Longbow Golf Club redevelopment, water supply for eastern Mesa,
+    homelessness outreach program, downtown Mesa light rail adjacent development.
+
+- name: "Chandler City Council"
+  org_slug: "chandler-az"
+  place: "Chandler"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.chandleraz.gov/government/city-council/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    ~270K residents. Intel Ocotillo campus (3 fabs, $20B+ expansion). AZ-5.
+    Active: semiconductor workforce housing shortage, TSMC/Intel supply chain
+    business attraction, water supply (CAP-dependent city), school overcrowding
+    near new development. High story density tied to chip manufacturing boom.
+
+- name: "Gilbert Town Council"
+  org_slug: "gilbert-az"
+  place: "Gilbert"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.gilbertaz.gov/government/town-council/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~275K residents. Fastest-growing large city in the US for much of the 2010s.
+    AZ-5. Active: water supply (CAP and groundwater banking), commercial
+    development in Heritage District, housing affordability for young families,
+    faith community influence on policy, charter school proliferation.
+
+- name: "Scottsdale City Council"
+  org_slug: "scottsdale-az"
+  place: "Scottsdale"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.scottsdaleaz.gov/council/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~245K residents. Affluent resort/tech corridor. AZ-1 (competitive).
+    Active: Scottsdale Airport future (closure debate), Indian Bend Wash
+    flooding, short-term rental regulation (STR capital of AZ), SkySong
+    ASU Innovation Campus expansion, McDowell Sonoran Preserve protection.
+
+- name: "Tempe City Council"
+  org_slug: "tempe-az"
+  place: "Tempe"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.tempe.gov/government/city-council/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~195K residents. ASU main campus city. Active: transit-oriented development
+    (Tempe Streetcar, light rail), Tempe Town Lake development, short-term rental
+    enforcement near university, ASU enrollment housing pressure, Rio Salado
+    restoration.
+
+- name: "Glendale City Council"
+  org_slug: "glendale-az"
+  place: "Glendale"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.glendaleaz.com/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~260K residents. AZ-8 (competitive). Home of State Farm Stadium (Super Bowl,
+    FIFA World Cup 2026). Active: FIFA 2026 infrastructure, Desert Diamond Arena
+    (NHL Coyotes departure aftermath — arena sits empty), homelessness on Loop 101,
+    Westgate Entertainment District management.
+
+- name: "Peoria City Council"
+  org_slug: "peoria-az"
+  place: "Peoria"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.peoriaaz.gov/government/city-council/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~200K residents. AZ-8 (competitive). Active: P83 Entertainment District
+    redevelopment, water supply (Lake Pleasant CAP storage), housing density
+    in Lake Pleasant corridor, commercial development along Loop 101.
+
+- name: "Surprise City Council"
+  org_slug: "surprise-az"
+  place: "Surprise"
+  state: az
+  level: city
+  platform: civicengage
+  platform_url: "https://www.surpriseaz.gov/government/city-council/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~170K residents. Rapidly growing northwest Maricopa. AZ-8. Active:
+    water supply reliability (one of most water-stressed Phoenix suburbs),
+    Prasada master-planned community development, sports complex tourism,
+    homelessness on State Route 303.
+
+- name: "Scottsdale Unified School District Governing Board"
+  org_slug: "scottsdale-usd-az"
+  place: "Scottsdale"
+  state: az
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/az/susd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    ~22K students across Scottsdale and Paradise Valley. One of the highest-profile
+    suburban school boards in the country: 2022 board member Joy Helm posted
+    antisemitic content; recall campaign; ongoing culture war board dynamics.
+    Active: ESA voucher impact, LGBTQ+ student policies, book challenges,
+    curriculum transparency, declining enrollment. AZ-1 bellwether.
+
+- name: "Chandler Unified School District Governing Board"
+  org_slug: "chandler-usd-az"
+  place: "Chandler"
+  state: az
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/az/cusd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    ~44K students. Largest district in East Valley. Active: semiconductor
+    workforce family enrollment growth, ESA voucher impact, dual-language
+    programs, school safety bond, teacher housing assistance program.
+
+# -----------------------------------------------------------------------
+# PINAL COUNTY — fastest-growing county; water crisis epicenter
+# -----------------------------------------------------------------------
+
+- name: "Pinal County Board of Supervisors"
+  org_slug: "pinal-county-az"
+  place: "Pinal County"
+  state: az
+  level: county
+  platform: civicengage
+  platform_url: "https://www.pinalcountyaz.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    AZ-6 (swing district). Nation's fastest-growing county 2010-2020. Home
+    to the most acute Colorado River shortage crisis: agricultural water rights
+    holders (CAGRD) face loss of CAP supply without state augmentation.
+    Active: Queen Creek / San Tan Valley growth, Rio Verde Highlands water
+    crisis (Scottsdale cut off unincorporated users 2023 — landmark case),
+    copper mining (Resolution Copper — Oak Flat fight), TSMC supply chain
+    development in Queen Creek.
+
+# -----------------------------------------------------------------------
+# TUCSON / PIMA COUNTY — AZ-7 (safe D); university town, border adjacent
+# -----------------------------------------------------------------------
+
+- name: "Pima County Board of Supervisors"
+  org_slug: "pima-county-az"
+  place: "Pima County"
+  state: az
+  level: county
+  platform: legistar
+  platform_url: "https://pima.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "pima"
+  priority: 1
+  notes: >
+    1.1M residents. Active: border enforcement coordination (CBP presence in
+    county), Rosemont Copper Mine permitting (Coronado National Forest — permit
+    revoked 2022, litigation ongoing), PFAS contamination near Davis-Monthan AFB,
+    affordable housing in high-cost UA corridor, Rural Metro fire service
+    in unincorporated areas.
+
+- name: "Tucson City Council"
+  org_slug: "tucson-az"
+  place: "Tucson"
+  state: az
+  level: city
+  platform: legistar
+  platform_url: "https://tucson.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "tucson"
+  priority: 1
+  notes: >
+    6+1 ward council. Active: Prop 206 (sanctuary city — voters approved 2019,
+    state legislature sued to block), housing affordability crisis near UA,
+    Sun Link streetcar extension, downtown revitalization, homelessness (Midtown
+    shelter siting), police accountability (TPD Prop 411 oversight commission).
+    Legistar client: tucson.
+
+- name: "Tucson Unified School District Governing Board"
+  org_slug: "tucson-usd-az"
+  place: "Tucson"
+  state: az
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/az/tusd1/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    ~40K students. History-making district: Mexican American Studies (Ethnic
+    Studies) program banned by state in 2010, restored after 2017 federal court
+    ruling — active curriculum policy debate continues. ESA voucher impact,
+    school closure/consolidation in declining enrollment environment,
+    desegregation consent decree (in place since 1978 — among longest-running
+    in US), dual-language programs.
+
+# -----------------------------------------------------------------------
+# YAVAPAI COUNTY — Prescott area; rural swing, water, mining
+# -----------------------------------------------------------------------
+
+- name: "Yavapai County Board of Supervisors"
+  org_slug: "yavapai-county-az"
+  place: "Yavapai County"
+  state: az
+  level: county
+  platform: civicengage
+  platform_url: "https://www.yavapai.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~240K residents. AZ-9 (lean R). Prescott metro; active: Prescott Lakes
+    water supply (Granite Creek adjudication), Jerome mining history and
+    tourism, rural broadband, Sedona STR regulation (Sedona is in Yavapai but
+    partly in Coconino), Verde Valley agriculture.
+
+# -----------------------------------------------------------------------
+# MOHAVE COUNTY — Lake Havasu; rural hard-right; AZ-9
+# -----------------------------------------------------------------------
+
+- name: "Mohave County Board of Supervisors"
+  org_slug: "mohave-county-az"
+  place: "Mohave County"
+  state: az
+  level: county
+  platform: civicengage
+  platform_url: "https://www.mohavecounty.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    ~220K residents. AZ-9. Reliably Republican. Active: Lake Havasu water rights
+    (Colorado River lower basin), I-40 corridor commerce (Kingman warehousing),
+    Oatman/Bullhead City tourism development, rural healthcare access.
+    Board passed 2021 resolution declaring county a "Second Amendment Sanctuary."

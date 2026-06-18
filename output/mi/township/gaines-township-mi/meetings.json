@@ -3108,5 +3108,185 @@
       "zba",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Charter Township Board of Trustees",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-11",
+    "title": "Gaines Charter Township Board of Trustees Packet \u2014 2026-05-11",
+    "url": "https://d3n9y02raazwpg.cloudfront.net/gainestownship/00a7a126-47cf-11f1-9b4d-005056a89546-f2a1744c-2b7f-4d4c-b2fe-0423fee5d2c0-1778087587.pdf",
+    "scraped_at": "2026-05-24T06:01:09.270189",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Charter Township Board of Trustees",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Gaines Charter Township Board of Trustees Minutes \u2014 2026-04-13",
+    "url": "https://cms2.revize.com/revize/gaines/Approved%20Minutes%2004-13-2026.pdf",
+    "scraped_at": "2026-05-24T06:01:09.270213",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Charter Township Board of Trustees",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-09",
+    "title": "Gaines Charter Township Board of Trustees Minutes \u2014 2026-03-09",
+    "url": "https://cms2.revize.com/revize/gaines/Approved%20Minutes%2003-09-2026.pdf",
+    "scraped_at": "2026-05-24T06:01:09.270259",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Charter Township Board of Trustees",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-09",
+    "title": "Gaines Charter Township Board of Trustees Minutes \u2014 2026-02-09",
+    "url": "https://cms2.revize.com/revize/gaines/Approved%20Minutes%2002-09-2026.pdf",
+    "scraped_at": "2026-05-24T06:01:09.270306",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Charter Township Board of Trustees",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-12",
+    "title": "Gaines Charter Township Board of Trustees Minutes \u2014 2026-01-12",
+    "url": "https://cms2.revize.com/revize/gaines/Approved%20Minutes%2001-12-2026.pdf",
+    "scraped_at": "2026-05-24T06:01:09.270353",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Township Planning Commission",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-28",
+    "title": "Gaines Township Planning Commission Packet \u2014 2026-05-28",
+    "url": "https://cms2.revize.com/revize/gaines/05_28%20PC%20Packet.pdf",
+    "scraped_at": "2026-05-31T06:01:11.043362",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "packet",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Township Planning Commission",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-23",
+    "title": "Gaines Township Planning Commission Minutes \u2014 2026-04-23",
+    "url": "https://cms2.revize.com/revize/gaines/04_23%20FINAL%20PC%20Minutes.pdf",
+    "scraped_at": "2026-06-07T06:00:55.222442",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Township Planning Commission",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-15",
+    "title": "Gaines Township Planning Commission Minutes \u2014 2026-04-15",
+    "url": "https://cms2.revize.com/revize/gaines/04_15%20FINAL%20Minutes.pdf",
+    "scraped_at": "2026-06-07T06:00:55.222478",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Township Planning Commission",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-26",
+    "title": "Gaines Township Planning Commission Minutes \u2014 2026-03-26",
+    "url": "https://cms2.revize.com/revize/gaines/03_26%20FINAL%20PC%20Minutes.pdf",
+    "scraped_at": "2026-06-07T06:00:55.222515",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "gaines-township-mi",
+    "body_name": "Gaines Charter Township Board of Trustees",
+    "place": "Gaines Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-08",
+    "title": "Gaines Charter Township Board of Trustees Packet \u2014 2026-06-08",
+    "url": "https://cms2.revize.com/revize/gaines/Revized%2006_08_2026%20Township%20Board%20Meeting%20Packet.pdf",
+    "scraped_at": "2026-06-14T06:01:03.347028",
+    "source_url": "https://www.gainestownship.org/document_center/index.php",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
   }
 ]

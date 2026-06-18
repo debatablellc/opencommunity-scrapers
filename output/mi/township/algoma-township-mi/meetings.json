@@ -8135,5 +8135,97 @@
       "minutes",
       "township-board"
     ]
+  },
+  {
+    "org_slug": "algoma-township-mi",
+    "body_name": "Algoma Township Board",
+    "place": "Algoma Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "Algoma Township Board Minutes \u2014 2026-05-12",
+    "url": "https://algomatwporg.civicweb.net/document/117070/Township%20Board%20-%2012%20May%202026.pdf?handle=9E298BC805004D0AB8C01A7A347D496B",
+    "scraped_at": "2026-05-24T06:01:14.842431",
+    "source_url": "https://algomatwporg.civicweb.net/Portal/MeetingInformation.aspx?Id=555",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "algoma-township-mi",
+    "body_name": "Algoma Township Planning Commission",
+    "place": "Algoma Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "Algoma Township Planning Commission Minutes \u2014 2026-05-19",
+    "url": "https://algomatwporg.civicweb.net/document/117134/Planning%20Commission%20-%2019%20May%202026.pdf?handle=2289DD1470B84DB7A3B8967066993F5B",
+    "scraped_at": "2026-05-24T06:01:18.505810",
+    "source_url": "https://algomatwporg.civicweb.net/Portal/MeetingInformation.aspx?Id=543",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "algoma-township-mi",
+    "body_name": "Algoma Township Zoning Board of Appeals",
+    "place": "Algoma Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-07",
+    "title": "Algoma Township Zoning Board of Appeals Minutes \u2014 2026-05-07",
+    "url": "https://algomatwporg.civicweb.net/document/117006/Zoning%20Board%20of%20Appeals%20-%2007%20May%202026.pdf?handle=67E5D98D40E74F0DA39AD3A912F627AA",
+    "scraped_at": "2026-05-24T06:01:20.653040",
+    "source_url": "https://algomatwporg.civicweb.net/Portal/MeetingInformation.aspx?Id=532",
+    "tags": [
+      "minutes",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "algoma-township-mi",
+    "body_name": "Algoma Township Zoning Board of Appeals",
+    "place": "Algoma Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-02",
+    "title": "Algoma Township Zoning Board of Appeals Minutes \u2014 2026-06-02",
+    "url": "https://algomatwporg.civicweb.net/document/117187/Zoning%20Board%20of%20Appeals%20-%2002%20Jun%202026.pdf?handle=E8030BCCED3B4BD3B418D79B45186CDA",
+    "scraped_at": "2026-06-07T06:01:13.486194",
+    "source_url": "https://algomatwporg.civicweb.net/Portal/MeetingInformation.aspx?Id=533",
+    "tags": [
+      "minutes",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "algoma-township-mi",
+    "body_name": "Algoma Township Board",
+    "place": "Algoma Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-09",
+    "title": "Algoma Township Board Minutes \u2014 2026-06-09",
+    "url": "https://algomatwporg.civicweb.net/document/117260/Township%20Board%20-%2009%20Jun%202026.pdf?handle=97EF637851C84888A0E60850686EC9DE",
+    "scraped_at": "2026-06-14T06:01:08.392739",
+    "source_url": "https://algomatwporg.civicweb.net/Portal/MeetingInformation.aspx?Id=556",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
   }
 ]

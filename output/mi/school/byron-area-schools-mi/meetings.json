@@ -8833,5 +8833,81 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "byron-area-schools-mi",
+    "body_name": "Byron Area Schools Board of Education",
+    "place": "Byron",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Byron Area Schools Board of Education Agenda \u2014 2026-05-18",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1428?meeting=746121",
+    "scraped_at": "2026-05-24T06:13:33.275113",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1428",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-area-schools-mi",
+    "body_name": "Byron Area Schools Board of Education",
+    "place": "Byron",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-20",
+    "title": "Byron Area Schools Board of Education Agenda \u2014 2026-04-20",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1428?meeting=740059",
+    "scraped_at": "2026-05-24T06:13:33.275204",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1428",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-area-schools-mi",
+    "body_name": "Byron Area Schools Board of Education",
+    "place": "Byron",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Byron Area Schools Board of Education Minutes \u2014 2026-04-20",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1428?meeting=740059",
+    "scraped_at": "2026-05-24T06:13:33.275211",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1428",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "byron-area-schools-mi",
+    "body_name": "Byron Area Schools Board of Education",
+    "place": "Byron",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "Byron Area Schools Board of Education Minutes \u2014 2026-03-16",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1428?meeting=736128",
+    "scraped_at": "2026-05-24T06:13:33.275301",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1428",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

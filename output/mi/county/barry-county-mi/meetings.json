@@ -38676,5 +38676,634 @@
     "tags": [
       "notice"
     ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Agenda \u2014 4/27/2026",
+    "url": "https://www.barrycounty.org/BOC%20-%20Agenda%20-%2020260427.docx?t=202604241223560",
+    "scraped_at": "2026-05-07T11:35:51.297501",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Packet \u2014 4/27/2026",
+    "url": "https://www.barrycounty.org/0_BOC%20-%2020260427%20-%20Meeting%20Packet.pdf?t=202604241226120",
+    "scraped_at": "2026-05-07T11:35:51.297599",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Minutes",
+    "url": "https://www.barrycounty.org/Meeting%20Minutes%20Final%20Draft%204.14.pdf?t=202604241500170",
+    "scraped_at": "2026-05-07T11:35:51.297770",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-24",
+    "title": "Minutes \u2014 3/24/2026",
+    "url": "https://www.barrycounty.org/Boards%20%26%20Commissions%20Documents/Minutes/BOC/Final%20Minutes%203.24.26.pdf?t=202604281205140",
+    "scraped_at": "2026-05-07T11:35:51.297927",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-17",
+    "title": "Minutes \u2014 3/17/2026",
+    "url": "https://www.barrycounty.org/Boards%20%26%20Commissions%20Documents/Minutes/BOC/Amended%20Final%20Minutes%203.17.26.pdf?t=202604281204130",
+    "scraped_at": "2026-05-07T11:35:51.298077",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Parks and Recreation Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-26",
+    "title": "Minutes \u2014 2/26/2026",
+    "url": "https://www.barrycounty.org/BCPR/02%20Meeting%20Minutes%202-26-26.pdf?t=202604201836540",
+    "scraped_at": "2026-05-07T11:35:51.421615",
+    "source_url": "https://www.barrycounty.org/public_information/parks_and_recreation_board.php",
+    "tags": [
+      "minutes",
+      "parks",
+      "parks-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Planning Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Packet \u2014 4/27/2026",
+    "url": "https://www.barrycounty.org/4.27.26%20PC%20Meeting%20Packet.pdf?t=202604220846040",
+    "scraped_at": "2026-05-07T11:35:51.580428",
+    "source_url": "https://www.barrycounty.org/public_information/planning_commission.php",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Planning Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "Minutes \u2014 3/23/2026",
+    "url": "https://www.barrycounty.org/PC%20Minutes%203.23.26%20Typed.docx?t=202605040941470",
+    "scraped_at": "2026-05-07T11:35:51.580549",
+    "source_url": "https://www.barrycounty.org/public_information/planning_commission.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Airport Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Agenda",
+    "url": "https://www.barrycounty.org/Departments%20%26%20Officials/Departments/Airport/Airport%20Packet%20April%202026.pdf?t=202604220816400",
+    "scraped_at": "2026-05-07T11:35:51.950696",
+    "source_url": "https://www.barrycounty.org/public_information/airport_commission.php",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Agenda \u2014 5/12/2026",
+    "url": "https://www.barrycounty.org/BOC%20-%2020260512%20-%20Agenda.pdf?t=202605081140550",
+    "scraped_at": "2026-05-24T06:13:06.950186",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Packet \u2014 5/12/2026",
+    "url": "https://www.barrycounty.org/BOC%20-%2020260512%20-%20Meeting%20Packet.pdf?t=202605081141140",
+    "scraped_at": "2026-05-24T06:13:06.950246",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "Minutes \u2014 5/12/2026",
+    "url": "https://www.barrycounty.org/BOC%20Meeting%20Minutes%2005.12.26.pdf?t=202605192042490",
+    "scraped_at": "2026-05-24T06:13:06.950306",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Minutes \u2014 4/27/2026",
+    "url": "https://www.barrycounty.org/Boards%20%26%20Commissions%20Documents/Minutes/BOC/Final%20Meeting%20Minutes%204.27.26.pdf?t=202605131553230",
+    "scraped_at": "2026-05-24T06:13:06.950462",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Airport Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "Agenda",
+    "url": "https://www.barrycounty.org/Departments%20%26%20Officials/Departments/Airport/May%2027%202026%20Regular%20Meeting%20Packet.pdf?t=202605211103460",
+    "scraped_at": "2026-05-24T06:13:07.497828",
+    "source_url": "https://www.barrycounty.org/public_information/airport_commission.php",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Airport Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-22",
+    "title": "Minutes \u2014 4/22/2026",
+    "url": "https://www.barrycounty.org/Departments%20%26%20Officials/Departments/Airport/4-22-26%20Airport%20Commission%20Meeting%20Minutes.pdf?t=202605211108270",
+    "scraped_at": "2026-05-24T06:13:07.497939",
+    "source_url": "https://www.barrycounty.org/public_information/airport_commission.php",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Notice of Meeting - Gun Lake Improvement Board (GLIB)",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-05-13",
+    "title": "Notice of Meeting - Gun Lake Improvement Board (GLIB) \u2014 5/13/2026",
+    "url": "https://www.barrycounty.org/MEETING%20NOTICE%204.15.2026.pdf?t=202604241126020",
+    "scraped_at": "2026-05-24T06:13:07.670665",
+    "source_url": "https://www.barrycounty.org/public_information/public_notices.php",
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Agenda \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/BOC%20-%20Agenda%20-%2020260526.docx?t=202605211105340",
+    "scraped_at": "2026-05-31T06:13:37.397618",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Packet \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/BOC%20-%2020260526%20-%20Meeting%20Packet.pdf?t=202605211105520",
+    "scraped_at": "2026-05-31T06:13:37.397686",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "Minutes \u2014 5/12/2026",
+    "url": "https://www.barrycounty.org/Boards%20%26%20Commissions%20Documents/Minutes/BOC/BOC%20Final%20Minutes%2005.12.2026.pdf?t=202605261512210",
+    "scraped_at": "2026-05-31T06:13:37.397847",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Parks and Recreation Board",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Agenda \u2014 5/28/2026",
+    "url": "https://www.barrycounty.org/BCPR/05%20Agenda%20Meeting%205-28-26.pdf?t=202605261741490",
+    "scraped_at": "2026-05-31T06:13:37.514008",
+    "source_url": "https://www.barrycounty.org/public_information/parks_and_recreation_board.php",
+    "tags": [
+      "agenda",
+      "parks",
+      "parks-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Planning Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Agenda \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/PC%20Agenda%205-26-2026.docx?t=202605040940220",
+    "scraped_at": "2026-05-31T06:13:37.639352",
+    "source_url": "https://www.barrycounty.org/public_information/planning_commission.php",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Planning Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Packet \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/5.26.26%20PC%20Meeting%20Packet%20-%20privacy.pdf?t=202605040938320",
+    "scraped_at": "2026-05-31T06:13:37.639407",
+    "source_url": "https://www.barrycounty.org/public_information/planning_commission.php",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Planning Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Minutes \u2014 4/27/2026",
+    "url": "https://www.barrycounty.org/PC%20Minutes%204.27.26%20Typed.docx?t=202605271349250",
+    "scraped_at": "2026-05-31T06:13:37.639557",
+    "source_url": "https://www.barrycounty.org/public_information/planning_commission.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Planning Commission",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-05-26",
+    "title": "Notice of Meeting - Planning Commission \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/5.26.26%20PC%20Meeting%20Public%20Notice.pdf?t=202605191321260",
+    "scraped_at": "2026-05-31T06:13:38.103649",
+    "source_url": "https://www.barrycounty.org/public_information/public_notices.php",
+    "tags": [
+      "notice",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Notice of Meeting - Gun River Intercounty Drain",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-05-26",
+    "title": "Notice of Meeting - Gun River Intercounty Drain \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/GunRiverICD_NOM_20260526.pdf?t=202605180816580",
+    "scraped_at": "2026-05-31T06:13:38.103744",
+    "source_url": "https://www.barrycounty.org/public_information/public_notices.php",
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County **Rescheduled**Notice of Meeting - May COA Board Meeting**Moved to 05/19/2026**",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-05-26",
+    "title": "**Rescheduled**Notice of Meeting - May COA Board Meeting**Moved to 05/19/2026** \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/COA/Meeting%20Documents/2026/COA%20Notice%2005-19-26.pdf?t=202604231144500",
+    "scraped_at": "2026-05-31T06:13:38.103846",
+    "source_url": "https://www.barrycounty.org/public_information/public_notices.php",
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-26",
+    "title": "Minutes \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/Departments%20%26%20Officials/Officials/Board%20of%20Commissioners/2026/BOC%20Minutes/BOC%20Minutes%20Draft%20-%2005.26.2026.pdf?t=202606040925050",
+    "scraped_at": "2026-06-07T06:15:08.699836",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "Agenda \u2014 6/9/2026",
+    "url": "https://www.barrycounty.org/BOC%20-%2020260609%20-%20Agenda.pdf?t=202606041457060",
+    "scraped_at": "2026-06-14T06:15:39.326331",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "Packet \u2014 6/9/2026",
+    "url": "https://www.barrycounty.org/BOC%20-%2020260609%20-%20Meeting%20Packet.pdf?t=202606041457220",
+    "scraped_at": "2026-06-14T06:15:39.326400",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Board of Commissioners",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-26",
+    "title": "Minutes \u2014 5/26/2026",
+    "url": "https://www.barrycounty.org/Boards%20%26%20Commissions%20Documents/Minutes/BOC/Final%20Minutes%20-%205.26.26.pdf?t=202606091136330",
+    "scraped_at": "2026-06-14T06:15:39.326561",
+    "source_url": "https://www.barrycounty.org/departments_and_officials/officials/board_of_commissioners/meetings.php",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Zoning Board of Appeals",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Agenda \u2014 6/8/2026",
+    "url": "https://www.barrycounty.org/06-08-2026.docx?t=202605191342440",
+    "scraped_at": "2026-06-14T06:15:39.710198",
+    "source_url": "https://www.barrycounty.org/public_information/zoning_board_of_appeals.php",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Zoning Board of Appeals",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Packet \u2014 6/8/2026",
+    "url": "https://www.barrycounty.org/06-08-2026.pdf?t=202605200944010",
+    "scraped_at": "2026-06-14T06:15:39.710249",
+    "source_url": "https://www.barrycounty.org/public_information/zoning_board_of_appeals.php",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Zoning Board of Appeals",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Minutes \u2014 4/13/2026",
+    "url": "https://www.barrycounty.org/ZBA%20Minutes%204-13-2026.docx?t=202606101046330",
+    "scraped_at": "2026-06-14T06:15:39.710436",
+    "source_url": "https://www.barrycounty.org/public_information/zoning_board_of_appeals.php",
+    "tags": [
+      "minutes",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Notice of Meeting - Duncan Lake Intercounty Drain",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-06-10",
+    "title": "Notice of Meeting - Duncan Lake Intercounty Drain \u2014 6/10/2026",
+    "url": "https://www.barrycounty.org/Duncan%20Lake%201.pdf?t=202606040915040",
+    "scraped_at": "2026-06-14T06:15:40.093288",
+    "source_url": "https://www.barrycounty.org/public_information/public_notices.php",
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "org_slug": "barry-county-mi",
+    "body_name": "Barry County Zoning Board of Appeals",
+    "place": "Barry County",
+    "state": "mi",
+    "level": "county",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-06-08",
+    "title": "Notice of Meeting - Zoning Board of Appeals \u2014 6/8/2026",
+    "url": "https://www.barrycounty.org/ZBA%20Notice%2006-08-2026.docx.pdf?t=202605191333590",
+    "scraped_at": "2026-06-14T06:15:40.093382",
+    "source_url": "https://www.barrycounty.org/public_information/public_notices.php",
+    "tags": [
+      "notice",
+      "zba",
+      "zoning"
+    ]
   }
 ]

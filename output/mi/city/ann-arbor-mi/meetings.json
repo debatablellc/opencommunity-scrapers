@@ -17266,5 +17266,1017 @@
       "city-council",
       "minutes"
     ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Employees' Retirement System Board of Trustees",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Employees' Retirement System Board of Trustees Agenda 2026-05-21",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13943&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-05-24T06:15:30.995901",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13943&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Retiree Health Care Benefit Plan & Trust Board of Trustees (VEBA)",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Retiree Health Care Benefit Plan & Trust Board of Trustees (VEBA) Agenda 2026-05-21",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13955&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-05-24T06:15:30.995919",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13955&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Housing Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Housing Commission Agenda 2026-05-21",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14064_A_Housing_Commission_26-05-21_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995931",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14064&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "housing"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Policy Agenda Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Council Policy Agenda Committee Agenda 2026-05-21",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14366_A_Council_Policy_Agenda_Committee_26-05-21_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995943",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14366&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Airport Advisory Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-20",
+    "title": "Airport Advisory Committee Agenda 2026-05-20",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/13967_A_Airport_Advisory_Committee_26-05-20_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995954",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13967&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Park Advisory Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Park Advisory Commission Agenda 2026-05-19",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14233_A_Park_Advisory_Commission_26-05-19_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995965",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14233&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Election Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Election Commission Agenda 2026-05-19",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14364_A_Election_Commission_26-05-19_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995975",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14364&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "City Council Agenda 2026-05-18",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14151_A_City_Council_26-05-18_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995985",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14151&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-18",
+    "title": "City Council Minutes 2026-05-18",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14151_M_City_Council_26-05-18_Action_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995988",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14151&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Elizabeth Dean Fund Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Elizabeth Dean Fund Committee Agenda 2026-05-12",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/13929_A_Elizabeth_Dean_Fund_Committee_26-05-12_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.995998",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13929&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Elizabeth Dean Fund Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "Elizabeth Dean Fund Committee Minutes 2026-05-12",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/13929_M_Elizabeth_Dean_Fund_Committee_26-05-12_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996000",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13929&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Budget and Labor Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Budget and Labor Committee Agenda 2026-05-12",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14028&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-05-24T06:15:30.996010",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14028&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "budget"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Administration Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Council Administration Committee Agenda 2026-05-12",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14185_A_Council_Administration_Committee_26-05-12_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996021",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14185&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Administration Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "Council Administration Committee Minutes 2026-05-12",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14185_M_Council_Administration_Committee_26-05-12_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996023",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14185&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Employees' Retirement System Board of Trustees",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Employees' Retirement System Board of Trustees Agenda 2026-05-12",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14365&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-05-24T06:15:30.996033",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14365&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Greenbelt Advisory Commission (GAC)",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Greenbelt Advisory Commission (GAC) Agenda 2026-05-07",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14243&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-05-24T06:15:30.996043",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14243&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Employees' Retirement System Board of Trustees",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-05",
+    "title": "Employees' Retirement System Board of Trustees Agenda 2026-05-05",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14362&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-05-24T06:15:30.996053",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14362&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "City Council Agenda 2026-05-04",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14150_A_City_Council_26-05-04_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996063",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14150&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-04",
+    "title": "City Council Minutes 2026-05-04",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14150_M_City_Council_26-05-04_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996065",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14150&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Policy Agenda Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Council Policy Agenda Committee Agenda 2026-04-27",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14219_A_Council_Policy_Agenda_Committee_26-04-27_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996075",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14219&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Policy Agenda Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Council Policy Agenda Committee Minutes 2026-04-27",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14219_M_Council_Policy_Agenda_Committee_26-04-27_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996077",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14219&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "City Council Minutes 2026-04-27",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14351_M_City_Council_26-04-27_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996089",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14351&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Park Advisory Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-21",
+    "title": "Park Advisory Commission Agenda 2026-04-21",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14236_A_Park_Advisory_Commission_26-04-21_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996099",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14236&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Park Advisory Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-21",
+    "title": "Park Advisory Commission Minutes 2026-04-21",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14236_M_Park_Advisory_Commission_26-04-21_Formal_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996101",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14236&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "City Council Minutes 2026-04-20",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14149_M_City_Council_26-04-20_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996115",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14149&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Building Board of Appeals",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-16",
+    "title": "Building Board of Appeals Agenda 2026-04-16",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14255_A_Building_Board_of_Appeals_26-04-16_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996155",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14255&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "development",
+      "zba"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Building Board of Appeals",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Building Board of Appeals Minutes 2026-04-16",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14255_M_Building_Board_of_Appeals_26-04-16_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996158",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14255&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "development",
+      "minutes",
+      "zba"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Budget and Labor Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-14",
+    "title": "Budget and Labor Committee Agenda 2026-04-14",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14027_A_Budget_and_Labor_Committee_26-04-14_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996180",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14027&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "budget"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Budget and Labor Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-14",
+    "title": "Budget and Labor Committee Minutes 2026-04-14",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14027_M_Budget_and_Labor_Committee_26-04-14_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996182",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14027&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "budget",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Liquor License Review Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Council Liquor License Review Committee Minutes 2026-04-13",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14355_M_Council_Liquor_License_Review_Committee_26-04-13_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996204",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14355&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Historic District Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-09",
+    "title": "Historic District Commission Agenda 2026-04-09",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14197_A_Historic_District_Commission_26-04-09_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996214",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14197&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Historic District Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-09",
+    "title": "Historic District Commission Minutes 2026-04-09",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14197_M_Historic_District_Commission_26-04-09_Formal_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996216",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14197&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Greenbelt Advisory Commission (GAC)",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-09",
+    "title": "Greenbelt Advisory Commission (GAC) Agenda 2026-04-09",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14242_A_Greenbelt_Advisory_Commission_%28GAC%29_26-04-09_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996226",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14242&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-06",
+    "title": "City Council Minutes 2026-04-06",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14148_M_City_Council_26-04-06_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996238",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14148&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Election Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-30",
+    "title": "Election Commission Minutes 2026-01-30",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/1/14318_M_Election_Commission_26-01-30_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.996605",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14318&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Election Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2025-10-17",
+    "title": "Election Commission Agenda 2025-10-17",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2025/10/13900_A_Election_Commission_25-10-17_Meeting_Agenda.pdf",
+    "scraped_at": "2026-05-24T06:15:30.997377",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13900&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "election",
+      "election-commission"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Election Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2025-10-17",
+    "title": "Election Commission Minutes 2025-10-17",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2025/10/13900_M_Election_Commission_25-10-17_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-24T06:15:30.997379",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13900&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Airport Advisory Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-20",
+    "title": "Airport Advisory Committee Minutes 2026-05-20",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/13967_M_Airport_Advisory_Committee_26-05-20_Meeting_Minutes.pdf",
+    "scraped_at": "2026-05-31T06:15:30.334264",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13967&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Park Advisory Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "Park Advisory Commission Minutes 2026-05-19",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14233_M_Park_Advisory_Commission_26-05-19_Formal_Minutes.pdf",
+    "scraped_at": "2026-05-31T06:15:30.334278",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14233&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Greenbelt Advisory Commission (GAC)",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-04",
+    "title": "Greenbelt Advisory Commission (GAC) Agenda 2026-06-04",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/6/14244_A_Greenbelt_Advisory_Commission_%28GAC%29_26-06-04_Meeting_Agenda.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813057",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14244&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City of Ann Arbor Water System Advisory Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "City of Ann Arbor Water System Advisory Council Agenda 2026-06-02",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/6/14368_A_City_of_Ann_Arbor_Water_System_Advisory_Council_26-06-02_Meeting_Agenda.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813073",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14368&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "city-council",
+      "water"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City of Ann Arbor Water System Advisory Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-02",
+    "title": "City of Ann Arbor Water System Advisory Council Minutes 2026-06-02",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/6/14368_M_City_of_Ann_Arbor_Water_System_Advisory_Council_26-06-02_Meeting_Minutes.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813076",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14368&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes",
+      "water"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Employees' Retirement System Board of Trustees",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Employees' Retirement System Board of Trustees Agenda 2026-06-02",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14370&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-06-07T06:17:32.813088",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14370&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-01",
+    "title": "City Council Agenda 2026-06-01",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/6/14152_A_City_Council_26-06-01_Meeting_Agenda.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813099",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14152&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-01",
+    "title": "City Council Minutes 2026-06-01",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/6/14152_M_City_Council_26-06-01_Action_Minutes.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813102",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14152&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Policy Agenda Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-21",
+    "title": "Council Policy Agenda Committee Minutes 2026-05-21",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14366_M_Council_Policy_Agenda_Committee_26-05-21_Meeting_Minutes.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813149",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14366&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-18",
+    "title": "City Council Minutes 2026-05-18",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14151_M_City_Council_26-05-18_Meeting_Minutes.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813200",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14151&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Ann Arbor Public Art Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-06",
+    "title": "Ann Arbor Public Art Commission Agenda 2026-05-06",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/13910_A_Ann_Arbor_Public_Art_Commission_26-05-06_Meeting_Agenda.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813268",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13910&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Ann Arbor Public Art Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-06",
+    "title": "Ann Arbor Public Art Commission Minutes 2026-05-06",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/13910_M_Ann_Arbor_Public_Art_Commission_26-05-06_Meeting_Minutes.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813270",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13910&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Greenbelt Advisory Commission (GAC)",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-09",
+    "title": "Greenbelt Advisory Commission (GAC) Minutes 2026-04-09",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/4/14242_M_Greenbelt_Advisory_Commission_%28GAC%29_26-04-09_Meeting_Minutes.pdf",
+    "scraped_at": "2026-06-07T06:17:32.813463",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14242&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City of Ann Arbor Water System Advisory Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2024-10-01",
+    "title": "City of Ann Arbor Water System Advisory Council Agenda 2024-10-01",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2024/10/13160_A_City_of_Ann_Arbor_Water_System_Advisory_Council_24-10-01_Meeting_Agenda.pdf",
+    "scraped_at": "2026-06-07T06:17:32.818095",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13160&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "city-council",
+      "water"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "City of Ann Arbor Water System Advisory Council",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2024-10-01",
+    "title": "City of Ann Arbor Water System Advisory Council Minutes 2024-10-01",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2024/10/13160_M_City_of_Ann_Arbor_Water_System_Advisory_Council_24-10-01_Action_Minutes.pdf",
+    "scraped_at": "2026-06-07T06:17:32.818097",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=13160&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "city-council",
+      "minutes",
+      "water"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Historic District Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Historic District Commission Agenda 2026-06-11",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/6/14199_A_Historic_District_Commission_26-06-11_Meeting_Agenda.pdf",
+    "scraped_at": "2026-06-14T06:18:58.172968",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14199&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Council Administration Committee",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "Council Administration Committee Agenda 2026-06-09",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/6/14186_A_Council_Administration_Committee_26-06-09_Meeting_Agenda.pdf",
+    "scraped_at": "2026-06-14T06:18:58.172985",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14186&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Employees' Retirement System Board of Trustees",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "Employees' Retirement System Board of Trustees Agenda 2026-06-09",
+    "url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14372&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "scraped_at": "2026-06-14T06:18:58.172998",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14372&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "agenda",
+      "pension",
+      "personnel",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "ann-arbor-mi",
+    "body_name": "Election Commission",
+    "place": "Ann Arbor",
+    "state": "mi",
+    "level": "city",
+    "county": "washtenaw",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "Election Commission Minutes 2026-05-19",
+    "url": "https://a2gov.legistar1.com/a2gov/meetings/2026/5/14364_M_Election_Commission_26-05-19_Meeting_Minutes.pdf",
+    "scraped_at": "2026-06-14T06:18:58.173134",
+    "source_url": "https://a2gov.legistar.com/MeetingDetail.aspx?LEGID=14364&GID=55&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+    "tags": [
+      "election",
+      "election-commission",
+      "minutes"
+    ]
   }
 ]

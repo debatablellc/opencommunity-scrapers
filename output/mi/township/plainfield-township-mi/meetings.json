@@ -3274,5 +3274,222 @@
       "agenda",
       "township-board"
     ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "General",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-20",
+    "title": "General Agenda \u2014 2026-04-20",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1308/files",
+    "scraped_at": "2026-05-07T11:35:42.526920",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1308/files",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Board of Trustees Agenda \u2014 2026-05-11",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2130,plainText=false)",
+    "scraped_at": "2026-05-24T06:09:54.489389",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/48/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Board of Trustees Minutes \u2014 2026-05-11",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2131,plainText=false)",
+    "scraped_at": "2026-05-24T06:09:54.489396",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/48/files",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Plainfield Avenue Corridor Improvement Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Plainfield Avenue Corridor Improvement Authority Agenda \u2014 2026-05-14",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2214,plainText=false)",
+    "scraped_at": "2026-05-24T06:09:54.830213",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/90/files",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Plainfield Avenue Corridor Improvement Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Plainfield Avenue Corridor Improvement Authority Minutes \u2014 2026-05-14",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2215,plainText=false)",
+    "scraped_at": "2026-05-24T06:09:54.830221",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/90/files",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Comstock Park Downtown Development Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Comstock Park Downtown Development Authority Agenda \u2014 2026-05-19",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2240,plainText=false)",
+    "scraped_at": "2026-05-24T06:09:55.369438",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/103/files",
+    "tags": [
+      "agenda",
+      "dda",
+      "development",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Comstock Park Downtown Development Authority",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "Comstock Park Downtown Development Authority Minutes \u2014 2026-05-19",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2241,plainText=false)",
+    "scraped_at": "2026-05-24T06:09:55.369446",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/103/files",
+    "tags": [
+      "dda",
+      "development",
+      "minutes",
+      "parks"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-19",
+    "title": "Planning Commission Agenda \u2014 2026-05-19",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1322/files",
+    "scraped_at": "2026-05-24T06:09:58.923932",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1322/files",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Planning Commission Agenda \u2014 2026-05-26",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2160,plainText=false)",
+    "scraped_at": "2026-05-31T06:10:26.998392",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/63/files",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-26",
+    "title": "Planning Commission Minutes \u2014 2026-05-26",
+    "url": "https://plainfieldchartertwpmi.api.civicclerk.com/v1/Meetings/GetMeetingFile(fileId=2161,plainText=false)",
+    "scraped_at": "2026-05-31T06:10:26.998400",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/63/files",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Brownfield Redevelopment Authority Meeting",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Brownfield Redevelopment Authority Meeting Agenda \u2014 2026-05-28",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1335/files",
+    "scraped_at": "2026-05-31T06:10:31.570157",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1335/files",
+    "tags": [
+      "agenda",
+      "bra"
+    ]
+  },
+  {
+    "org_slug": "plainfield-township-mi",
+    "body_name": "Board of Trustees",
+    "place": "Plainfield Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Board of Trustees Agenda \u2014 2026-06-08",
+    "url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1310/files",
+    "scraped_at": "2026-06-14T06:12:19.252833",
+    "source_url": "https://plainfieldchartertwpmi.portal.civicclerk.com/event/1310/files",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
   }
 ]

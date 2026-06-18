@@ -2127,5 +2127,233 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Minutes \u2014 2026-04-20",
+    "url": "https://www.khps.org/storage/docs/1.-April-20-2026-Regular-Meeting-Minutes.pdf",
+    "scraped_at": "2026-05-24T06:12:40.026945",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-28",
+    "title": "Agenda \u2014 2026-04-28",
+    "url": "https://www.khps.org/storage/docs/BOE-Special-Meeting-Agenda-4.28.26-1st-Round-Interviews.pdf",
+    "scraped_at": "2026-05-24T06:12:40.026957",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-30",
+    "title": "Agenda \u2014 2026-04-30",
+    "url": "https://www.khps.org/storage/docs/BOE-Special-Meeting-Agenda-4.30.26-1st-Round-Interviews.pdf",
+    "scraped_at": "2026-05-24T06:12:40.026968",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-04",
+    "title": "Minutes \u2014 2026-05-04",
+    "url": "https://www.khps.org/storage/docs/1.-May-4-2026-Committee-of-the-Whole-Meeting-Minutes-Sheet1.pdf",
+    "scraped_at": "2026-05-24T06:12:40.026977",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Agenda \u2014 2026-05-14",
+    "url": "https://www.khps.org/storage/docs/BOE-Special-Meeting-Agenda-5.14.26-2nd-Round-Interviews.pdf",
+    "scraped_at": "2026-05-24T06:12:40.026988",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Agenda \u2014 2026-05-18",
+    "url": "https://www.khps.org/storage/docs/May-18-2026-BoE-Agenda.pdf",
+    "scraped_at": "2026-05-24T06:12:40.026997",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-28",
+    "title": "Minutes \u2014 2026-04-28",
+    "url": "https://www.khps.org/storage/docs/2.-April-28-2026-Special-Meeting-Minutes-Sheet1.pdf",
+    "scraped_at": "2026-06-07T06:14:42.447093",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-30",
+    "title": "Minutes \u2014 2026-04-30",
+    "url": "https://www.khps.org/storage/docs/3.-April-30-2026-Special-Meeting-Minutes-Sheet1.pdf",
+    "scraped_at": "2026-06-07T06:14:42.447112",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Minutes \u2014 2026-05-14",
+    "url": "https://www.khps.org/storage/docs/May-14-2026-Special-Meeting-Minutes.pdf",
+    "scraped_at": "2026-06-07T06:14:42.447140",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-18",
+    "title": "Minutes \u2014 2026-05-18",
+    "url": "https://www.khps.org/storage/docs/1.-5_18_26-Regular-Meeting-Minutes-Sheet1.pdf",
+    "scraped_at": "2026-06-07T06:14:42.447159",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Agenda \u2014 2026-06-08",
+    "url": "https://www.khps.org/storage/docs/Budget-Hearing-06_08_26-Agenda.pdf",
+    "scraped_at": "2026-06-14T06:15:13.012929",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "kenowa-hills-public-schools-mi",
+    "body_name": "Kenowa Hills Public Schools Board of Education",
+    "place": "Kenowa Hills",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Agenda \u2014 2026-06-08",
+    "url": "https://www.khps.org/storage/docs/6_8_26-Committee-of-the-Whole-Agenda.pdf",
+    "scraped_at": "2026-06-14T06:15:13.012945",
+    "source_url": "https://www.khps.org/board-of-education",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
   }
 ]

@@ -1312,5 +1312,497 @@
       "zba",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Finance Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "Finance Committee Agenda 2026-05-04",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05042026-1670",
+    "scraped_at": "2026-05-24T06:01:07.459389",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Finance Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-04",
+    "title": "Finance Committee Minutes 2026-05-04",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_05042026-1670",
+    "scraped_at": "2026-05-24T06:01:07.459408",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Finance Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Finance Committee Minutes 2026-04-20",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_04202026-1660",
+    "scraped_at": "2026-05-24T06:01:07.459463",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Mineral Mining Review Board",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-20",
+    "title": "Mineral Mining Review Board Agenda 2026-05-20",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05202026-1667",
+    "scraped_at": "2026-05-24T06:01:07.459886",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-20",
+    "title": "Planning Commission Agenda 2026-05-20",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05202026-1681",
+    "scraped_at": "2026-05-24T06:01:07.459942",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-06",
+    "title": "Planning Commission Agenda 2026-05-06",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05062026-1675",
+    "scraped_at": "2026-05-24T06:01:07.459974",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-06",
+    "title": "Planning Commission Minutes 2026-05-06",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_05062026-1675",
+    "scraped_at": "2026-05-24T06:01:07.459991",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-15",
+    "title": "Planning Commission Minutes 2026-04-15",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_04152026-1669",
+    "scraped_at": "2026-05-24T06:01:07.460040",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Services Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Services Committee Agenda 2026-05-11",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05112026-1668",
+    "scraped_at": "2026-05-24T06:01:07.460432",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Services Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Services Committee Minutes 2026-05-11",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_05112026-1668",
+    "scraped_at": "2026-05-24T06:01:07.460449",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Services Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Services Committee Agenda 2026-04-27",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_04272026-1665",
+    "scraped_at": "2026-05-24T06:01:07.460481",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Services Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Services Committee Minutes 2026-04-27",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_04272026-1665",
+    "scraped_at": "2026-05-24T06:01:07.460498",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Township Board",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Township Board Agenda 2026-05-11",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05112026-1656",
+    "scraped_at": "2026-05-24T06:01:07.460704",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Township Board",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Township Board Minutes 2026-05-11",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_05112026-1656",
+    "scraped_at": "2026-05-24T06:01:07.460720",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Township Board",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Township Board Agenda 2026-04-27",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_04272026-1657",
+    "scraped_at": "2026-05-24T06:01:07.460757",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Township Board",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Township Board Minutes 2026-04-27",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_04272026-1657",
+    "scraped_at": "2026-05-24T06:01:07.460773",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Township Board",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Township Board Minutes 2026-04-13",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_04132026-1664",
+    "scraped_at": "2026-05-24T06:01:07.460823",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Utilities Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Utilities Committee Agenda 2026-05-11",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05112026-1673",
+    "scraped_at": "2026-05-24T06:01:07.461225",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Utilities Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Utilities Committee Minutes 2026-05-11",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_05112026-1673",
+    "scraped_at": "2026-05-24T06:01:07.461242",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Utilities Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Utilities Committee Minutes 2026-04-13",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_04132026-1659",
+    "scraped_at": "2026-05-24T06:01:07.461291",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Zoning Board of Appeals",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-27",
+    "title": "Zoning Board of Appeals Agenda 2026-05-27",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_05272026-1682",
+    "scraped_at": "2026-05-31T06:01:09.631234",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Zoning Board of Appeals",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-27",
+    "title": "Zoning Board of Appeals Minutes 2026-05-27",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_05272026-1682",
+    "scraped_at": "2026-05-31T06:01:09.631253",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Finance Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-01",
+    "title": "Finance Committee Agenda 2026-06-01",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_06012026-1676",
+    "scraped_at": "2026-06-07T06:00:53.670424",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Finance Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-01",
+    "title": "Finance Committee Minutes 2026-06-01",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_06012026-1676",
+    "scraped_at": "2026-06-07T06:00:53.670442",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-03",
+    "title": "Planning Commission Agenda 2026-06-03",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_06032026-1683",
+    "scraped_at": "2026-06-07T06:00:53.671024",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Planning Commission",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-03",
+    "title": "Planning Commission Minutes 2026-06-03",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Minutes/_06032026-1683",
+    "scraped_at": "2026-06-07T06:00:53.671042",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Township Board",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Township Board Agenda 2026-06-08",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_06082026-1658",
+    "scraped_at": "2026-06-14T06:01:01.806964",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "georgetown-township-mi",
+    "body_name": "Utilities Committee",
+    "place": "Georgetown Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Utilities Committee Agenda 2026-06-08",
+    "url": "https://georgetown-mi.gov/AgendaCenter/ViewFile/Agenda/_06082026-1684",
+    "scraped_at": "2026-06-14T06:01:01.807516",
+    "source_url": "https://georgetown-mi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
   }
 ]

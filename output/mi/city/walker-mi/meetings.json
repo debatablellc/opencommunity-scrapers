@@ -4597,5 +4597,291 @@
       "development",
       "document"
     ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Walker Downtown Development Authority",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Walker Walker Downtown Development Authority Document",
+    "url": "https://ciwalkermi.civicweb.net/document/171627/Walker%20Downtown%20Development%20Authority%20-%2019%20May%20.pdf?handle=51D304B0816F41848004CF0225493D9E",
+    "scraped_at": "2026-05-24T06:10:05.143864",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11527",
+    "tags": [
+      "dda",
+      "development",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Planning Commission",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-20",
+    "title": "Walker Planning Commission Document \u2014 2026-05-20",
+    "url": "https://ciwalkermi.civicweb.net/document/171568/Planning%20Commission%20-%2020%20May%202026.pdf?handle=124B38E7A9924F0C996DB2C5101359D4",
+    "scraped_at": "2026-05-24T06:10:05.858425",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11525",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Finance Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-18",
+    "title": "Walker Finance Committee Document \u2014 2026-05-18",
+    "url": "https://ciwalkermi.civicweb.net/document/171582/Finance%20Committee%20-%2018%20May%202026.pdf?handle=71F2820DC2DF438C8673FB878C11DB84",
+    "scraped_at": "2026-05-24T06:10:06.116042",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11524",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker City Commission",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-18",
+    "title": "Walker City Commission Document \u2014 2026-05-18",
+    "url": "https://ciwalkermi.civicweb.net/document/171503/City%20Commission%20-%2018%20May%202026.pdf?handle=7169E45D1510405A9BB41F078F1CBCAE",
+    "scraped_at": "2026-05-24T06:10:06.559329",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11523",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Commission Work Session",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-18",
+    "title": "Walker Commission Work Session Document \u2014 2026-05-18",
+    "url": "https://ciwalkermi.civicweb.net/document/171546/Commission%20Work%20Session%20-%2018%20May%202026%20-%20No%20Meet.pdf?handle=57FA538FCD24446088FAA2425822783E",
+    "scraped_at": "2026-05-24T06:10:06.890425",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11522",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Public Safety Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-04",
+    "title": "Walker Public Safety Committee Document \u2014 2026-05-04",
+    "url": "https://ciwalkermi.civicweb.net/document/171304/Public%20Safety%20Committee%20-%2004%20May%202026.pdf?handle=B08EFEDE6A314902BB20BE4C572FB718",
+    "scraped_at": "2026-05-24T06:10:07.515493",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11520",
+    "tags": [
+      "document",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Emergency Planning Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-04-28",
+    "title": "Walker Emergency Planning Committee Document \u2014 2026-04-28",
+    "url": "https://ciwalkermi.civicweb.net/document/171251/Emergency%20Planning%20Committee%20-%2028%20Apr%202026.pdf?handle=4FB3EA8A7AA14B94BFF8204F94C62833",
+    "scraped_at": "2026-05-24T06:10:08.129316",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11518",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Public Safety Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-11",
+    "title": "Walker Public Safety Committee Document \u2014 2026-05-11",
+    "url": "https://ciwalkermi.civicweb.net/document/171333/Public%20Safety%20Committee%20-%2011%20May%202026.pdf?handle=847E50ECE8314C02A05F4D27926B2E1B",
+    "scraped_at": "2026-05-24T06:10:08.650684",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11516",
+    "tags": [
+      "document",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Finance Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-04-24",
+    "title": "Walker Finance Committee Document \u2014 2026-04-24",
+    "url": "https://ciwalkermi.civicweb.net/document/171203/Finance%20Committee%20-%2024%20Apr%202026.pdf?handle=6A830E471F2D427AB46434F71F3732EA",
+    "scraped_at": "2026-05-24T06:10:09.185824",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11514",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker City Commission",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-04-27",
+    "title": "Walker City Commission Document \u2014 2026-04-27",
+    "url": "https://ciwalkermi.civicweb.net/document/171253/City%20Commission%20-%2027%20Apr%202026.pdf?handle=3BF6DA24BD8A4AEDBFD297C497811DD7",
+    "scraped_at": "2026-05-24T06:10:11.009145",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11508",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Building Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-04-27",
+    "title": "Walker Building Committee Document \u2014 2026-04-27",
+    "url": "https://ciwalkermi.civicweb.net/document/171229/Building%20Committee%20-%2027%20Apr%202026.pdf?handle=084D8FE7BE9D466EA73937E6D7021CDB",
+    "scraped_at": "2026-05-24T06:10:11.228754",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11507",
+    "tags": [
+      "development",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker City Commission",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-11",
+    "title": "Walker City Commission Document \u2014 2026-05-11",
+    "url": "https://ciwalkermi.civicweb.net/document/171454/City%20Commission%20-%2011%20May%202026.pdf?handle=F493636E785E46ED94B2AC8344AE9E83",
+    "scraped_at": "2026-05-24T06:10:14.330440",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11497",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Zoning Board of Appeals",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-05-27",
+    "title": "Walker Zoning Board of Appeals Document \u2014 2026-05-27",
+    "url": "https://ciwalkermi.civicweb.net/document/171714/Zoning%20Board%20of%20Appeals%20-%2027%20May%202026.pdf?handle=8118FD0EB809489A8B1221246E8894FC",
+    "scraped_at": "2026-05-31T06:10:39.613690",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11521",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Traffic Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-06-09",
+    "title": "Walker Traffic Committee Document \u2014 2026-06-09",
+    "url": "https://ciwalkermi.civicweb.net/document/171882/Traffic%20Committee%20-%2009%20Jun%202026.pdf?handle=A9B3FC2E6FFF4FE49C161D7A253D439C",
+    "scraped_at": "2026-06-14T06:12:33.308040",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11531",
+    "tags": [
+      "document",
+      "roads"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker Public Safety Committee",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-06-08",
+    "title": "Walker Public Safety Committee Document \u2014 2026-06-08",
+    "url": "https://ciwalkermi.civicweb.net/document/171841/Public%20Safety%20Committee%20-%2008%20Jun%202026.pdf?handle=DC5DD3826F4F4025A27A809D96D2784A",
+    "scraped_at": "2026-06-14T06:12:33.596558",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11530",
+    "tags": [
+      "document",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "walker-mi",
+    "body_name": "Walker City Commission",
+    "place": "Walker",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "document",
+    "meeting_date": "2026-06-08",
+    "title": "Walker City Commission Document \u2014 2026-06-08",
+    "url": "https://ciwalkermi.civicweb.net/document/171851/City%20Commission%20-%2008%20Jun%202026.pdf?handle=503028ACE15F4415B62B9FBBA634DBD5",
+    "scraped_at": "2026-06-14T06:12:34.750031",
+    "source_url": "https://ciwalkermi.civicweb.net/Portal/MeetingInformation.aspx?Id=11528",
+    "tags": [
+      "city-council",
+      "document"
+    ]
   }
 ]

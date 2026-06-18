@@ -2468,5 +2468,138 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "east-grand-rapids-public-schools-mi",
+    "body_name": "East Grand Rapids Public Schools Board of Education",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-09",
+    "title": "East Grand Rapids Public Schools Board of Education Minutes \u2014 2026-03-09",
+    "url": "https://drive.google.com/uc?export=download&id=1bZSS9tOx0PVaG9VTBf0AW7ihtJq7oP20",
+    "scraped_at": "2026-05-24T06:13:06.180827",
+    "source_url": "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-public-schools-mi",
+    "body_name": "East Grand Rapids Public Schools Board of Education",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "East Grand Rapids Public Schools Board of Education Minutes \u2014 2026-04-20",
+    "url": "https://drive.google.com/uc?export=download&id=1ynlYw-FwZbUTVzjlHeLSsFt_AL6Iews8",
+    "scraped_at": "2026-05-24T06:13:06.180889",
+    "source_url": "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-public-schools-mi",
+    "body_name": "East Grand Rapids Public Schools Board of Education",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "East Grand Rapids Public Schools Board of Education Agenda \u2014 2026-05-11",
+    "url": "https://drive.google.com/uc?export=download&id=1qybokDfjeNCv0L8tRzAEJXh79ETtFYaJ",
+    "scraped_at": "2026-05-24T06:13:06.180937",
+    "source_url": "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-public-schools-mi",
+    "body_name": "East Grand Rapids Public Schools Board of Education",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-01",
+    "title": "East Grand Rapids Public Schools Board of Education Agenda \u2014 2026-06-01",
+    "url": "https://drive.google.com/uc?export=download&id=1UucYF6_-NIpqOu0jkKoxCJ1TitmxOPJR",
+    "scraped_at": "2026-06-07T06:15:07.902738",
+    "source_url": "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-public-schools-mi",
+    "body_name": "East Grand Rapids Public Schools Board of Education",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "East Grand Rapids Public Schools Board of Education Minutes \u2014 2026-05-11",
+    "url": "https://drive.google.com/uc?export=download&id=1KddfwoGCUjbSefVYM9nv3WcGvemtHxOm",
+    "scraped_at": "2026-06-14T06:15:38.504442",
+    "source_url": "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-public-schools-mi",
+    "body_name": "East Grand Rapids Public Schools Board of Education",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-01",
+    "title": "East Grand Rapids Public Schools Board of Education Minutes \u2014 2026-06-01",
+    "url": "https://drive.google.com/uc?export=download&id=1ObUKUHvv-8P7qr7P5rs0cPMLttJTQAtG",
+    "scraped_at": "2026-06-14T06:15:38.504502",
+    "source_url": "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-public-schools-mi",
+    "body_name": "East Grand Rapids Public Schools Board of Education",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "East Grand Rapids Public Schools Board of Education Agenda \u2014 2026-06-08",
+    "url": "https://drive.google.com/uc?export=download&id=1a2JDM7aIPjna8mV0WqJZDgDgRk3u3sXl",
+    "scraped_at": "2026-06-14T06:15:38.504549",
+    "source_url": "https://www.egrps.org/district-information/board-of-education/board-agendas-and-minutes-archive",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
   }
 ]

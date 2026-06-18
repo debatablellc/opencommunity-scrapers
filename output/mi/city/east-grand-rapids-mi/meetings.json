@@ -549,5 +549,241 @@
       "zba",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "City Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "City Commission Agenda 2026-05-18",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_05182026-938",
+    "scraped_at": "2026-05-24T06:00:18.539675",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "City Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "City Commission Agenda 2026-05-04",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_05042026-936",
+    "scraped_at": "2026-05-24T06:00:18.539723",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "City Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-30",
+    "title": "City Commission Minutes 2026-03-30",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Minutes/_03302026-930",
+    "scraped_at": "2026-05-24T06:00:18.539814",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "City Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "City Commission Minutes 2026-03-16",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Minutes/_03162026-928",
+    "scraped_at": "2026-05-24T06:00:18.539867",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "City Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-02",
+    "title": "City Commission Minutes 2026-03-02",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Minutes/_03022026-927",
+    "scraped_at": "2026-05-24T06:00:18.539957",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "Parks & Recreation Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Parks & Recreation Commission Agenda 2026-04-27",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_04272026-935",
+    "scraped_at": "2026-05-24T06:00:18.540327",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks",
+      "parks-commission"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "Parks & Recreation Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "Parks & Recreation Commission Minutes 2026-03-23",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Minutes/_03232026-929",
+    "scraped_at": "2026-05-24T06:00:18.540389",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "minutes",
+      "parks",
+      "parks-commission"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "Planning Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Planning Commission Agenda 2026-05-12",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_05122026-937",
+    "scraped_at": "2026-05-24T06:00:18.540538",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "Planning Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-22",
+    "title": "Planning Commission Agenda 2026-04-22",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_04222026-934",
+    "scraped_at": "2026-05-24T06:00:18.540567",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "Parks & Recreation Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Parks & Recreation Commission Agenda 2026-05-26",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_05262026-939",
+    "scraped_at": "2026-05-31T06:00:26.044488",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "parks",
+      "parks-commission"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "City Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-01",
+    "title": "City Commission Agenda 2026-06-01",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_06012026-940",
+    "scraped_at": "2026-06-07T06:00:26.985700",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "Planning Commission",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "Planning Commission Agenda 2026-06-09",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_06092026-942",
+    "scraped_at": "2026-06-14T06:00:24.581849",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "east-grand-rapids-mi",
+    "body_name": "Public Notices",
+    "place": "East Grand Rapids",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "Public Notices Agenda 2026-06-09",
+    "url": "https://www.eastgrmi.gov/AgendaCenter/ViewFile/Agenda/_06092026-941",
+    "scraped_at": "2026-06-14T06:00:24.582055",
+    "source_url": "https://www.eastgrmi.gov/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
   }
 ]

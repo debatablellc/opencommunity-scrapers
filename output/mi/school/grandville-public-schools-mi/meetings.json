@@ -1408,5 +1408,119 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "grandville-public-schools-mi",
+    "body_name": "Grandville Public Schools Board of Education",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "March 16 2026 minutes \u2014 2026-03-16",
+    "url": "https://4.files.edl.io/c22e/04/21/26/124238-e152f6f2-0daf-4cbb-a6a2-8a8a27ee548b.pdf",
+    "scraped_at": "2026-05-24T06:13:04.523369",
+    "source_url": "https://www.gpsbulldogs.org/apps/pages/minutes",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "grandville-public-schools-mi",
+    "body_name": "Grandville Public Schools Board of Education",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-18",
+    "title": "March 18 2026 minutes \u2014 2026-03-18",
+    "url": "https://4.files.edl.io/2ff3/04/21/26/124238-6602d06e-6418-4d9f-9f0a-93b0b760e50c.pdf",
+    "scraped_at": "2026-05-24T06:13:04.523394",
+    "source_url": "https://www.gpsbulldogs.org/apps/pages/minutes",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "grandville-public-schools-mi",
+    "body_name": "Grandville Public Schools Board of Education",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-24",
+    "title": "March 24 2026 minutes \u2014 2026-03-24",
+    "url": "https://4.files.edl.io/9701/04/21/26/124238-ca26f103-e330-4b86-adbb-51211cbfb3be.pdf",
+    "scraped_at": "2026-05-24T06:13:04.523418",
+    "source_url": "https://www.gpsbulldogs.org/apps/pages/minutes",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "grandville-public-schools-mi",
+    "body_name": "Grandville Public Schools Board of Education",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "April 20 2026 minutes \u2014 2026-04-20",
+    "url": "https://4.files.edl.io/bda9/05/06/26/135101-0b93515f-45ff-481d-830d-89459f80ec4a.pdf",
+    "scraped_at": "2026-05-24T06:13:04.523442",
+    "source_url": "https://www.gpsbulldogs.org/apps/pages/minutes",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "grandville-public-schools-mi",
+    "body_name": "Grandville Public Schools Board of Education",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-05",
+    "title": "May 5 2026 minutes \u2014 2026-05-05",
+    "url": "https://4.files.edl.io/e529/05/20/26/190840-a572b5f6-6fc6-4bf0-aa4c-93ce1e5ef0b4.pdf",
+    "scraped_at": "2026-05-24T06:13:04.523464",
+    "source_url": "https://www.gpsbulldogs.org/apps/pages/minutes",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "grandville-public-schools-mi",
+    "body_name": "Grandville Public Schools Board of Education",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-18",
+    "title": "May 18 2026 minutes \u2014 2026-05-18",
+    "url": "https://4.files.edl.io/fe83/06/02/26/153625-bbe0f1d3-cb28-4485-a2b7-0dc8cd40fed8.pdf",
+    "scraped_at": "2026-06-07T06:15:06.254557",
+    "source_url": "https://www.gpsbulldogs.org/apps/pages/minutes",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

@@ -530,5 +530,39 @@
       "zba",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "clinton-township-mi",
+    "body_name": "Civil Service Commission",
+    "place": "Clinton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Civil Service Commission Agenda 2026-05-12",
+    "url": "https://www.clintontownship.com/AgendaCenter/ViewFile/Agenda/_05122026-116",
+    "scraped_at": "2026-05-24T06:16:36.283549",
+    "source_url": "https://www.clintontownship.com/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "clinton-township-mi",
+    "body_name": "Civil Service Commission",
+    "place": "Clinton Township",
+    "state": "mi",
+    "level": "township",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-07",
+    "title": "Civil Service Commission Minutes 2026-04-07",
+    "url": "https://www.clintontownship.com/AgendaCenter/ViewFile/Minutes/_04072026-115",
+    "scraped_at": "2026-05-24T06:16:36.283590",
+    "source_url": "https://www.clintontownship.com/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
   }
 ]

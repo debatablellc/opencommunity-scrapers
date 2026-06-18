@@ -31562,5 +31562,405 @@
       "packet",
       "planning-commission"
     ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Grandville City Commission Minutes \u2014 2026-04-20",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/695f1b36-0143-f111-a495-000c29a59557/cou-regmin-04202026.pdf",
+    "scraped_at": "2026-05-07T11:35:53.801098",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Grandville City Commission Minutes \u2014 2026-04-13",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/250c450d-0143-f111-a495-000c29a59557/cou-regmin-04132026.pdf",
+    "scraped_at": "2026-05-07T11:35:53.801121",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "Grandville City Commission Minutes \u2014 2026-03-23",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/ca27f505-0143-f111-a495-000c29a59557/cou-regmin-03232026.pdf",
+    "scraped_at": "2026-05-07T11:35:53.801137",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Planning Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-04",
+    "title": "Grandville Planning Commission Minutes \u2014 2026-03-04",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/6cf3e031-f53c-f111-a494-000c29a59557/plc-regmin-03042026.docx",
+    "scraped_at": "2026-05-07T11:35:53.801200",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Planning Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-06",
+    "title": "Grandville Planning Commission Agenda \u2014 2026-05-06",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/49d85726-5f49-f111-a496-f9d1c270c334/plc-regagd-05062026.pdf",
+    "scraped_at": "2026-05-07T11:35:53.843244",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Planning Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-06",
+    "title": "Grandville Planning Commission Packet \u2014 2026-05-06",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/b068b73b-5f49-f111-a496-f9d1c270c334/plc-packet-05062026.pdf",
+    "scraped_at": "2026-05-07T11:35:53.843266",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "packet",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Grandville City Commission Agenda \u2014 2026-04-27",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/24dec260-e13f-f111-a494-000c29a59557/cou-regagd-04272026.pdf",
+    "scraped_at": "2026-05-07T11:35:53.843282",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-27",
+    "title": "Grandville City Commission Packet \u2014 2026-04-27",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/b751c877-e13f-f111-a494-000c29a59557/cou-packet-04272026.pdf",
+    "scraped_at": "2026-05-07T11:35:53.843296",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Downtown Development Authority",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Grandville Downtown Development Authority Minutes \u2014 2026-04-16",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/81a3da27-c44f-f111-a497-000c29a59557/dda-regmin-04162026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.316572",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "dda",
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Planning Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-01",
+    "title": "Grandville Planning Commission Minutes \u2014 2026-04-01",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/249177fb-414e-f111-a497-000c29a59557/plc-regmin-04012026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.316605",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Planning Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-04",
+    "title": "Grandville Planning Commission Minutes \u2014 2026-03-04",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/aa7b51f0-414e-f111-a497-000c29a59557/plc-regmin-03042026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.316697",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Grandville City Commission Agenda \u2014 2026-05-18",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/b46dfc82-7650-f111-a497-000c29a59557/cou-regagd-05182026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.360430",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-18",
+    "title": "Grandville City Commission Packet \u2014 2026-05-18",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/ebf70deb-7650-f111-a497-000c29a59557/cou-packet-05182026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.360453",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Downtown Development Authority",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Grandville Downtown Development Authority Agenda \u2014 2026-05-14",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/66dd846a-c24f-f111-a497-000c29a59557/dda-regagd-05142026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.360471",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Grandville City Commission Agenda \u2014 2026-05-11",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/12a664ee-f34a-f111-a496-f9d1c270c334/cou-regagd-05112026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.360486",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-11",
+    "title": "Grandville City Commission Packet \u2014 2026-05-11",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/41acae0f-f44a-f111-a496-f9d1c270c334/cou-packet-05112026.pdf",
+    "scraped_at": "2026-05-24T06:00:56.360500",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Planning Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-03",
+    "title": "Grandville Planning Commission Agenda \u2014 2026-06-03",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/10af1c1c-aa5a-f111-a49a-000c29a59557/plc-regagd-06032026.pdf",
+    "scraped_at": "2026-06-07T06:00:43.119173",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Planning Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-03",
+    "title": "Grandville Planning Commission Packet \u2014 2026-06-03",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/1ea67e2d-aa5a-f111-a49a-000c29a59557/plc-packet-06032026.pdf",
+    "scraped_at": "2026-06-07T06:00:43.119201",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "packet",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Downtown Development Authority",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Grandville Downtown Development Authority Minutes \u2014 2026-05-14",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/bfeeffb4-cb65-f111-a49c-000c29a59557/dda-regmin-05142026.pdf",
+    "scraped_at": "2026-06-14T06:00:50.901473",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "dda",
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville Downtown Development Authority",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Grandville Downtown Development Authority Agenda \u2014 2026-06-11",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/5befebee-cb65-f111-a49c-000c29a59557/dda-regagd-06112026.pdf",
+    "scraped_at": "2026-06-14T06:00:50.942742",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Grandville City Commission Agenda \u2014 2026-06-08",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/6956a948-ef60-f111-a49b-000c29a59557/cou-regagd-06082026.pdf",
+    "scraped_at": "2026-06-14T06:00:50.942763",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "grandville-mi",
+    "body_name": "Grandville City Commission",
+    "place": "Grandville",
+    "state": "mi",
+    "level": "city",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-06-08",
+    "title": "Grandville City Commission Packet \u2014 2026-06-08",
+    "url": "https://grandvillecitymi.documents-on-demand.com/Document/fd0ebc20-f860-f111-a49b-000c29a59557/cou-packet-06082026.pdf",
+    "scraped_at": "2026-06-14T06:00:50.942779",
+    "source_url": "https://grandvillecitymi.documents-on-demand.com/",
+    "tags": [
+      "city-council",
+      "packet"
+    ]
   }
 ]

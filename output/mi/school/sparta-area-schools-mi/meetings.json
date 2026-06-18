@@ -341,5 +341,100 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "sparta-area-schools-mi",
+    "body_name": "Sparta Area Schools Board of Education",
+    "place": "Sparta",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "April 13, 2026 Board Meeting Minutes \u2014 2026-04-13",
+    "url": "https://spartaschools-cdn.fxbrt.com/downloads/board_briefs/april_13_2026_final_mins_1.pdf",
+    "scraped_at": "2026-05-24T06:13:03.970573",
+    "source_url": "https://www.spartaschools.org/about/departments/boardofeducation/boardbriefs/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "sparta-area-schools-mi",
+    "body_name": "Sparta Area Schools Board of Education",
+    "place": "Sparta",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "April 27, 2026 Board Workshop Minutes \u2014 2026-04-27",
+    "url": "https://spartaschools-cdn.fxbrt.com/downloads/board_briefs/4-27-26_boe_workshop_final_notes_1.pdf",
+    "scraped_at": "2026-05-24T06:13:03.970590",
+    "source_url": "https://www.spartaschools.org/about/departments/boardofeducation/boardbriefs/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "sparta-area-schools-mi",
+    "body_name": "Sparta Area Schools Board of Education",
+    "place": "Sparta",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-09",
+    "title": "March 9, 2026 Board Meeting Minutes \u2014 2026-03-09",
+    "url": "https://spartaschools-cdn.fxbrt.com/downloads/board_briefs/march_9_2026_final_mins.pdf",
+    "scraped_at": "2026-05-24T06:13:03.970601",
+    "source_url": "https://www.spartaschools.org/about/departments/boardofeducation/boardbriefs/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "sparta-area-schools-mi",
+    "body_name": "Sparta Area Schools Board of Education",
+    "place": "Sparta",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "March 23, 2026 Board Workshop Minutes \u2014 2026-03-23",
+    "url": "https://spartaschools-cdn.fxbrt.com/downloads/board_briefs/march_23_boe_workshop_mins.pdf",
+    "scraped_at": "2026-05-24T06:13:03.970610",
+    "source_url": "https://www.spartaschools.org/about/departments/boardofeducation/boardbriefs/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "sparta-area-schools-mi",
+    "body_name": "Sparta Area Schools Board of Education",
+    "place": "Sparta",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "May 11, 2026 Board Meeting Minutes \u2014 2026-05-11",
+    "url": "https://spartaschools-cdn.fxbrt.com/downloads/board_briefs/may_11_2026_final_mins.pdf",
+    "scraped_at": "2026-06-14T06:15:35.861549",
+    "source_url": "https://www.spartaschools.org/about/departments/boardofeducation/boardbriefs/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

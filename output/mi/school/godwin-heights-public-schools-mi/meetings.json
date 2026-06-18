@@ -663,5 +663,100 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "godwin-heights-public-schools-mi",
+    "body_name": "Godwin Heights Public Schools Board of Education",
+    "place": "Godwin Heights",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "4-13-26 Board of Education Minutes \u2014 2026-04-13",
+    "url": "https://4.files.edl.io/3968/04/29/26/184723-04b84594-c940-42b1-b7be-d58a8d0e7348.pdf",
+    "scraped_at": "2026-05-24T06:12:41.598563",
+    "source_url": "https://www.godwinschools.org/apps/pages/index.jsp?uREC_ID=4388532&type=d&pREC_ID=2597718",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "godwin-heights-public-schools-mi",
+    "body_name": "Godwin Heights Public Schools Board of Education",
+    "place": "Godwin Heights",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "4-27-26 Board of Education Minutes \u2014 2026-04-27",
+    "url": "https://4.files.edl.io/1c03/05/12/26/183345-078adb14-6d35-468b-a1b3-ba1622effa80.pdf",
+    "scraped_at": "2026-05-24T06:12:41.598588",
+    "source_url": "https://www.godwinschools.org/apps/pages/index.jsp?uREC_ID=4388532&type=d&pREC_ID=2597718",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "godwin-heights-public-schools-mi",
+    "body_name": "Godwin Heights Public Schools Board of Education",
+    "place": "Godwin Heights",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "4-27-26 Regular Board Meeting Agenda \u2014 2026-04-27",
+    "url": "https://4.files.edl.io/4cda/04/27/26/204800-768d2a66-6422-4178-85c8-b0e00451da83.pdf",
+    "scraped_at": "2026-05-24T06:12:41.919536",
+    "source_url": "https://www.godwinschools.org/apps/pages/index.jsp?uREC_ID=4388532&type=d&pREC_ID=2597717",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "godwin-heights-public-schools-mi",
+    "body_name": "Godwin Heights Public Schools Board of Education",
+    "place": "Godwin Heights",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "5-11-26 Board of Education Minutes \u2014 2026-05-11",
+    "url": "https://4.files.edl.io/3799/06/10/26/135543-c9f2cabd-624c-443c-97ab-ee1176831ced.pdf",
+    "scraped_at": "2026-06-14T06:15:14.236704",
+    "source_url": "https://www.godwinschools.org/apps/pages/index.jsp?uREC_ID=4388532&type=d&pREC_ID=2597718",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "godwin-heights-public-schools-mi",
+    "body_name": "Godwin Heights Public Schools Board of Education",
+    "place": "Godwin Heights",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "6-8-26 Regular Board Meeting Agenda \u2014 2026-06-08",
+    "url": "https://4.files.edl.io/4e33/06/08/26/120917-14ec9cb7-de4f-4683-afe7-459e9a412330.pdf",
+    "scraped_at": "2026-06-14T06:15:14.435448",
+    "source_url": "https://www.godwinschools.org/apps/pages/index.jsp?uREC_ID=4388532&type=d&pREC_ID=2597717",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
   }
 ]

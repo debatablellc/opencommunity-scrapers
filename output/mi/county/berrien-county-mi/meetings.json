@@ -4050,5 +4050,2037 @@
     "tags": [
       "agenda"
     ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Administration Committee Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7334",
+    "scraped_at": "2026-05-07T11:35:51.711354",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Administration Committee Minutes 2026-04-16",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04162026-7331",
+    "scraped_at": "2026-05-07T11:35:51.711424",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Berrien County Broadband Internet Task Force",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Berrien County Broadband Internet Task Force Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7354",
+    "scraped_at": "2026-05-07T11:35:51.711962",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "broadband"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Berrien County Broadband Internet Task Force",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-02",
+    "title": "Berrien County Broadband Internet Task Force Minutes 2026-04-02",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04022026-7314",
+    "scraped_at": "2026-05-07T11:35:51.712009",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "broadband",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Board of Commissioners Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7355",
+    "scraped_at": "2026-05-07T11:35:51.712251",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Board of Commissioners Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7336",
+    "scraped_at": "2026-05-07T11:35:51.712286",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-23",
+    "title": "Board of Commissioners Minutes 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04232026-7336",
+    "scraped_at": "2026-05-07T11:35:51.712303",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Board of Commissioners Minutes 2026-04-16",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04162026-7319",
+    "scraped_at": "2026-05-07T11:35:51.712353",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners - Special Committees",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Board of Commissioners - Special Committees Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7353",
+    "scraped_at": "2026-05-07T11:35:51.713126",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners - Special Committees",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-23",
+    "title": "Board of Commissioners - Special Committees Minutes 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04232026-7353",
+    "scraped_at": "2026-05-07T11:35:51.713145",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Committee of the Whole",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Committee of the Whole Minutes 2026-04-16",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04162026-7320",
+    "scraped_at": "2026-05-07T11:35:51.713212",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Finance Committee Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7335",
+    "scraped_at": "2026-05-07T11:35:51.713582",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Finance Committee Minutes 2026-04-16",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04162026-7332",
+    "scraped_at": "2026-05-07T11:35:51.713679",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-04",
+    "title": "Health Department - Board of Health Agenda 2026-03-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_03042026-7351",
+    "scraped_at": "2026-05-07T11:35:51.714251",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-04",
+    "title": "Health Department - Board of Health Minutes 2026-03-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_03042026-7351",
+    "scraped_at": "2026-05-07T11:35:51.714267",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-04",
+    "title": "Health Department - Board of Health Minutes 2026-02-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_02042026-7190",
+    "scraped_at": "2026-05-07T11:35:51.714313",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-07",
+    "title": "Health Department - Board of Health Minutes 2026-01-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_01072026-7189",
+    "scraped_at": "2026-05-07T11:35:51.714359",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Sewage Appeal Board",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-06",
+    "title": "Health Department - Sewage Appeal Board Agenda 2026-05-06",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05062026-7352",
+    "scraped_at": "2026-05-07T11:35:51.714400",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Personnel & Human Services Committee Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7350",
+    "scraped_at": "2026-05-07T11:35:51.714588",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Personnel & Human Services Committee Minutes 2026-04-16",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04162026-7333",
+    "scraped_at": "2026-05-07T11:35:51.714638",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7356",
+    "scraped_at": "2026-05-07T11:35:51.715201",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7357",
+    "scraped_at": "2026-05-07T11:35:51.715230",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7358",
+    "scraped_at": "2026-05-07T11:35:51.715258",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7359",
+    "scraped_at": "2026-05-07T11:35:51.715285",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7360",
+    "scraped_at": "2026-05-07T11:35:51.715311",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7361",
+    "scraped_at": "2026-05-07T11:35:51.715337",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7362",
+    "scraped_at": "2026-05-07T11:35:51.715363",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-07",
+    "title": "Resolutions Agenda 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05072026-7363",
+    "scraped_at": "2026-05-07T11:35:51.715392",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7337",
+    "scraped_at": "2026-05-07T11:35:51.715419",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7338",
+    "scraped_at": "2026-05-07T11:35:51.715446",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7339",
+    "scraped_at": "2026-05-07T11:35:51.715473",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7340",
+    "scraped_at": "2026-05-07T11:35:51.715500",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7341",
+    "scraped_at": "2026-05-07T11:35:51.715532",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7342",
+    "scraped_at": "2026-05-07T11:35:51.715561",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7343",
+    "scraped_at": "2026-05-07T11:35:51.715594",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7344",
+    "scraped_at": "2026-05-07T11:35:51.715626",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7345",
+    "scraped_at": "2026-05-07T11:35:51.715654",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7346",
+    "scraped_at": "2026-05-07T11:35:51.715681",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7347",
+    "scraped_at": "2026-05-07T11:35:51.715708",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7348",
+    "scraped_at": "2026-05-07T11:35:51.715737",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-23",
+    "title": "Resolutions Agenda 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04232026-7349",
+    "scraped_at": "2026-05-07T11:35:51.715832",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Administration Committee Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7377",
+    "scraped_at": "2026-05-24T06:13:34.645835",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Administration Committee Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7374",
+    "scraped_at": "2026-05-24T06:13:34.645875",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Administration Committee Minutes 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05142026-7374",
+    "scraped_at": "2026-05-24T06:13:34.645893",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-23",
+    "title": "Administration Committee Minutes 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04232026-7334",
+    "scraped_at": "2026-05-24T06:13:34.645940",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Board of Commissioners Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7379",
+    "scraped_at": "2026-05-24T06:13:34.646728",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Board of Commissioners Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7366",
+    "scraped_at": "2026-05-24T06:13:34.646756",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Board of Commissioners Minutes 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05142026-7366",
+    "scraped_at": "2026-05-24T06:13:34.646771",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-07",
+    "title": "Board of Commissioners Minutes 2026-05-07",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05072026-7355",
+    "scraped_at": "2026-05-24T06:13:34.646814",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Committee of the Whole",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Committee of the Whole Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7378",
+    "scraped_at": "2026-05-24T06:13:34.647601",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Finance Committee Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7380",
+    "scraped_at": "2026-05-24T06:13:34.647971",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Finance Committee Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7375",
+    "scraped_at": "2026-05-24T06:13:34.648002",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Finance Committee Minutes 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05142026-7375",
+    "scraped_at": "2026-05-24T06:13:34.648021",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-23",
+    "title": "Finance Committee Minutes 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04232026-7335",
+    "scraped_at": "2026-05-24T06:13:34.648066",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-06",
+    "title": "Health Department - Board of Health Agenda 2026-05-06",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05062026-7365",
+    "scraped_at": "2026-05-24T06:13:34.648575",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-01",
+    "title": "Health Department - Board of Health Agenda 2026-04-01",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_04012026-7364",
+    "scraped_at": "2026-05-24T06:13:34.648602",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-01",
+    "title": "Health Department - Board of Health Minutes 2026-04-01",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04012026-7364",
+    "scraped_at": "2026-05-24T06:13:34.648618",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Sewage Appeal Board",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-13",
+    "title": "Health Department - Sewage Appeal Board Agenda 2026-05-13",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05132026-7352",
+    "scraped_at": "2026-05-24T06:13:34.648835",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Sewage Appeal Board",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-13",
+    "title": "Health Department - Sewage Appeal Board Minutes 2026-05-13",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05132026-7352",
+    "scraped_at": "2026-05-24T06:13:34.648850",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Personnel & Human Services Committee Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7381",
+    "scraped_at": "2026-05-24T06:13:34.649026",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Personnel & Human Services Committee Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7376",
+    "scraped_at": "2026-05-24T06:13:34.649054",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Personnel & Human Services Committee Minutes 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05142026-7376",
+    "scraped_at": "2026-05-24T06:13:34.649069",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-23",
+    "title": "Personnel & Human Services Committee Minutes 2026-04-23",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_04232026-7350",
+    "scraped_at": "2026-05-24T06:13:34.649113",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7382",
+    "scraped_at": "2026-05-24T06:13:34.649614",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7383",
+    "scraped_at": "2026-05-24T06:13:34.649638",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7384",
+    "scraped_at": "2026-05-24T06:13:34.649663",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7385",
+    "scraped_at": "2026-05-24T06:13:34.649688",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7386",
+    "scraped_at": "2026-05-24T06:13:34.649712",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7387",
+    "scraped_at": "2026-05-24T06:13:34.649735",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7388",
+    "scraped_at": "2026-05-24T06:13:34.649760",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7389",
+    "scraped_at": "2026-05-24T06:13:34.649785",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7390",
+    "scraped_at": "2026-05-24T06:13:34.649812",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7391",
+    "scraped_at": "2026-05-24T06:13:34.649840",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7392",
+    "scraped_at": "2026-05-24T06:13:34.649865",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7393",
+    "scraped_at": "2026-05-24T06:13:34.649889",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7394",
+    "scraped_at": "2026-05-24T06:13:34.649914",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7395",
+    "scraped_at": "2026-05-24T06:13:34.649938",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Resolutions Agenda 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05212026-7396",
+    "scraped_at": "2026-05-24T06:13:34.649962",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Resolutions Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7367",
+    "scraped_at": "2026-05-24T06:13:34.649988",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Resolutions Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7368",
+    "scraped_at": "2026-05-24T06:13:34.650013",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Resolutions Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7369",
+    "scraped_at": "2026-05-24T06:13:34.650037",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Resolutions Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7370",
+    "scraped_at": "2026-05-24T06:13:34.650061",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Resolutions Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7371",
+    "scraped_at": "2026-05-24T06:13:34.650085",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Resolutions Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7372",
+    "scraped_at": "2026-05-24T06:13:34.650113",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Resolutions Agenda 2026-05-14",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05142026-7373",
+    "scraped_at": "2026-05-24T06:13:34.650141",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Administration Committee Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7406",
+    "scraped_at": "2026-05-31T06:14:03.532645",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-21",
+    "title": "Administration Committee Minutes 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05212026-7377",
+    "scraped_at": "2026-05-31T06:14:03.532710",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Board of Commissioners Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7405",
+    "scraped_at": "2026-05-31T06:14:03.533642",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-21",
+    "title": "Board of Commissioners Minutes 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05212026-7379",
+    "scraped_at": "2026-05-31T06:14:03.533687",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Committee of the Whole",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-21",
+    "title": "Committee of the Whole Minutes 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05212026-7378",
+    "scraped_at": "2026-05-31T06:14:03.534673",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Finance Committee Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7407",
+    "scraped_at": "2026-05-31T06:14:03.535075",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-21",
+    "title": "Finance Committee Minutes 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05212026-7380",
+    "scraped_at": "2026-05-31T06:14:03.535120",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Personnel & Human Services Committee Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7408",
+    "scraped_at": "2026-05-31T06:14:03.536231",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Personnel & Human Services Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-21",
+    "title": "Personnel & Human Services Committee Minutes 2026-05-21",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05212026-7381",
+    "scraped_at": "2026-05-31T06:14:03.536276",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Resolutions Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7398",
+    "scraped_at": "2026-05-31T06:14:03.537642",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Resolutions Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7399",
+    "scraped_at": "2026-05-31T06:14:03.537668",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Resolutions Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7400",
+    "scraped_at": "2026-05-31T06:14:03.537695",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Resolutions Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7401",
+    "scraped_at": "2026-05-31T06:14:03.537721",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Resolutions Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7402",
+    "scraped_at": "2026-05-31T06:14:03.537749",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Resolutions Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7403",
+    "scraped_at": "2026-05-31T06:14:03.537775",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-28",
+    "title": "Resolutions Agenda 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_05282026-7404",
+    "scraped_at": "2026-05-31T06:14:03.537801",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Administration Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-28",
+    "title": "Administration Committee Minutes 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05282026-7406",
+    "scraped_at": "2026-06-07T06:15:56.658854",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-04",
+    "title": "Board of Commissioners Agenda 2026-06-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06042026-7414",
+    "scraped_at": "2026-06-07T06:15:56.659840",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-28",
+    "title": "Board of Commissioners Minutes 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05282026-7405",
+    "scraped_at": "2026-06-07T06:15:56.659886",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Finance Committee",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-28",
+    "title": "Finance Committee Minutes 2026-05-28",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05282026-7407",
+    "scraped_at": "2026-06-07T06:15:56.661272",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-03",
+    "title": "Health Department - Board of Health Agenda 2026-06-03",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06032026-7410",
+    "scraped_at": "2026-06-07T06:15:56.661952",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Board of Health",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-06",
+    "title": "Health Department - Board of Health Minutes 2026-05-06",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_05062026-7365",
+    "scraped_at": "2026-06-07T06:15:56.661997",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Health Department - Sewage Appeal Board",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-03",
+    "title": "Health Department - Sewage Appeal Board Agenda 2026-06-03",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06032026-7397",
+    "scraped_at": "2026-06-07T06:15:56.662217",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-04",
+    "title": "Resolutions Agenda 2026-06-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06042026-7411",
+    "scraped_at": "2026-06-07T06:15:56.663158",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-04",
+    "title": "Resolutions Agenda 2026-06-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06042026-7412",
+    "scraped_at": "2026-06-07T06:15:56.663184",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-04",
+    "title": "Resolutions Agenda 2026-06-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06042026-7413",
+    "scraped_at": "2026-06-07T06:15:56.663211",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-04",
+    "title": "Resolutions Agenda 2026-06-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06042026-7415",
+    "scraped_at": "2026-06-07T06:15:56.663246",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-04",
+    "title": "Resolutions Agenda 2026-06-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06042026-7416",
+    "scraped_at": "2026-06-07T06:15:56.663277",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Board of Commissioners Agenda 2026-06-11",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06112026-7417",
+    "scraped_at": "2026-06-14T06:17:05.564278",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda",
+      "county-board"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Board of Commissioners",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-04",
+    "title": "Board of Commissioners Minutes 2026-06-04",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Minutes/_06042026-7414",
+    "scraped_at": "2026-06-14T06:17:05.564323",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "county-board",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Resolutions Agenda 2026-06-11",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06112026-7418",
+    "scraped_at": "2026-06-14T06:17:05.567676",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Resolutions Agenda 2026-06-11",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06112026-7419",
+    "scraped_at": "2026-06-14T06:17:05.567703",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "berrien-county-mi",
+    "body_name": "Resolutions",
+    "place": "Berrien County",
+    "state": "mi",
+    "level": "county",
+    "county": "berrien",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Resolutions Agenda 2026-06-11",
+    "url": "https://www.berriencounty.org/AgendaCenter/ViewFile/Agenda/_06112026-7420",
+    "scraped_at": "2026-06-14T06:17:05.567730",
+    "source_url": "https://www.berriencounty.org/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
   }
 ]

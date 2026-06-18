@@ -3760,5 +3760,167 @@
       "city-council",
       "document"
     ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-05-18",
+    "title": "City Council - Special Work Session \u2013 Monday, May 18, 2026, 7:00 p.m. \u2014 2026-05-18",
+    "url": "https://grandhaven.org/downloads/_news_/051826sws.pdf",
+    "scraped_at": "2026-05-24T06:13:54.330559",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-05-18",
+    "title": "City Council Meeting \u2013 Monday, May 18, 2026, 7:30 p.m. \u2014 2026-05-18",
+    "url": "https://grandhaven.org/downloads/_news_/05182026cm.pdf",
+    "scraped_at": "2026-05-24T06:13:54.330583",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-05-07",
+    "title": "2026-05-07 Council Special Joint Meeting with BLP",
+    "url": "https://grandhaven.org/downloads/minutes/city-council/05072026sjm.pdf",
+    "scraped_at": "2026-05-24T06:13:54.331453",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-05-04",
+    "title": "2026-05-04 Council Meeting",
+    "url": "https://grandhaven.org/downloads/minutes/city-council/05042026cm.pdf",
+    "scraped_at": "2026-05-24T06:13:54.331461",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-04-27",
+    "title": "2026-04-27 Council Meeting",
+    "url": "https://grandhaven.org/downloads/minutes/city-council/04272026cm.pdf",
+    "scraped_at": "2026-05-24T06:13:54.331468",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-04-15",
+    "title": "2026-04-15 Council Special Work Session",
+    "url": "https://grandhaven.org/downloads/minutes/city-council/04152026sws.pdf",
+    "scraped_at": "2026-05-24T06:13:54.331475",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-04-13",
+    "title": "2026-04-13 Council Meeting",
+    "url": "https://grandhaven.org/downloads/minutes/city-council/04132026cm.pdf",
+    "scraped_at": "2026-05-24T06:13:54.331480",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-04-13",
+    "title": "2026-04-13 Council Special Work Session",
+    "url": "https://grandhaven.org/downloads/minutes/city-council/04132026ws.pdf",
+    "scraped_at": "2026-05-24T06:13:54.331486",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "grand-haven-mi",
+    "body_name": "City of Grand Haven City Council",
+    "place": "Grand Haven",
+    "state": "mi",
+    "level": "city",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-06-01",
+    "title": "City Council Meeting \u2013 Monday, June 1, 2026, 7:30 p.m. \u2014 2026-06-01",
+    "url": "https://grandhaven.org/downloads/_news_/edited_06012026cm-_final.pdf",
+    "scraped_at": "2026-06-07T06:16:20.127674",
+    "source_url": "https://grandhaven.org/city-services/meeting-agendas-minutes-notices/",
+    "tags": [
+      "city-council",
+      "document"
+    ]
   }
 ]

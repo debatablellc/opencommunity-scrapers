@@ -14742,5 +14742,81 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "marquette-area-public-schools-mi",
+    "body_name": "Marquette Area Public Schools Board of Education",
+    "place": "Marquette",
+    "state": "mi",
+    "level": "school",
+    "county": "marquette",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Marquette Area Public Schools Board of Education Agenda \u2014 2026-05-18",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1492?meeting=742947",
+    "scraped_at": "2026-05-24T06:13:46.838939",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1492",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "marquette-area-public-schools-mi",
+    "body_name": "Marquette Area Public Schools Board of Education",
+    "place": "Marquette",
+    "state": "mi",
+    "level": "school",
+    "county": "marquette",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "Marquette Area Public Schools Board of Education Agenda \u2014 2026-05-04",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1492?meeting=742757",
+    "scraped_at": "2026-05-24T06:13:46.839079",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1492",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "marquette-area-public-schools-mi",
+    "body_name": "Marquette Area Public Schools Board of Education",
+    "place": "Marquette",
+    "state": "mi",
+    "level": "school",
+    "county": "marquette",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "Marquette Area Public Schools Board of Education Minutes \u2014 2026-03-23",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1492?meeting=736474",
+    "scraped_at": "2026-05-24T06:13:46.839261",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1492",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "marquette-area-public-schools-mi",
+    "body_name": "Marquette Area Public Schools Board of Education",
+    "place": "Marquette",
+    "state": "mi",
+    "level": "school",
+    "county": "marquette",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "Marquette Area Public Schools Board of Education Minutes \u2014 2026-03-23",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1492?meeting=736472",
+    "scraped_at": "2026-05-24T06:13:46.839350",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1492",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

@@ -3500,5 +3500,664 @@
     "tags": [
       "notice"
     ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Agenda 2026 05 11",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Agenda-2026-05-11.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946294",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Council Packet 2026 05 11",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Council-Packet-2026-05-11.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946303",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Agenda 2026 04 27",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Agenda-2026-04-27.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946312",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Signed Minutes 2026 04 27",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Signed-Minutes-2026-04-27.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946321",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Council Packet 2026 04 27",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Council-Packet-2026-04-27.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946329",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Agenda Workshop 2026 04 27",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Agenda-Workshop-2026-04-27.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946337",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Signed Workshop Minutes 2026 04 27",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Signed-Workshop-Minutes-2026-04-27.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946345",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Budget Workshop Guide",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Budget-Workshop-Guide.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946779",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "budget",
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Signed Minutes 2026 04 13",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Signed-Minutes-2026-04-13.pdf",
+    "scraped_at": "2026-05-24T06:13:09.946805",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "Budget Fiscal Year 2026-2027",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/City-of-Hastings-Annual-Budget-Fiscal-Year-2026-2027.pdf",
+    "scraped_at": "2026-05-24T06:13:09.947340",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "budget",
+      "city-council",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Planning Commission",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "Planning Commission Agenda 05 04 2026",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Planning-Commission-Agenda-05-04-2026.pdf",
+    "scraped_at": "2026-05-24T06:13:11.210634",
+    "source_url": "https://www.hastingsmi.gov/boards/planning-commission",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Planning Commission",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "planning 05_05_2026",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/planning-05_05_2026.pdf",
+    "scraped_at": "2026-05-24T06:13:11.210673",
+    "source_url": "https://www.hastingsmi.gov/boards/planning-commission",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Planning Commission",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-04",
+    "title": "Planning Commission Packet 05 04 2026",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Planning-Commission-Packet-05-04-2026.pdf",
+    "scraped_at": "2026-05-24T06:13:11.210714",
+    "source_url": "https://www.hastingsmi.gov/boards/planning-commission",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Zoning Board of Appeals",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "ZBA 06.21.26 Cancellation",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/ZBA-06.21.26-Cancellation.pdf",
+    "scraped_at": "2026-05-24T06:13:12.313947",
+    "source_url": "https://www.hastingsmi.gov/boards/zoning-board-of-appeals",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Zoning Board of Appeals",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "ZBA 05.19.26 Cancellation",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/ZBA-05.19.26-Cancellation.pdf",
+    "scraped_at": "2026-05-24T06:13:12.313987",
+    "source_url": "https://www.hastingsmi.gov/boards/zoning-board-of-appeals",
+    "tags": [
+      "document",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Downtown Development Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "05.21.2026 DDA Meeting Agenda",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/05.21.2026-DDA-Meeting-Agenda.pdf",
+    "scraped_at": "2026-05-24T06:13:13.382695",
+    "source_url": "https://www.hastingsmi.gov/boards/downtown-development-authority-dda",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Downtown Development Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "05.21.2026 DDA Digital Packet",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/05.21.2026-DDA-Digital-Packet.pdf",
+    "scraped_at": "2026-05-24T06:13:13.382738",
+    "source_url": "https://www.hastingsmi.gov/boards/downtown-development-authority-dda",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Brownfield Redevelopment Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "AGE 04.23.2026 Regular Meeting",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/AGE-04.23.2026-Regular-Meeting.pdf",
+    "scraped_at": "2026-05-24T06:13:16.687317",
+    "source_url": "https://www.hastingsmi.gov/boards/bra",
+    "tags": [
+      "bra",
+      "document"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Brownfield Redevelopment Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "04. 23.26 DRAFT BRA Special Meeting Minutes",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/04.-23.26-DRAFT-BRA-Special-Meeting-Minutes.pdf",
+    "scraped_at": "2026-05-24T06:13:16.687364",
+    "source_url": "https://www.hastingsmi.gov/boards/bra",
+    "tags": [
+      "bra",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Brownfield Redevelopment Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "04.23.26 BRA Digital Packet",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/04.23.26-BRA-Digital-Packet.pdf",
+    "scraped_at": "2026-05-24T06:13:16.687399",
+    "source_url": "https://www.hastingsmi.gov/boards/bra",
+    "tags": [
+      "agenda",
+      "bra"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City of Hastings",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-05-06",
+    "title": "NOTICE OF PUBLIC HEARING \u2013 NORTH RIDGE ESTATES PUD MODIFICATION AND FINAL SITE PLAN APPROVAL",
+    "url": "https://www.hastingsmi.gov/notice-of-public-hearing-north-ridge-estates-pud-modification-and-final-site-plan-approval",
+    "scraped_at": "2026-05-24T06:13:24.968094",
+    "source_url": "https://www.hastingsmi.gov/wp-json/wp/v2/posts?categories=public_notice&per_page=50",
+    "tags": [
+      "notice",
+      "public-hearing",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City of Hastings",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-05-06",
+    "title": "NOTICE OF PUBLIC HEARING \u2013 SPECIAL USE PERMIT FOR 1505 N CHURCH ST",
+    "url": "https://www.hastingsmi.gov/notice-of-public-hearing-special-use-permit-for-1505-n-church-st",
+    "scraped_at": "2026-05-24T06:13:24.968921",
+    "source_url": "https://www.hastingsmi.gov/wp-json/wp/v2/posts?categories=public_notice&per_page=50",
+    "tags": [
+      "development",
+      "notice",
+      "public-hearing",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Agenda 2026 05 26",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Agenda-2026-05-26.pdf",
+    "scraped_at": "2026-05-31T06:13:41.366139",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Council Packet 2026 05 26",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Council-Packet-2026-05-26.pdf",
+    "scraped_at": "2026-05-31T06:13:41.366160",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Signed Minutes 2026 05 11",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Signed-Minutes-2026-05-11.pdf",
+    "scraped_at": "2026-05-31T06:13:41.366181",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Planning Commission",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": null,
+    "title": "planning 06_01_2026",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/planning-06_01_2026.pdf",
+    "scraped_at": "2026-05-31T06:13:42.447052",
+    "source_url": "https://www.hastingsmi.gov/boards/planning-commission",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Downtown Development Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "05.21.26 DRAFT DDA Minutes",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/05.21.26-DRAFT-DDA-Minutes.pdf",
+    "scraped_at": "2026-05-31T06:13:44.599011",
+    "source_url": "https://www.hastingsmi.gov/boards/downtown-development-authority-dda",
+    "tags": [
+      "dda",
+      "development",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Brownfield Redevelopment Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": null,
+    "title": "05.28.26 BRA Cancellation Notice",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/05.28.26-BRA-Cancellation-Notice.pdf",
+    "scraped_at": "2026-05-31T06:13:47.725007",
+    "source_url": "https://www.hastingsmi.gov/boards/bra",
+    "tags": [
+      "bra",
+      "notice"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City of Hastings",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-05-28",
+    "title": "Thursday, May 28, 2026, Brownfield Redevelopment Authority Meeting Cancelled",
+    "url": "https://www.hastingsmi.gov/thursday-may-28-2026-brownfield-redevelopment-authority-meeting-cancelled",
+    "scraped_at": "2026-05-31T06:13:55.552996",
+    "source_url": "https://www.hastingsmi.gov/wp-json/wp/v2/posts?categories=public_notice&per_page=50",
+    "tags": [
+      "notice"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-05",
+    "title": "Council Packet 2026 06 05",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Council-Packet-2026-06-05.pdf",
+    "scraped_at": "2026-06-07T06:15:13.860098",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Planning Commission",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "document",
+    "meeting_date": "2026-06-01",
+    "title": "age06012026",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/age06012026.pdf",
+    "scraped_at": "2026-06-07T06:15:15.975501",
+    "source_url": "https://www.hastingsmi.gov/boards/planning-commission",
+    "tags": [
+      "document",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Agenda 2026 06 08",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Agenda-2026-06-08-1.pdf",
+    "scraped_at": "2026-06-14T06:15:57.972419",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City Council",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-26",
+    "title": "Signed Minutes 2026 05 26",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/Signed-Minutes-2026-05-26.pdf",
+    "scraped_at": "2026-06-14T06:15:57.972470",
+    "source_url": "https://www.hastingsmi.gov/boards/city-council",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Downtown Development Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "06.18.2026 DDA Meeting Agenda",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/06.18.2026-DDA-Meeting-Agenda.pdf",
+    "scraped_at": "2026-06-14T06:16:15.903580",
+    "source_url": "https://www.hastingsmi.gov/boards/downtown-development-authority-dda",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "Hastings Downtown Development Authority",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "agenda",
+    "meeting_date": null,
+    "title": "06.18.26 DDA Digital Packet",
+    "url": "https://www.hastingsmi.gov/wp-content/uploads/06.18.26-DDA-Digital-Packet.pdf",
+    "scraped_at": "2026-06-14T06:16:15.903639",
+    "source_url": "https://www.hastingsmi.gov/boards/downtown-development-authority-dda",
+    "tags": [
+      "agenda",
+      "dda",
+      "development"
+    ]
+  },
+  {
+    "org_slug": "hastings-city-mi",
+    "body_name": "City of Hastings",
+    "place": "Hastings",
+    "state": "mi",
+    "level": "city",
+    "county": "barry",
+    "asset_type": "notice",
+    "meeting_date": "2026-06-12",
+    "title": "PUBLIC NOTICE-ADOPTION OF ORDINANCE 637",
+    "url": "https://www.hastingsmi.gov/public-notice-adoption-of-ordinance-637",
+    "scraped_at": "2026-06-14T06:16:57.661462",
+    "source_url": "https://www.hastingsmi.gov/wp-json/wp/v2/posts?categories=public_notice&per_page=50",
+    "tags": [
+      "notice",
+      "ordinance"
+    ]
   }
 ]

@@ -1,0 +1,354 @@
+# wisconsin.yaml
+# --------------
+# OpenCommunity Project — registry of Wisconsin government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: Milwaukee (WI-4), Madison (WI-2), WI-3 (quintessential swing district —
+#   flipped R 2022), WI-1 (Kenosha/Racine — Janesville), Green Bay (WI-8 lean R).
+#   Active battlegrounds: Act 10 legacy (public sector union restrictions),
+#   school funding referenda (revenue caps force frequent referenda), PFAS
+#   contamination (military bases, Fox Valley paper mills), water (Great Lakes
+#   Compact), abortion (Planned Parenthood restoration post-Dobbs), election
+#   administration, and Foxconn aftermath (Mount Pleasant).
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until
+#   confirmed against live endpoints.
+#   Run: python run.py --registry registry/wisconsin.yaml --segment-dir output/wi --slug <slug>
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-wi  e.g. milwaukee-wi
+
+# -----------------------------------------------------------------------
+# MILWAUKEE — WI-4; largest city; water, policing, schools
+# -----------------------------------------------------------------------
+
+- name: "Milwaukee Common Council"
+  org_slug: "milwaukee-wi"
+  place: "Milwaukee"
+  state: wi
+  level: city
+  platform: legistar
+  platform_url: "https://milwaukee.legistar.com/Calendar.aspx"
+  legistar_client: "milwaukee"
+  priority: 1
+  notes: >
+    15-district council. Legistar confirmed working.
+    Active: Milwaukee Police Department Act 12 oversight (state law limited city's
+    ability to cut MPD budget — ongoing legal fight), lead pipe replacement
+    (Milwaukee is largest city with 100% lead service lines — $794M federal grant),
+    affordable housing (Housing Authority reform, inclusionary zoning debate),
+    Bucks/Deer District development spillover, RNC 2024 aftermath infrastructure,
+    downtown office vacancy, 30th Street Corridor industrial development.
+    Legistar client: milwaukee.
+
+- name: "Milwaukee County Board of Supervisors"
+  org_slug: "milwaukee-county-wi"
+  place: "Milwaukee County"
+  state: wi
+  level: county
+  platform: legistar
+  platform_url: "https://milwaukeecounty.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "milwaukeecounty"
+  priority: 1
+  notes: >
+    940K residents. Active: Milwaukee County Mental Health Complex reform,
+    House of Correction conditions, pension fund solvency (structural deficit),
+    Milwaukee Mitchell Airport development, Great Lakes Water Authority
+    (MMSD — regional water system), county parks system funding, transit
+    (MCTS service cuts).
+
+- name: "Milwaukee Public Schools Board of School Directors"
+  org_slug: "milwaukee-public-schools-wi"
+  place: "Milwaukee"
+  state: wi
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/wi/milps/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    ~67K students. Active: William Penn analog — Wisconsin school funding
+    inadequacy litigation, MPS referenda (revenue caps force frequent public
+    votes), teacher contract under Act 10 framework, school safety (SROs),
+    voucher program impact (Milwaukee was first US voucher program — 1990),
+    declining enrollment and school closures, ESSER fund cliff.
+
+# -----------------------------------------------------------------------
+# MADISON / DANE COUNTY — WI-2; progressive anchor; university
+# -----------------------------------------------------------------------
+
+- name: "Madison City Council"
+  org_slug: "madison-wi"
+  place: "Madison"
+  state: wi
+  level: city
+  platform: legistar
+  platform_url: "https://madison.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "madison"
+  priority: 1
+  notes: >
+    20-district council. Active: homelessness (Beacon shelter expansion, tent city
+    sweeps), housing affordability in UW-Madison market, PFAS contamination in
+    Madison water supply (Truax Field/Air National Guard), police reform (SPD
+    staffing crisis — voters rejected defunding referendum), transit (Madison
+    Metro BRT implementation), Foxconn fallout (supply chain in Dane County).
+    Legistar client: madison.
+
+- name: "Dane County Board of Supervisors"
+  org_slug: "dane-county-wi"
+  place: "Dane County"
+  state: wi
+  level: county
+  platform: legistar
+  platform_url: "https://danecounty.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "danecounty"
+  priority: 1
+  notes: >
+    560K residents. Active: Dane County Regional Airport (MSN) expansion,
+    PFAS groundwater in rural Dane County, affordable housing in fast-growing
+    Sun Prairie/Fitchburg/Verona corridor, organic farm land preservation,
+    Epic Systems campus (Verona — largest private employer in WI) workforce
+    housing. Legistar client: danecounty.
+
+- name: "Madison Metropolitan School District Board of Education"
+  org_slug: "madison-metropolitan-school-district-wi"
+  place: "Madison"
+  state: wi
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/wi/mmsd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    ~25K students. Active: MMSD referenda (revenue cap — district has run multiple
+    successful referenda), school resource officer removal and restoration debate
+    (board voted to remove SROs 2020, restored 2022 under community pressure),
+    LGBTQ+ student support policies (Gender Support Plans), teacher contract
+    under Act 10, Black Excellence initiative.
+
+# -----------------------------------------------------------------------
+# WI-3 — quintessential swing district; La Crosse, Eau Claire, Wausau
+# -----------------------------------------------------------------------
+
+- name: "La Crosse County Board of Supervisors"
+  org_slug: "la-crosse-county-wi"
+  place: "La Crosse County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.lacrossecounty.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    120K residents. WI-3 (quintessential swing — flipped R 2022, most competitive
+    WI district). Active: PFAS contamination (La Crosse airport), Mississippi River
+    flooding and floodplain management, affordable housing in UW-La Crosse market,
+    opioid crisis response, county mental health programs under Act 10 constraints.
+
+- name: "City of La Crosse City Council"
+  org_slug: "la-crosse-wi"
+  place: "La Crosse"
+  state: wi
+  level: city
+  platform: civicengage
+  platform_url: "https://www.cityoflacrosse.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    52K residents. WI-3 bellwether. Active: Mississippi River flooding and
+    infrastructure, downtown development, UW-La Crosse enrollment impact on
+    housing, homelessness (La Crosse has higher per-capita homeless rate than
+    Milwaukee), short-term rental regulation.
+
+- name: "Eau Claire County Board of Supervisors"
+  org_slug: "eau-claire-county-wi"
+  place: "Eau Claire County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.eauclairecounty.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    110K residents. WI-3. Active: Chippewa Valley health system (Mayo Clinic
+    Health System Eau Claire — major employer), housing affordability in
+    UWEC market, opioid response, rural broadband in western Eau Claire County.
+
+- name: "Marathon County Board of Supervisors"
+  org_slug: "marathon-county-wi"
+  place: "Marathon County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.co.marathon.wi.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    140K residents. Wausau metro. WI-3 (swing). Active: Wausau Paper legacy
+    economy transition, Fox River PFAS contamination (paper mill legacy),
+    affordable housing, opioid crisis, rural broadband.
+
+# -----------------------------------------------------------------------
+# KENOSHA / RACINE — WI-1; Rittenhouse aftermath; Foxconn; manufacturing
+# -----------------------------------------------------------------------
+
+- name: "Kenosha County Board of Supervisors"
+  org_slug: "kenosha-county-wi"
+  place: "Kenosha County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.kenoshacounty.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    170K residents. WI-1 (lean R). Active: Rittenhouse trial aftermath and
+    community healing, Foxconn development (Mount Pleasant — in Racine County
+    but Kenosha is adjacent and affected), Amazon/warehouse development on I-94
+    corridor, homelessness in downtown Kenosha, Lake Michigan water access
+    (Kenosha draws from lake — contested with Illinois).
+
+- name: "City of Kenosha Common Council"
+  org_slug: "kenosha-wi"
+  place: "Kenosha"
+  state: wi
+  level: city
+  platform: civicengage
+  platform_url: "https://www.kenosha.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    100K residents. Active: post-Rittenhouse/Jacob Blake community healing
+    initiatives, downtown revitalization (Kenosha had significant 2020 unrest),
+    Harbor Park development, affordable housing, JLKSD/Kenosha Unified school
+    relationship, police accountability ordinance debates.
+
+- name: "Racine County Board of Supervisors"
+  org_slug: "racine-county-wi"
+  place: "Racine County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.racinecounty.com/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    200K residents. WI-1. Home of Foxconn Mount Pleasant facility (2017 — $4B
+    subsidy debacle, factory never delivered promised 13K jobs — one of largest
+    corporate subsidy failures in US history). Active: Foxconn site future use,
+    infrastructure debt from Foxconn deal, Village of Mount Pleasant finances,
+    opioid crisis, Lake Michigan water.
+
+- name: "Kenosha Unified School District Board of Education"
+  org_slug: "kenosha-unified-school-district-wi"
+  place: "Kenosha"
+  state: wi
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/wi/kusd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    ~18K students. Active: Act 10 teacher contract, school referenda (revenue caps),
+    DEI programming debates, school safety post-2020 unrest, charter school
+    expansion, bilingual education for growing Latino population.
+
+# -----------------------------------------------------------------------
+# GREEN BAY / BROWN COUNTY — WI-8 lean R; paper industry; election admin
+# -----------------------------------------------------------------------
+
+- name: "Brown County Board of Supervisors"
+  org_slug: "brown-county-wi"
+  place: "Brown County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.browncountywi.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    270K residents. WI-8 (lean R). Active: Green Bay election administration
+    (2020 — Mark Zuckerberg "Zuck Bucks" grant became national story; state
+    legislature banned outside election funding), PFAS in Fox River (paper mill
+    legacy — one of most contaminated rivers in US), Titletown District
+    development (Packers-adjacent), Oneida Nation relationship.
+
+- name: "City of Green Bay City Council"
+  org_slug: "green-bay-wi"
+  place: "Green Bay"
+  state: wi
+  level: city
+  platform: civicengage
+  platform_url: "https://greenbaywi.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    110K residents. WI-8. Large Hmong and Latino community. Active: election
+    administration reform (city clerk was center of 2020 controversy), Lambeau
+    Field neighboring development, affordable housing, PFAS remediation,
+    immigrant community services, downtown development.
+
+- name: "Green Bay Area Public Schools Board of Education"
+  org_slug: "green-bay-area-public-schools-wi"
+  place: "Green Bay"
+  state: wi
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/wi/gbaps/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    ~18K students. Majority-minority district (Hmong, Latino, Black).
+    Active: Act 10 teacher contract, revenue referenda, bilingual/ELL programs,
+    voucher impact, school safety.
+
+# -----------------------------------------------------------------------
+# WAUKESHA COUNTY — WI-5; reliably R; crucial to statewide balance
+# -----------------------------------------------------------------------
+
+- name: "Waukesha County Board of Supervisors"
+  org_slug: "waukesha-county-wi"
+  place: "Waukesha County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.waukesha.co.wi.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    410K residents. WI-5 (safe R). Most reliably Republican county in WI —
+    a critical R margin-builder that offsets Milwaukee Dem margins statewide.
+    Active: Waukesha water diversion (Great Lakes Compact — Waukesha is only
+    city to receive a Great Lakes diversion outside the basin — landmark
+    2016 decision, ongoing monitoring), suburban development, school vouchers.
+
+- name: "City of Waukesha Common Council"
+  org_slug: "waukesha-wi"
+  place: "Waukesha"
+  state: wi
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ci.waukesha.wi.us/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    76K residents. Active: Great Lakes water diversion implementation (landmark
+    pipeline from Lake Michigan), Waukesha parade attack (Darrell Brooks —
+    November 2021, 6 killed) community recovery and downtown healing initiatives,
+    housing development adjacent to new water supply.
+
+# -----------------------------------------------------------------------
+# OUTAGAMIE / WINNEBAGO — Fox Cities; WI-6 lean R; PFAS; paper mills
+# -----------------------------------------------------------------------
+
+- name: "Outagamie County Board of Supervisors"
+  org_slug: "outagamie-county-wi"
+  place: "Outagamie County"
+  state: wi
+  level: county
+  platform: civicengage
+  platform_url: "https://www.outagamie.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    190K residents. Appleton metro. WI-6 (lean R). Active: PFAS contamination
+    (Appleton airport, paper mill sites — Fox River PFAS is a major statewide
+    story), affordable housing for paper industry workforce transition,
+    broadband in rural Outagamie, opioid response.
+
+- name: "City of Appleton Common Council"
+  org_slug: "appleton-wi"
+  place: "Appleton"
+  state: wi
+  level: city
+  platform: civicengage
+  platform_url: "https://www.appleton.org/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    78K residents. WI-6. Active: PFAS groundwater contamination remediation,
+    downtown development (Fox Cities Performing Arts Center area), housing
+    affordability, Outagamie County PFAS litigation coordination.

@@ -967,5 +967,379 @@
     "tags": [
       "minutes"
     ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Board of Supervisors Meeting",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-13",
+    "title": "Board of Supervisors Meeting Agenda 2026-05-13",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_05132026-1169",
+    "scraped_at": "2026-05-24T06:16:48.645474",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Board of Supervisors Meeting",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-22",
+    "title": "Board of Supervisors Meeting Minutes 2026-04-22",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_04222026-1168",
+    "scraped_at": "2026-05-24T06:16:48.645532",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Board of Supervisors Meeting",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-08",
+    "title": "Board of Supervisors Meeting Minutes 2026-04-08",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_04082026-1167",
+    "scraped_at": "2026-05-24T06:16:48.645579",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Human Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-05",
+    "title": "Human Services Committee Agenda 2026-05-05",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_05052026-1187",
+    "scraped_at": "2026-05-24T06:16:48.646090",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Public Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-05",
+    "title": "Public Services Committee Agenda 2026-05-05",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_05052026-1198",
+    "scraped_at": "2026-05-24T06:16:48.646943",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Ways and Means Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-11",
+    "title": "Ways and Means Committee Agenda 2026-05-11",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_05112026-1213",
+    "scraped_at": "2026-05-24T06:16:48.647179",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Board of Supervisors Meeting",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-27",
+    "title": "Board of Supervisors Meeting Agenda 2026-05-27",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_05272026-1170",
+    "scraped_at": "2026-05-31T06:16:37.862875",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Board of Supervisors Meeting",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-13",
+    "title": "Board of Supervisors Meeting Minutes 2026-05-13",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_05132026-1169",
+    "scraped_at": "2026-05-31T06:16:37.862941",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Human Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-05",
+    "title": "Human Services Committee Minutes 2026-05-05",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_05052026-1187",
+    "scraped_at": "2026-05-31T06:16:37.863710",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Public Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-05",
+    "title": "Public Services Committee Minutes 2026-05-05",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_05052026-1198",
+    "scraped_at": "2026-05-31T06:16:37.864109",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Ways and Means Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Ways and Means Committee Agenda 2026-05-26",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_05262026-1214",
+    "scraped_at": "2026-05-31T06:16:37.864314",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Ways and Means Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Ways and Means Committee Minutes 2026-05-11",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_05112026-1213",
+    "scraped_at": "2026-05-31T06:16:37.864354",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Ways and Means Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Ways and Means Committee Minutes 2026-04-20",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_04202026-1212",
+    "scraped_at": "2026-05-31T06:16:37.864447",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Human Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Human Services Committee Agenda 2026-06-02",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_06022026-1188",
+    "scraped_at": "2026-06-07T06:19:35.110084",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Public Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "Public Services Committee Agenda 2026-06-02",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_06022026-1199",
+    "scraped_at": "2026-06-07T06:19:35.110507",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Ways and Means Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-26",
+    "title": "Ways and Means Committee Minutes 2026-05-26",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_05262026-1214",
+    "scraped_at": "2026-06-07T06:19:35.110847",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Board of Supervisors Meeting",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-10",
+    "title": "Board of Supervisors Meeting Agenda 2026-06-10",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_06102026-1171",
+    "scraped_at": "2026-06-14T06:20:09.535148",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Human Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-02",
+    "title": "Human Services Committee Minutes 2026-06-02",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_06022026-1188",
+    "scraped_at": "2026-06-14T06:20:09.535937",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Planning Board",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "Planning Board Agenda 2026-06-11",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_06112026-1232",
+    "scraped_at": "2026-06-14T06:20:09.536728",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Planning Board",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Planning Board Agenda 2026-05-14",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_05142026-1231",
+    "scraped_at": "2026-06-14T06:20:09.536755",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Public Services Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-02",
+    "title": "Public Services Committee Minutes 2026-06-02",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Minutes/_06022026-1199",
+    "scraped_at": "2026-06-14T06:20:09.536956",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "livingston-county-mi",
+    "body_name": "Ways and Means Committee",
+    "place": "Livingston County",
+    "state": "mi",
+    "level": "county",
+    "county": "livingston",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Ways and Means Committee Agenda 2026-06-08",
+    "url": "https://www.livingstoncounty.us/AgendaCenter/ViewFile/Agenda/_06082026-1215",
+    "scraped_at": "2026-06-14T06:20:09.537237",
+    "source_url": "https://www.livingstoncounty.us/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
   }
 ]

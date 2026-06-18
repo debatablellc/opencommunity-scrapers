@@ -2323,5 +2323,670 @@
       "zba",
       "zoning"
     ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Board of Code Appeals",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-14",
+    "title": "Board of Code Appeals Agenda 2026-05-14",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05142026-3074",
+    "scraped_at": "2026-05-24T06:16:33.170404",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Board of Code Appeals",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-14",
+    "title": "Board of Code Appeals Minutes 2026-05-14",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_05142026-3074",
+    "scraped_at": "2026-05-24T06:16:33.170420",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Board of Ordinance Appeals I",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Board of Ordinance Appeals I Agenda 2026-05-18",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05182026-3067",
+    "scraped_at": "2026-05-24T06:16:33.170463",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Board of Ordinance Appeals II",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-06",
+    "title": "Board of Ordinance Appeals II Agenda 2026-05-06",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05062026-3057",
+    "scraped_at": "2026-05-24T06:16:33.170714",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-05",
+    "title": "City Council Minutes 2026-05-05",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_05052026-2767",
+    "scraped_at": "2026-05-24T06:16:33.170998",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-28",
+    "title": "City Council Minutes 2026-04-28",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04282026-2772",
+    "scraped_at": "2026-05-24T06:16:33.171040",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-21",
+    "title": "City Council Minutes 2026-04-21",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04212026-2766",
+    "scraped_at": "2026-05-24T06:16:33.171084",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-14",
+    "title": "City Council Minutes 2026-04-14",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04142026-2771",
+    "scraped_at": "2026-05-24T06:16:33.171133",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-07",
+    "title": "City Council Minutes 2026-04-07",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04072026-2765",
+    "scraped_at": "2026-05-24T06:16:33.171185",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Civil Service Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-04",
+    "title": "Civil Service Commission Minutes 2026-05-04",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_05042026-2955",
+    "scraped_at": "2026-05-24T06:16:33.171746",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "CommUNITY Alliance",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-18",
+    "title": "CommUNITY Alliance Agenda 2026-03-18",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_03182026-3020",
+    "scraped_at": "2026-05-24T06:16:33.171837",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "CommUNITY Alliance",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-18",
+    "title": "CommUNITY Alliance Minutes 2026-03-18",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_03182026-3020",
+    "scraped_at": "2026-05-24T06:16:33.171852",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "General Employees Retirement Board",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "General Employees Retirement Board Agenda 2026-05-21",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05212026-3075",
+    "scraped_at": "2026-05-24T06:16:33.172373",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "General Employees Retirement Board",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "General Employees Retirement Board Minutes 2026-04-16",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04162026-3054",
+    "scraped_at": "2026-05-24T06:16:33.172413",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Library Board of Trustees",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Library Board of Trustees Agenda 2026-05-18",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05182026-3068",
+    "scraped_at": "2026-05-24T06:16:33.172817",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "library-board",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Planning Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-13",
+    "title": "Planning Commission Agenda 2026-05-13",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05132026-3062",
+    "scraped_at": "2026-05-24T06:16:33.173057",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Planning Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-08",
+    "title": "Planning Commission Minutes 2026-04-08",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04082026-3015",
+    "scraped_at": "2026-05-24T06:16:33.173109",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Police & Fire Retirement Board",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Police & Fire Retirement Board Agenda 2026-05-21",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05212026-3069",
+    "scraped_at": "2026-05-24T06:16:33.173380",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "personnel",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Sustainability Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-20",
+    "title": "Sustainability Commission Agenda 2026-05-20",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05202026-3073",
+    "scraped_at": "2026-05-24T06:16:33.173574",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "environment"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "General Employees Retirement Board",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "General Employees Retirement Board Agenda 2026-05-21",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05212026-3078",
+    "scraped_at": "2026-05-31T06:16:28.957004",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "personnel"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Planning Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-27",
+    "title": "Planning Commission Agenda 2026-05-27",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05272026-3076",
+    "scraped_at": "2026-05-31T06:16:28.957831",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Police & Fire Retirement Board",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-16",
+    "title": "Police & Fire Retirement Board Minutes 2026-04-16",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04162026-3051",
+    "scraped_at": "2026-05-31T06:16:28.958473",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes",
+      "personnel",
+      "public-safety"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Zoning Board of Appeals",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-26",
+    "title": "Zoning Board of Appeals Agenda 2026-05-26",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05262026-3077",
+    "scraped_at": "2026-05-31T06:16:28.959181",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Zoning Board of Appeals",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-24",
+    "title": "Zoning Board of Appeals Minutes 2026-02-24",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_02242026-2965",
+    "scraped_at": "2026-05-31T06:16:28.959295",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes",
+      "zba",
+      "zoning"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Board of Ordinance Appeals I",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Board of Ordinance Appeals I Minutes 2026-04-13",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04132026-3046",
+    "scraped_at": "2026-06-07T06:18:53.404684",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-02",
+    "title": "City Council Agenda 2026-06-02",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_06022026-2769",
+    "scraped_at": "2026-06-07T06:18:53.405037",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "city-council"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "City Council Minutes 2026-05-19",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_05192026-2768",
+    "scraped_at": "2026-06-07T06:18:53.405082",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "City Council",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-19",
+    "title": "City Council Minutes 2026-05-19",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_05192026-2773",
+    "scraped_at": "2026-06-07T06:18:53.405127",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "city-council",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Board of Ordinance Appeals I",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-08",
+    "title": "Board of Ordinance Appeals I Agenda 2026-06-08",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_06082026-3079",
+    "scraped_at": "2026-06-14T06:19:58.516329",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "ordinance"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Historical Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-10",
+    "title": "Historical Commission Agenda 2026-06-10",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_06102026-3081",
+    "scraped_at": "2026-06-14T06:19:58.518703",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Housing Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-09",
+    "title": "Housing Commission Agenda 2026-06-09",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_06092026-3084",
+    "scraped_at": "2026-06-14T06:19:58.518812",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "housing"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Housing Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-06-09",
+    "title": "Housing Commission Minutes 2026-06-09",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_06092026-3084",
+    "scraped_at": "2026-06-14T06:19:58.518828",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "housing",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Housing Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-12",
+    "title": "Housing Commission Agenda 2026-05-12",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_05122026-3085",
+    "scraped_at": "2026-06-14T06:19:58.518857",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "housing"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Housing Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-14",
+    "title": "Housing Commission Minutes 2026-04-14",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_04142026-3052",
+    "scraped_at": "2026-06-14T06:19:58.518902",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "housing",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Housing Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-01-13",
+    "title": "Housing Commission Minutes 2026-01-13",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_01132026-2939",
+    "scraped_at": "2026-06-14T06:19:58.518997",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "housing",
+      "minutes"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Planning Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-10",
+    "title": "Planning Commission Agenda 2026-06-10",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Agenda/_06102026-3082",
+    "scraped_at": "2026-06-14T06:19:58.519545",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "sterling-heights-mi",
+    "body_name": "Planning Commission",
+    "place": "Sterling Heights",
+    "state": "mi",
+    "level": "city",
+    "county": "macomb",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-13",
+    "title": "Planning Commission Minutes 2026-05-13",
+    "url": "https://www.sterling-heights.net/AgendaCenter/ViewFile/Minutes/_05132026-3062",
+    "scraped_at": "2026-06-14T06:19:58.519639",
+    "source_url": "https://www.sterling-heights.net/AgendaCenter",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
   }
 ]

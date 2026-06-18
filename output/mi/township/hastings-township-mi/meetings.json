@@ -540,5 +540,77 @@
       "notice",
       "township-board"
     ]
+  },
+  {
+    "org_slug": "hastings-township-mi",
+    "body_name": "Hastings Charter Township Board",
+    "place": "Hastings Township",
+    "state": "mi",
+    "level": "township",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-10",
+    "title": "Hastings Charter Township Board Minutes March 10th",
+    "url": "https://www.hastingstownship.com/minutes-3-10-26.pdf",
+    "scraped_at": "2026-05-24T06:13:25.657725",
+    "source_url": "https://www.hastingstownship.com/minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "hastings-township-mi",
+    "body_name": "Hastings Charter Township Board",
+    "place": "Hastings Township",
+    "state": "mi",
+    "level": "township",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-14",
+    "title": "Hastings Charter Township Board Minutes April 14th",
+    "url": "https://www.hastingstownship.com/minutes-4-14-26-draft.pdf",
+    "scraped_at": "2026-05-24T06:13:25.658024",
+    "source_url": "https://www.hastingstownship.com/minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "hastings-township-mi",
+    "body_name": "Hastings Charter Township Board",
+    "place": "Hastings Township",
+    "state": "mi",
+    "level": "township",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-14",
+    "title": "Hastings Charter Township Board Minutes April 14th",
+    "url": "https://www.hastingstownship.com/minutes-4-14-26.pdf",
+    "scraped_at": "2026-06-14T06:16:58.863466",
+    "source_url": "https://www.hastingstownship.com/minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "hastings-township-mi",
+    "body_name": "Hastings Charter Township Board",
+    "place": "Hastings Township",
+    "state": "mi",
+    "level": "township",
+    "county": "barry",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-12",
+    "title": "Hastings Charter Township Board Minutes May 12th",
+    "url": "https://www.hastingstownship.com/minutes-5-12-26.pdf",
+    "scraped_at": "2026-06-14T06:16:58.863476",
+    "source_url": "https://www.hastingstownship.com/minutes.html",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
   }
 ]

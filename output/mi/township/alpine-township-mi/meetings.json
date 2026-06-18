@@ -3004,5 +3004,149 @@
       "minutes",
       "planning-commission"
     ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Board of Trustees",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Alpine Township Board of Trustees Agenda \u2014 2026-05-18",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Government/Board%20Of%20Trustees/Agendas%20Minutes%20Packets/2026/Agendas/Board%20of%20Trustees%20Agenda%20for%205-18-2026%20Meeting.pdf",
+    "scraped_at": "2026-05-24T06:01:04.164141",
+    "source_url": "https://alpinetwp.gov/government/board_of_trustees/agendas_minutes.php",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Board of Trustees",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-05-18",
+    "title": "Alpine Township Board of Trustees Packet \u2014 2026-05-18",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Government/Board%20Of%20Trustees/Agendas%20Minutes%20Packets/2026/Packet/Packet%20for%20Board%20of%20Trustees%20Meeting%205-18-26.pdf",
+    "scraped_at": "2026-05-24T06:01:04.164209",
+    "source_url": "https://alpinetwp.gov/government/board_of_trustees/agendas_minutes.php",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Board of Trustees",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-30",
+    "title": "Alpine Township Board of Trustees Agenda \u2014 2026-04-30",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Government/Board%20Of%20Trustees/Agendas%20Minutes%20Packets/2026/Agendas/Board%20of%20Trustees%20Agenda%20for%204-30-2026%20Meeting.pdf",
+    "scraped_at": "2026-05-24T06:01:04.164259",
+    "source_url": "https://alpinetwp.gov/government/board_of_trustees/agendas_minutes.php",
+    "tags": [
+      "agenda",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Board of Trustees",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "packet",
+    "meeting_date": "2026-04-30",
+    "title": "Alpine Township Board of Trustees Packet \u2014 2026-04-30",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Government/Board%20Of%20Trustees/Agendas%20Minutes%20Packets/2026/Packet/Packet%20for%20Board%20of%20Trustees%20Meeting%204-30-26.pdf",
+    "scraped_at": "2026-05-24T06:01:04.164356",
+    "source_url": "https://alpinetwp.gov/government/board_of_trustees/agendas_minutes.php",
+    "tags": [
+      "packet",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Board of Trustees",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-30",
+    "title": "Alpine Township Board of Trustees Minutes \u2014 2026-04-30",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Government/Board%20Of%20Trustees/Agendas%20Minutes%20Packets/2026/Minutes/Approved%20TB%20Minutes%204-30-2026.pdf",
+    "scraped_at": "2026-05-24T06:01:04.164404",
+    "source_url": "https://alpinetwp.gov/government/board_of_trustees/agendas_minutes.php",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Board of Trustees",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "Alpine Township Board of Trustees Minutes \u2014 2026-03-16",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Government/Board%20Of%20Trustees/Agendas%20Minutes%20Packets/2026/Minutes/Approved%20TB%20Minutes%203-16-2026.pdf",
+    "scraped_at": "2026-05-24T06:01:04.164528",
+    "source_url": "https://alpinetwp.gov/government/board_of_trustees/agendas_minutes.php",
+    "tags": [
+      "minutes",
+      "township-board"
+    ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Planning Commission",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-21",
+    "title": "Alpine Township Planning Commission Agenda \u2014 2026-05-21",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Departments/Planning%20Zoning/Planning%20Commission/Agendas%20Minutes/2026/PC%20AGENDA%205-21-26.pdf",
+    "scraped_at": "2026-06-07T06:00:50.577706",
+    "source_url": "https://alpinetwp.gov/departments/planning_zoning/planning_commission/agendas___minutes.php",
+    "tags": [
+      "agenda",
+      "planning-commission"
+    ]
+  },
+  {
+    "org_slug": "alpine-township-mi",
+    "body_name": "Alpine Township Planning Commission",
+    "place": "Alpine Township",
+    "state": "mi",
+    "level": "township",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": null,
+    "title": "Alpine Township Planning Commission Minutes",
+    "url": "https://cms5.revize.com/revize/alpinetownshipmi/Documents/Departments/Planning%20Zoning/Planning%20Commission/Agendas%20Minutes/2026/PC%20Minutes%204.16.2026A.pdf",
+    "scraped_at": "2026-06-07T06:00:50.577785",
+    "source_url": "https://alpinetwp.gov/departments/planning_zoning/planning_commission/agendas___minutes.php",
+    "tags": [
+      "minutes",
+      "planning-commission"
+    ]
   }
 ]

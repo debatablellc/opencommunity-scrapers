@@ -1290,5 +1290,233 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-23",
+    "title": "Otsego Public Schools Board of Education Agenda \u2014 2026-03-23",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1652?meeting=737260",
+    "scraped_at": "2026-05-24T06:15:23.669165",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-23",
+    "title": "Otsego Public Schools Board of Education Minutes \u2014 2026-03-23",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1652?meeting=737260",
+    "scraped_at": "2026-05-24T06:15:23.669174",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "agenda",
+    "meeting_date": "2026-03-09",
+    "title": "Otsego Public Schools Board of Education Agenda \u2014 2026-03-09",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1652?meeting=735560",
+    "scraped_at": "2026-05-24T06:15:23.669253",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-09",
+    "title": "Otsego Public Schools Board of Education Minutes \u2014 2026-03-09",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1652?meeting=735560",
+    "scraped_at": "2026-05-24T06:15:23.669259",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-25",
+    "title": "Otsego Public Schools Board of Education Agenda \u2014 2026-02-25",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1652?meeting=732496",
+    "scraped_at": "2026-05-24T06:15:23.669333",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-25",
+    "title": "Otsego Public Schools Board of Education Minutes \u2014 2026-02-25",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1652?meeting=732496",
+    "scraped_at": "2026-05-24T06:15:23.669339",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "agenda",
+    "meeting_date": "2026-02-23",
+    "title": "Otsego Public Schools Board of Education Agenda \u2014 2026-02-23",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1652?meeting=732075",
+    "scraped_at": "2026-05-24T06:15:23.669412",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "minutes",
+    "meeting_date": "2026-02-23",
+    "title": "Otsego Public Schools Board of Education Minutes \u2014 2026-02-23",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1652?meeting=732075",
+    "scraped_at": "2026-05-24T06:15:23.669417",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-27",
+    "title": "Otsego Public Schools Board of Education Agenda \u2014 2026-04-27",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1652?meeting=742137",
+    "scraped_at": "2026-05-31T06:15:23.634760",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-27",
+    "title": "Otsego Public Schools Board of Education Minutes \u2014 2026-04-27",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1652?meeting=742137",
+    "scraped_at": "2026-05-31T06:15:23.634772",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "agenda",
+    "meeting_date": "2026-04-13",
+    "title": "Otsego Public Schools Board of Education Agenda \u2014 2026-04-13",
+    "url": "https://meetings.boardbook.org/Public/Agenda/1652?meeting=738980",
+    "scraped_at": "2026-05-31T06:15:23.634857",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "otsego-public-schools-mi",
+    "body_name": "Otsego Public Schools Board of Education",
+    "place": "Otsego",
+    "state": "mi",
+    "level": "school",
+    "county": "allegan",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-13",
+    "title": "Otsego Public Schools Board of Education Minutes \u2014 2026-04-13",
+    "url": "https://meetings.boardbook.org/Public/Minutes/1652?meeting=738980",
+    "scraped_at": "2026-05-31T06:15:23.634864",
+    "source_url": "https://meetings.boardbook.org/public/Organization/1652",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

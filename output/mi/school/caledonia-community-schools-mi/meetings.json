@@ -1601,5 +1601,119 @@
       "school-board",
       "schools"
     ]
+  },
+  {
+    "org_slug": "caledonia-community-schools-mi",
+    "body_name": "Caledonia Community Schools Board of Education",
+    "place": "Caledonia",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "agenda",
+    "meeting_date": "2026-05-18",
+    "title": "Agenda \u2014 2026-05-18",
+    "url": "https://caledonia-cdn.fxbrt.com/downloads/board_of_education/05.18.26_board_meeting_agenda_-_public.pdf",
+    "scraped_at": "2026-05-24T06:12:40.865300",
+    "source_url": "https://www.calschools.org/our-district/board-of-education/",
+    "tags": [
+      "agenda",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "caledonia-community-schools-mi",
+    "body_name": "Caledonia Community Schools Board of Education",
+    "place": "Caledonia",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-03-16",
+    "title": "Minutes \u2014 2026-03-16",
+    "url": "https://caledonia-cdn.fxbrt.com/downloads/board_of_education/03.16.26_approved_minutes_1.pdf",
+    "scraped_at": "2026-05-24T06:12:40.865335",
+    "source_url": "https://www.calschools.org/our-district/board-of-education/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "caledonia-community-schools-mi",
+    "body_name": "Caledonia Community Schools Board of Education",
+    "place": "Caledonia",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-15",
+    "title": "Minutes \u2014 2026-04-15",
+    "url": "https://caledonia-cdn.fxbrt.com/downloads/board_of_education/04.15.26_approved_minutes_-_cotw_2.pdf",
+    "scraped_at": "2026-05-24T06:12:40.866569",
+    "source_url": "https://www.calschools.org/our-district/board-of-education/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "caledonia-community-schools-mi",
+    "body_name": "Caledonia Community Schools Board of Education",
+    "place": "Caledonia",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "notice",
+    "meeting_date": null,
+    "title": "Meeting notice",
+    "url": "https://caledonia-cdn.fxbrt.com/downloads/board_of_education/notice_of_board_workshop_04.27.26.pdf",
+    "scraped_at": "2026-05-24T06:12:40.866697",
+    "source_url": "https://www.calschools.org/our-district/board-of-education/",
+    "tags": [
+      "notice",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "caledonia-community-schools-mi",
+    "body_name": "Caledonia Community Schools Board of Education",
+    "place": "Caledonia",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-04-20",
+    "title": "Minutes \u2014 2026-04-20",
+    "url": "https://caledonia-cdn.fxbrt.com/downloads/board_of_education/04.20.26_approved_minutes.pdf",
+    "scraped_at": "2026-06-07T06:14:43.014382",
+    "source_url": "https://www.calschools.org/our-district/board-of-education/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
+  },
+  {
+    "org_slug": "caledonia-community-schools-mi",
+    "body_name": "Caledonia Community Schools Board of Education",
+    "place": "Caledonia",
+    "state": "mi",
+    "level": "school",
+    "county": "kent",
+    "asset_type": "minutes",
+    "meeting_date": "2026-05-11",
+    "title": "Minutes \u2014 2026-05-11",
+    "url": "https://caledonia-cdn.fxbrt.com/downloads/board_of_education/05.11.26_approved_minutes_-_cotw.pdf",
+    "scraped_at": "2026-06-07T06:14:43.014967",
+    "source_url": "https://www.calschools.org/our-district/board-of-education/",
+    "tags": [
+      "minutes",
+      "school-board",
+      "schools"
+    ]
   }
 ]

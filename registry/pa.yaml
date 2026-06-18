@@ -1,0 +1,316 @@
+# pennsylvania.yaml
+# -----------------
+# OpenCommunity Project — registry of Pennsylvania government bodies.
+# Website: https://opencommunityproject.org
+#
+# Focus: Philadelphia (PA-3), Pittsburgh (PA-17), suburban Philadelphia collar counties
+#   (PA-6, PA-7, PA-8 — the most competitive House districts in the country),
+#   Lehigh Valley (PA-7), and Scranton/Wilkes-Barre (PA-8).
+#   Active battlegrounds: SEPTA funding crisis, housing affordability, school funding
+#   equity (Pa. Supreme Court ruling 2023 — landmark), opioid crisis, election
+#   administration, and abortion access (post-Dobbs state law debates).
+#
+# STATUS: Beta — all platform_url values marked "# TODO verify" until
+#   confirmed against live endpoints.
+#   Run: python run.py --registry registry/pennsylvania.yaml --segment-dir output/pa --slug <slug>
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-pa  e.g. philadelphia-pa
+
+# -----------------------------------------------------------------------
+# PHILADELPHIA — PA-3; largest city; SEPTA, housing, police reform
+# -----------------------------------------------------------------------
+
+- name: "Philadelphia City Council"
+  org_slug: "philadelphia-pa"
+  place: "Philadelphia"
+  state: pa
+  level: city
+  platform: legistar
+  platform_url: "https://philadelphia.legistar.com/Calendar.aspx"
+  legistar_client: "philadelphia"
+  priority: 1
+  notes: >
+    17-member council (10 district + 7 at-large). Legistar confirmed working.
+    Active: SEPTA funding crisis (state legislature deadlocked — service cuts
+    began 2025), housing affordability and gentrification (Point Breeze, East
+    Kensington), Kensington opioid crisis (largest open-air drug market in US),
+    homelessness (encampment sweeps), police accountability (consent decree
+    negotiations), PHL Airport expansion, Penn/Drexel/Temple development impact.
+    Legistar client: philadelphia.
+
+- name: "Philadelphia School District Board of Education"
+  org_slug: "philadelphia-school-district-pa"
+  place: "Philadelphia"
+  state: pa
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/pa/psd/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    ~120K students — largest district in PA. History: state takeover 2001-2017.
+    Active: William Penn school funding equity lawsuit (Pa. Supreme Court 2023 —
+    landmark ruling finding school funding unconstitutional), teacher contract,
+    school safety (metal detectors debate), charter school authorization reform,
+    AI use policy, facilities improvement plan.
+
+- name: "Philadelphia Housing Authority Board of Commissioners"
+  org_slug: "philadelphia-pha-pa"
+  place: "Philadelphia"
+  state: pa
+  level: city
+  platform: html_board
+  platform_url: "https://www.pha.phila.gov/about-pha/board-of-commissioners/board-meetings/"  # TODO verify
+  priority: 2
+  notes: >
+    Manages ~14K public housing units. Active: RAD conversion program, Choice
+    Neighborhoods grants (Sharswood/Blumberg), affordable housing waitlist
+    (100K+ families), lead paint abatement, Section 8 voucher utilization.
+
+# -----------------------------------------------------------------------
+# SUBURBAN PHILADELPHIA — most competitive House districts in the country
+# -----------------------------------------------------------------------
+
+- name: "Montgomery County Board of Commissioners"
+  org_slug: "montgomery-county-pa"
+  place: "Montgomery County"
+  state: pa
+  level: county
+  platform: legistar
+  platform_url: "https://montcopa.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "montcopa"
+  priority: 1
+  notes: >
+    870K residents. PA-4 (safe D) and PA-6 (competitive). Most populous PA suburban
+    county. Consistently Democratic since 2016 flip. Active: SEPTA funding (county
+    lobbies Harrisburg), affordable housing in Main Line corridor, opioid response
+    (county coroner data drives statewide policy), election administration reform,
+    Lansdale/North Penn area industrial development.
+
+- name: "Chester County Board of Commissioners"
+  org_slug: "chester-county-pa"
+  place: "Chester County"
+  state: pa
+  level: county
+  platform: civicengage
+  platform_url: "https://www.chesco.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    550K residents. PA-6 (competitive — Chrissy Houlahan D). Affluent western
+    suburb. Active: SEPTA West Chester Rail Line extension (decades-long fight),
+    affordable workforce housing, Chester County Hospital expansion, agriculture
+    preservation in Brandywine Valley (Act 319), election administration
+    (Chester County has been model for bipartisan election management).
+
+- name: "Delaware County Council"
+  org_slug: "delaware-county-pa"
+  place: "Delaware County"
+  state: pa
+  level: county
+  platform: legistar
+  platform_url: "https://delcopa.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "delcopa"
+  priority: 1
+  notes: >
+    565K residents. PA-5 (safe D). Flipped dramatically from Republican to
+    Democratic in 2019 (ended 150+ years of R rule). Active: George Hill
+    Correctional Facility reform (county prison conditions scandal), Chester
+    (city) financial collapse and state receivership, SEPTA Media/Elwyn line
+    funding, Eastwick flood mitigation (climate adaptation), election admin
+    (county modernized systems post-flip).
+
+- name: "Bucks County Board of Commissioners"
+  org_slug: "bucks-county-pa"
+  place: "Bucks County"
+  state: pa
+  level: county
+  platform: legistar
+  platform_url: "https://buckscounty.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "buckscounty"
+  priority: 1
+  notes: >
+    650K residents. PA-1 (competitive — Brian Fitzpatrick R). True swing county —
+    flipped Biden 2020 after backing Trump 2016. Active: SEPTA Bucks County
+    extension advocacy, Amazon/warehousing development in Falls Township
+    (Route 1 corridor), affordable housing in Doylestown/New Hope areas,
+    opioid overdose response, election administration.
+
+- name: "Council Rock School District Board of School Directors"
+  org_slug: "council-rock-school-district-pa"
+  place: "Newtown"
+  state: pa
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/pa/crsd/Board.nsf/Public"  # TODO verify
+  priority: 2
+  notes: >
+    ~10K students. Bucks County affluent suburban district. Active:
+    curriculum transparency fights, book challenges, LGBTQ+ student policies,
+    school budget referendum. Proxy for Bucks County suburban shift.
+
+# -----------------------------------------------------------------------
+# PITTSBURGH / ALLEGHENY COUNTY — PA-17; steel legacy; healthcare economy
+# -----------------------------------------------------------------------
+
+- name: "Pittsburgh City Council"
+  org_slug: "pittsburgh-pa"
+  place: "Pittsburgh"
+  state: pa
+  level: city
+  platform: legistar
+  platform_url: "https://pittsburgh.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "pittsburgh"
+  priority: 1
+  notes: >
+    9-district council. Active: affordable housing crisis (Pittsburgh is fastest-
+    appreciating Rust Belt market), Hill District development equity (displaced
+    community from 1950s urban renewal), UPMC/Highmark healthcare duopoly impact
+    on city, autonomous vehicle testing (Uber ATG/Aurora corridor), 16th St Bridge
+    collapse aftermath (infrastructure), police consent decree negotiations.
+    Legistar client: pittsburgh.
+
+- name: "Allegheny County Council"
+  org_slug: "allegheny-county-pa"
+  place: "Allegheny County"
+  state: pa
+  level: county
+  platform: legistar
+  platform_url: "https://allegheny.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "allegheny"
+  priority: 1
+  notes: >
+    1.2M residents. Active: property tax assessment crisis (APEX assessment —
+    one of largest in US), Allegheny County Jail conditions (federal oversight),
+    opioid settlement fund (Allegheny County was lead plaintiff in national
+    settlement), Port Authority transit funding, Mon Valley industrial site
+    reuse (US Steel Edgar Thomson works), county executive race 2023.
+    Legistar client: allegheny.
+
+- name: "Pittsburgh Public Schools Board of Education"
+  org_slug: "pittsburgh-public-schools-pa"
+  place: "Pittsburgh"
+  state: pa
+  level: school
+  platform: boarddocs
+  platform_url: "https://go.boarddocs.com/pa/pps/Board.nsf/Public"  # TODO verify
+  priority: 1
+  notes: >
+    ~20K students. Active: William Penn ruling implementation (school funding
+    equity), school closure/consolidation in declining enrollment city, teacher
+    contract, school safety, AI use policy, charter school authorization.
+
+# -----------------------------------------------------------------------
+# LEHIGH VALLEY — PA-7 swing; fastest-growing PA metro; logistics hub
+# -----------------------------------------------------------------------
+
+- name: "Lehigh County Board of Commissioners"
+  org_slug: "lehigh-county-pa"
+  place: "Lehigh County"
+  state: pa
+  level: county
+  platform: civicengage
+  platform_url: "https://www.lehighcounty.org/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    380K residents. PA-7 (competitive — Susan Wild D incumbent). Active:
+    warehouse/logistics moratorium debates (Lehigh Valley is #3 US logistics
+    hub), affordable housing for warehouse workforce, Allentown fiscal recovery
+    (Neighborhood Improvement Zone — NIZ — financing), opioid response, Lehigh
+    Valley Health Network/St. Luke's duopoly impact.
+
+- name: "City of Allentown City Council"
+  org_slug: "allentown-pa"
+  place: "Allentown"
+  state: pa
+  level: city
+  platform: civicengage
+  platform_url: "https://www.allentownpa.gov/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    125K residents — 3rd largest PA city. Majority-Latino (55%+). Active:
+    NIZ (Neighborhood Improvement Zone) development (PPL Center arena district —
+    one of most aggressive urban financing tools in US), affordable housing,
+    bilingual city services, immigration enforcement coordination,
+    school funding equity (Allentown SD is high-poverty).
+
+- name: "Northampton County Council"
+  org_slug: "northampton-county-pa"
+  place: "Northampton County"
+  state: pa
+  level: county
+  platform: html_board
+  platform_url: "https://www.northamptoncounty.org/CTYCOMM/Pages/Agendas-and-Minutes.aspx"  # TODO verify
+  priority: 1
+  notes: >
+    310K residents. PA-7 (competitive). Bethlehem Steel legacy economy.
+    Active: Wind Creek Bethlehem casino (formerly Sands) economic impact,
+    Bethlehem Works (steel site redevelopment), warehouse proliferation
+    along I-78, opioid crisis, election administration (Northampton County's
+    ES&S voting machine controversy 2019 became national story).
+
+# -----------------------------------------------------------------------
+# SCRANTON / WILKES-BARRE — PA-8 swing; working class; coal country transition
+# -----------------------------------------------------------------------
+
+- name: "Lackawanna County Commissioners"
+  org_slug: "lackawanna-county-pa"
+  place: "Lackawanna County"
+  state: pa
+  level: county
+  platform: html_board
+  platform_url: "https://www.lackawannacounty.org/index.php/government/board-of-commissioners"  # TODO verify
+  priority: 1
+  notes: >
+    215K residents. PA-8 (competitive). Scranton is Biden's hometown; district
+    was competitive in 2020, 2022, and 2024. Active: Amazon data center/warehouse
+    development (Wyoming Valley Logistics Hub), downtown Scranton revitalization,
+    opioid crisis response (one of highest overdose rates in PA), Steamtown
+    NHS economic impact, anthracite coal legacy remediation.
+
+- name: "Luzerne County Council"
+  org_slug: "luzerne-county-pa"
+  place: "Luzerne County"
+  state: pa
+  level: county
+  platform: html_board
+  platform_url: "https://www.luzernecounty.org/agendas"  # TODO verify
+  priority: 1
+  notes: >
+    310K residents. PA-8 (competitive). Wilkes-Barre metro. National election
+    administration story: 2022 paper ballot shortage (Election Director resigned,
+    federal investigation). Active: paper ballot procurement reform, Amazon
+    logistics development, opioid crisis, King's College/Wilkes University
+    economic anchor, downtown Wilkes-Barre revitalization.
+
+# -----------------------------------------------------------------------
+# HARRISBURG / DAUPHIN COUNTY — state capital region
+# -----------------------------------------------------------------------
+
+- name: "Dauphin County Commissioners"
+  org_slug: "dauphin-county-pa"
+  place: "Dauphin County"
+  state: pa
+  level: county
+  platform: civicengage
+  platform_url: "https://www.dauphincounty.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    280K residents. State capital county. Active: Harrisburg School District
+    (state takeover history, William Penn remedy), Harrisburg fiscal recovery
+    (bankruptcy aftermath), Three Mile Island restart (Constellation/Microsoft
+    deal — Unit 1 restarting for data center power), state government workforce
+    housing, opioid crisis in capital region.
+
+- name: "City of Harrisburg City Council"
+  org_slug: "harrisburg-pa"
+  place: "Harrisburg"
+  state: pa
+  level: city
+  platform: civicengage
+  platform_url: "https://www.harrisburgpa.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    50K residents. Active: post-receivership fiscal management, Three Mile
+    Island economic impact (data center power source), affordable housing
+    in state capital, Riverfront Park development, school funding equity
+    (Harrisburg SD is one of lowest-resourced in PA).

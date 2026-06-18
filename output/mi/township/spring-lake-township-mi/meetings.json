@@ -836,5 +836,39 @@
       "development",
       "minutes"
     ]
+  },
+  {
+    "org_slug": "spring-lake-township-mi",
+    "body_name": "Spring Lake Township",
+    "place": "Spring Lake Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "document",
+    "meeting_date": "2026-04-09",
+    "title": "April \u2014 2026-04-09",
+    "url": "https://springlaketownship.com/wp-content/uploads/bsk-pdf-manager/2026/05/04.09.2026.pdf",
+    "scraped_at": "2026-05-24T06:14:20.790424",
+    "source_url": "https://springlaketownship.com/meetings-minutes/",
+    "tags": [
+      "document"
+    ]
+  },
+  {
+    "org_slug": "spring-lake-township-mi",
+    "body_name": "Spring Lake Township",
+    "place": "Spring Lake Township",
+    "state": "mi",
+    "level": "township",
+    "county": "ottawa",
+    "asset_type": "agenda",
+    "meeting_date": "2026-06-11",
+    "title": "June Meeting Agenda \u2014 2026-06-11",
+    "url": "https://springlaketownship.com/wp-content/uploads/bsk-pdf-manager/2026/06/06.11.2026.pdf",
+    "scraped_at": "2026-06-14T06:17:54.199095",
+    "source_url": "https://springlaketownship.com/meetings-minutes/",
+    "tags": [
+      "agenda"
+    ]
   }
 ]
