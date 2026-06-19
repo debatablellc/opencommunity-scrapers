@@ -5,266 +5,107 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**OpenCommunity is to local government what [OpenStates](https://openstates.org) is to state legislatures.**
+Open source infrastructure for civic intelligence. Collects public meeting records from city councils, county boards, townships, and school boards — across any jurisdiction — extracts structured signals from the documents, and runs AI analysis entirely on your own hardware.
 
-OpenStates tracks every bill, vote, and legislator in 50 state capitols. OpenCommunity tracks the layer below — city councils, county boards, townships, and school boards — the government that decides where the data center gets built, whether your rent goes up, and what gets taught in your kids' schools. It scrapes their meeting records, reads the PDFs, and makes it all queryable.
-
-The records are public. They're just not findable. This changes that.
+**Live example:** [debatable.world](https://debatable.world) — a citizen civic platform built on this pipeline.
 
 ---
 
-## What the pipeline does
+## What it found automatically
 
-```
-Registry YAML  →  Platform scrapers  →  meetings.json
-                                              ↓
-                                       PDF extraction
-                                              ↓
-                               votes · cases · dollar amounts
-                               public comments · agenda items
-                                              ↓
-                                    DuckDB / Parquet
-                                              ↓
-                              Local AI (Ollama / LMStudio)
-                                              ↓
-                             gov-tag · gov-alert · gov-citizen
-                              gov-transcript-map · gov-extract
-                                              ↓
-                              Debatable Platform (debatable.world)
-```
+Every item below came out of a government PDF that received zero advance media coverage:
 
-1. **Scrape** — registry-driven. Add a YAML entry for any body on a supported platform; the scraper runs with no code changes.
-2. **Extract** — `pdf_extract.py` downloads agendas and minutes and runs a suite of extractors: vote records, case numbers, dollar amounts, named applicants, public comment text, virtual meeting URLs.
-3. **Query** — output lands in `output/{state}/{level}/{slug}/meetings.json` and a unified DuckDB file. Query with SQL or the `oc` CLI.
-4. **AI** — optional downstream step in [debatable-rag-pipeline](https://github.com/debatablellc/debatable-rag-pipeline): `ai.sh` dispatches AI tasks (tagging, alerting, citizen summaries, voice mapping) to a local Ollama or LMStudio instance. No cloud API required — a 4B–7B model handles government minutes reliably because the semantic structure is consistent across jurisdictions even when formatting isn't.
-5. **Publish** — ingested into the [Debatable](https://debatable.world) civic platform via `oc-ingest.py`, synced to prod automatically.
+| Finding | Source |
+|---|---|
+| Cascade Township 6-month moratorium on new data center applications — 3 pending at vote | Board packet, Mar 2026 |
+| Kent County $20M opioid settlement — $855K/yr allocated to prevention through 2038 | Executive Committee minutes |
+| Ada Township $215M mixed-use development approved — Thornapple River Dr | Planning Commission, Nov 2025 |
+| 7 school districts with agendas posted but no published minutes in 6 months | Cross-registry analysis |
+| Grand Rapids solar + RNG energy procurement contract | City Commission packet |
+| Wyoming $6.5M brownfield redevelopment plan at 3738 52nd St SE | City Council records |
 
 ---
 
-## Coverage
-
-| State | Bodies | Records | Notes |
-|---|---|---|---|
-| Michigan | 200+ | 14,000+ | Kent, Ottawa, Allegan, Muskegon, Macomb, Oakland, Washtenaw, and 28 more counties |
-| Ohio | 22 | 1,800+ | Columbus, Franklin County suburbs, Dayton metro |
-| Indiana | 15 | 500+ | Indianapolis (Legistar), Hamilton County suburbs |
-
-**Supported platforms** — any government body on these systems is a YAML entry, no code:
-
-| Platform | Scale | Example deployments |
-|---|---|---|
-| **Legistar** (Granicus) | 500+ cities nationally | Detroit, Ann Arbor, Columbus, Indianapolis, NYC, Chicago, LA, SF, Minneapolis |
-| **CivicEngage** | 3,000+ municipalities | Used by cities and townships across most states |
-| **BoardDocs** | 10,000+ school boards | Dominant platform for K–12 school boards nationally |
-| **BoardBook** | Hundreds of districts | School boards, regional agencies |
-| **CivicWeb** / iCompass | Hundreds of townships | Common in Michigan, Ontario, midwest |
-| **CivicClerk** (Granicus) | Hundreds of counties | County commissions, mid-size cities |
-| **Granicus** (classic) | Legacy installs | Older Granicus RSS/MetaViewer |
-| **PrimeGov** | Dozens of cities | Grand Rapids, others |
-| **Foxbright** | Regional CMS | West Michigan school districts |
-| **Revize** | Regional CMS | Kent County municipalities |
-| **Documents on Demand** | Township CMS | Ameriscan-hosted townships |
-
-Adding a new state = write a `registry/{state}.yaml`. Every platform scraper works verbatim.
-
----
-
-## Quick start
+## Get started
 
 ```bash
 git clone https://github.com/debatablellc/opencommunity-scrapers
 cd opencommunity-scrapers
 pip install -r requirements.txt
 
-# Run scrapers for Michigan (last 90 days)
-python run.py --start 2025-01-01
-
-# Run a single body
+# Scrape a government body
 python run.py --slug cascade-township-mi
 
-# Explore what you got
-python other/bin/oc.py stats
-python other/bin/oc.py search "data center"
-python other/bin/oc.py meetings --slug ann-arbor-mi --limit 10
+# Launch the terminal dashboard
+python tools/oc-tui.py
 ```
 
-Or install the `oc` CLI globally:
-
-```bash
-pip install -e .
-oc stats
-oc search "housing" --tag zoning --since 30
-oc bodies --state mi --level township
-```
+The TUI auto-builds a DuckDB from scraped records, shows coverage and topic stats, and lets you run any AI task against any document — output streams in live. No separate export step needed.
 
 ---
 
-## The `oc` CLI
+## Add your city
 
-```
-$ oc stats
-
-  OpenCommunity Data Overview
-  Segment dir: output/mi
-  ────────────────────────────────────────────────────────────
-  Bodies (orgs):   202
-  Total records:   14,312
-
-  By state:  mi:14312
-  By level:  school:5841  township:3920  county:2180  city:2371
-  By type:   agenda:6201  minutes:4890  packet:2180  notice:1041
-
-  Top topic tags:
-  zoning                        3201  ████████████████
-  budget                        2801  ██████████████
-  development                   2540  █████████████
-  tax-abatement                 1830  █████████
-  school-board                  1640  ████████
-  planning-commission           1520  ███████
-  data-center                    842  ████
-  police-accountability          318  █
-```
-
-```
-$ oc search "data center moratorium" --since 90
-
-  4 results for 'data center moratorium'
-  ────────────────────────────────────────────────────────────
-
-  2026-03-11  cascade-township-mi  [packet]
-  Cascade Township Board of Trustees
-  Cascade Township Board of Trustees Packet 2026-03-11
-  tags: data-center, zoning, township-board
-  https://www.cascadetwp.com/docs/2026-03-11-packet.pdf
-```
-
----
-
-## The extraction layer
-
-Running PDF extraction against scraped records:
+Most government websites run on one of ten widely-deployed platforms. Adding a new body is a short configuration file entry — no programming required.
 
 ```bash
-python -m opencommunity.extract.pdf_extract \
-    --segment-dir output/mi \
-    --since-days 30 \
-    --skip-existing \
-    --max-pages 40 \
-    --checkpoint output/extract_checkpoint.json
+# Identify which platform your city uses and generate the config entry
+python tools/probe.py https://yourcity.gov/AgendaCenter
+
+# Test it immediately
+python run.py --slug your-city-xx
 ```
 
-Each extracted record gets:
+[→ Adding a body](DEVELOPMENT.md#adding-a-new-government-body) | [→ Registry format](registry/mi.yaml)
 
-```json
-{
-  "org_slug": "cascade-township-mi",
-  "meeting_date": "2026-03-11",
-  "asset_type": "packet",
-  "page_count": 47,
-  "vote_records": [
-    {
-      "motion": "approve moratorium on new data center permit applications",
-      "mover": "Trustee Schuitmaker",
-      "seconder": "Trustee Christoffersen",
-      "result": "passed",
-      "vote_text": "IT WAS MOVED BY Trustee Schuitmaker AND SUPPORTED BY Trustee Christoffersen to approve..."
-    }
-  ],
-  "dollar_amounts": [
-    { "amount": 215000000.0, "context": "Mosaic Properties PUD — $215M mixed-use development" }
-  ],
-  "case_numbers": ["PC-2025-0847", "SUP-2026-0012"],
-  "public_comments": [
-    { "speaker": "Jane Resident", "sentiment": "opposed", "text": "..." }
-  ],
-  "tags": ["data-center", "zoning", "township-board", "development"]
-}
-```
+**Supported platforms** — one scraper covers every body on that system:
 
-**Extractors live in `opencommunity/extract/extractors/`** — each is a self-contained class with a `.extract(text)` interface. Adding a new signal means adding a new extractor file; the pipeline assembles them automatically.
-
-| Extractor | What it finds |
+| Platform | Scale |
 |---|---|
-| `VoteExtractor` | Roll-call votes (4 formats: Michigan motion style, Robert's Rules, NYC roll-call, count) |
-| `PublicCommentExtractor` | Speaker names, comment text, basic sentiment |
-| `AgendaItemExtractor` | Numbered/lettered agenda items with titles |
-| `CaseExtractor` | Planning case numbers, permit IDs, zoning docket numbers |
-| `DollarAmountExtractor` | Dollar amounts with 120-char context window |
-| `NamedOrgExtractor` | Organizations mentioned by name |
-| `AttendeeExtractor` | Board members present/absent |
-| `ResolutionExtractor` | Formal resolution language |
-| `VirtualURLExtractor` | Zoom/Teams/WebEx/Meet meeting links |
-| `FullTextTagger` | Topic tags from full document text |
+| Legistar (Granicus) | 500+ cities — Detroit, Ann Arbor, NYC, Chicago, LA |
+| CivicEngage | 3,000+ municipalities |
+| BoardDocs | 10,000+ school boards |
+| CivicClerk (Granicus) | Hundreds of county commissions |
+| BoardBook | School boards, regional agencies |
+| CivicWeb / iCompass | Townships, mid-size cities |
+| PrimeGov | Dozens of cities |
+| Foxbright | Regional CMS |
+| Granicus (classic) | Legacy installs |
+| HTML Board | Generic static HTML pages |
 
 ---
 
-## DuckDB — analytical queries
+## AI analysis — your hardware, your data
+
+After scraping, `ai/ai.sh` runs named AI tasks against the downloaded documents using Ollama or LMStudio running on your own machine. No cloud account. No API key. No cost per document.
 
 ```bash
-# Export to DuckDB + Parquet
-python -m other.bin.export --segment-dir output/mi --output output/opencommunity --format both
+# Setup (one time — detects Ollama or LMStudio automatically)
+./ai/ai.sh --setup
 
-# Query directly
-duckdb output/opencommunity.duckdb
+# Analyze a meeting packet
+./ai/ai.sh -t gov-tag     output/mi/township/cascade-township-mi/packet.pdf
+./ai/ai.sh -t gov-alert   output/mi/township/cascade-township-mi/packet.pdf
+./ai/ai.sh -t gov-extract output/mi/township/cascade-township-mi/packet.pdf
 ```
 
-```sql
--- Bodies that haven't posted minutes in 6 months
-SELECT org_slug, MAX(meeting_date) AS last_minutes
-FROM meetings WHERE asset_type = 'minutes'
-GROUP BY 1 HAVING last_minutes < CURRENT_DATE - INTERVAL 6 MONTHS
-ORDER BY 2;
+A 7B instruction model handles government meeting records reliably — the structure of motions, votes, dollar amounts, and case numbers is consistent across jurisdictions even when document formatting varies.
 
--- Every body that discussed data centers
-SELECT DISTINCT place, body_name, meeting_date
-FROM meetings WHERE list_contains(tags, 'data-center')
-ORDER BY meeting_date DESC;
-
--- Dollar amounts extracted from Kent County PDFs
-SELECT place, dollar_amount, context, meeting_date
-FROM extracted_records, UNNEST(dollar_amounts)
-WHERE county = 'kent' ORDER BY dollar_amount DESC LIMIT 20;
-```
+[→ AI setup and task reference](ai/README.md)
 
 ---
 
-## What this found automatically
+## The ecosystem
 
-Every item below surfaced from a PDF that received zero advance media coverage:
-
-| Finding | Source |
-|---|---|
-| Cascade Township 6-month data center moratorium — 3 applications pending at vote | Board packet, Mar 2026 |
-| Kent County $20M opioid settlement — $855K/yr to prevention through 2038 | Executive Committee minutes |
-| Ada Township $215M Mosaic Properties PUD approved | Planning Commission, Nov 2025 |
-| Grand Rapids solar + RNG energy procurement | City Commission packet |
-| 7 school districts with agendas but zero published minutes | Cross-registry analysis |
-| Wyoming $6.5M brownfield plan at 3738 52nd St SE | City Council records |
-
----
-
-## Adding a body
-
-Any government body on a supported platform is a 7-line YAML entry. Open `registry/mi.yaml` and add:
-
-```yaml
-- name: "Vergennes Charter Township Board"
-  org_slug: "vergennes-township-mi"
-  place: "Vergennes Township"
-  state: mi
-  level: township
-  platform: civicengage
-  platform_url: "https://www.vergennestownship.org/AgendaCenter"
-  priority: 2
 ```
-
-Test it:
-```bash
-python run.py --slug vergennes-township-mi
-cat output/mi/township/vergennes-township-mi/meetings.json | python -m json.tool | head -30
+OpenCommunity (this repo)
+Scrapes records → extracts structured signals → local AI analysis
+        ↓                                ↓
+debatable.world                  debatable.us
+Citizen civic platform           Government office portal
+Live hearings · civic AI         Meeting briefs · constituent signal
+KB for every local decision      OMA compliance · case tracking
 ```
-
-For a body with a custom website, write a direct scraper in `opencommunity/scrapers/direct/` — the simplest example is `hastings_township.py` (~50 lines). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
@@ -272,54 +113,30 @@ For a body with a custom website, write a direct scraper in `opencommunity/scrap
 
 ```
 opencommunity/
-├── schema.py              # MeetingAsset + Official dataclasses
-├── tagger.py              # Tag assets from body name + title + full text
-├── known_orgs.py          # Named org enrichment (national + state-specific)
-├── orgs/
-│   └── mi.yaml            # State-specific org aliases for enrichment
-├── officials.py           # Official dataclass + loader
-├── scrapers/
-│   ├── platforms/         # Reusable: legistar, civicengage, boarddocs, ...
-│   └── direct/            # One-off: cascade_township, kent_county, ...
-└── extract/
-    ├── pdf_extract.py     # Orchestrator: download → extract → write
-    └── extractors/        # Individual signal extractors (one class per file)
+├── scrapers/platforms/     # Platform scrapers (civicengage, boarddocs, legistar, ...)
+├── scrapers/direct/        # Custom scrapers for non-platform sites
+├── extract/extractors/     # Votes, dollar amounts, case numbers, public comment, ...
+└── schema.py               # MeetingAsset dataclass
 
 registry/
-├── mi.yaml                # 200+ Michigan bodies
-├── oh.yaml                # 22 Ohio bodies
-├── in.yaml                # 15 Indiana bodies
-└── ...                    # ca, mn, ny, tx, wi, az, ga, pa stubs
+├── mi.yaml                 # Michigan bodies (200+)
+└── oh.yaml  in.yaml  ...   # Ohio, Indiana, and stub registries for other states
 
-run.py                     # Main runner — reads registry, dispatches scrapers
-other/bin/                 # CLI tools (oc, dashboard, export, digest, alert, ...)
-t/                         # 147 tests — schema, scrapers, taggers; no network calls
+ai/
+└── ai.sh                   # Local AI dispatcher — Ollama and LMStudio
+
+tools/
+└── oc-tui.py           # Terminal dashboard: browse + live AI analysis
+    oc.py               # CLI: search, stats, bodies
+    probe.py            # Identify a city's platform and generate config
+    export.py           # Export to DuckDB / Parquet
+    report_*.py  ...
+
+run.py                      # Main runner — reads registry, dispatches scrapers
 ```
 
-Everything that knows about a specific government body lives in the registry YAML. The `opencommunity/` package is state-agnostic.
+Tests: `python -m pytest t/ -v` — 147 tests, ~2 seconds, no network calls.
 
 ---
 
-## Running the tests
-
-```bash
-python -m pytest t/ -v
-# 147 tests, ~2 seconds, no network calls
-```
-
----
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide. The short version:
-
-- **Add a body** — find the platform URL, add a YAML entry to `registry/{state}.yaml`, verify it returns records, open a PR. No Python required.
-- **Fix a scraper** — look at the failing CI run, reproduce locally with `python run.py --slug {slug}`, fix and test.
-- **Add a new state** — create `registry/{state}.yaml` with `state: xx` on each entry. The platform scrapers need no changes.
-- **Add an extractor** — create `opencommunity/extract/extractors/yourextractor.py` with a class that exposes `.extract(text: str) -> list[dict]`. Import it in `__init__.py` and wire it into `pdf_extract.py`.
-
----
-
-## License
-
-MIT. All data is sourced from public government records.
+[DEVELOPMENT.md](DEVELOPMENT.md) · [CONTRIBUTING.md](CONTRIBUTING.md) · MIT License

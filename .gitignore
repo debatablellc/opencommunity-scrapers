@@ -17,16 +17,19 @@ develop-eggs/
 lib/
 lib64/
 *.so
-.env
 .venv
 env/
 venv/
 ENV/
 
-# Scraper output
-#output/
-#mi/
-/tmp/
+# Scraper output — generated data, not committed
+output/
+
+# Secrets / local config
+.env
+.env.local
+*.pem
+*.key
 
 # LaTeX build artifacts
 *.aux
@@ -48,20 +51,13 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Secrets / local config
-.env
-.env.local
-*.pem
-*.key
-
-# Internal Debatable brand documents (not for open source)
-docs/debatable-media-brief.*
-
 # Reports (CI artifacts)
 reports/
 
-# Private staging area — internal files under review before deciding where they live
+# Internal — staging area and Mercature-specific files
 _private/
+other/
+CLAUDE.md
 
 # Claude Code internal config
 .claude/

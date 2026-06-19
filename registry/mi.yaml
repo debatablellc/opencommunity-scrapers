@@ -30,9 +30,12 @@
   platform: direct
   scraper: kent_county
   platform_url: "https://forms.kentcountymi.gov/AgendaOnline"
+  youtube_channel: "https://www.youtube.com/@KentCountyMI"
   priority: 1
   notes: >
     Hyland OnBase — no public JSON API. Scrapes HTML listing page.
+    YouTube channel (730+ videos) covers Board, Finance, Policy & Operations, and
+    other committee meetings with auto-generated captions.
     Documents parsed from filename: Body_meetingId_DocType_M_D_Y_H_Min_S_AMPM.pdf
 
 # -----------------------------------------------------------------------
@@ -169,11 +172,13 @@
   platform: direct
   scraper: cascade_township
   platform_url: "https://www.cascadetwp.com/government/meetings"
+  youtube_channel: "https://www.youtube.com/@cascadechartertownship"
   priority: 2
   notes: >
     MuniCMS site. Documents at /getattachment/{uuid}/{YYMMDD}.aspx.
     10 boards: Township Board, Planning Commission, ZBA, DDA, BRA,
     Election Commission, Parks, Transportation, PFAS, Village Design Review.
+    YouTube channel has 340+ meeting recordings with auto-generated captions.
 
 - name: "Ada Township"
   org_slug: "ada-township-mi"

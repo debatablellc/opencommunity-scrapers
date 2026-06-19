@@ -40,21 +40,37 @@ log = logging.getLogger(__name__)
 # PDF download + text extraction
 # ---------------------------------------------------------------------------
 
-def _fetch_pdf_bytes(url: str, timeout: int = 30) -> Optional[bytes]:
+# HTTP status codes we treat as permanent failures — document is gone, not a transient error.
+_PERMANENT_FAILURE_CODES = {400, 401, 403, 404, 410, 451}
+
+
+def _fetch_pdf_bytes(url: str, timeout: int = 30) -> tuple[Optional[bytes], bool]:
+    """Fetch PDF bytes from URL.
+
+    Returns (bytes_or_None, permanent_failure).
+    permanent_failure=True means the URL is dead (404/410/gone) — mark and skip forever.
+    permanent_failure=False means a transient error — worth retrying later.
+    """
     try:
         import httpx
         headers = {"User-Agent": "opencommunity/0.1 (civic data project)"}
         resp = httpx.get(url, timeout=timeout, follow_redirects=True, headers=headers)
+
+        if resp.status_code in _PERMANENT_FAILURE_CODES:
+            log.warning("Dead URL (%d) — will skip permanently: %s", resp.status_code, url)
+            return None, True
+
         resp.raise_for_status()
         ct = resp.headers.get("content-type", "")
         if "pdf" not in ct.lower() and not url.lower().endswith(".pdf"):
             if b"%PDF" not in resp.content[:8]:
                 log.warning("URL does not appear to be a PDF: %s", url)
-                return None
-        return resp.content
+                return None, False
+        return resp.content, False
     except Exception as exc:
+        # Connection errors, timeouts — transient, don't mark dead
         log.error("PDF download failed for %s: %s", url, exc)
-        return None
+        return None, False
 
 
 def _pdf_to_text(url: str, max_pages: int = 0) -> Optional[tuple[str, int]]:
@@ -65,7 +81,7 @@ def _pdf_to_text(url: str, max_pages: int = 0) -> Optional[tuple[str, int]]:
         log.error("pdfplumber not installed. Run: pip install pdfplumber")
         return None
 
-    pdf_bytes = _fetch_pdf_bytes(url)
+    pdf_bytes, _perm = _fetch_pdf_bytes(url)
     if not pdf_bytes:
         return None
 
@@ -110,59 +126,16 @@ def extract_from_pdf(
     record: Optional[dict] = None,
     max_pages: int = 0,
 ) -> Optional[dict]:
-    """Download and extract structured content from a PDF.
+    """Download and extract structured content from a PDF URL.
 
-    record  — parent meeting record dict (used for summary header and state context).
     Returns enriched dict, or None if extraction failed.
+    Does NOT mark url_dead — use enrich_meetings_file for batch runs with persistence.
     """
     extracted = _pdf_to_text(url, max_pages)
     if not extracted:
         return None
     full_text, page_count = extracted
-
-    from opencommunity.extract.extractors import (
-        VoteExtractor, PublicCommentExtractor, CommentSentimentAnalyzer,
-        AttendeeExtractor, AgendaItemExtractor, CaseExtractor,
-        ActionItemExtractor, ResolutionExtractor, NamedOrgExtractor,
-        DollarAmountExtractor, KeyPhraseExtractor, FullTextTagger,
-        VirtualURLExtractor, MeetingSummaryGenerator,
-    )
-    from opencommunity.known_orgs import enrich_named_orgs
-
-    state = (record or {}).get("state", "")
-    result: dict = {"page_count": page_count}
-
-    # All asset types
-    result["key_phrases"]    = KeyPhraseExtractor().extract(full_text)
-    result["dollar_amounts"] = DollarAmountExtractor().extract(full_text)
-    result["derived_tags"]   = FullTextTagger().extract(full_text)
-    result["virtual_url"]    = VirtualURLExtractor().extract(full_text)
-    raw_orgs                 = NamedOrgExtractor().extract(full_text)
-    result["named_orgs"]     = raw_orgs
-    result["known_actors"]   = enrich_named_orgs(raw_orgs, state=state)
-
-    # Asset-type-specific extraction
-    if asset_type == "minutes":
-        comments = PublicCommentExtractor().extract(full_text)
-        result["public_comments"]  = comments
-        result["comment_summary"]  = CommentSentimentAnalyzer().analyze(comments)
-        result["vote_records"]     = VoteExtractor().extract(full_text)
-        result["resolutions"]      = ResolutionExtractor().extract(full_text)
-        result["attendees"]        = AttendeeExtractor().extract(full_text)
-        result["cases"]            = CaseExtractor().extract(full_text)
-        result["action_items"]     = ActionItemExtractor().extract(full_text)
-    elif asset_type in ("agenda", "packet"):
-        result["agenda_items"] = AgendaItemExtractor().extract(full_text)
-        result["resolutions"]  = ResolutionExtractor().extract(full_text)
-        result["cases"]        = CaseExtractor().extract(full_text)
-        result["action_items"] = ActionItemExtractor().extract(full_text)
-    else:
-        result["resolutions"]  = ResolutionExtractor().extract(full_text)
-        result["agenda_items"] = AgendaItemExtractor().extract(full_text)
-        result["cases"]        = CaseExtractor().extract(full_text)
-
-    result["summary"] = MeetingSummaryGenerator().generate(full_text, record or {}, result)
-    return result
+    return _extract_from_text(full_text, page_count, url, asset_type, record, max_pages)
 
 
 # ---------------------------------------------------------------------------
@@ -200,12 +173,19 @@ def enrich_meetings_file(
 ) -> list[dict]:
     """Enrich a meetings.json with extracted PDF content.
 
+    Dead URLs (404/410) are marked url_dead=True in the record and written back
+    immediately. Future runs skip them without making any HTTP request.
+
     checkpoint  — shared dict {url: True} of processed URLs, updated in-place.
     global_budget — mutable [remaining_count] shared across orgs; stops when 0.
     """
+    from datetime import date as _date
+
     records = json.loads(meetings_path.read_text())
+    out = output_path or meetings_path
     enriched = 0
-    skipped = 0
+    skipped  = 0
+    newly_dead = 0
 
     for record in records:
         if record.get("asset_type") not in asset_types:
@@ -215,6 +195,12 @@ def enrich_meetings_file(
             if rec_date and rec_date < since:
                 skipped += 1
                 continue
+
+        # Skip permanently dead URLs — don't even try
+        if record.get("url_dead"):
+            skipped += 1
+            continue
+
         if skip_existing and record.get("extracted"):
             skipped += 1
             continue
@@ -243,24 +229,125 @@ def enrich_meetings_file(
             break
 
         log.info("Extracting: %s", url[:80])
-        content = extract_from_pdf(url, record["asset_type"], record=record, max_pages=max_pages)
-        if content:
-            record["extracted"] = content
-            _promote_tags(record, content)
-            enriched += 1
-            if checkpoint is not None:
-                checkpoint[url] = True
-            if global_budget is not None:
-                global_budget[0] -= 1
+
+        # Fetch PDF bytes directly so we can catch permanent failures
+        pdf_bytes, permanent_failure = _fetch_pdf_bytes(url)
+        if permanent_failure:
+            # Mark in the record — this is persisted to disk immediately
+            record["url_dead"]       = True
+            record["url_dead_since"] = _date.today().isoformat()
+            newly_dead += 1
+            # Flush now so a killed run doesn't lose the marking
+            out.write_text(json.dumps(records, indent=2, default=str))
+            if delay > 0:
+                time.sleep(delay)
+            continue
+
+        if pdf_bytes:
+            # Re-use the already-downloaded bytes — pass through a temp file
+            import tempfile
+            tmp_path = None
+            try:
+                import pdfplumber
+                with tempfile.NamedTemporaryFile(suffix=".pdf", delete=False) as tmp:
+                    tmp.write(pdf_bytes)
+                    tmp_path = tmp.name
+                del pdf_bytes
+
+                text_pages = []
+                with pdfplumber.open(tmp_path) as pdf:
+                    pages = pdf.pages
+                    if max_pages and len(pages) > max_pages:
+                        pages = pages[:max_pages]
+                    for page in pages:
+                        t = page.extract_text()
+                        if t:
+                            text_pages.append(t)
+                Path(tmp_path).unlink(missing_ok=True)
+
+                if text_pages:
+                    full_text = "\n".join(text_pages)
+                    # reuse existing orchestration
+                    content = _extract_from_text(
+                        full_text, len(text_pages), url, record["asset_type"], record, max_pages
+                    )
+                    if content:
+                        record["extracted"] = content
+                        _promote_tags(record, content)
+                        enriched += 1
+                        if checkpoint is not None:
+                            checkpoint[url] = True
+                        if global_budget is not None:
+                            global_budget[0] -= 1
+                else:
+                    log.warning("No text extracted from %s", url)
+            except Exception as exc:
+                log.error("pdfplumber extraction failed for %s: %s", url, exc)
+                if tmp_path:
+                    Path(tmp_path).unlink(missing_ok=True)
 
         if delay > 0:
             time.sleep(delay)
 
-    log.info("Enriched %d / %d records (%d skipped)", enriched, len(records), skipped)
-    out = output_path or meetings_path
+    if newly_dead:
+        log.warning("Marked %d dead URL(s) in %s", newly_dead, meetings_path.parent.name)
+    log.info("Enriched %d / %d records (%d skipped, %d newly dead)",
+             enriched, len(records), skipped, newly_dead)
     out.write_text(json.dumps(records, indent=2, default=str))
     log.info("Written to %s", out)
     return records
+
+
+def _extract_from_text(
+    full_text: str,
+    page_count: int,
+    url: str,
+    asset_type: str,
+    record: Optional[dict],
+    max_pages: int,
+) -> Optional[dict]:
+    """Run all extractors on already-fetched text. Shared by extract_from_pdf and enrich_meetings_file."""
+    from opencommunity.extract.extractors import (
+        VoteExtractor, PublicCommentExtractor, CommentSentimentAnalyzer,
+        AttendeeExtractor, AgendaItemExtractor, CaseExtractor,
+        ActionItemExtractor, ResolutionExtractor, NamedOrgExtractor,
+        DollarAmountExtractor, KeyPhraseExtractor, FullTextTagger,
+        VirtualURLExtractor, MeetingSummaryGenerator,
+    )
+    from opencommunity.known_orgs import enrich_named_orgs
+
+    state = (record or {}).get("state", "")
+    result: dict = {"page_count": page_count}
+
+    result["key_phrases"]    = KeyPhraseExtractor().extract(full_text)
+    result["dollar_amounts"] = DollarAmountExtractor().extract(full_text)
+    result["derived_tags"]   = FullTextTagger().extract(full_text)
+    result["virtual_url"]    = VirtualURLExtractor().extract(full_text)
+    raw_orgs                 = NamedOrgExtractor().extract(full_text)
+    result["named_orgs"]     = raw_orgs
+    result["known_actors"]   = enrich_named_orgs(raw_orgs, state=state)
+
+    if asset_type == "minutes":
+        comments = PublicCommentExtractor().extract(full_text)
+        result["public_comments"]  = comments
+        result["comment_summary"]  = CommentSentimentAnalyzer().analyze(comments)
+        result["vote_records"]     = VoteExtractor().extract(full_text)
+        result["resolutions"]      = ResolutionExtractor().extract(full_text)
+        result["attendees"]        = AttendeeExtractor().extract(full_text)
+        result["cases"]            = CaseExtractor().extract(full_text)
+        result["action_items"]     = ActionItemExtractor().extract(full_text)
+    elif asset_type in ("agenda", "packet"):
+        result["agenda_items"] = AgendaItemExtractor().extract(full_text)
+        result["resolutions"]  = ResolutionExtractor().extract(full_text)
+        result["cases"]        = CaseExtractor().extract(full_text)
+        result["action_items"] = ActionItemExtractor().extract(full_text)
+    else:
+        result["resolutions"]  = ResolutionExtractor().extract(full_text)
+        result["agenda_items"] = AgendaItemExtractor().extract(full_text)
+        result["cases"]        = CaseExtractor().extract(full_text)
+
+    result["summary"] = MeetingSummaryGenerator().generate(full_text, record or {}, result)
+    return result
 
 
 # ---------------------------------------------------------------------------
