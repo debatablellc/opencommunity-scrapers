@@ -662,6 +662,7 @@ class PipelineTab:
         self._segment = seg
 
     def refresh(self):
+        self._last_slug = None   # force meeting list reload on next draw
         registry = load_registry()
         rows = db_q("SELECT org_slug, COUNT(*), MAX(meeting_date) FROM meetings GROUP BY 1")
         self._db_status = {r[0]: (r[1], str(r[2])[:10]) for r in rows}

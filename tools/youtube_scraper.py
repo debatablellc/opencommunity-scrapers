@@ -158,11 +158,16 @@ def list_channel_videos(
     return videos
 
 
+class _IpBlocked(Exception):
+    """Raised when YouTube blocks this IP — caller should abort the whole run."""
+
+
 def fetch_transcript(
     video_id: str,
     cookies_path: Optional[Path] = None,
 ) -> Optional[list[dict]]:
-    """Fetch auto-generated or manual captions. Returns list of segment dicts or None."""
+    """Fetch auto-generated or manual captions. Returns list of segment dicts or None.
+    Raises _IpBlocked if YouTube rejects the server IP — caller must abort."""
     try:
         from youtube_transcript_api import YouTubeTranscriptApi
         session = _load_session(cookies_path)
@@ -172,16 +177,11 @@ def fetch_transcript(
                 for s in t.snippets]
     except Exception as exc:
         msg = str(exc)
-        if "IpBlocked" in msg or "ip" in msg.lower() or "blocked" in msg.lower():
-            print(
-                "    ✗  IP blocked by YouTube. Fix:\n"
-                "       1. Export cookies.txt from your LOCAL browser (Get cookies.txt LOCALLY extension)\n"
-                "       2. scp cookies.txt m7:~/.config/opencommunity/youtube-cookies.txt\n"
-                "       3. Re-run the scraper",
-                file=sys.stderr,
-            )
-        else:
-            print(f"    ⚠  {exc}", file=sys.stderr)
+        if "IpBlocked" in type(exc).__name__ or "IpBlocked" in msg or (
+            ("ip" in msg.lower() or "blocked" in msg.lower()) and "403" in msg
+        ):
+            raise _IpBlocked(msg) from exc
+        print(f"    ⚠  {exc}", file=sys.stderr)
         return None
 
 
@@ -223,7 +223,20 @@ def scrape_youtube(
         if verbose:
             print(f"  {v['meeting_date'] or '?':10}  {v['title'][:60]}")
 
-        segments = fetch_transcript(vid_id, cookies_path=ck)
+        try:
+            segments = fetch_transcript(vid_id, cookies_path=ck)
+        except _IpBlocked:
+            print(
+                "\n✗  IP blocked by YouTube — aborting.\n"
+                "   Fix:\n"
+                "   1. On your LOCAL machine: install 'Get cookies.txt LOCALLY' Chrome extension\n"
+                "   2. Visit youtube.com while signed into Google\n"
+                "   3. Export cookies → save as cookies.txt\n"
+                "   4. scp cookies.txt m7:~/.config/opencommunity/youtube-cookies.txt\n"
+                "   5. Re-run — [y] in TUI or: python -m tools.youtube_scraper --slug SLUG",
+                file=sys.stderr,
+            )
+            break
         if segments is None:
             no_transcript += 1
             continue
