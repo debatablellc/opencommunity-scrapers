@@ -28,64 +28,128 @@ HERE = pathlib.Path(__file__).parent
 REPO = HERE.parent
 TUI  = HERE / "oc-tui.py"
 
-TYPE_SPEED = 0.07   # seconds per character
+# Typing speed — 70 ms/char gives a natural look without being too slow
+TYPE_SPEED = 0.07
 
-# AI response streaming time estimates (chars × 0.018s + punctuation pauses)
-AI_Q1     = 11.5   # Q1 answer (~580 chars)
-AI_FOLLOW =  8.0   # follow-up answer (~420 chars)
-AI_BRIEF  = 18.5   # body brief synthesis (~820 chars)
+# Streaming time allowances — calibrated from _demo_stream() at 18 ms/char:
+#   Q1 answer  : 889 chars → 17.3s actual  (add 1.7s margin → 19.0s)
+#   Q2 answer  : 580 chars → 11.4s actual  (add 1.6s margin → 13.0s)
+#   Q3 answer  : 600 chars → 11.8s actual  (add 1.7s margin → 13.5s)
+#   Body brief : 673 chars → 13.7s actual  (add 1.3s margin → 15.0s)
+AI_Q1    = 19.0
+AI_Q2    = 13.0
+AI_Q3    = 13.5
+AI_BRIEF = 15.0
 
-DWELL_READ = 3.5   # pause after AI response so viewer can absorb it
-DWELL_LONG = 5.5   # extended pause on body brief — the flagship moment
+# How long to pause after AI finishes so viewer can absorb the answer
+DWELL_READ = 3.0   # after each question/follow-up
+DWELL_LONG = 5.0   # after body brief — flagship moment, give it room
+
+# Extra safety gap before sending `?` for follow-up: ensures _runner.done=True.
+# Without this, `?` is silently dropped and subsequent typed spaces toggle fullscreen.
+FOLLOWUP_PRE_WAIT = 1.5
 
 
 def _type(text: str) -> list[tuple[float, str]]:
+    """Return (delay, char) pairs at TYPE_SPEED, slightly faster on spaces."""
     return [(TYPE_SPEED * (0.7 if ch in " -_" else 1.0), ch) for ch in text]
 
 
+def _down() -> tuple[float, str]:
+    """Curses KEY_DOWN escape sequence."""
+    return (0.6, "\x1b[B")
+
+
 def build_script() -> list[tuple[float, str]]:
+    """
+    Demo flow — ~105 seconds total:
+
+      [ASK mode]
+      1. Boot / welcome screen (TUI draws at ~7.5s; wait 10s so it's visible) 10.0 s
+      2. Q1: recent votes →stream→ dwell                                      26.0 s
+      3. Follow-up: who opposed it? →stream→ dwell                            20.5 s
+      4. Follow-up: public comments? →stream→ dwell                           19.2 s
+
+      [BROWSE mode]
+      5. Switch to BROWSE, /cascade filter, j to load meetings                 5.0 s
+         Navigate ↓×5 to a Planning Commission Packet (50 items, AI summary)
+         Enter → fullscreen reader (2.5 s) → Esc back
+
+      [Body Brief]
+      6. b → AI synthesizes 24 meetings                                       20.0 s
+      7. Quit                                                                   0.5 s
+    """
     steps: list[tuple[float, str]] = []
 
-    def wait(s):  steps.append((s,   ""))
-    def send(k):  steps.append((0,    k))
-    def enter():  steps.append((0.5, "\r"))
-    def j():      steps.append((0.5, "j"))
+    def wait(s: float):  steps.append((s, ""))
+    def key(k: str):     steps.append((0, k))
+    def enter():         steps.append((0.5, "\r"))
 
-    # ── WELCOME SCREEN ────────────────────────────────────────────────────────
-    wait(3.0)   # boot: sample questions + recent alerts visible
+    # ── 1. WELCOME SCREEN ──────────────────────────────────────────────────
+    # TUI takes ~7.5 s to boot (scan_orgs over 200+ directories).
+    # Waiting 10 s ensures the screen is fully drawn AND visible for ~2.5 s
+    # before typing starts — rather than typing into an undrawn terminal.
+    wait(10.0)
 
-    # ── Q1 ────────────────────────────────────────────────────────────────────
+    # ── 2. Q1: recent votes ────────────────────────────────────────────────
     steps.extend(_type("What did Cascade Township vote on recently?"))
     enter()
-    wait(AI_Q1)      # stream: moratorium 5-2, Waterfall Shoppes PUD, vote details
-    wait(DWELL_READ) # let viewer read
-
-    # ── FOLLOW-UP ─────────────────────────────────────────────────────────────
-    send("?")        # open follow-up (retains conversation history)
-    wait(0.4)
-    steps.extend(_type("Who opposed it and what was their argument?"))
-    enter()
-    wait(AI_FOLLOW)  # stream: Spayde (economic signal), De Boer (legal defensibility)
+    wait(AI_Q1)
     wait(DWELL_READ)
 
-    # ── BROWSE — quick look at org coverage ───────────────────────────────────
-    send("b")        # switch to BROWSE
-    wait(2.5)        # org list loads
-    j()              # scroll to show there are many orgs
-    j()
-    wait(2.0)        # viewer sees the breadth
+    # ── 3. FOLLOW-UP: who opposed it? ──────────────────────────────────────
+    # Wait before ? to guarantee _runner.done=True (stream is finished)
+    wait(FOLLOWUP_PRE_WAIT)
+    key("?")                    # open follow-up input (retains conversation history)
+    wait(0.7)                   # let the input box appear
+    steps.extend(_type("Who opposed the moratorium and why?"))
+    enter()
+    wait(AI_Q2)
+    wait(DWELL_READ)
 
-    # ── BODY BRIEF — AI synthesis of all meetings ─────────────────────────────
-    send("g")        # jump back to top (cascade-township-mi)
-    wait(0.6)
-    send("\r")       # select org / load meetings
-    wait(1.2)
-    send("b")        # trigger body brief
-    wait(AI_BRIEF)   # stream: TOPICS / RECENT DECISIONS / PATTERNS / PUBLIC VOICE
-    wait(DWELL_LONG) # flagship feature — give it room to land
+    # ── 4. FOLLOW-UP: public comments? ─────────────────────────────────────
+    wait(0.5)
+    key("?")
+    wait(0.7)
+    steps.extend(_type("Were there public comments?"))
+    enter()
+    wait(AI_Q3)
+    wait(DWELL_READ)
 
-    # ── QUIT ──────────────────────────────────────────────────────────────────
-    send("q")
+    # ── 5. BROWSE: search for cascade-township-mi, open a meeting ──────────
+    key("b")            # switch to BROWSE mode
+    wait(2.0)           # viewer sees full org list (200+ bodies visible)
+
+    key("/")            # open org search filter
+    wait(0.3)
+    steps.extend([(0.09, ch) for ch in "cascade"])   # type filter — live-updates list
+    key("\r")           # close search; filter stays, cascade-township-mi is the only result
+    wait(1.0)           # viewer sees single filtered result
+
+    key("j")            # j at position 0 → clamps, but calls _load_meetings(cascade-twp)
+    wait(1.2)           # meeting list populates on right panel
+
+    # Navigate ↓ through the meeting list to a Planning Commission Packet
+    # (index 5 from top = 2026-05-18 PC Agenda, 10 items + AI summary)
+    for _ in range(3):
+        steps.append(_down())   # each _down() has 0.6 s built-in delay
+    wait(1.0)                   # pause at this meeting — viewer reads right-panel summary
+    steps.append(_down())
+    steps.append(_down())       # land on index 5
+    wait(1.5)                   # settled; viewer absorbs meeting summary
+
+    enter()             # Enter → fullscreen reader: agenda items, AI summary, extractions
+    wait(3.0)           # give the reader room — shows 10 agenda items + AI analysis
+    key("\x1b")         # Esc — exit reader, back to BROWSE
+    wait(0.8)
+
+    # ── 6. BODY BRIEF: AI synthesis of all 24 meetings ─────────────────────
+    key("b")            # trigger body brief for cascade-township-mi
+    wait(AI_BRIEF)      # stream: TOPICS / RECENT DECISIONS / PATTERNS / PUBLIC VOICE
+    wait(DWELL_LONG)    # let it land — this is the flagship feature
+
+    # ── 7. QUIT ────────────────────────────────────────────────────────────
+    key("q")
 
     return steps
 
@@ -93,7 +157,7 @@ def build_script() -> list[tuple[float, str]]:
 def dry_run():
     steps = build_script()
     total = sum(d for d, _ in steps)
-    typed = sum(1 for _, k in steps if len(k) == 1 and k.isprintable())
+    typed = sum(1 for _, k in steps if len(k) == 1 and k not in ("\r", "\x1b", "\x1b[B"))
     print(f"Demo: ~{total:.0f}s  ·  {typed} typed chars\n")
     acc = 0.0
     for delay, keys in steps:
@@ -103,9 +167,11 @@ def dry_run():
             if acc:
                 print(f"  ··· {acc:.1f}s")
                 acc = 0.0
-            print(f"  → {repr(keys)}")
+            label = repr(keys) if len(keys) > 1 else repr(keys)
+            print(f"  → {label}")
     if acc:
         print(f"  ··· {acc:.1f}s")
+    print(f"\nTotal: ~{total:.0f}s")
 
 
 def record(output: pathlib.Path, cols: int = 160, rows: int = 44) -> pathlib.Path:
@@ -181,7 +247,7 @@ def record(output: pathlib.Path, cols: int = 160, rows: int = 44) -> pathlib.Pat
 
     size_kb  = output.stat().st_size // 1024
     duration = events[-1][0] if events else 0
-    print(f"\nSaved: {output}  ({size_kb}KB, {duration:.0f}s)")
+    print(f"\nSaved: {output}  ({size_kb} KB, {duration:.0f}s)")
     return output
 
 
@@ -192,12 +258,12 @@ def to_svg(cast_file: pathlib.Path, svg_file: pathlib.Path):
     cmd = ["termtosvg", "render", str(cast_file), str(svg_file)]
     print(f"SVG: {' '.join(cmd)}")
     subprocess.run(cmd, check=True)
-    print(f"Saved: {svg_file}  ({svg_file.stat().st_size // 1024}KB)")
+    print(f"Saved: {svg_file}  ({svg_file.stat().st_size // 1024} KB)")
 
 
 def print_guide(cast_file: pathlib.Path):
     print(f"""
-── Convert ────────────────────────────────────────────────────────────
+── Convert ─────────────────────────────────────────────────────────────
 SVG (embeds in GitHub README):
   termtosvg render {cast_file} demo.svg
 
@@ -207,7 +273,7 @@ Animated GIF:
 
 Hosted share link:
   asciinema upload {cast_file}
-───────────────────────────────────────────────────────────────────────""")
+────────────────────────────────────────────────────────────────────────""")
 
 
 def main():
@@ -220,7 +286,8 @@ def main():
     args = ap.parse_args()
 
     if args.dry_run:
-        dry_run(); return
+        dry_run()
+        return
 
     output = pathlib.Path(args.output)
     cast   = record(output, cols=args.cols, rows=args.rows)

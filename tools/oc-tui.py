@@ -828,23 +828,18 @@ the board votes to extend.
 
 Source: Board Packet 2026-03-11, cascadetwp.com""",
 
-    # Q3 — follow-up: "were there public comments, and what were residents saying?"
+    # Q3 — follow-up: "were there public comments?"
     """\
-Yes — public comment was on record at several hearings this cycle.
+Yes — public comment was on record at the moratorium hearing (March 11) \
+and at the Cherry Lane Special Use Permit hearing (May 4).
 
-**March 11 moratorium:** Residents appeared before the 5-2 vote. The narrow \
-margin suggests the board felt genuine constituency pressure, not consensus.
+At Cherry Lane, the SUP was referred back specifically because of \
+unresolved concerns from public comment — residents raised questions \
+about time limits and conditional-use standards that the board couldn't \
+resolve on the spot. Legal counsel (Foster Swift) was asked to return \
+with a written opinion. That opinion is still pending.
 
-**Cherry Lane SUP (May 4):** The permit was referred back directly because \
-of public comment — unresolved concerns about time limits and conditional \
-standards. Legal counsel (Foster Swift) was asked for a written opinion. \
-Still pending as of the last packet.
-
-**Waterfall Shoppes (April 22):** Comment focused on traffic and density \
-along Cascade Road. The unanimous vote suggests design issues were addressed \
-before the hearing.
-
-The pattern: residents consistently show up when land use is on the table.
+The 5-2 moratorium split is the clearest signal: this board felt the room.
 
 Source: Board + Planning Commission packets, cascadetwp.com""",
 ]
@@ -853,25 +848,21 @@ _DEMO_CHAR_DELAY = 0.018   # seconds per character (≈55 chars/sec — readable
 _DEMO_PAUSE_DELAY = 0.06   # pause at sentence ends
 
 _DEMO_BRIEF_RESPONSE = """\
-TOPICS: Zoning & PUD amendments; data center policy; fiscal oversight; \
-special use permits.
+TOPICS: Zoning & PUD amendments; data center policy; fiscal oversight.
 
 RECENT DECISIONS:
-  Mar 11 — Resolution 010-2026: data center moratorium, passed 5-2. \
-Three applications were pending.
+  Mar 11 — Resolution 010-2026: moratorium on data center apps, 5-2.
   Apr 22 — Ordinance 006-2026: Waterfall Shoppes PUD amended, unanimous.
-  May  4 — Cherry Lane Special Use Permit referred back; time-limit \
-policy left unresolved.
-  Sep 25 — Kent County opioid settlement: $855,000/yr through 2038.
+  May  4 — Cherry Lane SUP referred back; time-limit opinion pending.
+  Sep 25 — Kent County opioid settlement: $855K/yr through 2038.
 
-PATTERNS: A wave of PUD amendments across Cascade Road commercial sites. \
-Recurring tension between development pressure and residential character.
+PATTERNS: Wave of PUD amendments along Cascade Road. Development pressure \
+vs. residential character — the recurring tension.
 
-PUBLIC VOICE: Public comment recorded at the moratorium, Waterfall \
-Shoppes, and Cherry Lane hearings. The 5-2 moratorium vote reflects \
-genuine disagreement that tracks resident sentiment.
+PUBLIC VOICE: Resident comment at moratorium, Waterfall, and Cherry Lane. \
+The 5-2 moratorium split is the clearest signal: this board heard the room.
 
-24 meetings · cascadetwp.com · 2025-2026\
+24 meetings · cascadetwp.com\
 """
 
 
