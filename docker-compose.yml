@@ -1,38 +1,107 @@
-# docker-compose.yml
-# ------------------
-# OpenCommunity Project — local dev and one-off runs.
+# docker-compose.yml — OpenCommunity civic intelligence stack
 #
-# Quick start:
-#   docker compose run --rm scraper                         # all bodies, last 90 days
-#   docker compose run --rm -e SCRAPE_PLACE="Kent County" scraper
-#   docker compose run --rm -e SCRAPE_SLUG=ada-township-mi scraper
-#   docker compose run --rm -e SCRAPE_START=2024-01-01 scraper
+# Quick start (3 commands):
+#   docker compose run tui --demo           # scripted demo, no AI needed
+#   docker compose run scraper              # scrape Cascade Township
+#   docker compose run tui                  # interactive terminal (needs Ollama)
 #
-# Outputs land in ./output:
-#   ./output/opencommunity_YYYYMMDD.json    flat newline-delimited JSON
-#   ./output/opencommunity.duckdb           queryable database
-#   ./output/opencommunity.parquet          columnar file for Pandas/Polars
-#   ./output/mi/{level}/{slug}/meetings.json per-org segmented files
+# Full setup with live AI:
+#   docker compose --profile ai up -d ollama
+#   docker compose run ollama-pull          # pull the model once
+#   docker compose run tui
 
 services:
+  # ── Civic intelligence terminal ───────────────────────────────────────────
+  tui:
+    build: .
+    image: opencommunity:latest
+    stdin_open: true
+    tty: true
+    volumes:
+      - oc-data:/data/output
+      - oc-vectors:/data/vectors
+    environment:
+      TERM:              xterm-256color
+      OC_SEGMENT_DIR:    /data/output
+      OC_VECTOR_PATH:    /data/vectors/oc-vectors.qdrant
+      OLLAMA_URL:        http://ollama:11434
+    # Override CMD to pass --demo or --ask flags:
+    #   docker compose run tui --demo
+    #   docker compose run --rm tui --ask "What did the board vote on?"
+
+  # ── Scraper ───────────────────────────────────────────────────────────────
   scraper:
     build: .
-    image: opencommunity-scrapers:latest
+    image: opencommunity:latest
     volumes:
-      - ./output:/output
-      # Mount registry live so you can edit michigan.yaml without rebuilding
+      - oc-data:/data/output
+      - ./registry:/app/registry:ro      # live-edit registry without rebuild
+    environment:
+      OC_SEGMENT_DIR: /data/output
+    command: >
+      python run.py
+        --slug cascade-township-mi
+        --segment-dir /data/output
+
+  # ── Vector indexer ────────────────────────────────────────────────────────
+  vectorize:
+    build: .
+    image: opencommunity:latest
+    volumes:
+      - oc-data:/data/output
+      - oc-vectors:/data/vectors
+    environment:
+      OC_SEGMENT_DIR:  /data/output
+      OC_VECTOR_PATH:  /data/vectors/oc-vectors.qdrant
+    command: >
+      python tools/oc-vectorize.py
+        --segment-dir /data/output
+        --vector-path /data/vectors/oc-vectors.qdrant
+
+  # ── Ollama (optional AI backend) ─────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["ai"]
+    volumes:
+      - ollama-models:/root/.ollama
+    ports:
+      - "11434:11434"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:11434/api/tags"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  ollama-pull:
+    image: ollama/ollama:latest
+    profiles: ["ai"]
+    volumes:
+      - ollama-models:/root/.ollama
+    entrypoint: ["ollama", "pull", "gemma3:4b"]
+    depends_on:
+      ollama:
+        condition: service_healthy
+
+  # ── Scrape + index in one step ────────────────────────────────────────────
+  setup:
+    build: .
+    image: opencommunity:latest
+    volumes:
+      - oc-data:/data/output
+      - oc-vectors:/data/vectors
       - ./registry:/app/registry:ro
     environment:
-      OUTPUT_DIR:    /output
-      SEGMENT_DIR:   /output/mi
-      EXTRACT_PDFS:  "true"
-      EXTRACT_MAX:   "200"
-      EXPORT_FORMAT: "both"
-      LOG_LEVEL:     INFO
-      # Date range (default: last 90 days):
-      # SCRAPE_START: "2024-01-01"
-      # SCRAPE_END:   "2026-12-31"
-      # Single body or place:
-      # SCRAPE_SLUG:  ada-township-mi
-      # SCRAPE_PLACE: "Kent County"
-    restart: "no"
+      OC_SEGMENT_DIR: /data/output
+      OC_VECTOR_PATH: /data/vectors/oc-vectors.qdrant
+    command: >
+      sh -c "
+        python run.py --slug cascade-township-mi --segment-dir /data/output &&
+        python tools/oc-vectorize.py
+          --segment-dir /data/output
+          --vector-path /data/vectors/oc-vectors.qdrant
+      "
+
+volumes:
+  oc-data:
+  oc-vectors:
+  ollama-models:

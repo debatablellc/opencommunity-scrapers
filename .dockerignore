@@ -1,0 +1,16 @@
+output/
+reports/
+*.cast
+*.gif
+*.svg
+*.png
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.claude/
+_private/
+*.egg-info/
+.env
+*.log
+node_modules/
