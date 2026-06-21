@@ -72,11 +72,15 @@ Then `python run.py --slug example-city-mi`.
 
 ## Coverage
 
+OpenCommunity works in any US state. Registry files exist for all 50 states — add
+a body with a 7-line YAML entry and it scrapes immediately.
+
 | State | Bodies | Status |
 |-------|--------|--------|
-| Michigan | 202 | Active — all verified |
+| Michigan | 202 | Active — fully verified |
 | Ohio | 22 | Active |
-| Indiana | 15 | Active (some partial) |
+| Indiana | 15 | Active (partial) |
+| All other states | — | Registry files ready, contributions welcome |
 
 ---
 
