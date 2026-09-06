@@ -116,18 +116,13 @@ jobs:
           echo "upcoming_count=$UPC_COUNT" >> $GITHUB_OUTPUT
           echo "Found $NEW_COUNT new items, $UPC_COUNT upcoming meetings"
 
-      - name: Generate accountability reports
+      - name: Generate pipeline reports
+        # Editorial-synthesis reports (transparency, votes, money, beat, foia,
+        # dashboard) moved to the oc-ai repo. This job keeps only the
+        # data-pipeline outputs: the upcoming-meeting calendar/iCal and the
+        # anomaly / coverage checks.
         run: |
           mkdir -p reports
-
-          python -m tools.report_transparency \
-            --segment-dir output/mi \
-            --format html \
-            --output reports/transparency.html
-          python -m tools.report_transparency \
-            --segment-dir output/mi \
-            --format text \
-            --output output/transparency_brief.txt
 
           python -m tools.report_calendar \
             --segment-dir output/mi \
@@ -140,24 +135,6 @@ jobs:
             --format ical \
             --output output/upcoming.ics
 
-          python -m tools.report_votes \
-            --segment-dir output/mi \
-            --since $(date -d "14 days ago" +%Y-%m-%d) \
-            --format html \
-            --output reports/votes.html
-
-          python -m tools.report_money \
-            --segment-dir output/mi \
-            --since $(date -d "30 days ago" +%Y-%m-%d) \
-            --format html \
-            --output reports/money.html
-
-          python -m tools.report_beat \
-            --segment-dir output/mi \
-            --beat all \
-            --format html \
-            --output reports/beats.html
-
           python -m tools.report_anomaly \
             --segment-dir output/mi \
             --format html \
@@ -166,21 +143,6 @@ jobs:
             --segment-dir output/mi \
             --format json \
             --output output/anomalies.json
-
-          python -m tools.foia \
-            --segment-dir output/mi \
-            --min-open-meetings 3 \
-            --format html \
-            --output reports/foia.html
-
-          python -m tools.dashboard \
-            --segment-dir output/mi \
-            --output reports/dashboard.html
-
-          echo "### Transparency Scorecard" >> $GITHUB_STEP_SUMMARY
-          echo '```' >> $GITHUB_STEP_SUMMARY
-          head -30 output/transparency_brief.txt >> $GITHUB_STEP_SUMMARY || true
-          echo '```' >> $GITHUB_STEP_SUMMARY
         continue-on-error: true
 
       - name: Generate activity feeds (RSS + JSON)
@@ -224,16 +186,9 @@ jobs:
             output/opencommunity.parquet
             output/alert_new_items.json
             output/alert_upcoming.json
-            output/transparency_brief.txt
             output/upcoming.ics
             output/all_activity.rss
             output/anomalies.json
-            reports/transparency.html
             reports/calendar.html
-            reports/votes.html
-            reports/money.html
-            reports/beats.html
             reports/anomaly.html
-            reports/foia.html
-            reports/dashboard.html
           retention-days: 30

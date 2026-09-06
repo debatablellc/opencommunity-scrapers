@@ -29,9 +29,8 @@ COPY run.py          run.py
 RUN mkdir -p /data/output /data/vectors
 
 ENV OC_SEGMENT_DIR=/data/output \
-    OC_VECTOR_PATH=/data/vectors/oc-vectors.qdrant \
     PYTHONUNBUFFERED=1 \
     TERM=xterm-256color
 
-# Default: launch the civic intelligence terminal
-CMD ["python", "tools/oc-tui.py", "--segment-dir", "/data/output"]
+# Default: show the scraper CLI. (The local-AI terminal moved to the oc-ai repo.)
+CMD ["python", "run.py", "--help"]

@@ -1,5 +1,11 @@
 # docker-compose.yml — OpenCommunity civic intelligence stack
 #
+# NOTE (2026-09 split): the `tui`, `vectorize`, `ollama` and `ollama-pull`
+# services and the vectorize step in `setup` belong to the local-AI layer,
+# which moved to the oc-ai repo. They reference files no longer in this repo
+# (tools/oc-tui.py, tools/oc-vectorize.py) and are kept here only until the
+# Docker setup is split too. `scraper` and `run.py` are the live parts here.
+#
 # Quick start (3 commands):
 #   docker compose run tui --demo           # scripted demo, no AI needed
 #   docker compose run scraper              # scrape Cascade Township

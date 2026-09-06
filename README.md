@@ -5,15 +5,15 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Ask questions about what your local government is doing. Get real answers, backed by primary sources.**
+**Collect what your local government is doing. Machine-readable, backed by primary sources.**
 
-OpenCommunity collects meeting records from any government body, extracts structured data from the documents, and gives you a terminal where you can ask plain-English questions about what your local government is actually doing — using a local AI that runs entirely on your own machine. No API keys, no cloud, no subscription.
+OpenCommunity collects meeting records from any U.S. government body and extracts
+structured data from the documents: agendas, minutes, notices, votes, dollar amounts.
+It is the civic-data pipeline — scrape, normalize, extract, export, alert, feed.
 
----
-
-![OpenCommunity ASK mode — answer with cited sources](screenshots/oc-tui-chat-answer.png)
-
-*ASK mode — AI answer with 13 source documents ranked by relevance. Press `Tab` to read a source, `?` for a follow-up.*
+> The local-AI Q&A terminal (**ASK** / **BROWSE**), vector search, and the
+> editorial-synthesis reports now live in the **oc-ai** repo. This repo is the
+> deterministic data layer they run on top of.
 
 ---
 
@@ -30,25 +30,11 @@ python run.py --slug cascade-township-mi
 # Extract structured data from the PDFs
 python -m opencommunity.extract.pdf_extract --segment-dir output/mi --since-days 90 --skip-existing
 
-# Open the terminal
-python tools/oc-tui.py
+# Export, alert on new items, generate the upcoming-meeting calendar
+python -m tools.export   --segment-dir output/mi --output output/opencommunity --format both
+python -m tools.alert    --segment-dir output/mi --min-score 4
+python -m tools.report_calendar --segment-dir output/mi --format ical --output output/upcoming.ics
 ```
-
-You need [Ollama](https://ollama.ai) or [LMStudio](https://lmstudio.ai) running locally. Pull any instruction-tuned model — `gemma3:4b` works well and runs on a laptop.
-
----
-
-## Three modes
-
-**ASK** — Type a question, get an AI answer with citations. Follow-up questions retain the conversation. Sources link to the original government PDFs.
-
-**BROWSE** — Navigate all registered bodies, drill into meeting history, read documents in a structured reader, and get an AI **body brief** — a synthesis of what a body has been doing across all recent meetings.
-
-![OpenCommunity BROWSE mode with body brief](screenshots/oc-tui-browse-body-brief.png)
-
-*BROWSE mode — cascade-township-mi selected. Body brief on the right synthesizes topics, decisions, vote patterns, and public voice across 24 meetings.*
-
-**PIPELINE** — Run scrape, extract, and AI analysis jobs across your full registry from the same interface.
 
 ---
 

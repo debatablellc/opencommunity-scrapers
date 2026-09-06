@@ -52,6 +52,8 @@ filterwarnings = [
     "ignore::DeprecationWarning",
 ]
 
+# The local-AI terminal, vector search, and editorial-synthesis reports live
+# in the oc-ai repo, which installs this package to reuse `opencommunity.*`.
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["opencommunity*", "tools*"]

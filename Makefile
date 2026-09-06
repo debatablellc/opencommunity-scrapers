@@ -84,11 +84,10 @@ export:
 		--format both
 
 reports:
-	$(PYTHON) -m tools.dashboard          --segment-dir $(SEGMENT) --output reports/dashboard.html
-	$(PYTHON) -m tools.report_transparency --segment-dir $(SEGMENT) --format text
-	$(PYTHON) -m tools.report_anomaly      --segment-dir $(SEGMENT)
-	$(PYTHON) -m tools.report_calendar     --segment-dir $(SEGMENT) --format html --output reports/calendar.html
-	$(PYTHON) -m tools.foia                --segment-dir $(SEGMENT) --format html --output reports/foia.html
+	$(PYTHON) -m tools.report_anomaly  --segment-dir $(SEGMENT)
+	$(PYTHON) -m tools.report_calendar --segment-dir $(SEGMENT) --format html --output reports/calendar.html
+	# Editorial-synthesis reports (dashboard, transparency, votes, money, beat, foia)
+	# moved to the oc-ai repo.
 
 calendar:
 	$(PYTHON) -m tools.report_calendar --segment-dir $(SEGMENT)
