@@ -35,7 +35,7 @@ from __future__ import annotations
 
 import logging
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from typing import Optional
 
 import httpx
@@ -100,7 +100,7 @@ class CivicClerkScraper:
         start = _parse_date(start_date) if start_date else None
         end   = _parse_date(end_date)   if end_date   else None
 
-        events = self._fetch_all_events()
+        events = self._fetch_all_events(start)
         log.debug("CivicClerk [%s]: %d total events", self.org_slug, len(events))
 
         assets: list[MeetingAsset] = []
@@ -153,12 +153,24 @@ class CivicClerkScraper:
     # Internal helpers
     # ------------------------------------------------------------------
 
-    def _fetch_all_events(self) -> list[dict]:
-        """Walk paginated Events list using OData nextLink cursor."""
-        events: list[dict] = []
-        url: Optional[str] = f"{self._api_base}/Events"
+    def _fetch_all_events(self, start: Optional[date] = None) -> list[dict]:
+        """Walk paginated Events list using the OData nextLink cursor.
 
-        while url:
+        Newest-first (``$orderby=eventDate desc``) so large tenants (e.g.
+        Lansing, ~15 events/page over years of history) can stop early:
+        once a full page lands entirely before ``start`` minus a backfill
+        buffer, there is nothing older worth fetching. With no ``start``,
+        a hard page cap keeps the walk bounded.
+        """
+        events: list[dict] = []
+        url: Optional[str] = f"{self._api_base}/Events?$orderby=eventDate desc"
+        # events are sometimes created/backdated out of order — keep paging
+        # a bit past `start` before giving up
+        floor = (start - timedelta(days=180)) if start else None
+        MAX_PAGES = 600  # ~9000 events; safety valve when no date window given
+        pages = 0
+
+        while url and pages < MAX_PAGES:
             try:
                 resp = self._client.get(url)
                 resp.raise_for_status()
@@ -169,6 +181,15 @@ class CivicClerkScraper:
             data  = resp.json()
             batch = data.get("value", [])
             events.extend(batch)
+            pages += 1
+
+            if floor and batch:
+                newest_on_page = max(
+                    (_parse_iso_date(e.get("eventDate", "")) or date.min) for e in batch
+                )
+                if newest_on_page < floor:
+                    break
+
             url = data.get("@odata.nextLink")
 
         return events

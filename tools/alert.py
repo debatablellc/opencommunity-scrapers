@@ -69,7 +69,11 @@ NOTABLE_TAGS = {
     "data-center":   10,
     "ai":            9,
     "moratorium":    8,
+    "brownfield":    7,   # incentive-vote countdown clock (LBRA -> hearing -> vote)
+    "lbra":          7,
+    "bra":           6,   # tagger's body-type tag for brownfield redevelopment authorities
     "tax-abatement": 6,
+    "notice":        5,   # a formal public-hearing / legal notice just posted
     "energy":        4,
     "broadband":     3,
     "zoning":        2,
@@ -80,6 +84,7 @@ NOTABLE_TAGS = {
 # Default interest filter — items must match at least one of these to be alerted
 DEFAULT_INTERESTS = {
     "data-center", "ai", "broadband", "moratorium", "tax-abatement", "energy",
+    "brownfield", "lbra", "bra", "notice", "public-hearing",
     "planning-commission", "county-board", "school-board",
 }
 

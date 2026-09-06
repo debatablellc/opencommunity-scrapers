@@ -1612,13 +1612,40 @@
   county: "ingham"
   place: "Lansing"
   level: city
-  platform: legistar
-  platform_url: "https://lansing.legistar.com/Calendar.aspx"  # API disabled (500)
+  platform: civicclerk
+  platform_url: "https://lansingmi.portal.civicclerk.com/"
   priority: 1
   notes: >
-    Michigan state capital. Portal confirmed live at lansing.legistar.com.
-    Legistar public API returns 500 (LegistarConnectionString not configured for 'lansing').
-    Needs alternative scraping approach or Legistar API key.
+    Michigan state capital. Migrated OFF Legistar to CivicClerk (Granicus).
+    OData API confirmed live: https://lansingmi.api.civicclerk.com/v1/Events
+    Old Legistar portal (lansing.legistar.com) + webapi.legistar.com both dead
+    for this client (webapi 500 "LegistarConnectionString not set up").
+    CivicClerk tenant carries City Council (~390 mtgs), Board of Zoning Appeals,
+    Board of Water and Light, Board of Police/Fire Commissioners, Charter
+    Commission, and the Lansing Brownfield Redevelopment Authority (LBRA).
+    The formal Notice-of-Public-Hearing text (with hearing dates) is NOT in
+    CivicClerk — see the lansing-notices-mi entry below.
+    Run: python run.py --slug lansing-mi --start 2026-01-01
+
+- name: "City of Lansing — Public Notices"
+  org_slug: "lansing-notices-mi"
+  county: "ingham"
+  place: "Lansing"
+  level: city
+  platform: direct
+  scraper: lansing_notices
+  platform_url: "https://www.lansingcitypulse.com/category/public-notices/feed"
+  priority: 1
+  notes: >
+    Countdown-clock monitor for Lansing's incentive-vote pipeline:
+    LBRA approves a Brownfield Plan -> City Clerk publishes a Notice of Public
+    Hearing (printed as a legal notice in Lansing City Pulse) -> Council hearing
+    -> Council vote 2-4 weeks later. This scraper reads the City Pulse
+    "Public Notices" WordPress feed, keeps only City-of-Lansing items, and
+    parses the hearing date into the asset title. Brownfield / ordinance / OPRA
+    notices come through tagged brownfield / lbra / ordinance / tax-abatement so
+    tools/alert.py surfaces them as notable. Pairs with lansing-mi (CivicClerk).
+    Run: python run.py --slug lansing-notices-mi
 
 - name: "Flint City Council"
   org_slug: "flint-mi"
