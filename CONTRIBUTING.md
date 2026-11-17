@@ -1,170 +1,82 @@
 # Contributing to OpenCommunity
 
-OpenCommunity tracks city councils, county boards, townships, and school boards across the US, making their meeting records searchable and structured data available. Every contribution, whether adding a YAML entry or fixing a scraper, expands coverage and increases value for all users.
+OpenCommunity collects public meeting agendas, minutes, packets, and notices from county boards, cities, townships, and school districts. A state registry selects an existing platform or direct scraper; `run.py` saves structured meeting records with source links. The primary backlog is entries marked `verified: false`. Project: [opencommunityproject.org](https://opencommunityproject.org). Example consumer: [debatable.world](https://debatable.world).
 
-**🌟 Starting Out? You don't need to be an experienced developer.**
-The most common contribution is simply adding a YAML entry for a government body that uses a supported platform—this takes about 10 minutes of research and requires no code.
-
----
-
-## 🧭 Contribution Paths (Choose Your Goal)
-
-We have three paths, ordered by difficulty:
-
-### 🚀 Path 1: Add a Locality to the Registry (Easy - No Code)
-*   **When to use:** The government body has a consistent public URL that matches one of our supported platforms.
-*   **Goal:** Get new bodies into the `registry/{state}.yaml` file.
-*   **Process:** Follow the **Adding Locality** guide below (Steps 1-4).
-
-### ✨ Path 2: Write/Fix a Platform Scraper (Medium - Python)
-*   **When to use:** The body uses a common CMS (e.g., CivicEngage, BoardDocs) that we have already scraped for other communities. This scraper can serve many localities.
-*   **Goal:** Create or update `opencommunity/scrapers/platforms/{platform_name}.py`.
-
-### ⚙️ Path 3: Write a Direct Scraper (Advanced - Python)
-*   **When to use:** The body has a unique, custom website and uses an unsupported platform. This is a one-off scraper for one locality only.
-*   **Goal:** Create `opencommunity/scrapers/direct/{locality_slug}_scraper.py` and link it in the registry.
-
----
-
-## 📚 Step-by-Step Guides (The How)
-
-### 🥇 Guide: Adding Locality (Path 1 - No Code Required)
-
-Follow these steps to onboard a new body that uses a known platform.
-
-**Step 1: Identify the Platform**
-Visit the government body's meeting or agendas page and match the URL pattern against our list of supported platforms.
-
-| URL pattern | Platform key |
-| :--- | :--- |
-| `yourtown.gov/AgendaCenter` | `civicengage` |
-| `go.boarddocs.com/mi/...` | `boarddocs` |
-| `meetings.boardbook.org/...` | `boardbook` |
-| `TENANT.portal.civicclerk.com` | `civicclerk` |
-| `yourtown.civicweb.net/Portal/` | `civicweb` |
-| `{client}.legistar.com/Calendar.aspx` | `legistar` |
-| `yourtown.primegov.com` | `primegov` |
-| `yourtown.granicus.com/...` | `granicus` |
-
-*Tip: Not sure? Open a GitHub issue — the community is here to help!*
-
-**Step 2: Write the YAML Entry**
-Open `registry/{state}.yaml` (e.g., `registry/mi.yaml`) and add the entry in YAML format, ensuring slugs are unique and follow kebab-case:
-
-```yaml
-- name: "Vergennes Charter Township Board"
-  org_slug: "vergennes-township-mi"
-  place: "Vergennes Township"
-  state: mi
-  level: township                    # county | city | township | school
-  platform: civicengage             # Must match Step 1 key
-  platform_url: "https://www.vergennestownship.org/AgendaCenter"
-  priority: 2                        # 1=high, 2=medium, 3=low
-```
-
-**Slug Rules:**
-*   Must be lowercase kebab-case (e.g., `east-grand-rapids-mi`).
-*   The state suffix (`mi`, `oh`, etc.) is mandatory for uniqueness.
-
-*(Refer to the [Registry fields reference](#registry-fields-reference) below for all field definitions.)*
-
-**Step 3: Test and Verify**
-Run the following command sequence in your terminal using the new slug:
+Use Python 3.10+ from the repository root. Set up once:
 
 ```bash
-# 1. Run scraper with the slug
-python run.py --slug vergennes-township-mi
-
-# 2. Inspect output data (should return > 0 records)
-cat output/mi/township/vergennes-township-mi/meetings.json | python -m json.tool | head -30
-```
-**Verification Checklist:**
-*   ✅ The command runs without fatal errors.
-*   ✅ `meeting_date` values are recent and non-null.
-*   ✅ At least one record contains a valid, openable URL.
-
-**Step 4: Submit the PR**
-Use this title format for your Pull Request: `[Add Locality] Vergennes Township (CivicEngage)`.
-
-### 💻 Guide: Writing a Scraper (Path 2/3 - Advanced)
-
-All scrapers must adhere to strict interface rules:
-
-**File Placement:**
-*   **Platform Scrapers** (reusable): `opencommunity/scrapers/platforms/{platform_name}.py`
-*   **Direct Scrapers** (one-off, single locality): `opencommunity/scrapers/direct/{locality_slug}_scraper.py`
-
-**The Core Interface:**
-Every scraper class must implement the `scrape()` method:
-
-```python
-# Example structure for a direct scraper file
-from opencommunity.schema import MeetingAsset
-
-class LocalityScraperClassName:
-
-    def scrape(self, start_date: str | None = None, end_date: str | None = None) -> list[MeetingAsset]:
-        """Fetches and transforms all meeting assets for this locality."""
-        try:
-            # --- HTTP & Parsing Logic Here (use httpx/BeautifulSoup) ---
-            assets = [...] # Build list of MeetingAsset objects
-            return assets
-        except Exception as e:
-            # CRITICAL: Never raise from .scrape()
-            import logging; logging.getLogger(__name__).warning("Scraping failed for %s: %s", self.locality_slug, e)
-            return [] # Always return an empty list on failure!
-
-    def close(self) -> None:
-        """Clean up resources (e.g., closing sessions/connections)."""
-        pass
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip install -e . pytest
 ```
 
-**Rules:**
-*   Always start the file with `from __future__ import annotations`.
-*   Use robust libraries like `httpx` and `BeautifulSoup`; do not rely on simple requests.get().
-*   Handle all network errors internally by logging warnings and returning `[]`.
+If your system only provides `python3`, use it to create the environment. `python -m pytest` also works for every `pytest` command below.
 
----
+## Runbook A: Verify an existing entry (10 minutes)
 
-## 📂 Registry Fields Reference
+1. Find an entry marked `verified: false` in `registry/mi.yaml` or another state file.
+2. Run `python tools/verify_entry.py --slug YOUR-SLUG`. For another state, append `--registry registry/oh.yaml` (substitute its state code).
+3. If `OK`, remove that entry's `verified: false` line, or rerun with `--fix` to remove it automatically. For `FAIL`, `REDIRECT`, or `EMPTY`, find the actual meeting index through the government's official website, update `platform_url` and `platform` if necessary, and rerun. Leave the flag in place until it passes. `SKIP` requires manual verification; direct entries have no URL to check.
+4. Run `pytest t/test_registry.py`.
+5. Commit with `registry: verify YOUR-SLUG` and open a PR with the verification command and result.
 
-This section defines the structured data points used across all registries (`registry/*.yaml`).
+Batch verification and automatic cleanup:
 
-| Field | Required | Type/Options | Description | Example |
-| :--- | :--- | :--- | :--- | :--- |
-| `name` | Yes | String | Full display name. | `"City of East Grand Rapids City Commission"` |
-| `org_slug` | Yes | Kebab-Case Slug | Unique, stable ID (used by the system). | `east-grand-rapids-mi` |
-| `place` | Yes | String | Common name used by locals. | `"East Grand Rapids"` |
-| `state` | Yes | Alpha-2 Code | State code (`mi`, `oh`). | `mi` |
-| `level` | Yes | Enum | The political/administrative level. | `county` / `city` / `township` / `school` |
-| `platform` | Yes | String | Key from the supported platforms table (or `direct` for custom). | `civicengage` |
-| `platform_url` | Most | URL | Full URL to the main agenda center/portal. | `https://example.gov/agenda-center` |
-| `scraper` | Direct only | Module Name | The corresponding scraper module name in `opencommunity/scrapers/direct/`. | `vergennes_township_scraper` |
-| `priority` | Yes | Integer (1-3) | Significance: `1`=high, `2`=medium, `3`=low. | `1` |
-| `notes` | No | String | Details about platform quirks or why this community is newsworthy. | "Uses an internal CMS only accessible via API key." |
-
----
-
-## 🧪 Testing & Execution (The Commands)
-
-### Running the Full Test Suite
-To ensure no regressions have occurred, always run:
 ```bash
-python -m pytest t/ -v
-# Expected output: 147 tests, ~2 seconds, no network calls.
+python tools/verify_entry.py --all-unverified --registry registry/mi.yaml --fix
 ```
 
-### Working with Data
-*   **Run a single body:** `python run.py --slug {slug}`
-*   **Bulk processing:** `python run.py --start YYYY-MM-DD` (scans from this date forward).
+The verifier follows redirects, waits 0.5 seconds between requests, and uses a 10-second request timeout. Override with `--delay N` and `--timeout N`; use `--json` for structured results. It exits 1 when any checked entry is `FAIL`, `REDIRECT`, or `EMPTY`, while still fixing other `OK` entries. `--fix` preserves comments and formatting and changes only false flags on successful entries. It never guesses replacement URLs or modifies notes.
 
-## ⚙️ Advanced: Extractors and Signals
+`OK` means the requested endpoint/content check passed. CivicEngage checks its URL/signature; BoardDocs requires nonempty meeting data; BoardBook requires an organization page title; Legistar requires meeting table rows; HTML/Foxbright pages require at least three PDF or agenda/minutes links. This does not prove documents are current, concern the right board, or can be extracted successfully. Inspect those separately when the notes flag historical or policy-only content. Other platforms return `SKIP` for manual checking. To check actual scraper output:
 
-Extractors are specialized classes that pull non-standard, structured signals (like 'motions' or '$ amounts') from raw meeting text.
+```bash
+python run.py --registry registry/mi.yaml --slug YOUR-SLUG --segment-dir output/mi
+# Inspect output/mi/{level}/YOUR-SLUG/meetings.json and its source document links.
+```
 
-*   **File Placement:** `opencommunity/extract/extractors/yourextractor.py`
-*   **Interface:** The class must expose a method: `def extract(self, text: str) -> list[dict]:`.
-*   **Integration:** Once written, import the new class in `__init__.py` and wire it into the `pdf_extract.py` orchestration function.
+## Runbook B: Add a new org (20 minutes)
 
----
-***End of Document***
+1. Find the government's meeting index URL, not its homepage or a single PDF.
+2. Run `python tools/add_org.py URL`.
+3. Replace `BODY NAME HERE`, `SLUG-HERE-XX`, `PLACE HERE`, and `xx`; set the right `level` and `priority`. Paste into `registry/{state}.yaml`, sorted by county/city name within the relevant section. Follow [registry/oh.yaml](registry/oh.yaml) for the YAML list format. Keep `verified: false` until checked.
+4. Run `python tools/verify_entry.py --registry registry/{state}.yaml --slug YOUR-NEW-SLUG`.
+5. If `OK`, remove `verified: false`, or rerun with `--fix`. For other results follow Runbook A; unsupported automatic checks require manual evidence in the PR.
+6. Run `pytest t/test_registry.py`. This validates every state registry, including new files.
+7. Commit with `registry: add YOUR-NEW-SLUG` and open a PR with the official source and check result.
+
+Required fields: `name`, `org_slug`, `place`, `state`, `level`, `platform`, `priority`, and a one-sentence `notes`. Use `county`, `city`, `township`, or `school` for `level`; priority is 1 (must-have), 2 (important), or 3 (nice-to-have). Slugs are unique lowercase names ending in the two-letter state code, such as `example-township-mi`; never append a vendor's numeric ID.
+
+Non-direct entries need `platform_url`. Existing `platform: direct` entries need `scraper: module_name` and no URL. Check `opencommunity/scrapers/direct/` before adding a duplicate jurisdiction. The scaffold includes `platform_id` for PrimeGov; Granicus needs a meeting archive URL containing `view_id=N`. A detected platform is a starting point, not proof of working meetings. Network failures produce an unverified `html_board` fallback and an explanation on stderr.
+
+Do not modify `run.py` or existing scrapers for registry work. Open an issue before proposing a new platform scraper.
+
+## Runbook C: Add a new state (1–2 hours)
+
+1. Create `registry/{state}.yaml` as an empty list: `[]`. Use the two-letter lowercase postal code. Use [registry/oh.yaml](registry/oh.yaml) as a format template, replacing the empty list when you add the first entry.
+2. Target the top 10–15 cities and all county boards, running `python tools/add_org.py URL` for each official index. Replace placeholders, set the state, and verify each entry using Runbook B. Do not invent URLs to fill coverage gaps.
+3. Run `python tools/check_platforms.py --registry registry/{state}.yaml`. `STALE` indicates a mismatch or missing endpoint; `TIMEOUT`/`ERROR` require investigation; `VERIFY` still needs verification. This tool checks platform identity, while `verify_entry.py` checks meeting-page content.
+4. Run `pytest t/test_registry.py`, then `pytest t/`. Regenerate the coverage table with `python tools/coverage_report.py` and update the marked table in this guide and README.
+5. Open a PR with the state, sources, check results, and remaining gaps. Partial states are welcome.
+
+## Registry coverage
+
+Generated by `python tools/coverage_report.py`; `--json` emits per-state counts plus a Total row. “Verified” counts entries without an explicit `verified: false` flag, including existing direct scrapers and legacy entries. It does **not** certify that every counted entry was checked. Level columns count entries, including separate county commissions and road commissions, not distinct jurisdictions.
+
+<!-- coverage:start -->
+| State | Entries | Verified | Counties | Cities | Townships | Schools |
+|-------|-------|-------|-------|-------|-------|-------|
+| az | 20 | 20 | 6 | 10 | 0 | 4 |
+| ca | 27 | 27 | 8 | 16 | 0 | 3 |
+| ga | 17 | 17 | 11 | 2 | 0 | 4 |
+| in | 15 | 15 | 4 | 8 | 0 | 3 |
+| mi | 105 | 39 | 66 | 16 | 13 | 10 |
+| mn | 17 | 17 | 3 | 12 | 0 | 2 |
+| ny | 27 | 27 | 11 | 10 | 0 | 6 |
+| oh | 29 | 29 | 3 | 19 | 3 | 4 |
+| pa | 18 | 18 | 10 | 5 | 0 | 3 |
+| tx | 26 | 26 | 10 | 8 | 0 | 8 |
+| wi | 21 | 21 | 10 | 7 | 0 | 4 |
+| Total | 322 | 256 | — | — | — | — |
+<!-- coverage:end -->
