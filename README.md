@@ -160,7 +160,60 @@ The `opencommunity/extract/documentary_voice.py` module extracts speaker-attribu
 | `tools/report_anomaly.py` | Detect double meetings, silences, topic spikes |
 | `tools/report_calendar.py` | Upcoming meetings calendar + iCal |
 | `tools/foia.py` | Generate FOIA letters for non-compliant bodies |
+| `tools/gkg_scan.py` | Scan records for policy research candidates (data centers, solar, moratoria) |
 | `tools/page_retrieval_pilot.py` | Build a page-grounded local retrieval corpus (SQLite + embeddings) |
+
+---
+
+## Governance Knowledge Graph
+
+OpenCommunity is the retrieval layer for [Debatable's](https://debatable.world) Governance Knowledge Graph (GKG) — a cross-jurisdictional database of policy patterns and primary-source evidence extracted from government meeting records.
+
+The pipeline:
+
+```
+meetings.json (scraped)
+      ↓
+tools/gkg_scan.py      ← surface GKG-relevant documents by tier
+      ↓
+PDF extraction         ← pull verbatim text from source documents
+      ↓
+kb_claim_occurrence    ← primary source evidence in the GKG
+      ↓
+kb_claim               ← transferable cross-jurisdictional policy patterns
+```
+
+### What the GKG tracks
+
+The GKG specializes in energy infrastructure and land-use policy — the class of issues where local government decisions aggregate into statewide patterns that no single reporter covers:
+
+- **Data centers** — moratoriums, ordinance standards (noise, setback, cooling, bonds), application decisions
+- **Solar siting** — moratoriums, setback ordinances, planning commission recommendations
+- **Wind energy and battery storage** — emerging regulatory patterns
+- **Community character** — farmland, greenfield, rural impact concerns
+
+### Using `gkg_scan.py`
+
+```bash
+# Scan for GKG research candidates
+python -m tools.gkg_scan --segment-dir output/mi
+
+# Only Tier 1 items (moratorium adoptions, ordinance adoptions, application decisions)
+python -m tools.gkg_scan --segment-dir output/mi --tier 1
+
+# Jurisdictions not yet in the GKG, last 90 days
+python -m tools.gkg_scan --segment-dir output/mi --since-days 90 --exclude-known
+
+# JSON output for pipeline integration
+python -m tools.gkg_scan --segment-dir output --all-states --format json
+```
+
+**Research tiers:**
+- **Tier 1** — Write a GKG migration. Moratorium adoption, ordinance adoption or denial, first application filed, site plan decision.
+- **Tier 2** — Investigate. Planning commission recommendation, public hearing notice, staff report released.
+- **Tier 3** — Note and backlog. General discussion, agenda item with no expected action.
+
+See [RESEARCH.md](RESEARCH.md) for the full methodology: how documents move from Tier 3 to Tier 1, how to extract evidence from scanned PDFs, how to handle jurisdictions behind login walls, and how GKG evidence feeds the Debatable knowledge base.
 
 ---
 
