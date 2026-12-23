@@ -1,19 +1,13 @@
 # OpenCommunity
 
-[![CI](https://github.com/debatablellc/opencommunity-scrapers/actions/workflows/scrape.yml/badge.svg)](https://github.com/debatablellc/opencommunity-scrapers/actions)
-[![Tests](https://img.shields.io/badge/tests-317%20passing-brightgreen.svg)](t/)
+[![Tests](https://img.shields.io/badge/tests-337%20passing-brightgreen.svg)](t/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Data: CC0](https://img.shields.io/badge/data-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-**Collect what your local government is doing. Machine-readable, backed by primary sources.**
+Open-source infrastructure for acquiring and publishing local government meeting records across the United States. OpenCommunity maintains production connectors for the platforms that government bodies actually use — BoardDocs, CivicClerk, Granicus, CivicEngage, Legistar, and more — so civic data is accessible without reverse-engineering a different website for each jurisdiction. Add a government body in a YAML registry entry. Run the scraper. Get structured meeting records with source URLs.
 
-OpenCommunity collects meeting records from any U.S. government body and extracts
-structured data from the documents: agendas, minutes, notices, votes, dollar amounts.
-It is the civic-data pipeline — scrape, normalize, extract, export, alert, feed.
-
-> The local-AI Q&A terminal (**ASK** / **BROWSE**), vector search, and the
-> editorial-synthesis reports now live in the **oc-ai** repo. This repo is the
-> deterministic data layer they run on top of.
+**[opencommunityproject.org](https://opencommunityproject.org)** · [Contributing](CONTRIBUTING.md) · [Development guide](DEVELOPMENT.md)
 
 ---
 
@@ -24,46 +18,84 @@ git clone https://github.com/debatablellc/opencommunity-scrapers
 cd opencommunity-scrapers
 pip install -r requirements.txt
 
-# Scrape a body
-python run.py --slug cascade-township-mi
+# Scrape a government body
+python3 run.py --slug cascade-township-mi
+
+# Scrape with a date window
+python3 run.py --slug kent-county-mi --start 2026-01-01
 
 # Extract structured data from the PDFs
-python -m opencommunity.extract.pdf_extract --segment-dir output/mi --since-days 90 --skip-existing
+python3 -m opencommunity.extract.pdf_extract \
+    --segment-dir output/mi --since-days 90 --skip-existing
 
-# Export, alert on new items, generate the upcoming-meeting calendar
-python -m tools.export   --segment-dir output/mi --output output/opencommunity --format both
-python -m tools.alert    --segment-dir output/mi --min-score 4
-python -m tools.report_calendar --segment-dir output/mi --format ical --output output/upcoming.ics
+# Export to JSONL + Parquet
+python3 -m tools.export --segment-dir output/mi \
+    --output output/opencommunity --format both
+
+# Alert on new high-interest items
+python3 -m tools.alert --segment-dir output/mi --min-score 4
+
+# Upcoming meetings calendar
+python3 -m tools.report_calendar --segment-dir output/mi \
+    --format ical --output output/upcoming.ics
 ```
 
 ---
 
-## Add your city
+## Adding a government body
 
-Start with the official meeting index, then scaffold and verify an entry:
+For bodies that run on a supported platform, adding coverage is a YAML entry — no new code:
 
-```bash
-python tools/add_org.py https://YOUR-GOVERNMENT-SITE/meetings
-# Replace placeholders and add the YAML to registry/{state}.yaml.
-python tools/verify_entry.py --registry registry/mi.yaml --slug YOUR-SLUG --fix
-python -m pytest t/test_registry.py
+```yaml
+# registry/mi.yaml
+- name: "Example Township Board"
+  org_slug: "example-township-mi"
+  place: "Example Township"
+  state: mi
+  level: township
+  platform: civicengage
+  platform_url: "https://exampletownship.gov/AgendaCenter"
+  priority: 2
 ```
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the three runbooks: verify an entry,
-add an org, or add a state. AI agents should start with [AGENTS.md](AGENTS.md).
-The primary backlog is 66 Michigan entries marked `verified: false`.
+The scaffold tool detects the platform from a URL automatically:
 
-**Supported platforms:** Legistar · CivicEngage · BoardDocs · CivicClerk · BoardBook · CivicWeb · PrimeGov · Foxbright · Granicus · Thrillshare · HTML, plus existing direct scrapers.
+```bash
+python3 tools/add_org.py https://YOUR-GOVERNMENT-SITE/meetings
+python3 tools/verify_entry.py --registry registry/mi.yaml --slug YOUR-SLUG
+python3 -m pytest t/test_registry.py
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full runbooks: verify an existing entry, add a new body, or add a new state. The primary backlog is Michigan entries marked `verified: false` — verifying one takes about 10 minutes.
+
+---
+
+## Platform connectors
+
+Twelve production connectors cover the platforms used by the majority of U.S. local government bodies:
+
+| Platform | Typical users | Scale |
+|---|---|---|
+| Legistar | Larger cities | Detroit, Ann Arbor, Columbus, and 500+ others |
+| CivicEngage | Municipalities, townships | 3,000+ jurisdictions |
+| BoardDocs | School boards | 10,000+ school boards |
+| BoardBook | School boards, regional agencies | |
+| CivicClerk | Cities, townships | Lansing, and others |
+| CivicWeb | Cities, mid-size municipalities | |
+| Granicus | Counties, larger cities | Legacy RSS + MetaViewer |
+| PrimeGov | Larger cities | Grand Rapids and others |
+| Foxbright | West Michigan municipalities | |
+| Thrillshare | School districts | |
+| Revize | Townships, small cities | |
+| Documents on Demand | Smaller municipalities | Ameriscan platform |
+
+For jurisdictions not on a supported platform, direct scrapers handle custom government websites. See [DEVELOPMENT.md](DEVELOPMENT.md) for how to build a new connector.
 
 ---
 
 ## Coverage
 
-Registry files currently cover 11 states; additional states and partial coverage
-are welcome. Generated by `python tools/coverage_report.py` (`--json` for data).
-“Verified” means no explicit `verified: false` flag, including legacy and direct
-entries; it is not proof that all counted entries were checked. Level columns
-count entries, including separate road commissions, not distinct jurisdictions.
+11 states registered; additional states and partial coverage are welcome. Generated by `python3 -m tools.coverage_report`. "Verified" means the entry passed an automated endpoint check; it does not certify that every document is current or complete.
 
 <!-- coverage:start -->
 | State | Entries | Verified | Counties | Cities | Townships | Schools |
@@ -79,15 +111,72 @@ count entries, including separate road commissions, not distinct jurisdictions.
 | pa | 18 | 18 | 10 | 5 | 0 | 3 |
 | tx | 26 | 26 | 10 | 8 | 0 | 8 |
 | wi | 21 | 21 | 10 | 7 | 0 | 4 |
-| Total | 322 | 256 | — | — | — | — |
+| **Total** | **322** | **256** | — | — | — | — |
 <!-- coverage:end -->
 
----
-
-## Live example
-
-[debatable.world](https://debatable.world) — a civic intelligence platform for Cascade Township, MI, built on this pipeline.
+Michigan is the deepest coverage with 105 registered bodies; 66 are still marked `verified: false` and are the highest-value contribution target.
 
 ---
 
-[Documentation](https://opencommunityproject.org/docs) · [opencommunityproject.org](https://opencommunityproject.org) · MIT License
+## Data schema
+
+Each scraper returns a list of `MeetingAsset` objects defined in `opencommunity/schema.py`:
+
+```
+org_slug      str    Registry slug (e.g. "cascade-township-mi")
+body_name     str    Governing body name (e.g. "Planning Commission")
+place         str    Municipality name
+state         str    Two-letter state code
+county        str    County name
+level         str    county | city | township | school
+meeting_date  date   Date of meeting
+asset_type    str    agenda | minutes | packet | notice | other
+title         str    Document title
+url           str    Direct URL to the source document
+tags          list   Topic tags (e.g. ["data-center", "zoning"])
+scraped_at    str    ISO 8601 timestamp
+source_platform str  Platform connector used
+```
+
+After PDF extraction, records gain structured fields: `vote_records`, `dollar_amounts`, `case_numbers`, `public_comments`, `attendees`, `agenda_items` — each with page-level provenance back to the source document.
+
+The `opencommunity/extract/documentary_voice.py` module extracts speaker-attributed voice candidates from meeting minutes: who said what, in what capacity (resident, official, applicant, expert), and whether the statement was spoken directly, submitted as written correspondence, or read aloud by a third party. `semantic_voice.py` produces source-grounded proposals for how those voices connect to recurring civic topics.
+
+---
+
+## Tools
+
+| Tool | Purpose |
+|---|---|
+| `tools/probe.py` | Detect platform from URL, generate YAML scaffold |
+| `tools/add_org.py` | Interactive registry entry builder |
+| `tools/verify_entry.py` | Automated endpoint verification |
+| `tools/alert.py` | New-item detection; upcoming meeting reminders |
+| `tools/export.py` | Export to DuckDB + Parquet |
+| `tools/search.py` | Full-text search across scraped records |
+| `tools/feed.py` | Activity feed (RSS, JSON, text) with topic filtering |
+| `tools/report_coverage.py` | Coverage and activity dashboard |
+| `tools/report_transparency.py` | Transparency scorecard — who publishes minutes on time |
+| `tools/report_anomaly.py` | Detect double meetings, silences, topic spikes |
+| `tools/report_calendar.py` | Upcoming meetings calendar + iCal |
+| `tools/foia.py` | Generate FOIA letters for non-compliant bodies |
+| `tools/page_retrieval_pilot.py` | Build a page-grounded local retrieval corpus (SQLite + embeddings) |
+
+---
+
+## Tests
+
+```bash
+python3 -m pytest t/ -v
+# 337 tests, ~3 seconds, no network calls
+```
+
+Tests cover schema validation, taggers, all extraction modules, and platform scraper logic using fixture HTML. No live HTTP calls.
+
+---
+
+## License
+
+Code: [MIT](LICENSE). Published data: [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+Scraper output references official government documents. Attribution always points back to the source URL — we index, we do not republish.

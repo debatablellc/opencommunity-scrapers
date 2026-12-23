@@ -58,6 +58,17 @@ reports/
 _private/
 other/
 CLAUDE.md
+AGENTS.md
+PROJECT.md
+DOCUMENTARY-SEMANTIC-EXTRACTION.md
+screenshots/
+docs
+opencommunity/orgs/
+tools/oc.py
+tools/analyze.py
+tools/youtube_scraper.py
+tools/page_retrieval_pilot.py
+t/test_page_retrieval_pilot.py
 
 # Claude Code internal config
 .claude/

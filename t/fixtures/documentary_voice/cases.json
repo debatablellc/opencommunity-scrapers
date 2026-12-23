@@ -1,0 +1,71 @@
+[
+  {
+    "id": "lowell-two-turns",
+    "source_url": "https://lowell.civicweb.net/document/26460/",
+    "meeting_date": "2026-03-09",
+    "jurisdiction": "Lowell Charter Township",
+    "topic": "Land use",
+    "pages": [
+      {"page": 4, "section": "Public comment", "text": "Nicole Ronda (Lowell Township) referenced the Township Master Plan and questioned whether the proposed use aligns with the document’s long-term vision for the area. She also expressed concern regarding farmland preservation.", "expected": [["Nicole Ronda", "official_summary", null, null]]},
+      {"page": 6, "text": "10. ADDITIONAL PUBLIC COMMENTS:\n\nNicole Ronda (Lowell Township) asked whether rezoning decisions first go to the Planning Commission for recommendation and expressed support for expanding membership.", "expected": [["Nicole Ronda", "official_summary", null, null]]}
+    ]
+  },
+  {
+    "id": "dorr-letter-and-question",
+    "source_url": "https://dorrtownshipmi.gov/wp-content/uploads/2026/08/5-19-2026.pdf",
+    "meeting_date": "2026-05-19",
+    "jurisdiction": "Dorr Township",
+    "topic": "Data center siting",
+    "pages": [
+      {"page": 1, "text": "6. Public comments\n\nRebecca Snider read a letter from Rachel McGreedy Hawley observing concerns about data centers and observations from attendance at the Gaines Township meeting.\n\nDanny Dykstra - He advised he appreciates all that is being done for the community by the board. His question is regarding limits on sounds and vibrations.\n\n7. Inquiry of Conflict of Interest – There were none", "expected": [["Rachel McGreedy Hawley", "letter_read_summary", "Rebecca Snider", null], ["Danny Dykstra", "official_summary", null, null]]}
+    ]
+  },
+  {
+    "id": "lowell-email-and-anonymous",
+    "source_url": "https://lowell.civicweb.net/document/27509/",
+    "meeting_date": "2026-09-21",
+    "jurisdiction": "Lowell Charter Township",
+    "topic": "Meeting procedures",
+    "pages": [
+      {"page": 3, "text": "4 PUBLIC COMMENT FOR ITEMS ON THE AGENDA:\nSupervisor Hale stated the Township received an emailed public comment\nsubmission from Alan Almy for the meeting.\nSupervisor Hale opened public comment at 7:12 p.m.\nAnonymous (Unknown) questioned data center expenses, potential conflicts, permit records, and consultant insurance.", "expected": [["Alan Almy", "correspondence_receipt", null, "Supervisor Hale"], [null, "official_summary", null, null]]}
+    ]
+  },
+  {
+    "id": "gaines-hearing-continuation",
+    "source_url": "https://cms2.revize.com/revize/gaines/04_15%20FINAL%20Minutes.pdf?t=202606041647410",
+    "meeting_date": "2026-04-15",
+    "jurisdiction": "Gaines Charter Township",
+    "topic": "Data center siting",
+    "pages": [
+      {"page": 4, "section": "Public hearing", "text": "Jason Boersema expressed support for the project, stating that he would rather see this opportunity and growth happening here than elsewhere in the Midwest, citing this as a well-regulated investment. John, a resident of Kent County, expressed concern and noted that although he is not necessarily anti-Microsoft, the Planning Commission has a lot to consider.", "expected": [["Jason Boersema", "official_summary", null, null], ["John", "official_summary", null, null]]},
+      {"page": 13, "section": "Written material attached to April 15 minutes", "written_author": "Nicole Buikema", "text": "My name is Nicole Buikema.", "expected": [["Nicole Buikema", "original_written_submission", null, null]]}
+    ]
+  },
+  {
+    "id": "dorr-no-public-comment",
+    "source_url": "https://www.dorrtownshipmi.gov/wp-content/uploads/2026/08/7-21-2026-v2.pdf",
+    "meeting_date": "2026-06-16",
+    "jurisdiction": "Dorr Township",
+    "pages": [
+      {"page": 2, "text": "6. Public Comment\nRich advised that public comment would be limited to 3 minutes.\n\nThere was no public comment\n\n7. Inquiry of Conflict of Interest - There was none.", "expected": []}
+    ]
+  },
+  {
+    "id": "jerome-official-response",
+    "source_url": "https://jerome.az.gov/documents/76/2018-06-12_minutes_CBG_edit.pdf",
+    "meeting_date": "2018-06-12",
+    "jurisdiction": "Town of Jerome",
+    "pages": [
+      {"page": 6, "section": "Council discussion about a resident’s public-comment transcript request", "text": "Mayor Vander Horst replied that the minutes approved were those originally submitted, without the verbatim inclusion.", "expected": [["Mayor Vander Horst", "official_response", null, null]]}
+    ]
+  },
+  {
+    "id": "leeds-transcript-style",
+    "source_url": "https://leeds.utah.gov/town-council-agenda-minutes/2017-04-12-tc-mtg-agenda-minutes/",
+    "meeting_date": "2017-04-12",
+    "jurisdiction": "Town of Leeds",
+    "pages": [
+      {"page": null, "source_anchor": "https://leeds.utah.gov/town-council-agenda-minutes/2017-04-12-tc-mtg-agenda-minutes/", "section": "HTML section 5, Citizen Comments", "transcript_speaker": "Susan Savage", "text": "I don’t mean to comment every time, but I just did a little research.", "expected": [["Susan Savage", "reviewed_transcript_excerpt", null, null]]}
+    ]
+  }
+]
