@@ -239,9 +239,9 @@ The GKG's value is in connections, not isolated facts. When investigating a juri
 
 ---
 
-## Priority jurisdiction list (as of Dec 23, 2026)
+## Priority jurisdiction list (as of Dec 24, 2026)
 
-GKG coverage: 30 transferable claims, 227 primary-source occurrences, 12 jurisdictions across 5 states.
+GKG coverage: 37 transferable claims, 241 primary-source occurrences, 18 jurisdictions across 5 states.
 
 ### Michigan (in GKG)
 
@@ -256,30 +256,42 @@ GKG coverage: 30 transferable claims, 227 primary-source occurrences, 12 jurisdi
 
 ### Ohio (in GKG)
 
-The Ohio cases are the most compelling finding in the current dataset — same state, same 12-month period, completely opposite regulatory outcomes:
+Ohio is the most active state in the dataset — 138+ active moratoriums + 23 outright bans as of Sept 17, 2026. The same 12-month period produced both maximum approvals and maximum local resistance:
 
 | Jurisdiction | County | Status | Why it matters |
 |---|---|---|---|
-| Jerome Township | Union | Ordinance-adopted (Mar 17, 2026) | First Ohio jurisdiction to adopt moratorium (Sep 3, 2025) → conditional use reclassification; 300-ft residential setbacks + earthen berm |
-| Van Wert City | Van Wert | Application-approved (May 2026) | $10B QTS campus approved via annexation + I-2 industrial rezoning, no specific standards; July 2026 citizen referendum petition failed (255 of 323 signatures) |
+| Shalersville Township | Portage | Moratorium-extended (Oct 2026) | Longest-running OH moratorium (Oct 2024 → Apr 2027+); developer litigation; county two-track process |
+| St. Albans Township | Licking | Ordinance-adopted (Mar 10, 2026) | First Licking County ban; permanent zoning exclusion (more durable than moratorium or conditional use) |
+| Jerome Township | Union | Ordinance-adopted (Mar 17, 2026) | First OH jurisdiction to complete moratorium → conditional use reclassification; 300-ft setbacks + earthen berm |
+| LUC RPC | Logan/Union/Champaign | Coordinating (Apr–Sep 2026) | 28 near-identical township bans reviewed in one season; RPC template coordination model |
+| Weathersfield Township | Trumbull | Moratorium (Apr 30, 2026) | Emergency-clause moratorium blocking Bitdeer Niles annexation bypass; extended through Apr 2027 |
+| Van Wert City | Van Wert | Application-approved (May 2026) | $10B QTS campus approved via annexation + I-2 rezoning; July 2026 referendum petition failed |
+| Van Wert County | Van Wert | Application-approved | County-level context for the QTS campus; planning commission role |
+| Pataskala | Licking | Application-denied + Ordinance (Aug + Nov 2026) | 7-0 council rejection + 73.62% charter amendment; two-layer protection model |
+| Granville | Licking | Ordinance-adopted (Nov 3, 2026) | 82.45% charter amendment; preemptive/symbolic — no pending proposal; proactive governance |
 
-### Ohio priority targets (not yet in GKG)
-
-Ohio has 125+ active moratoriums as of September 2026 (Ohio Capital Journal). These 5 jurisdictions are highest priority for coverage expansion:
+### Ohio next priority targets
 
 | Jurisdiction | County | Why |
 |---|---|---|
-| Licking County | Licking | Columbus-area hyperscale applications; most populous Ohio county with active data center cases |
-| Shalersville Township | Portage | Moratorium extended Oct 2026; pre-moratorium data centers present |
-| Allen County | Allen | Google data center, Lima area; Perry Township I-1/I-2 rezoning controversy |
-| Weathersfield Township | Trumbull | 6-month moratorium adopted April 2026 (confirmed in news) |
-| Logan-Union-Champaign RPC | Union/Champaign/Logan | Reviewed 28 nearly identical township moratorium proposals Apr–Sep 2026 |
+| Boardman Township | Mahoning | Near Weathersfield/Bitdeer area; possible moratorium or governance action (research pending) |
+| Perry Township | Allen | Google data center site; I-1/I-2 zoning update (not moratorium, permissive) |
+| Medina County townships | Medina | Near-Columbus/near-Akron; active moratorium wave spreading to this area |
 
 ### Indiana priority targets (not yet in GKG)
 
 | Jurisdiction | County | Why |
 |---|---|---|
-| Hamilton County | Hamilton | Indianapolis exurb (Noblesville area); pending hyperscale proposals; Indiana analog to Licking County OH |
+| Hamilton County | Hamilton | Indianapolis exurb (Noblesville/Fishers area); pending hyperscale proposals; Indiana analog to Licking County OH |
+
+### Other state targets
+
+| Jurisdiction | State | Why |
+|---|---|---|
+| Prince William County | VA | Application denied Jul 7, 2026 (already in GKG); first documented major county-level denial in this dataset |
+| Augusta-Richmond County | GA | Application pending (already in GKG); Georgia governance comparison |
+| Pennsylvania suburban counties | PA | Chester/Montgomery/Bucks counties near Philadelphia; similar exurban zoning pressure |
+| Wisconsin (Dane County area) | WI | Madison-area data center siting beginning to generate local governance responses |
 
 ---
 
