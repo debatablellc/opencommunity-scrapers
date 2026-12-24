@@ -312,8 +312,8 @@ def main() -> None:
         print()
 
     print(f"  To intake a candidate:")
-    print(f"    python3 ~/debatable-pl/bin/gkg-intake.py --dry-run <URL>")
-    print(f"    python3 ~/debatable-pl/bin/gkg-intake.py <URL>\n")
+    print(f"    python3 ~/debatable-rag-pipeline/gkg-intake.py --url <URL> --jurisdiction-slug <SLUG> --state <XX> --source-date <YYYY-MM-DD> --dry-run")
+    print(f"    python3 ~/debatable-rag-pipeline/gkg-intake.py --url <URL> --jurisdiction-slug <SLUG> --state <XX> --source-date <YYYY-MM-DD> --apply\n")
 
     if args.save:
         print(f"  Saved to: {CANDIDATES_LOG}")
