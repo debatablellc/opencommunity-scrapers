@@ -352,3 +352,27 @@
     78K residents. WI-6. Active: PFAS groundwater contamination remediation,
     downtown development (Fox Cities Performing Arts Center area), housing
     affordability, Outagamie County PFAS litigation coordination.
+
+# -----------------------------------------------------------------------
+# JANESVILLE (Rock County) — WI-1; GKG data center governance
+# November 2026: voters approved charter amendment requiring city vote
+# before development site approval above $450M project cost threshold.
+# -----------------------------------------------------------------------
+
+- name: "Janesville City Council"
+  org_slug: "janesville-wi"
+  place: "Janesville"
+  state: wi
+  level: city
+  platform: civicengage
+  platform_url: "https://www.ci.janesville.wi.us/AgendaCenter"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First Wisconsin data center governance jurisdiction. Nov 2026: voters approved
+    charter amendment requiring full city council vote before selling, leasing, or approving
+    development sites for projects with costs exceeding $450M. Uses financial scale threshold
+    rather than land area or power demand — novel governance mechanism targeting hyperscale
+    development. Former GM assembly plant site makes Janesville a target for large industrial
+    projects. Janesville (pop. ~67K) is in Rock County, southern WI near Illinois border. WI-1.
+    Active: data center regulation, large-scale industrial redevelopment, Rock County economic
+    development, Beloit College area development.

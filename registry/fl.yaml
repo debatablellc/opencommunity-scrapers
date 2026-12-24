@@ -1,0 +1,28 @@
+# fl.yaml
+# -------
+# OpenCommunity Project — registry of Florida government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — Edgewater added as first entry based on GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+
+# -----------------------------------------------------------------------
+# EDGEWATER (Volusia County) — first Florida jurisdiction in GKG
+# November 2026: voters approved outright data center prohibition via ballot measure.
+# Small city in east-central Florida (Volusia County, between Daytona Beach and Orlando).
+# -----------------------------------------------------------------------
+
+- name: "Edgewater City Council"
+  org_slug: "edgewater-fl"
+  place: "Edgewater"
+  state: fl
+  level: city
+  platform: html_board
+  platform_url: "https://www.cityofedgewater.org/government/city-council/agendas-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First Florida jurisdiction. Nov 2026: voters approved outright prohibition on data
+    center construction via ballot measure. Establishes the ballot-prohibition model is
+    spreading to Sun Belt states. Edgewater (pop. ~24K) is in Volusia County, east central
+    Florida. Active: data center regulation, Volusia County development pressure,
+    coastal growth management.

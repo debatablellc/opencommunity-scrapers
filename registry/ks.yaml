@@ -1,0 +1,65 @@
+# ks.yaml
+# -------
+# OpenCommunity Project — registry of Kansas government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — 3 entries added based on November 2026 ballot measure GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+
+# -----------------------------------------------------------------------
+# EMPORIA (Lyon County) — first Kansas jurisdiction in GKG
+# November 2026: voters approved "High Impact Data Center" prohibition
+# (10+ MW peak load OR 100K+ gallons/day water draw)
+# -----------------------------------------------------------------------
+
+- name: "Emporia City Commission"
+  org_slug: "emporia-ks"
+  place: "Emporia"
+  state: ks
+  level: city
+  platform: html_board
+  platform_url: "https://www.emporia.us/government/city-commission/agendas-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First Kansas jurisdiction. Nov 2026: voters approved prohibition on "High Impact
+    Data Centers" (10+ MW peak load OR 100K+ gal/day water draw) via ballot measure.
+    Coordinated template with El Dorado KS — same definition adopted same day.
+    Emporia (pop. ~24K) is in Lyon County, central Kansas, home to Emporia State University.
+    Active: data center regulation, economic development pressure.
+
+# -----------------------------------------------------------------------
+# EL DORADO (Butler County)
+# November 2026: voters approved same High Impact Data Center prohibition as Emporia
+# -----------------------------------------------------------------------
+
+- name: "El Dorado City Council"
+  org_slug: "el-dorado-ks"
+  place: "El Dorado"
+  state: ks
+  level: city
+  platform: html_board
+  platform_url: "https://www.eldoradoks.gov/government/city-council/agenda-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: Second Kansas jurisdiction. Nov 2026: voters approved same "High Impact Data Center"
+    prohibition as Emporia KS — 10+ MW peak load OR 100K+ gal/day water draw — confirming
+    coordinated Kansas template adoption. El Dorado (pop. ~12K) is in Butler County,
+    30 miles northeast of Wichita.
+
+# -----------------------------------------------------------------------
+# OTTAWA (Franklin County)
+# November 2026: voters approved outright data center prohibition
+# -----------------------------------------------------------------------
+
+- name: "Ottawa City Commission"
+  org_slug: "ottawa-ks"
+  place: "Ottawa"
+  state: ks
+  level: city
+  platform: html_board
+  platform_url: "https://www.ottawaks.gov/government/city-commission"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: Third Kansas jurisdiction. Nov 2026: voters approved outright prohibition on data
+    center construction via ballot measure. Ottawa (pop. ~12K) is in Franklin County,
+    southeast of Kansas City metro. Part of the November 2026 Kansas ballot measure wave.
