@@ -1,0 +1,36 @@
+# tn.yaml
+# -------
+# OpenCommunity Project — registry of Tennessee government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — Hamilton County added as first entry based on GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-{state-abbrev}  e.g. hamilton-county-tn
+
+# -----------------------------------------------------------------------
+# HAMILTON COUNTY (Chattanooga area) — data center governance pioneer
+# First county in Tennessee to adopt a Floating Data Center Overlay District.
+# Jul 15, 2026: 1-year moratorium (unanimous). Nov 23, 2026: Overlay ordinance adopted.
+# Mayor Weston Wamp leading process; public town halls Jan 2027 for permanent regulations.
+# -----------------------------------------------------------------------
+
+- name: "Hamilton County Commission"
+  org_slug: "hamilton-county-tn"
+  place: "Chattanooga"
+  state: tn
+  level: county
+  platform: html_board
+  platform_url: "https://www.hamiltontn.gov/government/commission/meeting-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    Hamilton County, Tennessee (Chattanooga area). First Tennessee jurisdiction in GKG.
+    Jul 15, 2026: 1-year moratorium adopted unanimously (proposed by Mayor Weston Wamp).
+    Nov 23, 2026: Floating Data Center Overlay District ordinance adopted — 500-ft setbacks,
+    noise standards. "Floating overlay" mechanism: purpose-built standards, not pre-mapped on
+    standard zoning map; applies to any qualifying parcel in unincorporated Hamilton County.
+    Jan 2027: Public town halls scheduled to inform permanent regulations.
+    Fastest moratorium-to-ordinance arc in GKG dataset: 4 months (Jul 15 → Nov 23).
+    Website: hamiltontn.gov — check /commission for meeting minutes path.
+    Also monitor: Chattanooga City Council (separate municipal body, may have its own actions).
