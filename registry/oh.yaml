@@ -423,3 +423,131 @@
     Minutes archive confirmed at /administration-trustees/meeting-archives/
     Trustees meet 1st/3rd Tuesday 6:30pm, 2408 E. Breese Rd, Lima OH 45806.
     Only minutes available (no separate agendas page).
+
+# -----------------------------------------------------------------------
+# PORTAGE COUNTY — Shalersville Township (Bitdeer/Geis 750 MW moratorium)
+# Longest-running Ohio data center moratorium: Oct 2024 → Apr 2027+.
+# Developer litigation (Shalersville Holdings v. Township) running parallel.
+# -----------------------------------------------------------------------
+
+- name: "Shalersville Township Board of Trustees"
+  org_slug: "shalersville-township-oh"
+  place: "Shalersville"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://shalersvilletwp.com/meeting-minutes"  # TODO verify — may be Google Drive folders
+  priority: 1
+  notes: >
+    Shalersville Township, Portage County OH. Active data center moratorium since October 2024
+    (longest in Ohio dataset). Developer: Bitdeer Technologies (Singapore) + Geis Companies,
+    750 MW campus (~150 acres) at Turnpike Commerce Center near Ohio Turnpike interchange.
+    Moratorium extended Apr 7, 2026 and again Oct 20, 2026 (through ~Apr 2027).
+    Oct 6, 2026: Industrial zoning amended to tighten conditional use standards.
+    Oct 14, 2026: Portage County RPC tabled proposed conditions; sound study ordered.
+    Developer litigation: Shalersville Holdings (Geis arm) filed suit against township.
+    Meeting minutes may be hosted on Google Drive — html_board may return 0 assets; check site.
+    Also check portagecoregionalplanning.org for county-level planning commission docs.
+
+- name: "Portage County Regional Planning Commission"
+  org_slug: "portage-county-planning-oh"
+  place: "Ravenna"
+  state: oh
+  level: county
+  platform: html_board
+  platform_url: "https://www.portagecountyoh.gov/departments/planning_commission/meeting_minutes___agendas.php"  # TODO verify
+  priority: 1
+  notes: >
+    Portage County Regional Planning Commission. Key body: tabled proposed data center
+    conditions on Oct 14, 2026; ordered sound study near Shalersville 750 MW campus.
+    Expected to revisit conditions December 2026+. County-level two-track process
+    (township standards + county conditions) is new regulatory pattern in Ohio dataset.
+    Portage County seat: Ravenna OH. Check county website for correct agendas/minutes path.
+
+# -----------------------------------------------------------------------
+# TRUMBULL COUNTY — Weathersfield Township (Bitdeer/Niles annexation battle)
+# Emergency-clause moratorium Apr 30, 2026 to block Niles annexation bypass.
+# Extended Sept 8, 2026; active through Apr 30, 2027.
+# -----------------------------------------------------------------------
+
+- name: "Weathersfield Township Board of Trustees"
+  org_slug: "weathersfield-township-oh"
+  place: "Weathersfield"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://weathersfieldtwp.org/index.php/meeting-information"  # TODO verify
+  priority: 1
+  notes: >
+    Weathersfield Township, Trumbull County OH. Emergency-clause moratorium (Resolution 26-070)
+    adopted Apr 30, 2026 (3-0) to block Bitdeer Technologies annexation bypass via adjacent Niles.
+    Extended by Motion 26-124, Sept 8, 2026 (2-0) through Apr 30, 2027.
+    Bitdeer proposed data center on former Ohio Edison power plant site (Belmont Ave); part of
+    site is in Niles, creating cross-jurisdictional regulatory vulnerability.
+    Website at weathersfieldtwp.org — PDFs likely served via wsimg.com CDN; html_board viable.
+    Also track: Niles city council for Bitdeer annexation proceedings (city.niles.oh.us).
+
+# -----------------------------------------------------------------------
+# LICKING COUNTY — data center bans via three mechanisms (2026)
+# St. Albans Township (zoning exclusion), Pataskala (council denial + charter),
+# Granville (charter amendment). Organized by Conserve Ohio.
+# -----------------------------------------------------------------------
+
+- name: "Pataskala City Council"
+  org_slug: "pataskala-oh"
+  place: "Pataskala"
+  state: oh
+  level: city
+  platform: html_board
+  platform_url: "https://www.cityofpataskalaohio.gov/cocagendasandminutes"  # TODO verify — Munibit platform
+  priority: 1
+  notes: >
+    Pataskala, Licking County OH. Aug 25, 2026: City Council voted 7-0 to reject Aligned Data
+    Centers 200 MW application (planning board recommendation accepted). Nov 3, 2026: Voters
+    passed charter amendment banning data centers >25 MW (5,418 to 1,941, 73.62% yes).
+    Two-layer protection: administrative denial + charter ban. Organized by Conserve Ohio.
+    Website uses Munibit platform (cityofpataskalaohio.gov). Check /cocagendasandminutes for
+    council agendas and minutes. Also /planning-commission for planning board docs.
+
+- name: "St. Albans Township Board of Trustees"
+  org_slug: "st-albans-township-oh"
+  place: "Hebron"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://www.stalbanstownship.com/meetings"  # TODO verify
+  priority: 2
+  notes: >
+    St. Albans Township, Licking County OH. Mar 10, 2026: Trustees Randy Almendinger,
+    Tad VanNess, and Mike Washington voted 3-0 to remove data centers from "conditional use"
+    list in township zoning code — first Licking County community to ban data centers.
+    Licking County Planning Commission approved the plan first. Mechanism: permanent zoning
+    exclusion (more durable than moratorium). Check stalbanstownship.com for agendas/minutes.
+
+# -----------------------------------------------------------------------
+# LOGAN/UNION/CHAMPAIGN COUNTIES — LUC RPC coordinated ban wave (Apr-Sep 2026)
+# 28 near-identical township data center prohibition proposals reviewed in one season.
+# Advisory body model: RPC provides template zoning language to townships lacking planning staff.
+# -----------------------------------------------------------------------
+
+- name: "Logan-Union-Champaign Regional Planning Commission"
+  org_slug: "luc-rpc-oh"
+  place: "Bellefontaine"
+  state: oh
+  level: county
+  platform: html_board
+  platform_url: "https://www.lucplanning.com/zoning-and-subdivision-committee-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    Logan-Union-Champaign Regional Planning Commission (LUC RPC), Bellefontaine OH.
+    Provides zoning advisory services to townships that lack planning staff across Logan,
+    Union, and Champaign counties (43 total townships). Key finding: Zoning & Subdivision
+    Committee reviewed 28 near-identical data center prohibition proposals Apr-Sep 2026.
+    First batch (Apr 9, 2026): Darby, Liberty, Millcreek, Union, Rush townships.
+    Mechanism: define data centers in zoning code without assigning permitted use = effective
+    permanent prohibition. Coordination model is most efficient regulatory spread mechanism
+    in Ohio dataset — 28 townships in one season vs. independent development.
+    Website: lucplanning.com — Zoning & Subdivision Committee minutes page is the target.
+    Also check /meeting-minutes for full RPC board minutes.
+    As of Sept 17, 2026: Ohio had 138 active moratoriums + 23 outright bans; LUC RPC area
+    is the highest-density zone in the state.
