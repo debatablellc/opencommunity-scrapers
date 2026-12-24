@@ -241,7 +241,8 @@ The GKG's value is in connections, not isolated facts. When investigating a juri
 
 ## Priority jurisdiction list (as of Dec 24, 2026)
 
-GKG coverage: 37 transferable claims, 241 primary-source occurrences, 18 jurisdictions across 5 states.
+GKG coverage: **45 transferable claims, 270 primary-source occurrences, 36 jurisdictions across 14 states.**
+(States: OH, MI, IN, GA, MA, TN, KY, NY, NJ, NC, OK, MO, CA, VA)
 
 ### Michigan (in GKG)
 
@@ -292,6 +293,41 @@ Ohio is the most active state in the dataset — 138+ active moratoriums + 23 ou
 | Augusta-Richmond County | GA | Application pending (already in GKG); Georgia governance comparison |
 | Pennsylvania suburban counties | PA | Chester/Montgomery/Bucks counties near Philadelphia; similar exurban zoning pressure |
 | Wisconsin (Dane County area) | WI | Madison-area data center siting beginning to generate local governance responses |
+
+---
+
+## Research tools (intake pipeline)
+
+Three tools accelerate new-jurisdiction intake from discovery to migration:
+
+### 1. `gkg_news_monitor.py` — daily discovery
+```bash
+# Scan Google News RSS for new data center governance candidates
+python3 -m tools.gkg_news_monitor --since 7
+python3 -m tools.gkg_news_monitor --since 1 --save   # append to logs/gkg_candidates.jsonl
+
+# Runs automatically via cron at 7am daily
+```
+Queries 15 RSS feeds, scores items for governance relevance, deduplicates, returns ranked candidates.
+
+### 2. `gkg-intake.py` — draft migration from URL/brief
+```bash
+# Located in debatable-pl/bin/
+cd ~/debatable-pl
+python3 bin/gkg-intake.py <URL>              # fetch + AI extract + write draft .sql
+python3 bin/gkg-intake.py <URL> --dry-run    # print draft without writing
+python3 bin/gkg-intake.py --brief "text"     # use description instead of URL
+```
+Fetches URL, runs Ollama qwen3:32b extraction, queries existing claims, writes skeleton migration.
+When Ollama unavailable, writes skeleton with REVIEW markers.
+
+### 3. `gkg_status.py` — health dashboard
+```bash
+cd ~/oc-scrapers
+python3 -m tools.gkg_status          # full dashboard
+python3 -m tools.gkg_status --gaps   # only gaps (single-occurrence claims + missing standards)
+python3 -m tools.gkg_status --format json  # JSON output
+```
 
 ---
 
