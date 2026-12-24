@@ -230,3 +230,61 @@
   notes: >
     BoardDocs — board code 'fwcs' assumed. Allen County's largest district.
     Verify at go.boarddocs.com.
+
+# -----------------------------------------------------------------------
+# INDIANA DATA CENTER GOVERNANCE — moratoriums and new zoning class (2026)
+# "Nearly a third of Indiana counties have moved to restrict data centers" (WFYI, Jul 2026)
+# CalyxOS registry shows 9 Indiana local pauses on record as of Dec 2026.
+# -----------------------------------------------------------------------
+
+- name: "Boone County Commissioners"
+  org_slug: "boone-county-in"
+  place: "Lebanon"
+  state: in
+  level: county
+  platform: html_board
+  platform_url: "https://www.boonecounty.in.gov/government/commissioners/meeting-schedule"  # TODO verify
+  priority: 1
+  notes: >
+    Boone County, Indiana. Jun 15, 2026: Commissioners unanimously adopted 1-year moratorium
+    on data centers in unincorporated areas. Indiana governance structure: county commissioners
+    govern unincorporated land — a single commissioner vote covers the entire unincorporated county
+    (broader scope than Ohio/Michigan township moratoriums). Boone County is west of Hamilton County,
+    immediately adjacent to the Indianapolis exurb data center development corridor (Noblesville/Fishers).
+    Adjacent municipality Zionsville (also in Boone County) separately passed 1-year moratorium
+    Sep 21, 2026 covering data centers + battery storage + renewables.
+    County seat: Lebanon IN. Check boonecounty.in.gov for agendas/minutes.
+
+- name: "Zionsville Town Council"
+  org_slug: "zionsville-in"
+  place: "Zionsville"
+  state: in
+  level: city
+  platform: html_board
+  platform_url: "https://www.zionsville-in.gov/government/town_council/index.php"  # TODO verify
+  priority: 1
+  notes: >
+    Zionsville, Boone County, Indiana. Sep 21, 2026: Town Council approved 1-year moratorium on
+    data centers + battery storage + renewables (bundled energy infrastructure moratorium — same
+    pattern as Gladwin County, Michigan Jun 2026). Planning commission tasked with study mandate.
+    Zionsville is within Boone County, which adopted county moratorium Jun 15, 2026 — dual coverage.
+    Upscale Indianapolis exurb on the Hamilton/Boone county border.
+    Check zionsville-in.gov for council minutes; may use CivicEngage or custom CMS.
+
+- name: "Hamilton County Commissioners"
+  org_slug: "hamilton-county-in"
+  place: "Noblesville"
+  state: in
+  level: county
+  platform: html_board
+  platform_url: "https://www.hamiltoncounty.in.gov/government/commissioners"  # TODO verify
+  priority: 1
+  notes: >
+    Hamilton County, Indiana (Noblesville, Fishers, Carmel, Westfield area). Most active data
+    center development corridor in Indiana. No confirmed moratorium as of Dec 2026 — county and
+    major municipalities appear to be in "developer active, not yet regulated" phase.
+    Key bodies to monitor: Hamilton County Commissioners, Noblesville City Council, Fishers City Council.
+    Adjacent Boone County (west) adopted moratorium Jun 2026 — Hamilton County moratorium pressure
+    likely building. EQT Real Estate proposed "Mount Comfort Technology Campus" in adjacent
+    Hancock County (east) Sep 2026 — open house held Sep 30, 2026, still in proposal stage.
+    County seat: Noblesville IN. Check hamiltoncounty.in.gov for agendas/minutes structure.

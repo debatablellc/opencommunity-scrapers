@@ -425,6 +425,88 @@
     Only minutes available (no separate agendas page).
 
 # -----------------------------------------------------------------------
+# MAHONING COUNTY — Boardman Township (preemptive moratorium Apr 28, 2026)
+# Part of a cluster with Weathersfield Township (Trumbull), Lordstown, Vienna.
+# 5+ data centers in Mahoning/Shenango Valley area triggered regional wave.
+# -----------------------------------------------------------------------
+
+- name: "Boardman Township Board of Trustees"
+  org_slug: "boardman-township-oh"
+  place: "Boardman"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://boardmantwp.com/meetings"  # TODO verify
+  priority: 1
+  notes: >
+    Boardman Township, Mahoning County OH. Apr 28, 2026: Trustees voted 3-0 for 1-year moratorium
+    (preemptive — no active proposal in Boardman). Trustee Matt Gambrel quote documented.
+    Regional context: cluster of Mahoning/Trumbull County moratoriums — Weathersfield Township
+    (Apr 30, 2026), Lordstown (extended), Vienna (mid-way through 6-month), Boardman (Apr 28).
+    Moratorium expires ~Apr 28, 2027. Status Dec 2026: unclear if permanent zoning framework is
+    complete. Check boardmantwp.com for trustees meeting minutes.
+
+# -----------------------------------------------------------------------
+# STARK COUNTY — three township moratoriums (Mar-Apr 2026) + Perry ballot win (Nov 2026)
+# 34-day informal spread: Plain Township (Mar 24), Canton Township (Apr 9),
+# Lake Township (Apr 27, extended Oct 26, 2026).
+# Perry Township (Stark): Nov 3, 2026 ballot, 87% yes — conditional tax incentives.
+# -----------------------------------------------------------------------
+
+- name: "Plain Township Board of Trustees"
+  org_slug: "plain-township-stark-oh"
+  place: "North Canton"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://www.plaintownship.com/government/trustees/minutes"  # TODO verify
+  priority: 1
+  notes: >
+    Plain Township, Stark County OH. Mar 24, 2026: First Stark County data center moratorium
+    (through ~Mar 2027). Preemptive — no developer proposal at adoption. Followed by Canton Township
+    (Apr 9) and Lake Township (Apr 27) in same county within 34 days. Check plaintownship.com.
+
+- name: "Canton Township Board of Trustees"
+  org_slug: "canton-township-stark-oh"
+  place: "Canton"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://www.cantontownship.org/government/trustees/meeting-minutes"  # TODO verify
+  priority: 2
+  notes: >
+    Canton Township, Stark County OH. Apr 9, 2026: Moratorium adopted — 16 days after Plain Township;
+    same date as LUC RPC first batch review in Logan/Union/Champaign counties. Check cantontownship.org.
+
+- name: "Lake Township Board of Trustees"
+  org_slug: "lake-township-stark-oh"
+  place: "Uniontown"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://www.laketownship.org/government/trustees/meeting-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    Lake Township, Stark County OH. Apr 27, 2026: 6-month moratorium. Oct 26, 2026: Extended
+    through ~Apr 2027 (mirror of Weathersfield pattern). No permanent ordinance completed.
+    Check laketownship.org for trustees minutes; Uniontown area.
+
+- name: "Perry Township Board of Trustees (Stark County)"
+  org_slug: "perry-township-stark-oh"
+  place: "Massillon"
+  state: oh
+  level: township
+  platform: html_board
+  platform_url: "https://www.perrytownship-starkco.org/government/trustees"  # TODO verify
+  priority: 2
+  notes: >
+    Perry Township, Stark County OH (NOT Perry Township, Allen County — Google data center site).
+    Nov 3, 2026: Voters approved ballot measure 87% yes requiring data centers to meet financial
+    commitments before receiving tax incentives. Conditional tax incentive mechanism (not outright
+    ban) — development-friendly with accountability guardrails. Highest voter approval margin in
+    Ohio dataset. Check county/township website for trustees minutes; Massillon area.
+
+# -----------------------------------------------------------------------
 # PORTAGE COUNTY — Shalersville Township (Bitdeer/Geis 750 MW moratorium)
 # Longest-running Ohio data center moratorium: Oct 2024 → Apr 2027+.
 # Developer litigation (Shalersville Holdings v. Township) running parallel.
