@@ -274,6 +274,7 @@ def run(
     dry_run: bool = False,
     verbose: bool = False,
 ) -> None:
+    segment_dir = segment_dir.resolve()
     entries = load_registry(registry_path)
 
     if slug_filter:
