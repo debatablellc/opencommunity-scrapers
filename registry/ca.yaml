@@ -338,6 +338,25 @@
 # INLAND EMPIRE — fast-growing, contested congressional seats, air quality battles
 # -----------------------------------------------------------------------
 
+# -----------------------------------------------------------------------
+# MORENO VALLEY — data center governance pioneer (GKG, Dec 2026)
+# -----------------------------------------------------------------------
+
+- name: "Moreno Valley City Council"
+  org_slug: "moreno-valley-ca"
+  place: "Moreno Valley"
+  state: ca
+  level: city
+  platform: civicengage
+  platform_url: "https://www.moval.org/city-clerk/agenda.shtml"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First California jurisdiction in GKG dataset. Dec 22, 2026: Moreno Valley
+    extended its data center moratorium to 1-year total (extension of earlier moratorium).
+    City developing permanent data center regulations. Inland Empire is a major emerging
+    data center corridor — available land, power proximity to LA metro, fiber routes.
+    Population ~220K; Riverside County.
+
 - name: "Riverside City Council"
   org_slug: "riverside-ca"
   place: "Riverside"

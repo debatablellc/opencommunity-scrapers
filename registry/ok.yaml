@@ -1,0 +1,30 @@
+# ok.yaml
+# -------
+# OpenCommunity Project — registry of Oklahoma government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — Yukon added as first entry based on GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+
+# -----------------------------------------------------------------------
+# YUKON (Canadian County) — first OK jurisdiction in GKG
+# Data center developer filed lawsuit challenging city moratorium, Dec 2026.
+# Small suburban city west of Oklahoma City.
+# -----------------------------------------------------------------------
+
+- name: "Yukon City Council"
+  org_slug: "yukon-ok"
+  place: "Yukon"
+  state: ok
+  level: city
+  platform: html_board
+  platform_url: "https://www.cityofyukon.org/citycouncil/agendas"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First Oklahoma jurisdiction. Dec 2026: data center developer filed lawsuit
+    challenging city's data center moratorium. Part of the developer-lawsuit pattern
+    alongside Shalersville Township OH (Bitdeer) and Chatham County NC. Yukon (pop. ~25K)
+    is in Canadian County, suburban Oklahoma City metro. Active: data center regulation
+    legal defense, suburban growth pressure, OKC metro development.

@@ -1,0 +1,33 @@
+# nj.yaml
+# -------
+# OpenCommunity Project — registry of New Jersey government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — Newark added as first entry based on GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+
+# -----------------------------------------------------------------------
+# NEWARK — first NJ jurisdiction in GKG
+# Dec 17, 2026: Newark imposed 1-year moratorium on new data centers.
+# Largest city in New Jersey (population ~310K), Essex County.
+# -----------------------------------------------------------------------
+
+- name: "Newark City Council"
+  org_slug: "newark-nj"
+  place: "Newark"
+  state: nj
+  level: city
+  platform: legistar
+  platform_url: "https://newarknj.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "newarknj"
+  priority: 1
+  notes: >
+    GKG: First New Jersey jurisdiction. Dec 17, 2026: Newark imposed 1-year moratorium
+    on new data centers. Newark (population ~310K) is the largest NJ city and a
+    legacy industrial city with extensive industrial/warehouse zoning — similar profile
+    to Buffalo NY (data center moratorium same week). Population demographics overlap
+    with data center impact communities (environmental justice).
+    Active: data center moratorium, affordable housing, school funding, Port Authority
+    development, public transit access, environmental justice.

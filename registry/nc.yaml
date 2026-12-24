@@ -1,0 +1,51 @@
+# nc.yaml
+# -------
+# OpenCommunity Project — registry of North Carolina government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — Research Triangle + Triad GKG targets added first.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+
+# -----------------------------------------------------------------------
+# RESEARCH TRIANGLE — Chatham County
+# Two developer lawsuits challenging county data center moratorium as of Dec 2026.
+# VERIFY: May be a different Research Triangle county (Wake, Durham, or Orange).
+# -----------------------------------------------------------------------
+
+- name: "Chatham County Commissioners"
+  org_slug: "chatham-county-nc"
+  place: "Pittsboro"
+  state: nc
+  level: county
+  platform: civicengage
+  platform_url: "https://www.chathamnc.org/government/departments-programs/county-manager/commissioners/meetings"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First North Carolina jurisdiction. VERIFY: May be a different Research Triangle
+    county (Wake, Durham, or Orange). Two separate developers filed lawsuits against this
+    county's data center moratorium as of Dec 2026 — calling the moratorium "void."
+    Chatham County is adjacent to Wake County and part of the Research Triangle fast-growth
+    corridor. Active: data center regulation legal defense, development pressure from
+    Research Triangle growth, rural character preservation.
+
+# -----------------------------------------------------------------------
+# TRIAD REGION — High Point (Guilford County)
+# City considering data center moratorium as specific project moves forward, Dec 2026.
+# -----------------------------------------------------------------------
+
+- name: "High Point City Council"
+  org_slug: "high-point-nc"
+  place: "High Point"
+  state: nc
+  level: city
+  platform: civicengage
+  platform_url: "https://www.highpointnc.gov/AgendaCenter"  # TODO verify
+  priority: 2
+  notes: >
+    GKG: Second North Carolina jurisdiction. Dec 2026: City Council considering data
+    center moratorium as a specific project moves forward. VERIFY: Whether moratorium
+    was adopted and vote result. High Point (pop. ~115K) is in Guilford County in the
+    Piedmont Triad region. Known as "Furniture Capital" — different industrial character
+    from Research Triangle. Active: data center regulation, downtown revitalization.

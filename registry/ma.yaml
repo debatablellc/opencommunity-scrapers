@@ -1,0 +1,33 @@
+# ma.yaml
+# -------
+# OpenCommunity Project — registry of Massachusetts government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — Marlborough added as first entry based on GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+
+# -----------------------------------------------------------------------
+# MARLBOROUGH (Middlesex County) — first confirmed MA municipal action in GKG
+# Moratorium proposal advancing through approval process, Dec 2026.
+# City in Greater Boston metro area.
+# -----------------------------------------------------------------------
+
+- name: "Marlborough City Council"
+  org_slug: "marlborough-ma"
+  place: "Marlborough"
+  state: ma
+  level: city
+  platform: civicengage
+  platform_url: "https://www.marlboroughma.gov/city-council/agendas-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First confirmed Massachusetts municipal action. Dec 2026: data center moratorium
+    proposal advancing through approval process (not yet adopted as of Dec 22).
+    Marlborough (pop. ~44K, Middlesex County) is in the Greater Boston metro,
+    Route 495 tech corridor — adjacent to major data center development pressure
+    from Massachusetts tech economy. Massachusetts municipal governance uses City Councils
+    (cities) and Select Boards (towns).
+    Active: data center moratorium, tech corridor development pressure, housing production,
+    environmental review (MEPA).

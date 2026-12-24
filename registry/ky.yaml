@@ -1,0 +1,34 @@
+# ky.yaml
+# -------
+# OpenCommunity Project — registry of Kentucky government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — Louisville Metro Council added as first entry based on GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+# Slug format: {city-or-county-name}-{state-abbrev}  e.g. louisville-metro-ky
+
+# -----------------------------------------------------------------------
+# LOUISVILLE METRO — merged city-county government, GKG pioneer
+# First Kentucky jurisdiction in GKG. Completed moratorium→regulations arc Dec 2026.
+# Louisville merged with Jefferson County in 2003 — Metro Council governs both city + county.
+# -----------------------------------------------------------------------
+
+- name: "Louisville Metro Council"
+  org_slug: "louisville-metro-ky"
+  place: "Louisville"
+  state: ky
+  level: county
+  platform: legistar
+  platform_url: "https://louisvilleky.legistar.com/Calendar.aspx"  # TODO verify
+  legistar_client: "louisvilleky"
+  priority: 1
+  notes: >
+    GKG: First Kentucky jurisdiction. Completed data center moratorium-to-regulations arc
+    December 2026 — Metro Council adopted permanent data center regulations package
+    (setback requirements, noise limits, buffer zones) and ended moratorium.
+    First merged city-county government to complete this arc in GKG dataset.
+    Population ~600K; Jefferson County.
+    Active: data center regulation implementation, housing affordability,
+    public transit (TARC), Ohio River environmental quality, bourbon industry policy.

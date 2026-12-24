@@ -1,0 +1,31 @@
+# mo.yaml
+# -------
+# OpenCommunity Project — registry of Missouri government bodies.
+# Website: https://opencommunityproject.org
+#
+# STATUS: Initial — St. Charles County added as first entry based on GKG research.
+#   All platform_url values marked "# TODO verify" until confirmed against live endpoints.
+#
+# Fields: name, org_slug, place, level, platform, platform_url, state, priority, notes
+
+# -----------------------------------------------------------------------
+# ST. CHARLES COUNTY — first MO jurisdiction in GKG
+# Extending data center moratorium while developing permanent regulations, Dec 2026.
+# Large suburban county in St. Louis metro area (population ~430K).
+# -----------------------------------------------------------------------
+
+- name: "St. Charles County Government"
+  org_slug: "st-charles-county-mo"
+  place: "St. Charles"
+  state: mo
+  level: county
+  platform: civicengage
+  platform_url: "https://www.sccmo.org/government/county-council/meetings-agendas-minutes"  # TODO verify
+  priority: 1
+  notes: >
+    GKG: First Missouri jurisdiction. Dec 2026: considering extending data center
+    moratorium while developing permanent rules — same pattern as Shalersville Township OH.
+    St. Charles County (pop. ~430K) is a large suburban county north of St. Louis,
+    experiencing rapid data center development pressure along the Missouri River corridor.
+    Active: data center regulation, residential development pressure, Missouri River
+    environmental quality, transportation infrastructure.

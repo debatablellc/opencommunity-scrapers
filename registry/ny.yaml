@@ -350,10 +350,13 @@
   platform_url: "https://buffalo.legistar.com/Calendar.aspx"  # TODO verify
   legistar_client: "buffalo"
   priority: 1
+  priority: 1
   notes: >
-    Active: Bills stadium infrastructure (downtown vs. Orchard Park), housing
-    affordability in rapidly gentrifying Elmwood Village / Allentown, East Side
-    investment equity, lead pipe remediation, school district collaboration.
+    GKG: Dec 22, 2026 — Common Council approved 2-year data center moratorium (longest
+    single-vote duration in GKG dataset). Active: Bills stadium infrastructure (downtown
+    vs. Orchard Park), housing affordability in rapidly gentrifying Elmwood Village /
+    Allentown, East Side investment equity, lead pipe remediation, school district
+    collaboration.
 
 # -----------------------------------------------------------------------
 # NEW YORK STATE CAPITAL REGION — Albany metro
