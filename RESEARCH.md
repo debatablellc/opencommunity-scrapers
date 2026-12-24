@@ -239,20 +239,47 @@ The GKG's value is in connections, not isolated facts. When investigating a juri
 
 ---
 
-## Priority jurisdiction list (Michigan, as of Dec 2026)
+## Priority jurisdiction list (as of Dec 23, 2026)
+
+GKG coverage: 30 transferable claims, 227 primary-source occurrences, 12 jurisdictions across 5 states.
+
+### Michigan (in GKG)
 
 | Jurisdiction | County | Status | Why it matters |
 |---|---|---|---|
 | Cascade Charter Township | Kent | Ordinance-draft (Dec 2026) | First MI township from moratorium to full ordinance; sets the template |
 | Jamestown Charter Township | Ottawa | Moratorium (Apr 2026) | Legislative moratorium (zoning ordinance, not resolution); retroactive date |
 | Gladwin County | Gladwin | Moratorium-extended (Aug 2026) | Dual moratorium (data center + renewable energy); county-level |
-| Lowell Charter Township | Kent | Application-pending | 237-acre hyperscale facility under review; outcome will be a landmark |
-| Gaines Charter Township | Kent | Application-denied (Apr 2026) | Microsoft rezoning tabled 7-0; no ordinance standards set |
-| Lenox Township | Macomb | Occurrences present | GKG evidence from March–May 2026; policy mechanism not yet established |
+| Lowell Charter Township | Kent | Application-pending | 237-acre hyperscale facility under review; outcome will be a landmark post-Cascade |
+| Gaines Charter Township | Kent | Application-pending (tabled 7-0) | Microsoft rezoning tabled; audio study underway; no ordinance standards set |
+| Lenox Township | Macomb | No-action | GKG evidence from March–May 2026; policy mechanism not yet established |
 
-**Next priority for research:**
-- Ohio — Licking County (Columbus-area hyperscale proposals), Delaware County
-- Indiana — Hamilton County (Noblesville-area)
+### Ohio (in GKG)
+
+The Ohio cases are the most compelling finding in the current dataset — same state, same 12-month period, completely opposite regulatory outcomes:
+
+| Jurisdiction | County | Status | Why it matters |
+|---|---|---|---|
+| Jerome Township | Union | Ordinance-adopted (Mar 17, 2026) | First Ohio jurisdiction to adopt moratorium (Sep 3, 2025) → conditional use reclassification; 300-ft residential setbacks + earthen berm |
+| Van Wert City | Van Wert | Application-approved (May 2026) | $10B QTS campus approved via annexation + I-2 industrial rezoning, no specific standards; July 2026 citizen referendum petition failed (255 of 323 signatures) |
+
+### Ohio priority targets (not yet in GKG)
+
+Ohio has 125+ active moratoriums as of September 2026 (Ohio Capital Journal). These 5 jurisdictions are highest priority for coverage expansion:
+
+| Jurisdiction | County | Why |
+|---|---|---|
+| Licking County | Licking | Columbus-area hyperscale applications; most populous Ohio county with active data center cases |
+| Shalersville Township | Portage | Moratorium extended Oct 2026; pre-moratorium data centers present |
+| Allen County | Allen | Google data center, Lima area; Perry Township I-1/I-2 rezoning controversy |
+| Weathersfield Township | Trumbull | 6-month moratorium adopted April 2026 (confirmed in news) |
+| Logan-Union-Champaign RPC | Union/Champaign/Logan | Reviewed 28 nearly identical township moratorium proposals Apr–Sep 2026 |
+
+### Indiana priority targets (not yet in GKG)
+
+| Jurisdiction | County | Why |
+|---|---|---|
+| Hamilton County | Hamilton | Indianapolis exurb (Noblesville area); pending hyperscale proposals; Indiana analog to Licking County OH |
 
 ---
 
