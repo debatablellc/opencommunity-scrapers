@@ -1,0 +1,144 @@
+name: Submit a community voice (GKG)
+description: >
+  Add a government meeting statement or testimony to the Governance Knowledge Graph.
+  Quotes from planning commission meetings, public hearings, legislative testimony,
+  or any official public record are welcome.
+labels: ["gkg-voice", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **What happens after you submit:**
+        Your submission is queued for review at debatable.world. Once approved, it
+        becomes a named voice in the Governance Knowledge Graph and is credited to
+        the jurisdiction you identify. Attribution to your name/org is optional.
+
+        **What qualifies:**
+        - A named person speaking at a public meeting or hearing
+        - Written testimony submitted to a government body
+        - On-the-record statement in official minutes or a transcript PDF
+        - Statements must relate to data centers, solar siting, zoning, annexation,
+          utility costs, or another [GKG claim type](https://debatable.world/knowledgebase/ai-data-centers)
+
+  - type: input
+    id: speaker_name
+    attributes:
+      label: Speaker name
+      description: Full name as stated in the minutes or testimony. Leave blank only if truly anonymous.
+      placeholder: "Jane Smith"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: speaker_role
+    attributes:
+      label: Speaker role
+      options:
+        - resident
+        - official (elected or appointed board/council member)
+        - staff (township/county employee)
+        - applicant (developer or their attorney)
+        - expert (consultant, engineer, or attorney hired for expertise)
+        - media
+        - unknown
+    validations:
+      required: true
+
+  - type: textarea
+    id: original_text
+    attributes:
+      label: Quote or close paraphrase
+      description: >
+        Verbatim quote if the minutes include one; otherwise a close paraphrase in past tense.
+        Keep under 500 words. For long statements, take the most substantive excerpt.
+      placeholder: "\"The noise from the proposed cooling towers would directly affect the 40 homes on Maple Ridge Drive at night.\""
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL
+      description: >
+        Direct link to the meeting minutes PDF, agenda packet, or public testimony page.
+        Must be publicly accessible.
+      placeholder: "https://cascadetwp.com/meetings/2026-03-11-minutes.pdf"
+    validations:
+      required: true
+
+  - type: input
+    id: source_date
+    attributes:
+      label: Meeting or testimony date (YYYY-MM-DD)
+      placeholder: "2026-03-11"
+    validations:
+      required: true
+
+  - type: input
+    id: jurisdiction
+    attributes:
+      label: Jurisdiction (city, county, or township name + state)
+      description: >
+        Use the same slug format as the scraper registry if you know it
+        (e.g. "cascade-township-mi"). Otherwise just write the full name.
+      placeholder: "Cascade Charter Township, MI"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: Location in document (optional)
+      description: Page number, timestamp, or agenda item label
+      placeholder: "p. 4 / Public Comment #3 / 44:21"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: claim_type
+    attributes:
+      label: Which claim does this voice support or oppose?
+      description: >
+        Pick the closest match. If unsure, leave "Not sure" and the reviewer will assign it.
+      options:
+        - Not sure
+        - Power grid / electricity demand
+        - Utility cost-shifting to residents
+        - Tax revenue / PILOT / abatement
+        - Water use / cooling water
+        - Noise impact
+        - Jobs / economic development
+        - Zoning / local control / state preemption
+        - Annexation bypass
+        - Environmental monitoring / decommissioning
+        - Brownfield / industrial precedent
+        - Community character
+    validations:
+      required: false
+
+  - type: input
+    id: submitted_by_name
+    attributes:
+      label: Your name (for attribution)
+      description: Optional. Used to credit your contribution in the audit log.
+      placeholder: "Alex Johnson"
+    validations:
+      required: false
+
+  - type: input
+    id: submitted_by_org
+    attributes:
+      label: Your organization (optional)
+      placeholder: "Kent County League of Conservation Voters"
+    validations:
+      required: false
+
+  - type: textarea
+    id: note
+    attributes:
+      label: Additional context (optional)
+      description: >
+        Anything the reviewer should know: why this voice is significant, conflicting information,
+        a correction to an existing record, or related voices from the same meeting.
+    validations:
+      required: false
